@@ -1,6 +1,6 @@
 /* HEX DECK v6 Offline-First PWA Service Worker (400 Spells across 8 Tabs + 120 Rituals + xxxHOLiC Anime Layered Plates) */
 
-const CACHE_NAME = "hex-deck-v14";
+const CACHE_NAME = "hex-deck-v15";
 const ASSETS = [
   "./",
   "./index.html",
@@ -33,7 +33,10 @@ const ASSETS = [
   "./art/plate-holic-wall-subject.webp",
   "./art/plate-holic-stage.webp",
   "./art/plate-holic-stage-subject.webp",
-  "./art/plate-3d-relic.webp"
+  "./art/plate-3d-relic.webp",
+  "./art/plate-holic-words.webp",
+  "./art/plate-holic-music.webp",
+  "./art/plate-holic-3dstage.webp"
 ];
 
 self.addEventListener("install", (event) => {

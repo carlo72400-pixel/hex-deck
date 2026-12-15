@@ -22,9 +22,24 @@ window.HexPreview = (() => {
       pos: "center 24%"
     },
     relic3d: {
-      base: "./art/plate-3d-relic.webp",
+      base: "./art/plate-holic-3dstage.webp",
       subject: "",
-      pos: "center 38%"
+      pos: "center 40%"
+    },
+    stage3d: {
+      base: "./art/plate-holic-3dstage.webp",
+      subject: "",
+      pos: "center 40%"
+    },
+    words: {
+      base: "./art/plate-holic-words.webp",
+      subject: "",
+      pos: "center 45%"
+    },
+    music: {
+      base: "./art/plate-holic-music.webp",
+      subject: "",
+      pos: "center 42%"
     }
   };
 
@@ -122,8 +137,14 @@ window.HexPreview = (() => {
     const allRealms = list.map((s) => s.realm);
     const allOverlays = list.map((s) => s.previewSpec?.overlay || s.previewType || "");
 
+    if (primary.realm === "words" || allOverlays.includes("words-diff")) {
+      return PLATES.words;
+    }
+    if (primary.realm === "music" || allOverlays.includes("music-wave")) {
+      return PLATES.music;
+    }
     if (primary.realm === "3d" || allOverlays.includes("usd-hydra")) {
-      return PLATES.relic3d;
+      return PLATES.stage3d;
     }
     if (allOverlays.some((o) => WALL_OVERLAYS.has(o))) {
       return PLATES.wall;
