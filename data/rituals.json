@@ -2216,5 +2216,195 @@
       "Step 2 (Audio): Confirm 100% real human track (zero AI music gen, zero 2slimey, zero stock loops).",
       "Step 3 (Gate): Run meta_clean.py + THE EYE check before publishing."
     ]
+  },
+  {
+    "id": "rit-melted-novulent",
+    "code": "MYTH-121",
+    "name": "MELTED NOVULENT",
+    "subtitle": "Dripping Gothic Orbital Relic Cover",
+    "ingredients": [
+      "txt-gothic-orbital",
+      "txt-melting-liquify",
+      "pho-thermal-gradient-map"
+    ],
+    "rarity": "mythic",
+    "vibe": "Distressed spiky chrome gothic wordmark pierced by a glowing crescent ring, melting downward into iridescent magenta-cyan liquid drips.",
+    "whenToUse": "Signature artist logos, single covers, and hero posters.",
+    "executionPlan": [
+      "Step 1 (Base Crest): Forge spiky gothic letterforms + orbital crescent ring in Type Lab or Photoshop.",
+      "Step 2 (Melt): Convert to Smart Object, 4px Gaussian Blur, and pull staggered downward Liquify drips.",
+      "Step 3 (Map): Map luminance through obsidian -> magenta -> cyan thermal Gradient Map + fine grain."
+    ]
+  },
+  {
+    "id": "rit-ascii-phantom",
+    "code": "MYTH-122",
+    "name": "ASCII PHANTOM",
+    "subtitle": "Hacked Terminal Silhouette Pass",
+    "ingredients": [
+      "pho-ascii-matrix",
+      "txt-ascii-block-title",
+      "vid-crt-phosphor"
+    ],
+    "rarity": "mythic",
+    "vibe": "High-contrast dark silhouettes translated into glowing monospace ASCII character matrices wrapped in real CRT phosphor scanlines.",
+    "whenToUse": "Cyber-goth promos, 0TP dispatches, and late-night internet reels.",
+    "executionPlan": [
+      "Step 1 (Matrix): Run Type Lab / WebGL ASCII character grid over dark silhouette footage (face clear).",
+      "Step 2 (Header): Lock bracketed monospace ASCII Matrix Title in open headroom.",
+      "Step 3 (Medium): Finish with real CRT RGB phosphor grille + subtle chroma bloom in Resolve."
+    ]
+  },
+  {
+    "id": "rit-bayer-cathedral",
+    "code": "MYTH-123",
+    "name": "BAYER CATHEDRAL",
+    "subtitle": "90s Workstation Gothic Dither Plate",
+    "ingredients": [
+      "pho-bayer-dither",
+      "txt-chrome-cross-crest",
+      "pho-ink-engravings"
+    ],
+    "rarity": "mythic",
+    "vibe": "Tactile 4x4 Bayer stipple skies and stone crowned by a glowing distressed gothic cross logotype.",
+    "whenToUse": "Dark fantasy carousels, RELIQUARY lore cards, and underground flyer art.",
+    "executionPlan": [
+      "Step 1 (Dither): Apply 4-color ordered Bayer dither across the background scene in Type Lab.",
+      "Step 2 (Crest): Mount Relic Cross Logotype centered in clean negative space.",
+      "Step 3 (Trim): Frame dead corners with antique ink woodcut engravings."
+    ]
+  },
+  {
+    "id": "rit-pixel-twilight",
+    "code": "MYTH-124",
+    "name": "PIXEL TWILIGHT",
+    "subtitle": "16-Bit Dusk Beat-Drop Sequence",
+    "ingredients": [
+      "pho-twilight-pixel-art",
+      "vid-pixel-quantize-drop",
+      "vid-bass-stopdown"
+    ],
+    "rarity": "rare",
+    "vibe": "Footage steps down into crisp twilight purple-and-orange pixel art during a 1-beat bass cutout, then explodes back into sharp 4K.",
+    "whenToUse": "Hyperpop, gaming clips, and nostalgic street-night beat drops.",
+    "executionPlan": [
+      "Step 1 (Build): Step Mosaic pixel size 4px -> 12px over the final bar before the drop.",
+      "Step 2 (Audio): Cut RoFormer bass + drums dead for 1 beat.",
+      "Step 3 (Payoff): Snap straight back to crisp 4K footage on beat 1."
+    ]
+  },
+  {
+    "id": "rit-pip-memory-tunnel",
+    "code": "MYTH-125",
+    "name": "PIP MEMORY TUNNEL",
+    "subtitle": "Cascading Film-Photo Zoom Opener",
+    "ingredients": [
+      "vid-pip-zoom-chain",
+      "vid-film-burn",
+      "vid-remjet-halation"
+    ],
+    "rarity": "mythic",
+    "vibe": "Blink-checked shoot stills pull backward out of each other in rhythm, kissed by warm 35mm emulsion burns and soft halation.",
+    "whenToUse": "Event recap hooks, street photo dumps, and artist portrait reels.",
+    "executionPlan": [
+      "Step 1 (Selects): Pick 6 blink-checked hero stills from the night.",
+      "Step 2 (Chain): Build smooth exponential PiP zoom-out chain locked to every 2 beats.",
+      "Step 3 (Finish): Add 25% 35mm film burns on switches + Resolve remjet halation."
+    ]
+  },
+  {
+    "id": "rit-mesh-amber-dream",
+    "code": "MYTH-126",
+    "name": "MESH AMBER DREAM",
+    "subtitle": "Warm Motion-Smear Editorial Aura",
+    "ingredients": [
+      "pho-mesh-gradient-aura",
+      "pho-directional-motion-blur",
+      "vid-shutter-ghost"
+    ],
+    "rarity": "rare",
+    "vibe": "Rich burnt-sienna organic mesh aura swirling with warm amber directional light streaks over slow step-printed motion.",
+    "whenToUse": "Dreamy late-night bridges, fashion lookbooks, and editorial reels.",
+    "executionPlan": [
+      "Step 1 (Aura): Blend 25% Screen warm amber/sienna organic mesh gradient.",
+      "Step 2 (Streaks): Add directional highlight motion blur along light sources (keep face clean).",
+      "Step 3 (Motion): Pair with 25% Wong Kar-wai step-printed shutter trails."
+    ]
+  },
+  {
+    "id": "rit-halftone-relic",
+    "code": "MYTH-127",
+    "name": "HALFTONE RELIC",
+    "subtitle": "Stark B&W Press Poster + Crimson Wings",
+    "ingredients": [
+      "pho-halftone-bust",
+      "txt-distressed-wing-tag",
+      "vid-paper-rip"
+    ],
+    "rarity": "rare",
+    "vibe": "High-contrast monochrome circular halftone photography pierced by distressed crimson wing strokes and real torn-paper transitions.",
+    "whenToUse": "Punk show flyers, zine carousels, and band tour teasers.",
+    "executionPlan": [
+      "Step 1 (Screen): Convert hero plate to crisp monochrome circular halftone dots.",
+      "Step 2 (Crest): Layer painterly crimson wing backing behind stark white headline.",
+      "Step 3 (Cut): Connect video shots with 6-frame real scanned paper rip wipes."
+    ]
+  },
+  {
+    "id": "rit-acid-melt-drop",
+    "code": "MYTH-128",
+    "name": "ACID MELT DROP",
+    "subtitle": "Glowing Double-Outline Liquid Title Slam",
+    "ingredients": [
+      "txt-acid-gradient-outline",
+      "vid-gradient-melt-title",
+      "vid-text-behind"
+    ],
+    "rarity": "mythic",
+    "vibe": "Double-outlined neon-chrome melting titles sandwiched cleanly behind the moving subject's head and shoulders.",
+    "whenToUse": "High-impact opening hooks for hyperpop, underground rap, and party reels.",
+    "executionPlan": [
+      "Step 1 (Title): Render transparent Acid Melt Title in Type Lab / Photoshop.",
+      "Step 2 (Matte): Pull pixel-exact subject matte (Magic Mask / hair_matte.py).",
+      "Step 3 (Composite): Place title in headroom behind foreground silhouette with gentle SoftGlow."
+    ]
+  },
+  {
+    "id": "rit-dither-ascii-zine",
+    "code": "MYTH-129",
+    "name": "DITHER ASCII ZINE",
+    "subtitle": "Hybrid Retro Stipple & Character Matrix",
+    "ingredients": [
+      "pho-bayer-dither",
+      "pho-ascii-matrix",
+      "pho-mesh-gradient-aura"
+    ],
+    "rarity": "rare",
+    "vibe": "Blends smooth organic gradient light pools with crisp 4x4 Bayer dither midtones and floating ASCII glyph highlights.",
+    "whenToUse": "0TP story infographics, cyber editorial backgrounds, and graphic covers.",
+    "executionPlan": [
+      "Step 1 (Ground): Generate warm/cool organic mesh gradient backdrop in Type Lab.",
+      "Step 2 (Stipple): Quantize shadows with 4x4 Bayer dither.",
+      "Step 3 (Matrix): Overlay 40% crisp ASCII density characters in highlight zones."
+    ]
+  },
+  {
+    "id": "rit-perspective-kinetic",
+    "code": "MYTH-130",
+    "name": "DEPTH KINETIC SLAM",
+    "subtitle": "Receding Perspective Beat-Locked Type",
+    "ingredients": [
+      "txt-perspective-recede",
+      "txt-kinetic-word-mask",
+      "vid-motion-blur-streak"
+    ],
+    "rarity": "rare",
+    "vibe": "Bold perspective-tilted words punching out of clean baseline masks as warm directional light streaks whip behind them.",
+    "whenToUse": "Fast trailer intros, hype recaps, and high-tempo music video choruses.",
+    "executionPlan": [
+      "Step 1 (Plane): Tilt headline into 1-point receding perspective.",
+      "Step 2 (Reveal): Mask each word to snap up in 3 frames right on drum hits.",
+      "Step 3 (Motion): Sweep warm directional light smears behind the text."
+    ]
   }
 ]

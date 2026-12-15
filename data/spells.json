@@ -17308,5 +17308,996 @@
         84
       ]
     }
+  },
+  {
+    "id": "txt-melting-liquify",
+    "code": "TXT-51",
+    "name": "MELTING DRIP TYPE",
+    "proTerm": "Smart Object Liquify + Gradient Map Melt",
+    "teachBack": "Distorts bold text in perspective, softens edges with blur, stretches smooth drips downward with Liquify, then turns them into glowing neon or chrome outlines via a multi-stop Gradient Map.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "mythic",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-melting-liquify",
+    "stackLayer": "fx-type-melt",
+    "whenToUse": "Cover art, flyer headlines, gothic cyber-pop posters, and melted title drops.",
+    "whenToSkip": "Skip on clean corporate client titles or small body captions.",
+    "intensities": {
+      "subtle": "2px blur + gentle short drips + metallic silver/plum gradient map",
+      "standard": "Perspective distort + 4px Gaussian Blur + staggered downward Liquify drips + neon pink/cyan/black Gradient Map",
+      "harder": "Deep receding skew + long translucent fade drips + multi-band iridescent acid Gradient Map over grainy dark ground"
+    },
+    "recipe": "Photoshop: Convert text to Smart Object -> Edit > Transform > Distort into perspective -> Filter > Gaussian Blur (4.0px) -> Filter > Liquify (Forward Warp downward in small increments) -> Layer > Adjustment Layer > Gradient Map (black -> deep magenta -> hot pink -> cyan -> black) + fine film grain.",
+    "synergies": [
+      "pho-thermal-gradient-map",
+      "txt-acid-gradient-outline",
+      "pho-bayer-dither"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Perspective-skewed bold text melting into glowing neon-chrome drips",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-melting-liquify",
+      "afterFilter": "contrast(1.16) saturate(1.18)"
+    }
+  },
+  {
+    "id": "txt-gothic-orbital",
+    "code": "TXT-52",
+    "name": "GOTHIC ORBITAL LOGO",
+    "proTerm": "Spiky Chrome Logotype + Crescent Ring",
+    "teachBack": "Forges distressed spiky gothic metal letterforms pierced by a glowing orange-gold orbital crescent ring and backed with painterly crimson wing strokes.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "mythic",
+    "cost": 3,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Illustrator",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-gothic-orbital",
+    "stackLayer": "fx-type-orbital",
+    "whenToUse": "Artist commissions, album covers, VAMPPSYCH/RELIQUARY crests, and underground show headliners.",
+    "whenToSkip": "Keep off busy concert frames where thin serifs lose readability.",
+    "intensities": {
+      "subtle": "Brushed dark-silver gothic wordmark + slim gold ring arc",
+      "standard": "Distressed spiky chrome letters + tilted glowing orange-gold orbital crescent slicing the O + coral-red brush wings",
+      "harder": "Full split-panorama metallic relic crest + molten orange edge highlights + subtle crimson script subtitle below"
+    },
+    "recipe": "Photoshop/Illustrator: Set distressed blackletter/serif base -> bevel metallic dark-silver gradient + inner specular edge -> draw tilted elliptical orbital ring masked over/under the O -> add warm amber Outer Glow + distressed crimson dry-brush wing strokes behind.",
+    "synergies": [
+      "txt-distressed-wing-tag",
+      "txt-chrome-cross-crest",
+      "3d-chrome-orbit"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Metallic gothic wordmark pierced by a glowing orbital ring over crimson brush wings",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-gothic-orbital",
+      "afterFilter": "contrast(1.15)"
+    }
+  },
+  {
+    "id": "txt-chrome-cross-crest",
+    "code": "TXT-53",
+    "name": "RELIC CROSS LOGOTYPE",
+    "proTerm": "Ornamental Gothic Cross + Script Lockup",
+    "teachBack": "Locks fiery gold or silver gothic lettering directly over an ornate distressed cathedral cross so the title feels forged like dark-fantasy jewelry.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "rare",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-relic-cross",
+    "stackLayer": "fx-type-cross",
+    "whenToUse": "Goth-Catholic covers, RELIQUARY chapter titles, and dark fantasy single artwork.",
+    "whenToSkip": "Skip for bright daytime pop or comedy vlog captions.",
+    "intensities": {
+      "subtle": "Slim tarnished gold hairline cross tucked behind centered serif",
+      "standard": "Ornate distressed crimson-gold gothic cross piercing the center letters with warm metallic rim light",
+      "harder": "Heavy beveled filigree cross + dark smoke aura + sharp embossed highlights"
+    },
+    "recipe": "Photoshop: Place distressed gothic cross silhouette on layer below wordmark -> weave vertical arm through center letter with layer mask -> apply metallic gold/amber bevel + 20% crimson atmospheric glow.",
+    "synergies": [
+      "txt-gothic-orbital",
+      "vid-silver-gelatin",
+      "pho-ink-engravings"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Fiery metallic gothic lettering locked over a distressed cathedral cross",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-relic-cross",
+      "afterFilter": "contrast(1.14)"
+    }
+  },
+  {
+    "id": "txt-perspective-recede",
+    "code": "TXT-54",
+    "name": "RECEDING FLOOR TYPE",
+    "proTerm": "Perspective Distort + Vanishing Plane Type",
+    "teachBack": "Tilts a bold headline flat into perspective so it rushes away into the room with real camera depth.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "type-perspective-recede",
+    "stackLayer": "fx-type-recede",
+    "whenToUse": "Dynamic poster titles, album tracklists, and 3D-space editorial layouts.",
+    "whenToSkip": "Never skew tiny readable info like dates, times, or addresses.",
+    "intensities": {
+      "subtle": "Light 12-degree corner distort for subtle speed lean",
+      "standard": "Deep vanishing-plane perspective skew + subtle far-edge depth blur",
+      "harder": "Extreme wide-angle floor stretch + motion streak + halftone shadow drop"
+    },
+    "recipe": "Photoshop/Fusion: Convert text to Smart Object (or Fusion DVE node) -> pull upper corners inward into 1-point perspective -> add linear Depth/Lens Blur fading the distant edge.",
+    "synergies": [
+      "txt-melting-liquify",
+      "pho-directional-motion-blur",
+      "vid-text-behind"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Bold headline tilted sharply into vanishing-point perspective",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-perspective-recede"
+    }
+  },
+  {
+    "id": "txt-acid-gradient-outline",
+    "code": "TXT-55",
+    "name": "ACID GRADIENT OUTLINE",
+    "proTerm": "Blur-Threshold Gradient Map Outline",
+    "teachBack": "Blurs bold letters slightly and runs them through a sharp multi-stop Gradient Map so every soft edge turns into a razor-glowing double neon/chrome outline.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-acid-outline",
+    "stackLayer": "fx-type-acid",
+    "whenToUse": "Y2K cyber-pop covers, rave flyers, and hyperpop title cards.",
+    "whenToSkip": "Skip on muted 35mm documentary or prestige narrative intros.",
+    "intensities": {
+      "subtle": "Clean silver-black chrome rim outline via 3-stop gradient map",
+      "standard": "Hot magenta + electric cyan double outline over pitch-black letter core",
+      "harder": "5-stop solarized iridescent chrome outline + subtle outer bloom"
+    },
+    "recipe": "Photoshop: White text on black -> 3-5px Gaussian Blur -> Gradient Map with alternating dark/bright/dark/neon stops (black -> magenta -> cyan -> white -> black) so grayscale ramps turn into sharp metallic rings.",
+    "synergies": [
+      "txt-melting-liquify",
+      "pho-thermal-gradient-map",
+      "pho-mesh-gradient-aura"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Solid bold letters transformed into glowing double-ring neon chrome outlines",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-acid-outline",
+      "afterFilter": "contrast(1.18) saturate(1.22)"
+    }
+  },
+  {
+    "id": "txt-kinetic-word-mask",
+    "code": "TXT-56",
+    "name": "KINETIC WORD SLAM MASK",
+    "proTerm": "Beat-Synced Staggered Mask Reveal",
+    "teachBack": "Words snap up out of invisible horizontal slots one by one on the drum beat instead of fading in like a slideshow.",
+    "realm": "text",
+    "school": "Kinetic Type",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "CapCut"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "type-kinetic-mask",
+    "stackLayer": "fx-type-kinetic",
+    "whenToUse": "3-second video hooks, lyric punchlines, and rhythm-locked trailer titles.",
+    "whenToSkip": "Never spam on full spoken sentences; use on 2 to 5 key punch words only.",
+    "intensities": {
+      "subtle": "Smooth 6-frame slide-up out of baseline mask with fast ease-out",
+      "standard": "3-frame staggered beat-locked word slams with crisp contrast bar",
+      "harder": "Hard 2-frame snap-in + micro 104%->100% scale settle on snare hit"
+    },
+    "recipe": "Resolve Fusion / HyperFrames: Clip each word inside a tight baseline rectangle mask -> animate Y from +110% to 0% over 3-5 frames with expo-out curve snapped directly to snare/kick peaks.",
+    "synergies": [
+      "vid-bass-stopdown",
+      "vid-text-behind",
+      "vid-tarantino-type"
+    ],
+    "intent": "cut",
+    "visualDemo": "Crisp words snapping up out of clean baseline masks on beat hits",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-kinetic-mask"
+    }
+  },
+  {
+    "id": "txt-ascii-block-title",
+    "code": "TXT-57",
+    "name": "ASCII MATRIX TITLE",
+    "proTerm": "Monospace Density Character Typography",
+    "teachBack": "Builds your headline inside a crisp monospace terminal matrix of symbols so it feels like hacked late-night software.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "HyperFrames",
+      "Photoshop"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-ascii-block",
+    "stackLayer": "fx-type-ascii",
+    "whenToUse": "Internet-core reels, coding/studio drops, cyber-goth posters, and 0TP dispatches.",
+    "whenToSkip": "Avoid on warm acoustic/vintage 35mm wedding or narrative dramas.",
+    "intensities": {
+      "subtle": "Clean bracketed monospace header flanked by light dot-grid rulers",
+      "standard": "Dense cyan/bone ASCII glyph framing (`@#%*+=`) locking around a crisp center headline",
+      "harder": "Full animated character-scramble reveal resolving cleanly into the locked title"
+    },
+    "recipe": "Type Lab / HyperFrames: Set JetBrains Mono or DepartureMono headline flanked by luminance-weighted ASCII density bands (`@#%*+=-:.`) at 65% opacity over dark glass.",
+    "synergies": [
+      "pho-ascii-matrix",
+      "vid-ascii-video-pass",
+      "vid-crt-phosphor"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crisp monospace title framed inside dense glowing ASCII symbol rows",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-ascii-block"
+    }
+  },
+  {
+    "id": "txt-distressed-wing-tag",
+    "code": "TXT-58",
+    "name": "PAINTERLY WING BACKING",
+    "proTerm": "Brush-Stroke Crest Under-Layer",
+    "teachBack": "Fans distressed coral-crimson ink brush strokes outward behind a centered logo so the typography hits with an emblem silhouette.",
+    "realm": "text",
+    "school": "Text Manipulation",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Type Lab"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "type-wing-backing",
+    "stackLayer": "fx-type-wings",
+    "whenToUse": "Band logos, merch graphics, YouTube covers, and dark-fantasy title crests.",
+    "whenToSkip": "Skip if the frame already has heavy floral or graphic borders.",
+    "intensities": {
+      "subtle": "Faint 25% crimson dry-brush sweep tucked tightly behind the wordmark",
+      "standard": "Symmetrical painterly crimson wing flares fanning behind metallic gothic type",
+      "harder": "Textured distressed blood-coral wings + splattered halftone mist + dark drop separation"
+    },
+    "recipe": "Photoshop: Paint or stamp real dry-brush sumi strokes mirrored left/right behind title -> tint crimson/coral -> apply rough paper displacement mask so edges break organically.",
+    "synergies": [
+      "txt-gothic-orbital",
+      "txt-chrome-cross-crest",
+      "pho-riso-halftone"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Distressed crimson painterly wing strokes fanning behind a centered title",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-wing-backing"
+    }
+  },
+  {
+    "id": "pho-ascii-matrix",
+    "code": "PHO-51",
+    "name": "ASCII ART OVERLAY",
+    "proTerm": "Luminance-Mapped ASCII Character Grid",
+    "teachBack": "Maps the bright and dark zones of your photo into rows of crisp monospace characters (`@#%*+=2/`) over rich high-contrast color.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "mythic",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": true,
+    "previewType": "fx-ascii-matrix",
+    "stackLayer": "fx-ascii",
+    "whenToUse": "Editorial backgrounds, poster textures, album art, and cyber-editorial carousel slides.",
+    "whenToSkip": "Mask softly off real people's faces so eyes stay clean and recognizable.",
+    "intensities": {
+      "subtle": "28% opacity fine ASCII character grid floating in shadows/background only",
+      "standard": "Crisp luminance-mapped monospace glyph matrix (`2=*+/#%@`) over bold color silhouette",
+      "harder": "Full 100% dense terminal ASCII conversion with glowing cyan/amber highlight characters"
+    },
+    "recipe": "Type Lab / Photoshop: Sample image into 8-12px luminance cells -> map brightness ramp to `@#%*+=-:. ` monospace grid -> blend 45-70% Screen/Overlay over color plate (soft mask over faces).",
+    "synergies": [
+      "txt-ascii-block-title",
+      "pho-bayer-dither",
+      "pho-mesh-gradient-aura"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Photo shadows and highlights translated into a dense monospace ASCII grid",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-ascii-matrix",
+      "afterFilter": "contrast(1.18) saturate(1.2)"
+    }
+  },
+  {
+    "id": "pho-halftone-bust",
+    "code": "PHO-52",
+    "name": "MONO HALFTONE DOT",
+    "proTerm": "High-Contrast Circular Halftone Screen",
+    "teachBack": "Turns a photo or statue silhouette into crisp black-and-white newspaper circular halftone dots with stark graphic punch.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": false,
+    "previewType": "fx-halftone-bust",
+    "stackLayer": "fx-halftone-dot",
+    "whenToUse": "Zine covers, stark monochrome flyers, minimalist graphic posters, and background statues.",
+    "whenToSkip": "Keep dot pitch fine (6 to 10px) on portraits so features stay readable.",
+    "intensities": {
+      "subtle": "Fine 6px halftone dot screen blended 30% Soft Light for print texture",
+      "standard": "High-contrast monochrome circular dot screen (45-deg angle) with crisp white knockouts",
+      "harder": "Chunky 12px punk-flyer halftone dots over crushed obsidian ink"
+    },
+    "recipe": "Photoshop: Black & White adjustment -> Levels punch -> Filter > Pixelate > Color Halftone (Max Radius 8px, all channels 45 deg) or Bitmap Halftone Screen -> blend clean over dark matte stock.",
+    "synergies": [
+      "vid-silver-gelatin",
+      "pho-bayer-dither",
+      "txt-melting-liquify"
+    ],
+    "intent": "vibe",
+    "visualDemo": "High-contrast monochrome circular halftone dot screen pass",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-halftone-bust",
+      "afterFilter": "grayscale(1) contrast(1.45)"
+    }
+  },
+  {
+    "id": "pho-bayer-dither",
+    "code": "PHO-53",
+    "name": "BAYER DITHER PRINT",
+    "proTerm": "Ordered Bayer & Floyd-Steinberg Dither",
+    "teachBack": "Breaks smooth gradients into crisp retro computer stipple patterns (Bayer 4x4 or Floyd-Steinberg) like a 90s art workstation.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "mythic",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": false,
+    "previewType": "fx-bayer-dither",
+    "stackLayer": "fx-dither",
+    "whenToUse": "Atmospheric backgrounds, muted green/blue clouds, cyber-goth flyers, and lo-fi UI plates.",
+    "whenToSkip": "Don't crush client skin tones into 1-bit dots unless they asked for raw zine punk.",
+    "intensities": {
+      "subtle": "4-level Bayer 4x4 dither blended 35% to add tactile digital grain",
+      "standard": "Full ordered Bayer / Atkinson dither in a muted 4-color sage/slate/ink palette",
+      "harder": "1-bit stark high-contrast dithering with inverted accent highlight stipple"
+    },
+    "recipe": "Type Lab / Photoshop: Convert to Indexed Color (4-8 colors, Diffusion or Pattern Dither) or WebGL 4x4 Bayer threshold matrix shader -> export sharp nearest-neighbor without blurry antialiasing.",
+    "synergies": [
+      "pho-ascii-matrix",
+      "pho-twilight-pixel-art",
+      "txt-melting-liquify"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tactile 4x4 Bayer ordered stipple dither across shadows and clouds",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-bayer-dither",
+      "afterFilter": "contrast(1.22) saturate(0.75)"
+    }
+  },
+  {
+    "id": "pho-directional-motion-blur",
+    "code": "PHO-54",
+    "name": "AMBER MOTION SMEAR",
+    "proTerm": "Directional Motion Blur + Warm Light Streaks",
+    "teachBack": "Smears highlights sideways into moody warm amber light streaks while keeping the dark subject silhouette ghostly and cinematic.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "fx-motion-smear",
+    "stackLayer": "fx-motion-smear",
+    "whenToUse": "Moody night portraits, dreamy Wong Kar-wai posters, and blurred club backgrounds.",
+    "whenToSkip": "Keep eyes/face sharp on a masked top copy when used on client portraits.",
+    "intensities": {
+      "subtle": "18px horizontal motion blur copy at 30% Screen for soft light bloom",
+      "standard": "45px directional amber light smear + rich dark silhouette contrast",
+      "harder": "80px dramatic long-exposure drag with glowing golden highlight trails"
+    },
+    "recipe": "Photoshop: Duplicate layer -> Filter > Blur > Motion Blur (0 deg, 45-70px) -> set to Lighten/Screen at 55% -> warm amber Curves tint on highlights -> soft radial mask keeping core face crisp.",
+    "synergies": [
+      "vid-shutter-ghost",
+      "pho-mesh-gradient-aura",
+      "vid-remjet-halation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Moody dark frame stretched with warm amber directional light streaks",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-motion-smear",
+      "afterFilter": "contrast(1.18) saturate(1.25)"
+    }
+  },
+  {
+    "id": "pho-mesh-gradient-aura",
+    "code": "PHO-55",
+    "name": "ORGANIC MESH GRADIENT",
+    "proTerm": "Multi-Stop Fluid Mesh Gradient Backdrop",
+    "teachBack": "Blends warm amber, deep crimson, or midnight violet light pools organically with subtle film grain for effortless modern editorial backdrops.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop",
+      "HyperFrames"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "fx-mesh-gradient",
+    "stackLayer": "fx-mesh",
+    "whenToUse": "Clean typography slides, quote cards, cover backgrounds, and smooth color washes behind cutouts.",
+    "whenToSkip": "Never let bright neon washes clash with existing stage lighting on real club shots.",
+    "intensities": {
+      "subtle": "Soft 25% Screen warm-sienna corner aura blended over dark obsidian",
+      "standard": "Rich 4-point organic mesh (burnt orange, deep sienna, crimson, obsidian) + 8% mono grain",
+      "harder": "High-saturation electric violet/amber liquid mesh aura with glossy depth"
+    },
+    "recipe": "Type Lab / Photoshop: Build 4-to-6 radial color pools (amber, oxblood, plum, obsidian) -> apply heavy 120px Gaussian Blur or Mesh Warp -> finish with 6% monochrome film noise to eliminate banding.",
+    "synergies": [
+      "pho-bayer-dither",
+      "pho-ascii-matrix",
+      "txt-melting-liquify"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Smooth organic multi-point fluid color mesh with zero banding",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-mesh-gradient",
+      "afterFilter": "contrast(1.08) saturate(1.22)"
+    }
+  },
+  {
+    "id": "pho-twilight-pixel-art",
+    "code": "PHO-56",
+    "name": "TWILIGHT PIXEL ART",
+    "proTerm": "Palette-Quantized Pixel Grid Pass",
+    "teachBack": "Downsamples any sky, city, or prop photo into razor-crisp pixel blocks locked to a rich twilight purple-and-orange 16-bit palette.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": true,
+    "previewType": "fx-pixel-art",
+    "stackLayer": "fx-pixel-art",
+    "whenToUse": "Nostalgic internet backdrops, twilight street silhouettes, and retro game-inspired carousels.",
+    "whenToSkip": "Keep off tight face close-ups unless intentionally anonymizing background crowds.",
+    "intensities": {
+      "subtle": "Fine 4px pixel mosaic + 16-color twilight palette clamp",
+      "standard": "Crisp 8px nearest-neighbor pixel blocks + twilight violet/peach sky quantization",
+      "harder": "Chunky 12px 8-bit silhouette art with crisp Bayer sky dither bands"
+    },
+    "recipe": "Type Lab / Photoshop: Filter > Pixelate > Mosaic (8px) -> Posterize / Gradient Map to twilight palette (deep indigo -> violet -> coral orange -> warm gold) -> Nearest Neighbor upscale so edges stay razor sharp.",
+    "synergies": [
+      "pho-bayer-dither",
+      "3d-lowpoly-sprite",
+      "vid-pixel-quantize-drop"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crisp nearest-neighbor pixel grid locked to a twilight purple/amber palette",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-pixel-art",
+      "afterFilter": "contrast(1.2) saturate(1.3)"
+    }
+  },
+  {
+    "id": "pho-thermal-gradient-map",
+    "code": "PHO-57",
+    "name": "THERMAL GRADIENT MAP",
+    "proTerm": "Multi-Stop Iridescent Luminance Map",
+    "teachBack": "Remaps every shadow, midtone, and highlight onto a custom obsidian -> magenta -> electric cyan -> cream color ramp like liquid heat.",
+    "realm": "photo",
+    "school": "Color & Finish",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "grade-look",
+    "faceRisk": false,
+    "previewType": "fx-thermal-map",
+    "stackLayer": "fx-thermal",
+    "whenToUse": "Melting typography passes, underground rave flyers, and hyperpop poster art.",
+    "whenToSkip": "Skip on natural client portrait drops where accurate skin tones are mandatory.",
+    "intensities": {
+      "subtle": "30% Color-blend gradient map tinting shadows plum and highlights cyan",
+      "standard": "65% multi-stop thermal map (obsidian -> magenta -> hot pink -> cyan -> bone)",
+      "harder": "100% full solarized thermal remap with sharp metallic highlight spikes"
+    },
+    "recipe": "Photoshop: Adjustment Layer > Gradient Map -> 5 stops (#07050c 0%, #7a1058 32%, #ff2e97 58%, #38f3ff 82%, #f5efe6 100%) -> adjust layer opacity 40-100% + fine Tri-X grain.",
+    "synergies": [
+      "txt-melting-liquify",
+      "txt-acid-gradient-outline",
+      "pho-mesh-gradient-aura"
+    ],
+    "intent": "grade",
+    "visualDemo": "Luminance remapped across obsidian, hot magenta, and electric cyan",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-thermal-map",
+      "afterFilter": "contrast(1.2) saturate(1.35)"
+    }
+  },
+  {
+    "id": "pho-liquify-chrome-smear",
+    "code": "PHO-58",
+    "name": "LIQUIFY CHROME DRIP",
+    "proTerm": "Edge-Warp Liquify Melt Pass",
+    "teachBack": "Gently stretches jewelry, chrome frames, or graphic borders downward into glossy melting drips while locking faces 100% untouched.",
+    "realm": "photo",
+    "school": "Trending FX",
+    "rarity": "rare",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Photoshop",
+      "Type Lab"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "none",
+    "faceRisk": true,
+    "previewType": "type-melting-liquify",
+    "stackLayer": "fx-liquify-drip",
+    "whenToUse": "Melting poster frames, graphic covers, and surreal chrome object drips.",
+    "whenToSkip": "NEVER warp a real person's face, hands, or body (freeze mask them first).",
+    "intensities": {
+      "subtle": "Short delicate liquid edge tugs along chrome border graphics only",
+      "standard": "Staggered vertical Liquify drips fading softly into dark backdrop",
+      "harder": "Heavy surreal melting frame edges + gradient map chrome sheen"
+    },
+    "recipe": "Photoshop: Freeze-mask subject completely -> Filter > Liquify (Forward Warp, low density 35, small brush) -> drag border/prop edges downward in staggered lengths -> fade drip tips with soft gradient mask.",
+    "synergies": [
+      "txt-melting-liquify",
+      "pho-chrome-layer",
+      "pho-thermal-gradient-map"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Chrome borders and type stretched downward into sleek vertical drips",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-melting-liquify",
+      "afterFilter": "contrast(1.16)"
+    }
+  },
+  {
+    "id": "vid-ascii-video-pass",
+    "code": "VFX-51",
+    "name": "LIVE ASCII VIDEO PASS",
+    "proTerm": "Real-Time Luminance ASCII Matrix Shader",
+    "teachBack": "Turns dark club silhouettes or B-roll transitions into a pulsing live monospace ASCII character stream synced to the beat.",
+    "realm": "video",
+    "school": "Stylized Overlays",
+    "rarity": "mythic",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Type Lab"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": true,
+    "previewType": "fx-ascii-matrix",
+    "stackLayer": "fx-vid-ascii",
+    "whenToUse": "4-to-12 frame cyber-goth transitions, intros, and surreal underground rap bridges.",
+    "whenToSkip": "Blend 30-50% or use on wide silhouettes so faces never turn unreadable.",
+    "intensities": {
+      "subtle": "25% Screen ASCII matrix floating in dark shadows of wide crowd shots",
+      "standard": "55% pulsing luminance-mapped ASCII overlay triggered on snare/synth hits",
+      "harder": "Full 1-bar monochrome terminal ASCII takeover slamming back to clean 4K"
+    },
+    "recipe": "HyperFrames WebGL / Resolve Fusion: Downsample luminance into 10px cell grid -> sample monospace glyph atlas (` .:-=+*#%@`) -> composite 35-55% Screen over graded picture (face mask clean).",
+    "synergies": [
+      "pho-ascii-matrix",
+      "txt-ascii-block-title",
+      "vid-crt-phosphor"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Moving footage overlaid with a live luminance-mapped ASCII grid",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-ascii-matrix",
+      "afterFilter": "contrast(1.22)"
+    }
+  },
+  {
+    "id": "vid-bayer-dither-reel",
+    "code": "VFX-52",
+    "name": "ORDERED DITHER CUT",
+    "proTerm": "GPU Bayer Matrix Quantized Video Pass",
+    "teachBack": "Adds a crisp 4x4 ordered Bayer stipple dither over footage so highlights shimmer like a cursed 1998 art-house PC rip.",
+    "realm": "video",
+    "school": "Stylized Overlays",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Type Lab"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": false,
+    "previewType": "fx-bayer-dither",
+    "stackLayer": "fx-vid-dither",
+    "whenToUse": "Internet-core reels, Drain/hyperpop B-roll, and stylized chapter bumpers.",
+    "whenToSkip": "Skip on clean natural client event recaps.",
+    "intensities": {
+      "subtle": "25% Bayer 4x4 stipple blended into highlights for subtle retro grit",
+      "standard": "45% ordered Bayer dither + 6-level color quantization over dark B-roll",
+      "harder": "Full duotone Bayer dither takeover during an 8-beat chorus build"
+    },
+    "recipe": "Resolve DCTL / HyperFrames GLSL: Compare pixel luminance against 4x4 Bayer threshold matrix -> quantize to 4-6 palette steps -> blend 35-50% over clean picture.",
+    "synergies": [
+      "pho-bayer-dither",
+      "vid-crt-phosphor",
+      "vid-cursed-amv"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Video frames textured with crisp 4x4 Bayer ordered dither",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-bayer-dither",
+      "afterFilter": "contrast(1.2)"
+    }
+  },
+  {
+    "id": "vid-halftone-dot-flash",
+    "code": "VFX-53",
+    "name": "HALFTONE DOT TRANSITION",
+    "proTerm": "Circular Screen Dot Beat Flash",
+    "teachBack": "Snaps a crisp 3-to-4 frame monochrome halftone dot screen flash right across a cut seam like flipping a printed zine page.",
+    "realm": "video",
+    "school": "Transitions",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "transition-seam",
+    "faceRisk": false,
+    "previewType": "fx-halftone-bust",
+    "stackLayer": "fx-vid-halftone",
+    "whenToUse": "Zine-themed edits, punk/alt band cuts, and fast graphic-heavy reels.",
+    "whenToSkip": "Space flashes at least 0.5s apart to keep everything 100% flash-safe.",
+    "intensities": {
+      "subtle": "2-frame subtle halftone texture kiss across the cut seam",
+      "standard": "4-frame crisp B&W circular dot screen flash snapping on the snare",
+      "harder": "4-frame halftone flash paired with a real paper-rip sound effect"
+    },
+    "recipe": "Resolve Fusion: Apply Halftone/Dot Screen over 3-4 frames centered on edit cut -> crank contrast + desaturate -> blend 65% over seam with crisp foley snap.",
+    "synergies": [
+      "pho-halftone-bust",
+      "vid-paper-rip",
+      "vid-xerox-flash"
+    ],
+    "intent": "cut",
+    "visualDemo": "Crisp 4-frame monochrome halftone dot kiss on the beat cut",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-halftone-bust",
+      "afterFilter": "grayscale(1) contrast(1.4)"
+    }
+  },
+  {
+    "id": "vid-motion-blur-streak",
+    "code": "VFX-54",
+    "name": "DIRECTIONAL LIGHT SMEAR",
+    "proTerm": "Motion-Vector Amber Streak Pass",
+    "teachBack": "Stretches stage lights and neon highlights sideways into glowing directional streaks with zero camera shake.",
+    "realm": "video",
+    "school": "Optical FX",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "fx-motion-smear",
+    "stackLayer": "fx-vid-streak",
+    "whenToUse": "Night driving clips, moody crowd silhouettes, and dreamlike music video bridges.",
+    "whenToSkip": "Never add shake; keep the directional streak smooth and motivated by light.",
+    "intensities": {
+      "subtle": "20% Screen highlight-only horizontal directional smear",
+      "standard": "38% warm amber directional light streaks blooming off stage bulbs",
+      "harder": "55% dramatic shutter-smear light trails sweeping through chorus motion"
+    },
+    "recipe": "Resolve Fusion: LumaKey top 20% highlights -> DirectionalBlur (angle 0 deg, length 0.06) -> tint warm amber/gold -> Merge Screen at 35% over locked camera footage.",
+    "synergies": [
+      "pho-directional-motion-blur",
+      "vid-shutter-ghost",
+      "vid-remjet-halation"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Warm amber directional light streaks blooming off night highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-motion-smear",
+      "afterFilter": "contrast(1.15)"
+    }
+  },
+  {
+    "id": "vid-mesh-aura-wipe",
+    "code": "VFX-55",
+    "name": "MESH GRADIENT WASH",
+    "proTerm": "Fluid Mesh Color Wash + Screen Blend",
+    "teachBack": "Drifts a smooth animated multi-stop color mesh (amber/crimson/plum) gently across a transition or title hold at 25% Screen.",
+    "realm": "video",
+    "school": "Atmosphere",
+    "rarity": "common",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Type Lab"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "fx-mesh-gradient",
+    "stackLayer": "fx-vid-mesh",
+    "whenToUse": "Dreamy transitions, story title cards, and soft atmospheric openers.",
+    "whenToSkip": "Keep blend 20-35% so darks never look muddy or washed out.",
+    "intensities": {
+      "subtle": "20% Screen subtle drifting warm aura along frame corners",
+      "standard": "30% Screen slow-morphing amber/oxblood mesh gradient across cut seam",
+      "harder": "45% vivid editorial mesh gradient wash backing bold kinetic typography"
+    },
+    "recipe": "HyperFrames / Resolve: Render slow-drifting 4-node radial mesh gradient + 5% mono grain -> composite Screen at 25-35% with smooth 8-frame dissolve across cut.",
+    "synergies": [
+      "pho-mesh-gradient-aura",
+      "vid-film-burn",
+      "txt-kinetic-word-mask"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Smooth drifting amber and crimson fluid color wash blended over footage",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-mesh-gradient"
+    }
+  },
+  {
+    "id": "vid-pixel-quantize-drop",
+    "code": "VFX-56",
+    "name": "PIXEL QUANTIZE DROP",
+    "proTerm": "Stepped Mosaic + Palette Clamp Pass",
+    "teachBack": "Stepping the footage down into crisp retro pixel blocks right before a beat drop, then snapping straight back to razor 4K on the kick.",
+    "realm": "video",
+    "school": "Stylized Overlays",
+    "rarity": "rare",
+    "cost": 1,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "texture-pass",
+    "faceRisk": false,
+    "previewType": "fx-pixel-art",
+    "stackLayer": "fx-vid-pixel",
+    "whenToUse": "Gaming reels, hyperpop/glitch-rap build-ups, and playful internet-core cuts.",
+    "whenToSkip": "Keep brief (0.5s to 1.5s build-up) so viewers always get clean crisp footage on the payoff.",
+    "intensities": {
+      "subtle": "Quick 4-frame crisp pixel step-down right before the cut",
+      "standard": "Stepped 3-stage pixel quantize (4px -> 8px -> 14px) snapping clean to 4K on the drop",
+      "harder": "Pixel quantize + twilight 16-color palette lock + 8-bit riser chime"
+    },
+    "recipe": "Resolve Fusion: MosaicBlur set to Pixel Grid (stepped keyframes 0 -> 12 -> 24 over 12 frames) + Posterize 16 colors -> hard cut back to 0 right on the bass transient.",
+    "synergies": [
+      "pho-twilight-pixel-art",
+      "vid-bass-stopdown",
+      "3d-lowpoly-sprite"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Footage stepping into crisp retro pixel blocks right before snapping back to 4K",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-pixel-art",
+      "afterFilter": "contrast(1.18) saturate(1.25)"
+    }
+  },
+  {
+    "id": "vid-pip-zoom-chain",
+    "code": "VFX-57",
+    "name": "PIP PHOTO ZOOM-OUT",
+    "proTerm": "Cascading Picture-in-Picture Zoom Chain",
+    "teachBack": "Starts inside one photo and pulls smoothly backward to reveal it sitting inside the next photo, chaining 4 to 8 shoot stills in tempo.",
+    "realm": "video",
+    "school": "Transitions",
+    "rarity": "mythic",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "none",
+    "faceRisk": false,
+    "previewType": "fx-pip-zoom",
+    "stackLayer": "fx-vid-pip",
+    "whenToUse": "Shoot recap openers, photo dump reels, Tokyo/street travel edits, and carousel teasers.",
+    "whenToSkip": "Blink-check every still first and keep smooth subpixel scale curves (never jittery zoompan).",
+    "intensities": {
+      "subtle": "3 stacked shoot photos pulling back slowly with clean thin borders",
+      "standard": "5-to-6 cascading PiP frames zooming smoothly outward locked to every 2 beats",
+      "harder": "8-photo rapid pull-back chain with subtle depth shadow + 35mm shutter clicks"
+    },
+    "recipe": "Resolve Fusion / CapCut / HyperFrames: Stack blink-checked stills on V1..V6 -> parent each frame's exponential scale-out (100% -> 42%) with crisp 2px border + subtle drop shadow timed to BPM.",
+    "synergies": [
+      "3d-card-tunnel",
+      "vid-burst-hold",
+      "vid-film-burn"
+    ],
+    "intent": "cut",
+    "visualDemo": "Stacked shoot photos pulling smoothly outward in a nested zoom-out chain",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "fx-pip-zoom"
+    }
+  },
+  {
+    "id": "vid-gradient-melt-title",
+    "code": "VFX-58",
+    "name": "MELTING GRADIENT TITLE",
+    "proTerm": "Animated Liquify + Gradient Map Overlay",
+    "teachBack": "Compiles a transparent melting gradient-map title card over grainy dark video so the headline looks like glowing liquid neon dripping in real time.",
+    "realm": "video",
+    "school": "Titles & VFX",
+    "rarity": "rare",
+    "cost": 2,
+    "trending": true,
+    "apps": [
+      "Type Lab",
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-melting-liquify",
+    "stackLayer": "fx-vid-melt-title",
+    "whenToUse": "Music video intro titles, beat-drop chapter cards, and surreal night reels.",
+    "whenToSkip": "Place cleanly in headroom or dark negative space so it never covers a face.",
+    "intensities": {
+      "subtle": "Static transparent melted chrome title fading in softly at 85% opacity",
+      "standard": "Slow downward drip displacement + pulsing neon magenta/cyan gradient edge over dark grain",
+      "harder": "Full 2.5D occluded melted title sandwiched behind foreground subject matte"
+    },
+    "recipe": "Export transparent melted title PNG from Type Lab / Photoshop -> in Resolve Fusion add gentle vertical Displace wave + SoftGlow -> composite Screen/Normal in open headroom.",
+    "synergies": [
+      "txt-melting-liquify",
+      "vid-text-behind",
+      "pho-thermal-gradient-map"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Glowing neon-chrome melted title floating cleanly over dark grainy footage",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-melting-liquify",
+      "afterFilter": "contrast(1.16)"
+    }
   }
 ]

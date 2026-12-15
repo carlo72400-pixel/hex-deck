@@ -116,10 +116,10 @@ def main():
 
     counts = Counter(s["realm"] for s in spells)
     for r in sorted(VALID_REALMS):
-        if counts.get(r, 0) != 50:
-            errors.append(f"Realm '{r}' has {counts.get(r, 0)} spells (expected exact 50)")
-    if len(spells) != 400:
-        errors.append(f"Total spells is {len(spells)} (expected exact 400)")
+        if counts.get(r, 0) < 50:
+            errors.append(f"Realm '{r}' has {counts.get(r, 0)} spells (expected at least 50)")
+    if len(spells) < 400:
+        errors.append(f"Total spells is {len(spells)} (expected 400+)")
     if len(rituals) < 115:
         errors.append(f"Total rituals is {len(rituals)} (expected 115+)")
     print(f"Spells total: {len(spells)} | By realm: {dict(counts)}")

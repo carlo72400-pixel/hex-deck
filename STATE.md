@@ -2,18 +2,18 @@
 
 - **Last Updated:** 2026-12-15
 - **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
-- **Active Version:** v7.0 (400 Pro Spells + 120 Secret Rituals + Live Plate Swap "TEST ON MY SHOT" pulling real WarRoom shoot frames + Custom User Vibe Packs synced to WarRoom + Whole-Sequence/Act Storyboard Casting + Real Top-40 Live Execution / Standby Flush Queue + sw.js v16)
+- **Active Version:** v8.0 (424 Pro Spells + 130 Secret Rituals + 24 Trending & Text Manipulation Spells from @tamaken_design, @crooixe, @aashir.21, @celfstudies + `🔥 TRENDING` Filter Chip + 2 New Vibe Packs `🔥 TRENDING 2026 FX` & `🩸 MELTED GOTHIC TYPE` + 16 New Live Visual Overlays + sw.js v17)
 - **Vault Totals:**
-  - `VIDEO & VFX`: 50
+  - `VIDEO & VFX`: 58
   - `EDIT STYLES`: 50
-  - `TEXT & TYPE`: 50
-  - `PHOTO & PS`: 50
+  - `TEXT & TYPE`: 58
+  - `PHOTO & PS`: 58
   - `CAMERA`: 50
   - `3D`: 50
   - `SCRIPTS & CAPTIONS` (`words`): 50
   - `MUSIC & SOUND` (`music`): 50
-  - **Total Spells:** 400 (0 validation errors, 0 broken synergies, 0 em/en dashes, zero 2slimey, zero AI music gen)
-  - **Secret Fusion Rituals:** 120 (60 order-locked including 22 reversible cross-realm SWAP pairs; 0 broken ingredient IDs)
+  - **Total Spells:** 424 (0 validation errors, 0 broken synergies, 0 em/en dashes, zero 2slimey, zero AI music gen)
+  - **Secret Fusion Rituals:** 130 (60 order-locked including 22 reversible cross-realm SWAP pairs; 0 broken ingredient IDs)
 - **Performance Architecture (60fps at 400 Cards):**
   - Event delegation on `#spell-grid` + progressive 30-card batch rendering via `IntersectionObserver` + `content-visibility: auto` + `body.is-scrolling` animation freezer
   - Explicit `.vp-before-pane` (`z-index: 1`) / `.vp-after-pane` (`z-index: 2`) stacking isolation so `words-diff` and `music-wave` RAW | FX wipes slice razor-clean across the sculpted xxxHOLiC frames

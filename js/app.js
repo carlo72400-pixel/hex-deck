@@ -26,6 +26,20 @@ const HexApp = (() => {
 
   const VIBE_PACKS = [
     {
+      id: "trending-2026",
+      name: "🔥 TRENDING 2026 FX",
+      desc: "ASCII matrix + Bayer dither + Mesh aura + PiP zoom-out",
+      altar: ["pho-ascii-matrix", "pho-bayer-dither", "pho-mesh-gradient-aura"],
+      stack: ["pho-ascii-matrix", "pho-bayer-dither", "pho-mesh-gradient-aura", "vid-pip-zoom-chain", "txt-melting-liquify"]
+    },
+    {
+      id: "melted-gothic-type",
+      name: "🩸 MELTED GOTHIC TYPE",
+      desc: "Melting Liquify + Gothic Orbital Logo + Thermal Map + Wing Crest",
+      altar: ["txt-melting-liquify", "txt-gothic-orbital", "pho-thermal-gradient-map"],
+      stack: ["txt-melting-liquify", "txt-gothic-orbital", "txt-distressed-wing-tag", "pho-thermal-gradient-map"]
+    },
+    {
       id: "opium-night",
       name: "🖤 OPIUM NIGHT DROP",
       desc: "Dark club glow + rage beat + chrome 3D + cold hook",
@@ -732,7 +746,11 @@ const HexApp = (() => {
       if (!showBanned && bans.has(s.id)) return false;
       if (activeRealm === "favs" && !favs.has(s.id)) return false;
       if (activeRealm !== "all" && activeRealm !== "favs" && s.realm !== activeRealm) return false;
-      if (activeIntent !== "all" && s.intent !== activeIntent) return false;
+      if (activeIntent === "trending") {
+        if (!s.trending) return false;
+      } else if (activeIntent !== "all" && s.intent !== activeIntent) {
+        return false;
+      }
       if (activeSchool !== "all" && s.school !== activeSchool) return false;
       if (activeRealm === "3d" && active3DEngine !== "all") {
         const appsStr = (s.apps || []).join(" ").toLowerCase();

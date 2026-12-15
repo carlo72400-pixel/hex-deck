@@ -102,7 +102,15 @@ window.HexPreview = (() => {
     "type-countdown",
     "type-polaroid-scribble",
     "type-metal-sigil",
-    "type-quiet-slate"
+    "type-quiet-slate",
+    "type-melting-liquify",
+    "type-gothic-orbital",
+    "type-relic-cross",
+    "type-perspective-recede",
+    "type-acid-outline",
+    "type-kinetic-mask",
+    "type-ascii-block",
+    "type-wing-backing"
   ]);
 
   const STAGE_OVERLAYS = new Set([
@@ -623,6 +631,38 @@ window.HexPreview = (() => {
         return buildMusicPane(spec || {}, true);
       case "td-turntable":
         return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><ellipse cx="100" cy="122" rx="68" ry="14" fill="none" stroke="#f7d27a" stroke-dasharray="5 3" stroke-width="1.4"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "360° TURNTABLE"}</text></svg>`;
+      case "type-melting-liquify":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><linearGradient id="mltG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ff2e97"/><stop offset="48%" stop-color="#38f3ff"/><stop offset="100%" stop-color="#ff6fd8"/></linearGradient></defs><g transform="skewX(-12) translate(16,8)"><text x="100" y="72" text-anchor="middle" fill="#09070d" stroke="url(#mltG)" stroke-width="2.4" font-family="Cinzel,serif" font-weight="800" font-size="28" letter-spacing="2">MELTED</text><path d="M52 75 C52 104, 57 112, 57 124 M76 74 C76 96, 81 108, 81 116 M112 75 C112 108, 118 118, 118 130 M144 74 C144 98, 148 104, 148 114" stroke="url(#mltG)" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.88"/></g></svg>`;
+      case "type-gothic-orbital":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><linearGradient id="orbG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ff6b2b"/><stop offset="50%" stop-color="#ffd27a"/><stop offset="100%" stop-color="#ff3b5c"/></linearGradient></defs><path d="M24 88 Q62 46 100 72 Q138 46 176 88 Q138 104 100 84 Q62 104 24 88 Z" fill="#c42b48" opacity="0.34"/><ellipse cx="96" cy="76" rx="56" ry="18" transform="rotate(-14 96 76)" fill="none" stroke="url(#orbG)" stroke-width="2.6"/><text x="100" y="83" text-anchor="middle" fill="#e6edf7" stroke="#1b1824" stroke-width="1" font-family="Cinzel,serif" font-weight="800" font-size="22" letter-spacing="3">VAMPED</text></svg>`;
+      case "type-relic-cross":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M100 18 L100 132 M64 56 L136 56" stroke="#c42b48" stroke-width="5" opacity="0.55"/><path d="M100 22 L100 128 M68 56 L132 56" stroke="#f7d27a" stroke-width="1.6"/><text x="100" y="84" text-anchor="middle" fill="#ffd98a" stroke="#1a0b12" stroke-width="1.2" font-family="Cinzel,serif" font-weight="800" font-size="22" letter-spacing="2">RELIQUARY</text></svg>`;
+      case "type-perspective-recede":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><g transform="matrix(1,-0.16,0.28,0.82,-12,26)"><text x="102" y="76" text-anchor="middle" fill="#f4efe6" font-family="Inter,sans-serif" font-weight="900" font-size="24" letter-spacing="3">DEPTH</text><line x1="28" y1="86" x2="176" y2="86" stroke="#e8b954" stroke-width="1.4" opacity="0.8"/></g></svg>`;
+      case "type-acid-outline":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><text x="100" y="82" text-anchor="middle" fill="none" stroke="#ff2e97" stroke-width="4.2" opacity="0.55" font-family="Inter,sans-serif" font-weight="900" font-size="28" letter-spacing="2">ACID</text><text x="100" y="82" text-anchor="middle" fill="#08060d" stroke="#52f7ff" stroke-width="1.5" font-family="Inter,sans-serif" font-weight="900" font-size="28" letter-spacing="2">ACID</text></svg>`;
+      case "type-kinetic-mask":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="24" y="48" width="152" height="22" fill="#0b0912" fill-opacity="0.72"/><text x="100" y="64" text-anchor="middle" fill="#f7d27a" font-family="Inter,sans-serif" font-weight="800" font-size="14" letter-spacing="3">SLAM ON BEAT</text><rect x="44" y="78" width="112" height="20" fill="#c42b5e" fill-opacity="0.82"/><text x="100" y="92" text-anchor="middle" fill="#ffffff" font-family="monospace" font-weight="700" font-size="11" letter-spacing="2">01 / MASK IN</text></svg>`;
+      case "type-ascii-block":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="14" y="34" width="172" height="82" fill="#080a10" fill-opacity="0.55"/><text x="100" y="60" text-anchor="middle" fill="#56ecff" font-family="monospace" font-size="9">@@##%%**++==--::..++**%%##@@</text><text x="100" y="78" text-anchor="middle" fill="#f4efe6" font-family="monospace" font-weight="700" font-size="16" letter-spacing="3">[ VAMP // 0TP ]</text><text x="100" y="98" text-anchor="middle" fill="#ff5c9e" font-family="monospace" font-size="9">::==++**##@@%%**++==--::..==</text></svg>`;
+      case "type-wing-backing":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M12 64 Q48 34 94 74 Q54 96 18 104 Z M188 64 Q152 34 106 74 Q146 96 182 104 Z" fill="#d83a52" opacity="0.48"/><text x="100" y="82" text-anchor="middle" fill="#f5f0e6" stroke="#120b14" stroke-width="1" font-family="Cinzel,serif" font-weight="800" font-size="19" letter-spacing="3">CREST</text></svg>`;
+      case "fx-ascii-matrix":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><g fill="#e8f3ff" opacity="0.62" font-family="monospace" font-size="8" letter-spacing="1.5"><text x="6" y="18">@#%*+=-:.2=*+/#%@#*+=-:.2=</text><text x="6" y="34">2=*+/#%@#*+=-:.2=*+/#%@#*+</text><text x="6" y="50">.:-=+*#%@/=2*+=-:.2=*+/#%@</text><text x="6" y="66">#%@2=*+/#%@#%*+=-:.2=*+/#%</text><text x="6" y="82">*+=-:.2=*+/#%@#*+=-:.2=*+/</text><text x="6" y="98">@#%*+=-:.2=*+/#%@#*+=-:.2=</text><text x="6" y="114">2=*+/#%@#*+=-:.2=*+/#%@#*+</text><text x="6" y="130">.:-=+*#%@/=2*+=-:.2=*+/#%@</text></g></svg>`;
+      case "fx-halftone-bust":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><pattern id="htDot" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="#08070c" opacity="0.68"/></pattern></defs><rect width="200" height="150" fill="url(#htDot)"/><text x="10" y="140" fill="#ffffff" font-family="monospace" font-size="8">HALFTONE DOT</text></svg>`;
+      case "fx-bayer-dither":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><pattern id="byDith" width="4" height="4" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#090c0e" opacity="0.58"/><rect x="2" y="2" width="2" height="2" fill="#7be0c8" opacity="0.28"/></pattern></defs><rect width="200" height="150" fill="url(#byDith)"/><text x="10" y="140" fill="#a8f5e2" font-family="monospace" font-size="8">BAYER 4x4</text></svg>`;
+      case "fx-motion-smear":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><linearGradient id="mbG" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ff9d2e" stop-opacity="0"/><stop offset="50%" stop-color="#ffae34" stop-opacity="0.58"/><stop offset="100%" stop-color="#ff4d1c" stop-opacity="0"/></linearGradient></defs><rect x="0" y="28" width="200" height="16" fill="url(#mbG)"/><rect x="0" y="64" width="200" height="22" fill="url(#mbG)"/><rect x="0" y="102" width="200" height="14" fill="url(#mbG)"/></svg>`;
+      case "fx-mesh-gradient":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><radialGradient id="mg1" cx="28%" cy="30%" r="55%"><stop offset="0%" stop-color="#ff7a2f" stop-opacity="0.62"/><stop offset="100%" stop-color="#ff7a2f" stop-opacity="0"/></radialGradient><radialGradient id="mg2" cx="76%" cy="72%" r="55%"><stop offset="0%" stop-color="#c42b6e" stop-opacity="0.56"/><stop offset="100%" stop-color="#c42b6e" stop-opacity="0"/></radialGradient></defs><rect width="200" height="150" fill="url(#mg1)"/><rect width="200" height="150" fill="url(#mg2)"/></svg>`;
+      case "fx-pixel-art":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><pattern id="pxGrid" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="none" stroke="#180d29" stroke-width="0.8" opacity="0.45"/></pattern></defs><rect width="200" height="150" fill="url(#pxGrid)"/><rect x="18" y="22" width="24" height="16" fill="#ff7b4a" opacity="0.4"/><rect x="132" y="30" width="32" height="16" fill="#9c5cff" opacity="0.42"/><text x="10" y="140" fill="#ffd180" font-family="monospace" font-size="8">PIXEL 8-BIT</text></svg>`;
+      case "fx-thermal-map":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><linearGradient id="thG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#19052b" stop-opacity="0.48"/><stop offset="45%" stop-color="#e3228b" stop-opacity="0.42"/><stop offset="80%" stop-color="#2ef2ff" stop-opacity="0.38"/><stop offset="100%" stop-color="#fff4c4" stop-opacity="0.35"/></linearGradient></defs><rect width="200" height="150" fill="url(#thG)"/></svg>`;
+      case "fx-pip-zoom":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="18" y="14" width="164" height="122" fill="none" stroke="#f7d27a" stroke-width="1.4" opacity="0.55"/><rect x="40" y="30" width="120" height="90" fill="none" stroke="#f7d27a" stroke-width="1.6" opacity="0.78"/><rect x="64" y="48" width="72" height="54" fill="none" stroke="#ff4d79" stroke-width="2"/><text x="100" y="144" text-anchor="middle" fill="#f7d27a" font-family="monospace" font-size="7.5">PIP ZOOM CHAIN</text></svg>`;
       default:
         return "";
     }
