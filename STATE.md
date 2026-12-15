@@ -2,7 +2,7 @@
 
 - **Last Updated:** 2026-12-14
 - **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
-- **Active Version:** v6.0 (400 Pro Spells across 8 Binder Tabs [50 each] + 120 Secret Fusion Rituals [60 Order-Locked] + `words-diff` RAW/FX Text Wipes + `music-wave` EQ/BPM Wipes + 60fps Delegated Batch Grid + xxxHOLiC Anime Layered Plates + Direct 1/2/3 Slot Buttons + Manual Draggable 50% RAW/FX Wipes + Resolve 21.2.2 Live Cast)
+- **Active Version:** v6.5 (400 Pro Spells across 8 Binder Tabs [50 each] + 120 Secret Fusion Rituals [60 Order-Locked] + Plain-English-First Card Hierarchy + 6 One-Click Cross-Realm VIBE PACKS + Ref-Locked xxxHOLiC Words/Music/3D Stage Plates + Dedicated Blender 5.2/5.3 & Unreal 5.8 Engine Filters + sw.js v15)
 - **Vault Totals:**
   - `VIDEO & VFX`: 50
   - `EDIT STYLES`: 50
@@ -19,7 +19,7 @@
   - Explicit `.vp-before-pane` (`z-index: 1`) / `.vp-after-pane` (`z-index: 2`) stacking isolation so `words-diff` and `music-wave` RAW | FX wipes slice razor-clean across the sculpted xxxHOLiC frames
   - 2-row wrapped binder divider tabs on desktop so all 8 tabs + `ALL` + `FAVS` stay visible without clipping
   - Searchable 120-ritual Secret Compendium modal
-  - Service worker cache bumped to `hex-deck-v14`
+  - Service worker cache bumped to `hex-deck-v15` (pre-caching `plate-holic-words.webp`, `plate-holic-music.webp`, `plate-holic-3dstage.webp`)
 - **Self-Play Proof (2026-12-14):**
-  - `scripts/validate_vault.py`: PASSED (400 spells, exact 50/tab across 8 tabs, 120 rituals, 0 errors, 0 warnings).
-  - Headless Chrome CDP verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with **0 console errors** and **0 failed HTTP requests**: all 8 tabs report exact `50` counts, `ALL` reports `400`, `RITUALS 0/120`, `words-diff` slider wipes cleanly (`28%`), `music-wave` renders EQ/BPM plates, live Fusion Altar `SWAP` switches `CARTIFIED CUTE GOTH CAPTION` <-> `KAWAII OPIUM CORRUPTION`, and screenshots visually verified.
+  - `scripts/validate_vault.py`: PASSED (400 spells, exact 50/tab across 8 tabs, 120 rituals, 0 errors, 0 warnings, 0 em/en dashes, zero AI music gen, zero 2slimey, zero Adobe AI).
+  - Headless Chrome CDP verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with **0 console errors** and **0 failed HTTP requests**: plain-English lead primary on all cards, all 6 VIBE PACKS load Altar + Cast Tray cleanly, Words/Music/3D xxxHOLiC plates render cleanly, and `3D · BLENDER & UE5` + `UNREAL 5.8` engine filter verified visually.

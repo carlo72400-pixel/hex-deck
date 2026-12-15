@@ -131,9 +131,6 @@ window.HexPreview = (() => {
   function choosePlate(list) {
     if (!list || !list.length) return PLATES.hero;
     const primary = list[0];
-    if (primary.previewSpec?.plate && PLATES[primary.previewSpec.plate]) {
-      return PLATES[primary.previewSpec.plate];
-    }
     const allRealms = list.map((s) => s.realm);
     const allOverlays = list.map((s) => s.previewSpec?.overlay || s.previewType || "");
 
@@ -145,6 +142,9 @@ window.HexPreview = (() => {
     }
     if (primary.realm === "3d" || allOverlays.includes("usd-hydra")) {
       return PLATES.stage3d;
+    }
+    if (primary.previewSpec?.plate && PLATES[primary.previewSpec.plate]) {
+      return PLATES[primary.previewSpec.plate];
     }
     if (allOverlays.some((o) => WALL_OVERLAYS.has(o))) {
       return PLATES.wall;

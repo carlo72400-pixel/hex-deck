@@ -246,7 +246,7 @@ const HexApp = (() => {
         if (sp) HexCast.addSpellToTray(sp, "standard");
       });
     }
-    HexSFX.fusionSecret();
+    HexSFX.fusionMythic();
     spawnIncensePuffs(6);
     renderFusionMat(true);
     renderCastTray();
