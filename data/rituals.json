@@ -652,7 +652,7 @@
     "ordered": true,
     "ingredients": [
       "r21-ai-cinefocus",
-      "silver-gelatin"
+      "vid-silver-gelatin"
     ],
     "vibe": "Melts the club background into shallow f/1.8 cinema bokeh FIRST, THEN crushes the whole frame into 1920s Silver-Gelatin B&W so the hero pops like medium-format film.",
     "executionPlan": [
@@ -700,7 +700,7 @@
     "ordered": true,
     "ingredients": [
       "sty-mtv2-trl",
-      "paper-rip-wipe"
+      "vid-paper-rip"
     ],
     "vibe": "Locks a raw 60/40 punk performance + crowd chaos spine FIRST, THEN slams hand-torn scanned paper wipes across every section switch.",
     "executionPlan": [
@@ -716,7 +716,7 @@
     "ordered": true,
     "ingredients": [
       "sty-wkw-stepprint",
-      "remjet-halation"
+      "vid-remjet-halation"
     ],
     "vibe": "Step-prints neon night footage into dreamy 8fps motion trails FIRST, THEN blooms crimson 35mm remjet halation across every smeared headlight and sign.",
     "executionPlan": [
@@ -738,6 +738,818 @@
     "executionPlan": [
       "Node 1 (LINK): Align frame-out silhouette to frame-in shape for seamless graphic match cut.",
       "Node 2 (SNAP): Fire 5 rapid 8-frame close-up prop inserts locked to punchy diegetic foley."
+    ]
+  },
+  {
+    "id": "rit-ord-noir-blinds",
+    "code": "ORD-09",
+    "name": "MIDNIGHT NOIR VENETIAN",
+    "subtitle": "Order Chain: Chiaroscuro Shadow First -> Gobo Blinds On Top",
+    "ingredients": [
+      "cam-chiaroscuro",
+      "cam-gobo-blinds"
+    ],
+    "rarity": "mythic",
+    "vibe": "Carving 8:1 Chiaroscuro shadow first and slicing Gobo blinds second locks razor noir stripes cleanly across the dark room without losing the lit eye.",
+    "whenToUse": "Gothic noir portraits, detective cold opens, and moody studio music videos.",
+    "executionPlan": [
+      "Node 1 (BASE): Set 8:1 Chiaroscuro far-side key carving velvet shadow.",
+      "Node 2 (MUTATE): Slice hard bare MFL01 LED through blinds across wall and lit eye band."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-slatted-cathedral",
+    "code": "ORD-10",
+    "name": "SLATTED CATHEDRAL WALL",
+    "subtitle": "Order Chain: Gobo Blinds First -> Chiaroscuro Key On Top",
+    "ingredients": [
+      "cam-gobo-blinds",
+      "cam-chiaroscuro"
+    ],
+    "rarity": "mythic",
+    "vibe": "Projecting blinds across the background wall first and then carving a soft Chiaroscuro hero key separates the subject cleanly in front of striped architecture.",
+    "whenToUse": "Prestige interviews, noir album covers, and clean theatrical framing.",
+    "executionPlan": [
+      "Node 1 (BASE): Throw crisp Venetian-blind gobo stripes strictly across the rear wall.",
+      "Node 2 (MUTATE): Sculpt the foreground subject separately with a controlled 8:1 key."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-cel-ink-manga",
+    "code": "ORD-11",
+    "name": "MANGA INK SANCTUARY",
+    "subtitle": "Order Chain: 2-Tone Cel First -> Manga Screentone Second",
+    "ingredients": [
+      "3d-2tone-anime",
+      "3d-manga-screentone"
+    ],
+    "rarity": "mythic",
+    "vibe": "Locking razor 2-tone cel lighting before applying screen-space manga halftone drops crisp Ben-Day dots strictly inside clean shadow pockets.",
+    "whenToUse": "RELIQUARY 3D-to-manga stills, YOU, VAMPED comic sheets, and graphic promo loops.",
+    "executionPlan": [
+      "Node 1 (BASE): Snap 3D shading to Constant 2-tone anime cel under Standard transform.",
+      "Node 2 (MUTATE): Fill only the flat shadow band with window-space manga screentone dots."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-halftone-pop-cel",
+    "code": "ORD-12",
+    "name": "POP-PRINT SCREEN CEL",
+    "subtitle": "Order Chain: Manga Screentone First -> 2-Tone Cel Second",
+    "ingredients": [
+      "3d-manga-screentone",
+      "3d-2tone-anime"
+    ],
+    "rarity": "mythic",
+    "vibe": "Running screentone grain across the base texture before cel banding wraps the whole character in vintage printed comic tooth.",
+    "whenToUse": "Retro comic zines, pop-art avatar turnarounds, and print-first 3D covers.",
+    "executionPlan": [
+      "Node 1 (BASE): Overlay subtle screen-space halftone texture across base albedo.",
+      "Node 2 (MUTATE): Quantize the textured surface through 2-tone Constant cel lighting."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-bleach-halation",
+    "code": "ORD-13",
+    "name": "CRIMSON SKIP-BLEACH",
+    "subtitle": "Order Chain: Bleach Bypass First -> Remjet Halation Second",
+    "ingredients": [
+      "pho-bleach-bypass",
+      "vid-remjet-halation"
+    ],
+    "rarity": "mythic",
+    "vibe": "Crushing the plate into gritty metallic Bleach Bypass before blooming Remjet Halation keeps fiery red bulb halos glowing vividly over steel shadows.",
+    "whenToUse": "Gritty underground rap night videos, horror thrillers, and industrial club recaps.",
+    "executionPlan": [
+      "Node 1 (BASE): Strip saturation into gritty metallic Bleach Bypass silver contrast.",
+      "Node 2 (MUTATE): Bloom saturated crimson Remjet Halation strictly on top of highlight peaks."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-silver-ghost-bloom",
+    "code": "ORD-14",
+    "name": "SILVER GHOST BLOOM",
+    "subtitle": "Order Chain: Remjet Halation First -> Bleach Bypass Second",
+    "ingredients": [
+      "vid-remjet-halation",
+      "pho-bleach-bypass"
+    ],
+    "rarity": "mythic",
+    "vibe": "Blooming highlights first and running Bleach Bypass second cools the halation down into haunting pale silver-steel glow.",
+    "whenToUse": "Cold Fincher-style thrillers, monochrome gothic concerts, and metallic fashion films.",
+    "executionPlan": [
+      "Node 1 (BASE): Bloom wide optical halation around practical lights first.",
+      "Node 2 (MUTATE): Compress the bloomed frame through cold desaturated Bleach Bypass silver."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-ps1-crt-archive",
+    "code": "ORD-15",
+    "name": "1997 PLAYSTATION TUBE",
+    "subtitle": "Order Chain: PS1 Vertex Snap First -> CRT Phosphor Second",
+    "ingredients": [
+      "3d-ps1-affine",
+      "vid-crt-phosphor"
+    ],
+    "rarity": "mythic",
+    "vibe": "Snapping 3D meshes to low-poly PS1 integer vertices and feeding them through a glowing CRT phosphor tube nails authentic 1997 hardware nostalgia.",
+    "whenToUse": "GAME LAB trailers, PS1 horror shorts, and Y2K midnight broadcast bumpers.",
+    "executionPlan": [
+      "Node 1 (BASE): Render built low-poly Blender scene with camera-space vertex snap + nearest textures.",
+      "Node 2 (MUTATE): Pass finished render through CRT RGB grille, subtle curve, and head-switch bar."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-crt-dither-shell",
+    "code": "ORD-16",
+    "name": "CURSED BROADCAST MESH",
+    "subtitle": "Order Chain: CRT Phosphor First -> PS1 Vertex Snap Second",
+    "ingredients": [
+      "vid-crt-phosphor",
+      "3d-ps1-affine"
+    ],
+    "rarity": "mythic",
+    "vibe": "Texturing a real CRT scanline capture straight onto a jittering PS1 3D mesh turns the whole world into a living haunted television.",
+    "whenToUse": "VAMP TV CRT Cathedral sets, cursed Y2K music video worlds, and surreal art loops.",
+    "executionPlan": [
+      "Node 1 (BASE): Capture or bake glowing CRT scanline texture plates.",
+      "Node 2 (MUTATE): Project them onto low-poly PS1 snapping geometry in Blender 5.3."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-aerochrome-noir",
+    "code": "ORD-17",
+    "name": "BLOOD FOREST MONOLITH",
+    "subtitle": "Order Chain: Aerochrome IR First -> Vignette Focus Tunnel Second",
+    "ingredients": [
+      "pho-aerochrome-ir",
+      "pho-vignette-tunnel"
+    ],
+    "rarity": "mythic",
+    "vibe": "Turning foliage crimson with Aerochrome first and pulling a dark optical focus tunnel second locks all eyes straight onto a natural-skinned hero.",
+    "whenToUse": "Outdoor gothic shoots, cemetery portraits, and supernatural cover drops.",
+    "executionPlan": [
+      "Node 1 (BASE): Shift outdoor greens to deep Kodak Aerochrome oxblood with skin fenced clean.",
+      "Node 2 (MUTATE): Pull a feathered off-center Vignette Focus Tunnel guiding eyes to the face."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-tunnel-crimson-bloom",
+    "code": "ORD-18",
+    "name": "DARKROOM CRIMSON EDGE",
+    "subtitle": "Order Chain: Vignette Focus Tunnel First -> Aerochrome IR Second",
+    "ingredients": [
+      "pho-vignette-tunnel",
+      "pho-aerochrome-ir"
+    ],
+    "rarity": "mythic",
+    "vibe": "Darkening corners first before pushing Aerochrome keeps deep obsidian vignette shadows while lit center foliage ignites bright blood-red.",
+    "whenToUse": "Dramatic spotlight outdoor stills and dark gothic zine covers.",
+    "executionPlan": [
+      "Node 1 (BASE): Anchor perimeter shadows deep with a soft off-center Vignette Focus Tunnel.",
+      "Node 2 (MUTATE): Push only the remaining lit midtones through Kodak Aerochrome crimson shift."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-flash-drag-800t",
+    "code": "ORD-19",
+    "name": "NEON NIGHTLIFE FREEZE",
+    "subtitle": "Order Chain: Flash Freeze + Drag First -> Cinestill 800T Second",
+    "ingredients": [
+      "cam-hard-flash-drag",
+      "pho-cinestill-800t"
+    ],
+    "rarity": "mythic",
+    "vibe": "Freezing the dancer sharp with slow-shutter trails in-camera and grading through Cinestill 800T turns every trailing neon ribbon into glowing tungsten cinema.",
+    "whenToUse": "High-energy club photography, party hero selects, and nightlife carousels.",
+    "executionPlan": [
+      "Node 1 (BASE): Shoot 1/10s rear-curtain direct flash freezing eyes sharp with ambient trails.",
+      "Node 2 (MUTATE): Grade in Resolve/PS through Cinestill 800T cool shadows + red bulb halation."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-800t-post-ghost",
+    "code": "ORD-20",
+    "name": "ELECTRIC CLUB GHOST",
+    "subtitle": "Order Chain: Cinestill 800T First -> Flash Freeze + Drag Second",
+    "ingredients": [
+      "pho-cinestill-800t",
+      "cam-hard-flash-drag"
+    ],
+    "rarity": "mythic",
+    "vibe": "Grading the raw still to Cinestill 800T first and dragging a 25% directional ghost behind the masked cutout lets you control exact trail hue cleanly in post.",
+    "whenToUse": "Rescuing crisp static club stills that need Wong Kar-wai nightlife energy.",
+    "executionPlan": [
+      "Node 1 (BASE): Lock Cinestill 800T cool tungsten grade and skin balance on the sharp still.",
+      "Node 2 (MUTATE): Add 25% directional blurred background trail cleanly behind the masked hero."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-polaroid-riso",
+    "code": "ORD-21",
+    "name": "BOOTLEG POLAROID ZINE",
+    "subtitle": "Order Chain: Polaroid Border First -> Riso Misregister Second",
+    "ingredients": [
+      "pho-polaroid-lift",
+      "pho-riso-halftone"
+    ],
+    "rarity": "mythic",
+    "vibe": "Framing the candid inside a Polaroid border first and running the whole card through 2-ink Riso press makes it feel like a scanned underground zine page.",
+    "whenToUse": "DIY show flyers, 0TP story infographics, and scrapbook carousel slides.",
+    "executionPlan": [
+      "Node 1 (BASE): Mount candid still inside tactile off-white Polaroid border with chin note.",
+      "Node 2 (MUTATE): Print the complete mounted frame through 2-ink Plum/Verdigris Riso offset."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-riso-inside-polaroid",
+    "code": "ORD-22",
+    "name": "CLEAN FRAME / RISO PRINT",
+    "subtitle": "Order Chain: Riso Misregister First -> Polaroid Border Second",
+    "ingredients": [
+      "pho-riso-halftone",
+      "pho-polaroid-lift"
+    ],
+    "rarity": "mythic",
+    "vibe": "Printing the portrait with Riso ink first and mounting it inside a crisp clean Polaroid border keeps the white cardstock frame razor-clean and tactile.",
+    "whenToUse": "Gallery-grade zine carousels and collectible print-card mockups.",
+    "executionPlan": [
+      "Node 1 (BASE): Stylize the portrait itself in 2-ink Risograph halftone print.",
+      "Node 2 (MUTATE): Mount the printed piece cleanly inside an untouched matte Polaroid frame."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-stepped-cel-hero",
+    "code": "ORD-23",
+    "name": "SPIDER-VERSE ANIME RIG",
+    "subtitle": "Order Chain: Stepped 12fps Hold First -> Inverted-Hull Smooth Ink Second",
+    "ingredients": [
+      "3d-stepped-12fps",
+      "3d-ink-hull-pro"
+    ],
+    "rarity": "mythic",
+    "vibe": "Locking punchy 12fps on-twos character timing inside a smooth 24fps camera and wrapping clean inverted-hull ink delivers instant theatrical anime energy.",
+    "whenToUse": "YOU, VAMPED hero takes, YORUNE performances, and GAME LAB trailers.",
+    "executionPlan": [
+      "Node 1 (BASE): Step character armature curves to 12fps (on-twos) while keeping camera smooth 24fps.",
+      "Node 2 (MUTATE): Wrap clean variable-weight Inverted-Hull ink shell around the cel-shaded rig."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-ink-turntable-step",
+    "code": "ORD-24",
+    "name": "COMIC SHEET TURNTABLE",
+    "subtitle": "Order Chain: Inverted-Hull Smooth Ink First -> Stepped 12fps Hold Second",
+    "ingredients": [
+      "3d-ink-hull-pro",
+      "3d-stepped-12fps"
+    ],
+    "rarity": "mythic",
+    "vibe": "Finalizing the inked turnaround model first and stepping its turntable rotation to 12fps turns a 3D showcase into a hand-drawn flipbook model sheet.",
+    "whenToUse": "Character reveal reels, portfolio turntables, and RELIQUARY 3D tests.",
+    "executionPlan": [
+      "Node 1 (BASE): Lock clean inverted-hull ink lines and silhouette weights on the hero mesh.",
+      "Node 2 (MUTATE): Render a stepped 12fps flipbook turntable over a dark matte pedestal."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-diff-silver",
+    "code": "ORD-25",
+    "name": "MONOLITH INVERT SLATE",
+    "subtitle": "Order Chain: Silver-Gelatin Noir First -> Difference-Blend Title Second",
+    "ingredients": [
+      "vid-silver-gelatin",
+      "txt-diff-invert"
+    ],
+    "rarity": "mythic",
+    "vibe": "Crushing footage into pure Silver-Gelatin B&W before dropping a Difference-blend white headline gives razor-pure black/white inversions with zero muddy color artifacts.",
+    "whenToUse": "High-fashion runway reels, Opium monolith drops, and brutalist title intros.",
+    "executionPlan": [
+      "Node 1 (BASE): Grade footage to stark high-contrast 1920s Silver-Gelatin B&W.",
+      "Node 2 (MUTATE): Overlay pure-white bold display type set to Difference blend mode."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-invert-then-noir",
+    "code": "ORD-26",
+    "name": "ACID NEGATIVE CUT",
+    "subtitle": "Order Chain: Difference-Blend Title First -> Silver-Gelatin Noir Second",
+    "ingredients": [
+      "txt-diff-invert",
+      "vid-silver-gelatin"
+    ],
+    "rarity": "mythic",
+    "vibe": "Inverting color channels via Difference first and collapsing the inverted result through Silver-Gelatin produces eerie darkroom solarized tonal bands.",
+    "whenToUse": "Experimental darkroom music videos and avant-garde poster stills.",
+    "executionPlan": [
+      "Node 1 (BASE): Composite bold Difference-blend typography over rich color footage.",
+      "Node 2 (MUTATE): Pass the combined frame through high-contrast Silver-Gelatin monochrome."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-matchmove-chrome",
+    "code": "ORD-27",
+    "name": "BOLTED LIVE-ACTION CHROME",
+    "subtitle": "Order Chain: 3D Camera Solve First -> Liquid Chrome Mercury Second",
+    "ingredients": [
+      "3d-camera-solve",
+      "3d-liquid-mercury"
+    ],
+    "rarity": "mythic",
+    "vibe": "Solving the real FX6/Luna camera track first and lighting liquid chrome with an on-set HDRI makes floating metal relics look 100% physically filmed on location.",
+    "whenToUse": "High-budget looking VFX music video shots and 3D street brand drops.",
+    "executionPlan": [
+      "Node 1 (BASE): Solve sub-pixel 3D camera track (<0.6px error) and align real floor plane.",
+      "Node 2 (MUTATE): Render Metallic 1.0 Liquid Chrome prop reflecting the exact location lights."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-chrome-to-wire",
+    "code": "ORD-28",
+    "name": "BUILT-NOT-AI FLEX REEL",
+    "subtitle": "Order Chain: Liquid Chrome Mercury First -> 3D Camera Solve Second",
+    "ingredients": [
+      "3d-liquid-mercury",
+      "3d-camera-solve"
+    ],
+    "rarity": "mythic",
+    "vibe": "Presenting the mirror-sharp liquid chrome render first and revealing the live 3D camera-solve tracking crosshairs proves Gio builds real VFX from scratch.",
+    "whenToUse": "Portfolio sizzles, client pitch reels, and TikTok/IG craft breakdowns.",
+    "executionPlan": [
+      "Node 1 (BASE): Render hero Liquid Chrome 3D asset with razor studio reflections.",
+      "Node 2 (MUTATE): Wipe smoothly to reveal the live 3D camera solve markers and floor grid."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-cold-hook-beat",
+    "code": "ORD-29",
+    "name": "CHAINSAW COLD-OPEN DROP",
+    "subtitle": "Order Chain: Chainsaw Man Cold Open First -> 1-Beat Bass Stop Second",
+    "ingredients": [
+      "sty-csm-cold-open",
+      "vid-bass-stopdown"
+    ],
+    "rarity": "mythic",
+    "vibe": "Grounding the opener in 5 seconds of deadpan 35mm realism and slamming a 1-beat dead-silence bass stopdown right before the drop makes the chorus explode 10x harder.",
+    "whenToUse": "Flagship @vamppsych drops, narrative recaps, and RELIQUARY trailers.",
+    "executionPlan": [
+      "Node 1 (BASE): Open cold on 5s of raw grounded real-voice 35mm reality.",
+      "Node 2 (MUTATE): Pull RoFormer bass/drums to complete dead air for 1 beat -> explode into hook."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-stop-into-stinger",
+    "code": "ORD-30",
+    "name": "SILENCE-TO-CHAOS REVERSAL",
+    "subtitle": "Order Chain: 1-Beat Bass Stop First -> Chainsaw Man Cold Open Second",
+    "ingredients": [
+      "vid-bass-stopdown",
+      "sty-csm-cold-open"
+    ],
+    "rarity": "mythic",
+    "vibe": "Opening with an abrupt 1-beat musical cut-off before cutting into quiet deadpan 35mm reality snaps viewers out of scroll autopilot immediately.",
+    "whenToUse": "Story-first event vlogs, comedy shorts, and host-led party films.",
+    "executionPlan": [
+      "Node 1 (BASE): Hit an abrupt 1-beat bass stopdown on frame 1 to snap viewer attention.",
+      "Node 2 (MUTATE): Drop straight into grounded 35mm Chainsaw Man cold-open dialogue."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-window-portra",
+    "code": "ORD-31",
+    "name": "SUNLIT A24 PORTRAIT",
+    "subtitle": "Order Chain: Window Side-Key First -> Kodak Portra Skin Curve Second",
+    "ingredients": [
+      "cam-window-sidekey",
+      "pho-portra-skin"
+    ],
+    "rarity": "mythic",
+    "vibe": "Shooting from the shadow side of a clean daylight window (ceiling bulbs OFF) and grading through Portra 400 delivers effortless zero-gear magazine perfection.",
+    "whenToUse": "Daytime client portraits, intimate interviews, and natural twin deliveries.",
+    "executionPlan": [
+      "Node 1 (BASE): Kill indoor ceiling lights and shoot 45-deg soft window side-key from shadow side.",
+      "Node 2 (MUTATE): Finish with Kodak Portra warm skin curve and gentle open shadow roll-off."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-ord-portra-window-relight",
+    "code": "ORD-32",
+    "name": "PORCELAIN STUDIO WINDOW",
+    "subtitle": "Order Chain: Kodak Portra Skin Curve First -> Window Side-Key Second",
+    "ingredients": [
+      "pho-portra-skin",
+      "cam-window-sidekey"
+    ],
+    "rarity": "mythic",
+    "vibe": "Applying Portra's warm skin baseline first and shaping directional window falloff second creates bright high-key porcelain editorial contrast.",
+    "whenToUse": "Editorial beauty portraits, soft-pink sets, and dreamy carousel heroes.",
+    "executionPlan": [
+      "Node 1 (BASE): Lock creamy Kodak Portra 400 skin baseline and warm highlight roll-off.",
+      "Node 2 (MUTATE): Shape clean side-window contrast gradient leaving far cheek softly sculpted."
+    ],
+    "ordered": true
+  },
+  {
+    "id": "rit-god-tier-interview",
+    "code": "MYTH-26",
+    "name": "PRESTIGE FX6 INTERVIEW",
+    "subtitle": "Camera + Audio + Cut Complete Sit-Down Standard",
+    "ingredients": [
+      "cam-window-sidekey",
+      "sty-doc-walk-talk",
+      "vid-stem-duck"
+    ],
+    "rarity": "mythic",
+    "vibe": "Locks FX6 thirds headroom, soft window/softbox side-key, and L/J-cut RoFormer stem-carved audio into a network-grade interview spine.",
+    "whenToUse": "Paid client docs, AFS filmmaker stories, and artist mini-docs.",
+    "executionPlan": [
+      "Shoot (Camera): FX6 50-85mm on upper-third eye-line with motivated side-key (ceiling bulbs OFF).",
+      "Cut (Style): Walk-and-talk L/J voice spine refreshing literal relevant B-roll every 2-3s.",
+      "Sound (Video): Carve vocal pocket with RoFormer Stem Ducking so music stays alive under speech."
+    ]
+  },
+  {
+    "id": "rit-midnight-boiler-set",
+    "code": "MYTH-27",
+    "name": "BOILER ROOM MIDNIGHT SET",
+    "subtitle": "Multi-Cam DJ Floor + Backlit Haze + Night City",
+    "ingredients": [
+      "cam-backlit-haze",
+      "sty-boiler-room-cam",
+      "vid-night-city"
+    ],
+    "rarity": "mythic",
+    "vibe": "Cycles 4 crisp DJ/crowd angles through backlit volumetric stage haze finished in punchy Night City neon contrast.",
+    "whenToUse": "502 Bar, Living Room, warehouse rave sets, and club promo drops.",
+    "executionPlan": [
+      "Shoot (Camera): Capture backlit stage haze beams from behind decks and crowd level.",
+      "Cut (Style): Rotate 4 distinct Boiler Room angles on every 4-bar kick hit.",
+      "Grade (Video): Finish in Resolve Night City Neon keeping stage light authentic."
+    ]
+  },
+  {
+    "id": "rit-seamless-zine-drop",
+    "code": "MYTH-28",
+    "name": "0FF THE PRINT ZINE DROP",
+    "subtitle": "Seamless 3:4 Carousel + Torn Collage + Zine Tape",
+    "ingredients": [
+      "pho-carousel-panorama",
+      "pho-torn-collage",
+      "txt-zine-tape"
+    ],
+    "rarity": "mythic",
+    "vibe": "Builds a continuous 1440x1920 Instagram swipe experience stitched with organic torn magazine seams and tactile masking-tape labels.",
+    "whenToUse": "Every flagship @vamppsych and 0FF THE PRINT photo drop.",
+    "executionPlan": [
+      "Layout (Photo): Build continuous Nx1440x1920 panorama keeping every face centered inside panels.",
+      "Craft (Photo): Bridge slide seams with organic white-fiber torn magazine edges.",
+      "Type (Text): Anchor tilted label-maker/masking-tape date tabs cleanly along outer margins."
+    ]
+  },
+  {
+    "id": "rit-gothic-saint-cover",
+    "code": "MYTH-29",
+    "name": "SAINT RELIQUARY COVER",
+    "subtitle": "Halo Crown + Metal Sigil + Chiaroscuro Noir",
+    "ingredients": [
+      "cam-chiaroscuro",
+      "txt-halo-crown",
+      "txt-metal-sigil"
+    ],
+    "rarity": "mythic",
+    "vibe": "Crowning a dramatic Chiaroscuro portrait with a curved serif halo and tarnished silver sigil creates instant iconic gothic album art.",
+    "whenToUse": "RELIQUARY chapter covers, VAMPPSYCH flagship posters, and artist singles.",
+    "executionPlan": [
+      "Light (Camera): Sculpt subject with 8:1 Chiaroscuro half-shadow and subtle hair rim.",
+      "Type (Text): Curve tracked Cinzel Halo Crown cleanly behind hair/headroom.",
+      "Finish (Text): Anchor symmetrical forged-silver Metal Band Sigil in upper negative space."
+    ]
+  },
+  {
+    "id": "rit-vx1000-skate-anthem",
+    "code": "MYTH-30",
+    "name": "VX1000 STREET ANTHEM",
+    "subtitle": "Jonze Fisheye Flow + Skate VHS + VHS OSD",
+    "ingredients": [
+      "sty-spike-jonze-skate",
+      "sty-2000s-skate-vhs",
+      "txt-vhs-timestamp"
+    ],
+    "rarity": "mythic",
+    "vibe": "Pairs low wide rolling follow-cam energy with authentic 4:3 VX1000 tape softness and understated corner camcorder timestamps.",
+    "whenToUse": "Punk shows, skate/streetwear reels, and raw 2000s nostalgia music videos.",
+    "executionPlan": [
+      "Style (Edit): Roll uninterrupted low wide Jonze follow-cam runs cutting dead-on landings.",
+      "Medium (Style): Commit to authentic 4:3 skate VHS framing and raw transient street audio.",
+      "OSD (Text): Pin crisp mono `PLAY / SP` camcorder readout strictly in outer safe corner."
+    ]
+  },
+  {
+    "id": "rit-vamp-tv-avatar-clip",
+    "code": "MYTH-31",
+    "name": "VAMP TV LIVE TAKE",
+    "subtitle": "ARKit 52 Face + Spring Bones + UE5.8 MRQ",
+    "ingredients": [
+      "3d-arkit-livelink",
+      "3d-spring-bones",
+      "3d-mrq-sequencer"
+    ],
+    "rarity": "mythic",
+    "vibe": "Drives a built VRM/Blender avatar locally from Gio's Live Link Face with natural hair/chain physics rendered cleanly via UE5.8 MRQ.",
+    "whenToUse": "YOU, VAMPED commentary reels, VAMP TV broadcasts, and YORUNE clips.",
+    "executionPlan": [
+      "Mocap (3D): Pipe local Mac ARKit 52 Live Link Face CSV onto clean face rig.",
+      "Physics (3D): Drive hair, chains, and hoodie straps with tuned Spring Bones (zero clipping).",
+      "Output (3D): Export Temporal-8 PNG master from UE5.8 MRQ into Resolve final pass."
+    ]
+  },
+  {
+    "id": "rit-tokyo-magazine-spread",
+    "code": "MYTH-32",
+    "name": "AKIBA MAGAZINE SPREAD",
+    "subtitle": "Fuji 400H Mint + Vertical Katakana + Swiss Grid",
+    "ingredients": [
+      "pho-fuji-400h",
+      "txt-katakana-sidebar",
+      "txt-swiss-lowerthird"
+    ],
+    "rarity": "mythic",
+    "vibe": "Fuses airy Tokyo Fuji 400H porcelain tones with a vertical katakana edge rail and crisp Swiss editorial lower-third metadata.",
+    "whenToUse": "Tokyo/gyaru/jirai visual drops, streetwear lookbooks, and editorial carousels.",
+    "executionPlan": [
+      "Color (Photo): Grade to airy Fuji Pro 400H porcelain skin and cool mint highlights.",
+      "Rail (Text): Run crisp vertical katakana issue rail cleanly down outer left 5% margin.",
+      "Info (Text): Anchor razor-sharp Swiss grid metadata strip along bottom margin."
+    ]
+  },
+  {
+    "id": "rit-cathedral-stage-3d",
+    "code": "MYTH-33",
+    "name": "CRT CATHEDRAL SANCTUARY",
+    "subtitle": "Gothic Cathedral Arches + Volumetric God-Rays + Dust Motes",
+    "ingredients": [
+      "3d-gothic-cathedral",
+      "3d-volumetric-godray",
+      "3d-dust-ember"
+    ],
+    "rarity": "mythic",
+    "vibe": "Constructs a lightweight instanced gothic nave pierced by bounded volumetric spotlight shafts and slow-drifting dust embers on M3 Air.",
+    "whenToUse": "VAMP TV cathedral sets, RELIQUARY 3D intros, and gothic virtual concerts.",
+    "executionPlan": [
+      "World (3D): Array 1 modular beveled gothic arch bay into a lightweight instanced nave.",
+      "Light (3D): Aim narrow Spot Light through bounded Volume Scatter box for crisp god-rays.",
+      "Air (3D): Populate drifting out-of-focus dust motes catching camera parallax."
+    ]
+  },
+  {
+    "id": "rit-90s-hiphop-blockbuster",
+    "code": "MYTH-34",
+    "name": "90S ANAMORPHIC ANTHEM",
+    "subtitle": "Hype Williams Glow + Low Hero Angle + Anamorphic Streak",
+    "ingredients": [
+      "cam-low-hero",
+      "sty-hype-williams-90s",
+      "vid-dctl-anamorphic"
+    ],
+    "rarity": "mythic",
+    "vibe": "Combines towering knee-level hero framing, glossy 90s wide glow, and electric blue anamorphic lens streaks for instant superstar scale.",
+    "whenToUse": "Underground rap performance music videos and bold fit showcases.",
+    "executionPlan": [
+      "Camera: Drop Luna 20mm / FX6 24mm low looking up at full-height hero above crowd.",
+      "Style: Cut hypnotic 80% slow-mo chorus holds with glossy Hype Williams swagger.",
+      "VFX: Kiss practical highlights with VP Anamorphic Streak DCTL + soft bloom."
+    ]
+  },
+  {
+    "id": "rit-lyrical-action-portal",
+    "code": "MYTH-35",
+    "name": "LYRICAL PORTAL RUN",
+    "subtitle": "Cole Bennett Whip + Invisible Action Bridge + Mask Pass-By",
+    "ingredients": [
+      "sty-cole-bennett-whip",
+      "sty-invisible-bridge",
+      "txt-mask-passby"
+    ],
+    "rarity": "mythic",
+    "vibe": "Links rapid location jumps through mid-motion bridges, kinetic whip cuts, and a foreground pass-by title reveal that never drops momentum.",
+    "whenToUse": "High-energy rap MVs, multi-venue recaps, and hype festival promos.",
+    "executionPlan": [
+      "Cut (Style): Bridge location swaps mid-turn using frame-exact Invisible Action Bridges.",
+      "Energy (Style): Accent bar lines with kinetic Cole Bennett whip cuts and speed ramps.",
+      "Title (Text): Wipe the song/artist title in cleanly off a passing foreground silhouette."
+    ]
+  },
+  {
+    "id": "rit-eva-anime-trailer",
+    "code": "MYTH-36",
+    "name": "GAINAX MIDNIGHT TRAILER",
+    "subtitle": "Evangelion Hard Title + Toonami Promo + CRT Subtitle",
+    "ingredients": [
+      "sty-toonami-promo",
+      "sty-eva-hard-flash",
+      "txt-crt-phosphor-sub"
+    ],
+    "rarity": "mythic",
+    "vibe": "Intercuts breakbeat anime/concert action with stark pitch-black serif title slams and glowing late-night phosphor subtitles.",
+    "whenToUse": "RELIQUARY episode promos, anime-coded event trailers, and dark art teasers.",
+    "executionPlan": [
+      "Pacing (Style): Cut peak kinetic action to breakbeat/DnB Toonami promo cadence.",
+      "Drama (Style): Slam 0.8s stark pitch-black Gainax serif chapter cards on bass drops.",
+      "Sub (Text): Layer glowing warm CRT phosphor dialogue line cleanly in bottom margin."
+    ]
+  },
+  {
+    "id": "rit-x6-festival-godmode",
+    "code": "MYTH-37",
+    "name": "X6 FESTIVAL GOD-MODE",
+    "subtitle": "Invisible Pole Crane + Tiny-Planet Dive + Rolling Loud Aftermovie",
+    "ingredients": [
+      "cam-x6-crane-arc",
+      "cam-x6-tiny-planet",
+      "sty-rolling-loud-after"
+    ],
+    "rarity": "mythic",
+    "vibe": "Turns a drone-free Insta360 X6 on an invisible stick into sweeping 12-foot crowd cranes and beat-locked spherical drops.",
+    "whenToUse": "Paid club/festival recaps (zero drone needed, 100% Part-107 compliant).",
+    "executionPlan": [
+      "Capture (Camera): Sweep stabilized 10-foot X6 invisible pole crane arcs over the crowd.",
+      "Drop (Camera): Keyframe stabilized X6 Tiny-Planet polar dive straight into beat 1.",
+      "Arc (Style): Escalate 3-act festival pacing into 40% Speed Warp mosh-pit climax."
+    ]
+  },
+  {
+    "id": "rit-flawless-club-beauty",
+    "code": "MYTH-38",
+    "name": "MAGAZINE FLASH BEAUTY",
+    "subtitle": "2-Band Freq Separation + Sweat Shine Tame + Micro Dodge & Burn",
+    "ingredients": [
+      "pho-sweat-shine-tame",
+      "pho-freq-sep-pro",
+      "pho-micro-sculpt"
+    ],
+    "rarity": "mythic",
+    "vibe": "Rescues hot direct-flash club portraits into spotless magazine covers: glare tamed, blotches evened, pores 100% real, and cheekbones sculpted.",
+    "whenToUse": "Hero party selects, Cam's hairstyling drops, and paid client headshots.",
+    "executionPlan": [
+      "Tame (Photo): Knock down white forehead/nose flash shine gently in Darken mode (45%).",
+      "Clean (Photo): Even redness on 16-bit Freq Separation Low layer keeping pores razor sharp.",
+      "Sculpt (Photo): Carve subtle 3D depth with 3% flow Curves Micro Dodge & Burn."
+    ]
+  },
+  {
+    "id": "rit-seamless-live-vfx",
+    "code": "MYTH-39",
+    "name": "HOLLYWOOD MATCHMOVE PLATE",
+    "subtitle": "3D Camera Solve + Shadow Catcher + Chrome Ball HDRI",
+    "ingredients": [
+      "3d-chrome-hdri-match",
+      "3d-camera-solve",
+      "3d-shadow-catcher"
+    ],
+    "rarity": "mythic",
+    "vibe": "The complete VFX supervisor holy trinity: solved camera, on-set X6 360 reflections, and transparent floor shadows bolted into Resolve.",
+    "whenToUse": "Every live-action shot featuring built Blender 3D props or characters.",
+    "executionPlan": [
+      "Ref (3D): Snap X6 360 HDRI on location at exact prop spot for true room reflections.",
+      "Track (3D): Solve camera (<0.6px error) and align Shadow Catcher floor plane.",
+      "Comp (3D): Export Straight-Alpha 16-bit PNGs into Resolve for unified grain and grade."
+    ]
+  },
+  {
+    "id": "rit-street-floor-graffiti",
+    "code": "MYTH-40",
+    "name": "WET ASPHALT TITLE LOCK",
+    "subtitle": "Perspective Floor Decal + Wet Neon Spill + Behind-Crowd Title",
+    "ingredients": [
+      "cam-neon-spill",
+      "txt-floor-decal",
+      "txt-behind-crowd"
+    ],
+    "rarity": "mythic",
+    "vibe": "Locks painted typography flat onto club floors/streets while huge headroom lettering floats cleanly behind raised hands in real neon wash.",
+    "whenToUse": "Streetwear promos, parking-lot cyphers, and kinetic music video openers.",
+    "executionPlan": [
+      "Light (Camera): Position talent near real storefront neon at locked 4200K WB.",
+      "Floor (Text): Planar-track street decal flat onto asphalt with shoes roto'd cleanly above.",
+      "Air (Text): Stack secondary headroom title behind foreground silhouettes."
+    ]
+  },
+  {
+    "id": "rit-retro-game-mascot",
+    "code": "MYTH-41",
+    "name": "CHOP SHOP 32-BIT SPRITE",
+    "subtitle": "2-Tone Constant Cel + 3D-to-Pixel Sprite Bake + CRT Bayer Dither",
+    "ingredients": [
+      "3d-2tone-anime",
+      "3d-lowpoly-sprite",
+      "3d-crt-dither"
+    ],
+    "rarity": "mythic",
+    "vibe": "Turns a built low-poly Blender character into razor-sharp anti-alias-free 96x96 retro game sprites with authentic 15-bit hardware dithering.",
+    "whenToUse": "GAME LAB / VAMP-8 / CHOP SHOP sprites, 0TP mascots, and retro site icons.",
+    "executionPlan": [
+      "Shade (3D): Apply Constant 2-tone anime cel + inverted-hull ink under Standard transform.",
+      "Bake (3D): Render 96x96px with Film Filter Size 0.01px for razor pixel edges.",
+      "Dither (3D): Pass through 15-bit RGB555 Bayer ordered dither for 32-bit authenticity."
+    ]
+  },
+  {
+    "id": "rit-deadpan-comedy-gold",
+    "code": "MYTH-42",
+    "name": "A24 DEADPAN COMEDY",
+    "subtitle": "Deep Focus Wide + Yorgos Deadpan Hold + Kuleshov Reaction",
+    "ingredients": [
+      "cam-deep-focus",
+      "sty-kuleshov-react",
+      "sty-yorgos-deadpan"
+    ],
+    "rarity": "mythic",
+    "vibe": "Stages visual gags cleanly across deep-focus wide frames, cuts sharply to deadpan reactions, and holds 2 beats past the punchline in pure room tone.",
+    "whenToUse": "ROOMS episodes, comedy skits, and viral deadpan street interviews.",
+    "executionPlan": [
+      "Frame (Camera): Stage foreground and background gag planes sharp in f/8 Deep Focus.",
+      "Meaning (Style): Cut straight to a 0.9s deadpan reaction close-up (Kuleshov Cut).",
+      "Timing (Style): Drop music bed and hold the static wide frame 2 extra seconds."
+    ]
+  },
+  {
+    "id": "rit-investigative-essay",
+    "code": "MYTH-43",
+    "name": "GOTHIC RECEIPT ESSAY",
+    "subtitle": "Early YT Essay + Evidence Board + Terminal Cursor",
+    "ingredients": [
+      "sty-early-yt-essay",
+      "sty-true-crime-board",
+      "txt-terminal-cursor"
+    ],
+    "rarity": "mythic",
+    "vibe": "Pairs tight breath-trimmed voice narration with dark investigative receipt boards and crisp monospace terminal timestamps.",
+    "whenToUse": "VAMPPSYCH gothic video essays, scene history docs, and deep-dive YouTube drops.",
+    "executionPlan": [
+      "Spine (Style): Trim breaths cleanly and refresh visual receipts every 2 to 3 seconds.",
+      "Board (Style): Stage real flyers/articles on a dark matte red-pin Evidence Board.",
+      "Meta (Text): Type crisp monospace dates and sources with blinking Terminal Cursor."
+    ]
+  },
+  {
+    "id": "rit-runway-editorial-cut",
+    "code": "MYTH-44",
+    "name": "PARIS MIDNIGHT RUNWAY",
+    "subtitle": "Fashion Runway Strobe + Cowboy Hero + Difference Title",
+    "ingredients": [
+      "cam-cowboy-shot",
+      "sty-runway-strobe",
+      "txt-diff-invert"
+    ],
+    "rarity": "mythic",
+    "vibe": "Locks confident mid-thigh cowboy stances into cold runway bass cuts finished with stark monochrome Difference-blend typography.",
+    "whenToUse": "High-fashion fit drops, Cam's editorial hair showcases, and sleek brand lookbooks.",
+    "executionPlan": [
+      "Frame (Camera): Shoot confident mid-thigh Cowboy stances showing full jacket and hand swagger.",
+      "Edit (Style): Cut crisp runway bass beats alternating full-body and macro texture inserts.",
+      "Type (Text): Sweep stark white Difference-blend editorial title across monochrome highlights."
+    ]
+  },
+  {
+    "id": "rit-shinkai-encore-wash",
+    "code": "MYTH-45",
+    "name": "TWILIGHT ENCORE MEMORY",
+    "subtitle": "Shinkai Sky-Beat + Concert Encore Wash + Quiet End-Slate",
+    "ingredients": [
+      "sty-shinkai-skybeat",
+      "sty-encore-slowmo",
+      "txt-quiet-endslate"
+    ],
+    "rarity": "mythic",
+    "vibe": "Weaves luminous twilight/neon pillow shots into silky 40% Speed Warp concert euphoria before landing on a confident pure-black end slate.",
+    "whenToUse": "Emotional closing acts for concert films, night recaps, and tour diaries.",
+    "executionPlan": [
+      "Breath (Style): Drop luminous 1.2s sky/neon-reflection pillow shots onto chord swells.",
+      "Peak (Style): Stretch final chorus euphoria to 40% Speed Warp backlit haze wash.",
+      "Close (Text): Fade cleanly into a minimalist wide-tracked Quiet End-Slate with reverb tail."
     ]
   }
 ]

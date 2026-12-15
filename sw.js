@@ -1,6 +1,6 @@
-/* HEX DECK v4 Offline-First PWA Service Worker (xxxHOLiC Anime Layered Plates + Drag-Drop + Order Fusion) */
+/* HEX DECK v5 Offline-First PWA Service Worker (300 Spells + 85 Rituals + xxxHOLiC Anime Layered Plates) */
 
-const CACHE_NAME = "hex-deck-v12";
+const CACHE_NAME = "hex-deck-v13";
 const ASSETS = [
   "./",
   "./index.html",
