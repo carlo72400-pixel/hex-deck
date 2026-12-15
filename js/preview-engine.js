@@ -1,26 +1,26 @@
-/* HEX DECK: Live Interactive Visual Preview & Multi-Card Fusion Effect Stacker */
+/* HEX DECK v2: Live Interactive FX Preview & Multi-Card Fusion Stacker Over Higgsfield HOLIC Art */
 
 window.HexPreview = (() => {
-  const SUBJECT_SVG = `
-    <svg viewBox="0 0 120 140" fill="none" aria-hidden="true">
-      <defs>
-        <linearGradient id="vpBodyGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#2c2442" />
-          <stop offset="55%" stop-color="#141122" />
-          <stop offset="100%" stop-color="#07060d" />
-        </linearGradient>
-        <linearGradient id="vpRim" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#e03163" stop-opacity="0.7" />
-          <stop offset="50%" stop-color="#f0eae0" stop-opacity="0.1" />
-          <stop offset="100%" stop-color="#4cd8ff" stop-opacity="0.7" />
-        </linearGradient>
-      </defs>
-      <ellipse cx="60" cy="36" rx="18" ry="22" fill="url(#vpBodyGrad)" stroke="url(#vpRim)" stroke-width="1.4" />
-      <path d="M40 34 C41 12, 79 12, 80 34 C76 24, 68 20, 60 20 C52 20, 44 24, 40 34 Z" fill="#0b0914" />
-      <path d="M22 140 C24 92, 34 68, 60 68 C86 68, 96 92, 98 140 Z" fill="url(#vpBodyGrad)" stroke="url(#vpRim)" stroke-width="1.4" />
-      <path d="M44 74 L60 98 L76 74" stroke="#c2cadb" stroke-opacity="0.35" stroke-width="1.2" fill="none" />
-    </svg>
-  `;
+  const ART_BY_SCHOOL = {
+    "Transitions": "./art/art-transitions.webp",
+    "VFX & Textures": "./art/art-vfx.webp",
+    "Text & Titles": "./art/art-titles.webp",
+    "Pacing & Cuts": "./art/art-titles.webp",
+    "Color & Looks": "./art/art-color-audio.webp",
+    "Audio & Sound": "./art/art-color-audio.webp",
+    "Compositing": "./art/art-photo.webp",
+    "Print & Zine": "./art/art-photo.webp",
+    "Lighting": "./art/art-camera-3d.webp",
+    "Lens & Motion": "./art/art-camera-3d.webp",
+    "Shaders & NPR": "./art/art-camera-3d.webp",
+    "3D Motion": "./art/art-camera-3d.webp"
+  };
+
+  function pickArt(spells) {
+    if (!spells || !spells.length) return "./art/art-vfx.webp";
+    const lead = spells[spells.length - 1] || spells[0];
+    return ART_BY_SCHOOL[lead.school] || "./art/art-vfx.webp";
+  }
 
   function buildAudioBars(modeClass) {
     let bars = "";
@@ -31,7 +31,7 @@ window.HexPreview = (() => {
     return `<div class="vp-audio-viz ${modeClass}">${bars}</div>`;
   }
 
-  function buildLayerHTML(type) {
+  function buildLayerHTML(type, artUrl) {
     switch (type) {
       case "paper-rip":
         return `<div class="vp-paper-tear"></div>`;
@@ -41,8 +41,8 @@ window.HexPreview = (() => {
         return `<div class="vp-film-burn"></div>`;
       case "shutter-ghost":
         return `
-          <div class="vp-ghost-clone">${SUBJECT_SVG}</div>
-          <div class="vp-ghost-clone g2">${SUBJECT_SVG}</div>
+          <img class="vp-ghost-img" src="${artUrl}" alt="" aria-hidden="true" />
+          <img class="vp-ghost-img g2" src="${artUrl}" alt="" aria-hidden="true" />
         `;
       case "remjet-halation":
         return `<div class="vp-halation"></div>`;
@@ -67,9 +67,9 @@ window.HexPreview = (() => {
       case "velocity-hit":
         return `
           <svg class="vp-velocity-svg" viewBox="0 0 200 120" preserveAspectRatio="none">
-            <path d="M12 96 C 55 96, 68 18, 98 18 C 120 18, 125 84, 188 84" stroke="#ebb954" stroke-width="2.2" fill="none" />
-            <circle cx="98" cy="18" r="4.5" fill="#e03163" />
-            <text x="108" y="22" fill="#f0eae0" font-family="monospace" font-size="8">BEAT HIT 40%</text>
+            <path d="M14 90 C 56 90, 68 20, 98 20 C 122 20, 128 76, 186 76" stroke="#f3c45f" stroke-width="2.4" fill="none" />
+            <circle cx="98" cy="20" r="4.5" fill="#cf2345" />
+            <text x="108" y="24" fill="#fff6e6" font-family="monospace" font-size="8">BEAT HIT 40%</text>
           </svg>`;
       case "club-muffle":
         return buildAudioBars("muffle");
@@ -84,83 +84,70 @@ window.HexPreview = (() => {
       case "riso-halftone":
         return `<div class="vp-riso-dots"></div>`;
       case "ink-engravings":
-        return `
-          <div class="vp-engravings"></div>
-          <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <path d="M14 14 L34 14 M14 14 L14 34 M186 14 L166 14 M186 14 L186 34 M14 106 L34 106 M14 106 L14 86 M186 106 L166 106 M186 106 L186 86" stroke="#f0eae0" stroke-opacity="0.55" stroke-width="1.2"/>
-            <path d="M100 12 L100 28 M94 18 L106 18" stroke="#f0eae0" stroke-opacity="0.6" stroke-width="1.2"/>
-          </svg>`;
+        return `<div class="vp-engravings"></div>`;
       case "stacked-hero":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <rect x="16" y="16" width="52" height="74" rx="2" fill="rgba(149,72,255,0.18)" stroke="#c2cadb" stroke-opacity="0.45" />
-            <rect x="134" y="24" width="48" height="66" rx="2" fill="rgba(224,49,99,0.22)" stroke="#e03163" stroke-opacity="0.55" />
-            <rect x="66" y="10" width="68" height="96" rx="2" fill="rgba(16,13,28,0.45)" stroke="#ebb954" stroke-width="1.4" />
+            <rect x="18" y="16" width="50" height="68" rx="2" fill="rgba(149,72,255,0.16)" stroke="#f3c45f" stroke-opacity="0.55" />
+            <rect x="132" y="22" width="48" height="62" rx="2" fill="rgba(207,35,69,0.2)" stroke="#cf2345" stroke-opacity="0.65" />
+            <rect x="66" y="10" width="68" height="82" rx="2" fill="rgba(12,8,20,0.3)" stroke="#f7d27a" stroke-width="1.5" />
           </svg>`;
       case "edge-lightwrap":
         return `<div class="vp-lightwrap-rim"></div>`;
       case "rembrandt-light":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <polygon points="18,12 124,46 92,102" fill="rgba(235,185,84,0.22)" />
-            <circle cx="22" cy="18" r="7" fill="#ebb954" />
-            <text x="34" y="21" fill="#f0eae0" font-family="monospace" font-size="8">45° FAR KEY</text>
-            <circle cx="152" cy="96" r="5" fill="none" stroke="#c2cadb" stroke-width="1.4" />
-            <text x="128" y="112" fill="#8c94aa" font-family="monospace" font-size="7">CAM</text>
+            <polygon points="18,14 130,48 92,98" fill="rgba(243,196,95,0.24)" />
+            <circle cx="22" cy="18" r="6" fill="#f7d27a" />
+            <text x="34" y="22" fill="#fff6e6" font-family="monospace" font-size="8">45° FAR KEY</text>
           </svg>`;
       case "motivated-practical":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <circle cx="34" cy="34" r="18" fill="rgba(255,156,56,0.34)" />
-            <circle cx="34" cy="34" r="6" fill="#ffd28a" />
-            <line x1="42" y1="38" x2="96" y2="62" stroke="#ffd28a" stroke-dasharray="3 3" stroke-width="1.2" />
-            <text x="16" y="64" fill="#ffd28a" font-family="monospace" font-size="7">2800K LAMP</text>
+            <circle cx="34" cy="34" r="18" fill="rgba(255,156,56,0.36)" />
+            <circle cx="34" cy="34" r="5" fill="#ffe1a8" />
+            <line x1="40" y1="38" x2="100" y2="62" stroke="#ffe1a8" stroke-dasharray="3 3" stroke-width="1.3" />
           </svg>`;
       case "direct-flash":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <circle cx="100" cy="54" r="42" fill="rgba(255,255,255,0.14)" />
-            <path d="M96 14 L106 14 L100 28 L108 28 L94 46 L98 31 L91 31 Z" fill="#f0eae0" />
+            <circle cx="100" cy="48" r="40" fill="rgba(255,255,255,0.14)" />
+            <path d="M96 14 L106 14 L100 28 L108 28 L94 46 L98 31 L91 31 Z" fill="#fff6e6" />
           </svg>`;
       case "lens-compress":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <rect x="26" y="14" width="148" height="92" fill="none" stroke="rgba(235,185,84,0.55)" stroke-dasharray="4 3" />
-            <text x="32" y="26" fill="#ebb954" font-family="monospace" font-size="8">60MM-105MM COMPRESS</text>
-            <circle cx="160" cy="40" r="12" fill="rgba(76,216,255,0.22)" />
-            <circle cx="42" cy="78" r="15" fill="rgba(224,49,99,0.22)" />
+            <rect x="28" y="16" width="144" height="72" fill="none" stroke="rgba(243,196,95,0.68)" stroke-dasharray="4 3" />
+            <text x="34" y="28" fill="#f7d27a" font-family="monospace" font-size="8">60MM-105MM COMPRESS</text>
           </svg>`;
       case "vortex-dive":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <ellipse cx="100" cy="60" rx="68" ry="38" fill="none" stroke="#4cd8ff" stroke-opacity="0.55" stroke-dasharray="6 4" transform="rotate(-14 100 60)" />
-            <ellipse cx="100" cy="60" rx="42" ry="22" fill="none" stroke="#9548ff" stroke-opacity="0.7" transform="rotate(14 100 60)" />
-            <text x="12" y="18" fill="#4cd8ff" font-family="monospace" font-size="7.5">X6 360 LOCK</text>
+            <ellipse cx="100" cy="52" rx="64" ry="34" fill="none" stroke="#57dcff" stroke-opacity="0.65" stroke-dasharray="6 4" transform="rotate(-14 100 52)" />
+            <ellipse cx="100" cy="52" rx="38" ry="20" fill="none" stroke="#f3c45f" stroke-opacity="0.72" transform="rotate(14 100 52)" />
           </svg>`;
       case "ohkubo-cel":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <circle cx="100" cy="58" r="34" fill="#e8e2d6" stroke="#06050b" stroke-width="3.5" />
-            <path d="M100 24 A 34 34 0 0 1 100 92 C 118 76, 118 40, 100 24 Z" fill="#2d204a" />
-            <ellipse cx="84" cy="44" rx="7" ry="4" fill="#ffffff" transform="rotate(-24 84 44)" />
+            <circle cx="100" cy="48" r="28" fill="#f4ece0" stroke="#06040b" stroke-width="3.5" />
+            <path d="M100 20 A 28 28 0 0 1 100 76 C 115 62, 115 34, 100 20 Z" fill="#2c1c45" />
           </svg>`;
       case "pen-ink":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
             <defs>
               <pattern id="vpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
-                <line x1="0" y1="0" x2="0" y2="6" stroke="#e03163" stroke-width="1.2" />
+                <line x1="0" y1="0" x2="0" y2="6" stroke="#cf2345" stroke-width="1.3" />
               </pattern>
             </defs>
-            <circle cx="100" cy="58" r="34" fill="#f0eae0" stroke="#06050b" stroke-width="3" />
-            <path d="M100 24 A 34 34 0 0 1 100 92 C 115 76, 115 40, 100 24 Z" fill="url(#vpHatch)" />
+            <circle cx="100" cy="48" r="28" fill="#f4ece0" stroke="#06040b" stroke-width="3" />
+            <path d="M100 20 A 28 28 0 0 1 100 76 C 114 62, 114 34, 100 20 Z" fill="url(#vpHatch)" />
           </svg>`;
       case "inverted-hull":
         return `
           <svg class="vp-svg-overlay" viewBox="0 0 200 120">
-            <polygon points="100,18 136,88 64,88" fill="#181326" stroke="#f0eae0" stroke-width="6" />
-            <polygon points="100,18 136,88 64,88" fill="#4cd8ff" fill-opacity="0.28" stroke="#06050b" stroke-width="2.5" />
-            <text x="12" y="18" fill="#c2cadb" font-family="monospace" font-size="7.5">BACKFACE HULL</text>
+            <polygon points="100,16 132,76 68,76" fill="#181024" stroke="#f4ece0" stroke-width="6" />
+            <polygon points="100,16 132,76 68,76" fill="#57dcff" fill-opacity="0.28" stroke="#06040b" stroke-width="2.5" />
           </svg>`;
       case "chrome-orbit":
         return `<div class="vp-chrome-ring"></div>`;
@@ -172,32 +159,27 @@ window.HexPreview = (() => {
   }
 
   function renderStage(spells, options = {}) {
-    const list = Array.isArray(spells) ? spells : [spells];
+    const list = (Array.isArray(spells) ? spells : [spells]).filter(Boolean);
     const intensity = options.intensity || "standard";
     const stageClasses = ["vp-stage"];
+    const artUrl = pickArt(list);
     const layers = [];
-    let hideDefaultSubject = false;
 
     for (const sp of list) {
-      if (!sp) continue;
       if (sp.stackLayer) stageClasses.push(sp.stackLayer);
-      if (sp.previewType === "ohkubo-cel" || sp.previewType === "pen-ink" || sp.previewType === "inverted-hull") {
-        if (list.length === 1) hideDefaultSubject = true;
-      }
-      layers.push(buildLayerHTML(sp.previewType));
+      layers.push(buildLayerHTML(sp.previewType, artUrl));
     }
 
     const intensityScale = intensity === "subtle" ? "0.62" : intensity === "harder" ? "1.18" : "1";
 
     return `
       <div class="${stageClasses.join(" ")}" style="--fx-strength:${intensityScale}">
-        <div class="vp-backdrop"></div>
-        <div class="vp-horizon"></div>
-        ${hideDefaultSubject ? "" : `<div class="vp-subject">${SUBJECT_SVG}</div>`}
+        <img class="vp-holic-art" src="${artUrl}" alt="" loading="lazy" />
+        <div class="vp-vignette"></div>
         ${layers.join("")}
       </div>
     `;
   }
 
-  return { renderStage };
+  return { renderStage, pickArt };
 })();

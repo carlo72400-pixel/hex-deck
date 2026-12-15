@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#060509" />
+  <meta name="theme-color" content="#050408" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="HEX DECK" />
-  <title>HEX DECK // VAMPPSYCH Creative Spellbook</title>
+  <title>HEX DECK // HOLIC Creative Spellbook</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
@@ -24,15 +24,11 @@
     <div class="topbar-inner">
       <div class="brand">
         <div class="brand-sigil" aria-hidden="true">
-          <svg viewBox="0 0 28 28" fill="none">
-            <polygon points="14,2 25,8.5 25,19.5 14,26 3,19.5 3,8.5" stroke="#c2cadb" stroke-width="1.4" fill="rgba(149,72,255,0.16)" />
-            <polygon points="14,6 21,14 14,22 7,14" stroke="#ebb954" stroke-width="1.3" fill="rgba(224,49,99,0.22)" />
-            <circle cx="14" cy="14" r="2.2" fill="#f0eae0" />
-          </svg>
+          <img src="./art/orb-cast.webp" alt="" />
         </div>
         <div class="brand-titles">
           <span class="brand-name">HEX DECK</span>
-          <span class="brand-sub">VAMPPSYCH // OCCULT CRAFT COMPENDIUM</span>
+          <span class="brand-sub">HOLIC // HEARTHSTONE x SNAP GRIMOIRE</span>
         </div>
       </div>
 
@@ -48,7 +44,7 @@
           <span id="warroom-dot" class="status-dot"></span>
           <span id="warroom-label">WARROOM</span>
         </button>
-        <button id="btn-mute" class="hud-pill" type="button" title="Toggle PS2 Menu SFX">
+        <button id="btn-mute" class="hud-pill" type="button" title="Toggle Menu SFX">
           SFX: ON
         </button>
       </div>
@@ -56,12 +52,18 @@
   </header>
 
   <main class="app-shell">
-    <!-- HEARTHSTONE 2-TO-3 CARD FUSION MAT -->
-    <section id="fusion-section" class="fusion-mat-section" aria-label="Hearthstone Card Fusion Mat">
+    <!-- SCULPTED HOLIC x HEARTHSTONE FUSION ALTAR -->
+    <section id="fusion-section" class="fusion-mat-section" aria-label="Hearthstone x Snap Fusion Altar">
+      <div class="altar-crest-banner">
+        <div id="incense-puff-layer" class="incense-puff-layer" aria-hidden="true"></div>
+        <img class="altar-crest-img" src="./art/fusion-altar.webp" alt="Forged HOLIC Ritual Altar" />
+        <button id="btn-censer" class="censer-btn" type="button" title="Tap the brass censer">✦ INCENSE</button>
+      </div>
+
       <div class="fusion-header">
         <div class="fusion-title-group">
-          <h2 class="fusion-heading">FUSION MAT // ALTAR</h2>
-          <span class="fusion-hint">Tap +FUSE or drag 2 to 3 cards here to forge a new outcome</span>
+          <h2 class="fusion-heading">FUSION ALTAR // 3 PEDESTALS</h2>
+          <span class="fusion-hint">Tap +FUSE or drag 2 to 3 cards to slam &amp; flip a new outcome</span>
         </div>
         <div class="fusion-header-actions">
           <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
@@ -73,36 +75,44 @@
         <div>
           <div id="fusion-slots" class="fusion-slots-row">
             <div class="fusion-slot" data-slot="0">
-              <span class="slot-empty-num">SLOT I</span>
+              <span class="slot-empty-num">PEDESTAL I</span>
               <span class="slot-empty-plus">+</span>
-              <span class="slot-empty-num">CARD 1</span>
+              <span class="slot-empty-num">TAP +FUSE</span>
             </div>
             <div class="fusion-slot" data-slot="1">
-              <span class="slot-empty-num">SLOT II</span>
+              <span class="slot-empty-num">PEDESTAL II</span>
               <span class="slot-empty-plus">+</span>
-              <span class="slot-empty-num">CARD 2</span>
+              <span class="slot-empty-num">TAP +FUSE</span>
             </div>
             <div class="fusion-slot" data-slot="2">
-              <span class="slot-empty-num">SLOT III</span>
+              <span class="slot-empty-num">PEDESTAL III</span>
               <span class="slot-empty-plus">+</span>
               <span class="slot-empty-num">OPTIONAL</span>
             </div>
           </div>
 
-          <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Examples">
-            <!-- Populated with 1-tap try-a-combo pills -->
-          </div>
+          <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Combos"></div>
         </div>
 
         <div id="fusion-outcome-box" class="fusion-outcome-box">
           <div class="fusion-flash-overlay" aria-hidden="true"></div>
-          <div id="fusion-preview" class="fusion-preview-frame"></div>
+
+          <div class="fusion-card-flip-wrap">
+            <div id="fusion-card-flipper" class="fusion-card-flipper is-facedown">
+              <div class="flip-face flip-back" aria-label="HOLIC Card Back"></div>
+              <div class="flip-face flip-front">
+                <div id="fusion-preview" class="fusion-preview-frame"></div>
+                <img id="fusion-outcome-frame" class="fusion-outcome-frame-overlay" src="./art/frame-rare.webp" alt="" />
+              </div>
+            </div>
+          </div>
+
           <div id="fusion-outcome-meta" class="fusion-outcome-meta">
             <div class="outcome-badge-row">
-              <span class="outcome-badge">AWAITING CARDS</span>
+              <span class="outcome-badge">ALTAR IDLE</span>
             </div>
-            <h3 class="outcome-title">DROP 2 OR 3 SPELLS TO FUSE</h3>
-            <p class="outcome-vibe">Combine any Transition, FX, Title, Grade, Audio, Photo, Lighting, or 3D card. Effects stack LIVE in the preview and unlock Secret Mythic Rituals.</p>
+            <h3 class="outcome-title">SLAM 2 OR 3 CARDS TO FUSE</h3>
+            <p class="outcome-vibe">Combine any Transition, FX, Title, Grade, Audio, Photo, Lighting, or 3D spell. The card flips from the HOLIC card back, stacks live FX, and unlocks 14 Secret Mythic Rituals.</p>
           </div>
         </div>
       </div>
@@ -150,25 +160,28 @@
       </label>
     </div>
 
-    <section id="spell-grid" class="spell-grid" aria-label="Spell Card Compendium"></section>
+    <section id="spell-grid" class="spell-grid" aria-label="HOLIC Collectible Spell Deck"></section>
   </main>
 
-  <!-- STICKY BOTTOM CAST TRAY -->
+  <!-- STICKY BOTTOM CAST TRAY WITH SCULPTED RUBY CAST ORB -->
   <footer class="cast-tray" aria-label="Cast Loadout Tray">
     <div class="cast-tray-inner">
       <div class="tray-summary">
         <div id="tray-count" class="tray-count-badge">0</div>
         <div id="tray-chips" class="tray-chips">
-          <span class="tray-empty-msg">Tap +CAST on cards or fuse a ritual to build your loadout</span>
+          <span class="tray-empty-msg">Tap +CAST on cards or fuse a ritual to charge the Cast Orb</span>
         </div>
       </div>
       <div class="tray-actions">
-        <button id="btn-open-cast" class="btn-rpg primary" type="button">OPEN CAST</button>
+        <button id="btn-open-cast" class="cast-orb-btn" type="button" aria-label="Open Cast Loadout">
+          <img src="./art/orb-cast.webp" alt="" />
+          <span class="cast-orb-label">CAST</span>
+        </button>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL / DRAWER (Reused for Spell Page, Cast Sheet, Saved Decks, Ritual Compendium, WarRoom Settings) -->
+  <!-- MODAL / DRAWER -->
   <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
     <div id="drawer-sheet" class="drawer-sheet"></div>
   </div>

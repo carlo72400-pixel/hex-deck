@@ -1,7 +1,7 @@
 # HEX DECK: Live State (`STATE.md`)
 
 - **Last Updated:** 2026-12-14
-- **Current Phase:** v1 Shipped & Verified (Slices 1, 2, 3 complete + self-play verified on Desktop 1440x900 & S25 Ultra 412x915)
+- **Current Phase:** v2 Shipped & Verified (HOLIC x Hearthstone x Marvel Snap Higgsfield Visual Overhaul, 15/15 art assets meta_clean & HTTP 200, 0 console errors on Desktop 1440x900 & S25 Ultra 412x915)
 
 ## Module Ledger
 | Module | Owned Files | Status | Last Verified Proof |

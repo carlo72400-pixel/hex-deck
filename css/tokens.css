@@ -1,42 +1,43 @@
-/* HEX DECK: PS2 Occult TCG / Dark RPG Compendium Tokens */
+/* HEX DECK v2: HOLIC x HEARTHSTONE x MARVEL SNAP Visual Tokens */
 :root {
-  /* Core Surfaces */
-  --ink-void: #060509;
-  --ink-deep: #0b0912;
-  --slab: #110f1b;
-  --slab-elev: #181426;
-  --slab-card: #12101c;
-  --slab-hover: #1b172c;
+  /* Crushed Black Lacquer & Obsidian Surfaces */
+  --ink-void: #050408;
+  --ink-deep: #0b0811;
+  --lacquer: #110c17;
+  --lacquer-elev: #1a1222;
+  --lacquer-card: #0e0a14;
 
-  /* Typography */
-  --bone: #f0eae0;
-  --silver: #c2cadb;
-  --slate: #8c94aa;
-  --slate-dim: #5d6478;
+  /* HOLIC Typography & Inks */
+  --bone: #f4ece0;
+  --gold-bright: #f7d27a;
+  --gold: #d9a74a;
+  --gold-deep: #8c6423;
+  --silver: #ccd2df;
+  --slate: #9893a6;
+  --slate-dim: #665f76;
 
-  /* Arcane Accents */
+  /* HOLIC Arcane Palette (Blood-Red + Colored Incense Smoke + Gold Filigree) */
+  --crimson: #cf2345;
+  --crimson-glow: rgba(207, 35, 69, 0.45);
   --violet: #9548ff;
-  --violet-soft: rgba(149, 72, 255, 0.22);
-  --crimson: #e03163;
-  --crimson-soft: rgba(224, 49, 99, 0.22);
-  --mythic: #ebb954;
-  --mythic-soft: rgba(235, 185, 84, 0.2);
-  --emerald: #3ce8a4;
-  --emerald-soft: rgba(60, 232, 164, 0.16);
-  --cyan: #4cd8ff;
+  --violet-soft: rgba(149, 72, 255, 0.25);
+  --smoke-teal: #2ea8b8;
+  --mythic: #f3c45f;
+  --emerald: #44e8a6;
+  --cyan: #57dcff;
 
-  /* Realm Identity Colors */
-  --realm-video: #9548ff;
-  --realm-photo: #e03163;
-  --realm-camera: #ebb954;
-  --realm-3d: #4cd8ff;
+  /* Realm Identity */
+  --realm-video: #a45aff;
+  --realm-photo: #e3355c;
+  --realm-camera: #f3c45f;
+  --realm-3d: #57dcff;
 
-  /* Bevels & Borders (PS2 RPG Hardware) */
-  --border-subtle: rgba(194, 202, 219, 0.14);
-  --border-chrome: rgba(194, 202, 219, 0.28);
-  --border-bright: rgba(240, 234, 224, 0.5);
-  --bevel-top: inset 0 1px 0 rgba(255, 255, 255, 0.1);
-  --bevel-btm: inset 0 -1px 0 rgba(0, 0, 0, 0.65);
+  /* Sculpted Borders & Metallic Bevels */
+  --border-subtle: rgba(217, 167, 74, 0.2);
+  --border-chrome: rgba(217, 167, 74, 0.44);
+  --border-bright: rgba(247, 210, 122, 0.78);
+  --bevel-top: inset 0 1px 0 rgba(255, 236, 194, 0.2);
+  --bevel-btm: inset 0 -2px 0 rgba(0, 0, 0, 0.75);
 
   /* Fonts */
   --font-display: "Cinzel", "Bodoni 72", "Didot", "Baskerville", Georgia, serif;
@@ -44,10 +45,10 @@
   --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
 
   /* Radii & Spacing */
-  --r-sm: 4px;
-  --r-md: 8px;
-  --r-lg: 12px;
-  --tray-h: 72px;
+  --r-sm: 5px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --tray-h: 78px;
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -69,17 +70,14 @@ html, body {
   min-height: 100dvh;
 }
 
+/* Carved HOLIC x Hearthstone Black-Lacquer Tabletop Backdrop */
 body {
   background-image:
-    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(149, 72, 255, 0.15), transparent 65%),
-    radial-gradient(ellipse 60% 40% at 85% 95%, rgba(224, 49, 99, 0.09), transparent 65%),
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.014) 0px,
-      rgba(255, 255, 255, 0.014) 1px,
-      transparent 1px,
-      transparent 3px
-    );
+    radial-gradient(ellipse 85% 55% at 50% 0%, rgba(149, 72, 255, 0.16), transparent 65%),
+    radial-gradient(ellipse 75% 60% at 50% 50%, rgba(7, 5, 11, 0.56), rgba(5, 4, 8, 0.88) 78%),
+    url("../art/board-tabletop.webp");
+  background-size: auto, auto, cover;
+  background-position: center top, center, center center;
   background-attachment: fixed;
 }
 
@@ -96,27 +94,16 @@ button {
 }
 
 button:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 2px solid var(--violet);
+  outline: 2px solid var(--gold-bright);
   outline-offset: 2px;
 }
 
 ::selection {
-  background: var(--violet);
+  background: var(--crimson);
   color: var(--bone);
 }
 
-/* Custom subtle scrollbars */
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
-}
-::-webkit-scrollbar-track {
-  background: var(--ink-void);
-}
-::-webkit-scrollbar-thumb {
-  background: rgba(194, 202, 219, 0.22);
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(149, 72, 255, 0.5);
-}
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: var(--ink-void); }
+::-webkit-scrollbar-thumb { background: rgba(217, 167, 74, 0.32); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(243, 196, 95, 0.62); }
