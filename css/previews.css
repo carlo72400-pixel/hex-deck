@@ -1222,3 +1222,108 @@ body.is-scrolling .cast-orb-btn {
     linear-gradient(90deg, rgba(87, 220, 255, 0.42) 1px, transparent 1px);
   background-size: 12px 12px;
 }
+
+/* === SCRIPTS & CAPTIONS (words-diff RAW | FX Wipe over xxxHOLiC Dark Parchment Plate) === */
+.vp-words-card {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 12px 14px;
+  pointer-events: none;
+}
+.vp-words-card.is-before {
+  background: linear-gradient(180deg, rgba(14, 12, 18, 0.78), rgba(9, 8, 12, 0.88));
+}
+.vp-words-card.is-after {
+  background: linear-gradient(160deg, rgba(24, 14, 28, 0.72), rgba(10, 7, 14, 0.86));
+}
+.vp-words-pill {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: var(--font-mono, monospace);
+  font-size: 7.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.vp-words-card.is-before .vp-words-pill {
+  background: rgba(255, 255, 255, 0.1);
+  color: #9ba1b4;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+.vp-words-card.is-after .vp-words-pill {
+  background: rgba(247, 210, 122, 0.16);
+  color: #f7d27a;
+  border: 1px solid rgba(247, 210, 122, 0.55);
+}
+.vp-words-body {
+  font-size: 10.5px;
+  line-height: 1.38;
+  white-space: pre-line;
+  word-break: break-word;
+  padding: 7px 8px;
+  border-radius: 5px;
+}
+.vp-words-card.is-before .vp-words-body {
+  font-family: var(--font-sans, sans-serif);
+  color: #9ba0b0;
+  background: rgba(10, 9, 14, 0.72);
+  border: 1px dashed rgba(255, 255, 255, 0.16);
+  text-decoration: line-through;
+  text-decoration-color: rgba(207, 35, 69, 0.45);
+}
+.vp-words-card.is-after .vp-words-body {
+  color: #fff6e6;
+  background: rgba(14, 9, 20, 0.86);
+  border: 1px solid rgba(247, 210, 122, 0.48);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 244, 210, 0.14);
+}
+.vp-words-card.style-opium .vp-words-body {
+  font-family: var(--font-mono, monospace);
+  letter-spacing: 0.05em;
+  color: #f5effb;
+  border-color: rgba(207, 35, 69, 0.7);
+  background: rgba(8, 5, 11, 0.92);
+}
+.vp-words-card.style-cute-goth .vp-words-body {
+  font-family: var(--font-sans, sans-serif);
+  color: #ffe8f6;
+  border-color: rgba(255, 136, 206, 0.68);
+  background: linear-gradient(160deg, rgba(36, 14, 34, 0.9), rgba(14, 8, 22, 0.92));
+}
+.vp-words-card.style-script .vp-words-body {
+  font-family: var(--font-mono, monospace);
+  font-size: 9.6px;
+  color: #f7eed8;
+  border-left: 3px solid #f7d27a;
+}
+.vp-words-card.style-dm .vp-words-body {
+  font-family: var(--font-sans, sans-serif);
+  font-size: 9.8px;
+  color: #dcfff0;
+  border-color: rgba(68, 232, 166, 0.56);
+}
+.vp-words-card.style-comedy .vp-words-body {
+  font-family: var(--font-sans, sans-serif);
+  font-weight: 600;
+  color: #fff2cc;
+  border-color: rgba(247, 210, 122, 0.68);
+}
+.vp-words-card.style-zine .vp-words-body {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 9.6px;
+  color: #f4ece0;
+  border-color: rgba(232, 207, 150, 0.62);
+}
+.vp-words-card.style-minimal .vp-words-body {
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  color: #eef2ff;
+  border-color: rgba(185, 194, 209, 0.55);
+}

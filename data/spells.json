@@ -11980,5 +11980,2308 @@
       "overlay": "usd-hydra",
       "label": "UE5.8 MRQ"
     }
+  },
+  {
+    "id": "wrd-mid-scene-twist",
+    "code": "WRD-01",
+    "name": "MID-SCENE TWIST DROP",
+    "proTerm": "Mid-Beat Value Reversal (McKee Turn)",
+    "teachBack": "Flip what a character thought was happening halfway through the scene so the conversation never stays flat.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "story-turn",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "A dialogue scene feels like two people trading exposition with zero stakes.",
+    "whenToSkip": "Skip if the scene already has a hard reveal at the out-point.",
+    "intensities": {
+      "subtle": "Drop one quiet contradiction that makes the listener re-read the first half",
+      "standard": "Flip power mid-page with a concrete receipt or hidden motive (BUT / THEREFORE)",
+      "harder": "Double-flip: reveal the listener set the trap, then twist who holds the key"
+    },
+    "recipe": "Write the scene's opening value (+ or -). At beat 3, insert a BUT pivot where one plain fact reverses who holds leverage. Cut any dialogue explaining the twist after it lands.",
+    "synergies": [
+      "wrd-deadpan-escalation",
+      "wrd-callback-payoff",
+      "wrd-cut-throat-clearing"
+    ],
+    "intent": "cut",
+    "visualDemo": "Flat exchange flips power halfway through the beat",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "FLAT SCENE",
+      "beforeText": "A: Did you lock the back door?\nB: Yeah, I locked it an hour ago.",
+      "afterTag": "MID-SCENE TWIST",
+      "afterText": "A: Did you lock the back door?\nB: Yeah. From the outside. You're still holding my keys.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-deadpan-escalation",
+    "code": "WRD-02",
+    "name": "DEADPAN ESCALATION",
+    "proTerm": "UCB Game Heightening (Flat Delivery)",
+    "teachBack": "Keep one weird premise getting wilder step by step while everyone talks like it is totally normal.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "ROOMS"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "ROOMS sketches, comedy shorts, and RELIQUARY banter where normal reactions make absurd stakes funnier.",
+    "whenToSkip": "Skip if characters start yelling or winking at the joke.",
+    "intensities": {
+      "subtle": "Two calm escalations on the same small problem",
+      "standard": "Three-rung ladder ('if this is true, what else is true?') delivered stone-faced",
+      "harder": "Full room treats an insane catastrophe like a mild parking ticket"
+    },
+    "recipe": "Lock Base Reality -> introduce ONE unusual thing -> ask 'if this is true, what else is true?' twice more. Strip every exclamation point and play every line completely dry.",
+    "synergies": [
+      "wrd-rule-of-three",
+      "wrd-antijoke-wall",
+      "wrd-mid-scene-twist"
+    ],
+    "intent": "cut",
+    "visualDemo": "Calm dialogue ramps an absurd premise three notches up",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "EXPLAINED JOKE",
+      "beforeText": "Wait, why is there a fog machine in the bathroom?! That is so crazy!",
+      "afterTag": "DEADPAN ESCALATION",
+      "afterText": "Fog machine stays on low.\nAlso do not open the medicine cabinet, the choir is warming up.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-rule-of-three",
+    "code": "WRD-03",
+    "name": "RULE OF THREE BEAT",
+    "proTerm": "Triadic Pattern-Break Structure",
+    "teachBack": "Two normal items build a rhythm, and the third item snaps sideways for the laugh or sting.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Lists, dialogue beats, VO intros, and comic setups that need instant snap.",
+    "whenToSkip": "Never stretch to four items. Four breaks the music of the line.",
+    "intensities": {
+      "subtle": "Two literal facts + one dry understatement on beat three",
+      "standard": "Two crisp setup beats + one sharp left-turn reveal word at the end",
+      "harder": "Three physical beats across a whole scene paying off with a visual cut on three"
+    },
+    "recipe": "Put the two cleanest pattern-setters first, shave extra syllables off beat three, and put the reveal word dead last in the sentence (stress position).",
+    "synergies": [
+      "wrd-funniest-word-trim",
+      "wrd-deadpan-escalation",
+      "wrd-hyper-specific-swap"
+    ],
+    "intent": "cut",
+    "visualDemo": "Two straight setup beats snap sideways on beat three",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "FLAT LIST",
+      "beforeText": "I brought my camera, extra batteries, a lens cloth, and some snacks.",
+      "afterTag": "RULE OF THREE",
+      "afterText": "Brought two batteries, a 20mm lens, and zero plan for getting home.",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-tarantino-banter",
+    "code": "WRD-04",
+    "name": "TARANTINO DIALOGUE BANTER",
+    "proTerm": "Mundane Obsession Under High Stakes",
+    "teachBack": "Two characters argue fiercely about a trivial pop-culture or food detail right before chaos hits.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "RELIQUARY"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Pre-heist walk-ins, car rides, waiting rooms, or ROOMS openers to make characters feel instantly alive.",
+    "whenToSkip": "Skip if the audience does not yet know what the real danger in the room is.",
+    "intensities": {
+      "subtle": "4-line side-argument over a hyper-specific detail before the main turn",
+      "standard": "Half-page overlapping rhythm argument while prepping serious gear",
+      "harder": "Full Hitchcock bomb-under-the-table banter where tension rises as the topic stays petty"
+    },
+    "recipe": "Show the real stake visually first (gear, clock, locked door). Let characters argue one hyper-specific preference with crisp interruptions and repeated cadence, then hard-cut to the job.",
+    "synergies": [
+      "wrd-csm-quiet-chaos",
+      "wrd-reliquary-heist",
+      "wrd-hyper-specific-swap"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Petty specific argument builds tension before the heist",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC PRE-JOB",
+      "beforeText": "Are you ready for this mission? We need to stay focused and careful.",
+      "afterTag": "TARANTINO BANTER",
+      "afterText": "You put ranch on Whataburger fries, I cannot trust you with the crowbar.\nCheck the latch.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-csm-quiet-chaos",
+    "code": "WRD-05",
+    "name": "CHAINSAW MAN QUIET-TO-CHAOS",
+    "proTerm": "Tonal Whiplash Cut (Mundane -> Mayhem)",
+    "teachBack": "Linger in a super quiet, awkward, human moment for three beats, then smash straight into total mayhem.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "story-turn",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "RELIQUARY episodes, anime-coded edits, and club openers that need emotional contrast.",
+    "whenToSkip": "Skip if the edit is already loud from frame 1 with zero breathing room (Miyazaki ma).",
+    "intensities": {
+      "subtle": "2 seconds of quiet room tone + small personal line -> abrupt action cut",
+      "standard": "Dry slice-of-life exchange about toast/rent -> sudden violent visual break",
+      "harder": "Full silent stare hold -> zero-warning chaos drop -> snap back to quiet"
+    },
+    "recipe": "Hold on one mundane human ritual (eating, checking a shoe, small honest confession) with zero score. Cut mid-sentence or on a blank silence straight into peak motion.",
+    "synergies": [
+      "wrd-abrupt-tone-cut",
+      "wrd-reliquary-heist",
+      "vid-cold-hook"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Quiet slice-of-life beat smashes into instant mayhem",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "TELEGRAPHED ACTION",
+      "beforeText": "Something bad is about to happen! Get ready to fight!",
+      "afterTag": "QUIET -> CHAOS",
+      "afterText": "[quiet vending machine hum] \"Wait, did it eat my dollar?\"\n[SMASH CUT: stained glass explodes]",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-reliquary-heist",
+    "code": "WRD-06",
+    "name": "RELIQUARY HEIST BEAT",
+    "proTerm": "Apostates Job Complication (BUT / THEREFORE)",
+    "teachBack": "State the clean heist plan in one breath, then immediately break it with a character flaw or Chancery trap.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "RELIQUARY",
+      "Script"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Any RELIQUARY episode outline, manhwa slide beat, or lore carousel scene.",
+    "whenToSkip": "Never fill a locked [TBD] canon slot (like the Judas identity) without Gio's call.",
+    "intensities": {
+      "subtle": "Plan works for 10 seconds -> one small Apostate ego slip breaks cover",
+      "standard": "Split-beat: voiceover states the clean plan while visuals show the exact disaster",
+      "harder": "Double Chancery trap forcing two mismatched OCs to improvise in one room"
+    },
+    "recipe": "Pair the plan line directly against the visual failure (Irony Cut). Link every beat with BUT or THEREFORE, never AND THEN. Keep OCs strictly in their locked RELIQUARY canon voices.",
+    "synergies": [
+      "wrd-mid-scene-twist",
+      "wrd-tarantino-banter",
+      "wrd-csm-quiet-chaos"
+    ],
+    "intent": "cut",
+    "visualDemo": "Clean heist plan collides instantly with Apostate chaos",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "AND-THEN SUMMARY",
+      "beforeText": "They sneak into Santa Ossa and then they grab the relic and then they leave.",
+      "afterTag": "RELIQUARY BEAT",
+      "afterText": "PLAN: In through the crypt, zero witnesses.\nBUT Relic trips the censer bell -> THEREFORE the Choir wakes up.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-cold-open-hook",
+    "code": "WRD-07",
+    "name": "3-SECOND COLD-OPEN HOOK",
+    "proTerm": "Triple-Aligned First-3-Seconds Promise",
+    "teachBack": "Hit one sharp promise in voice, text, and picture in the first 3 seconds so nobody scrolls past.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "opener-hook",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Essays, event recaps, AFS/club stories, and reels where the first line decides watch time.",
+    "whenToSkip": "Skip opening with a rhetorical question ('Have you ever wondered...?'). State the stake flat.",
+    "intensities": {
+      "subtle": "Trim 4 seconds of intro filler so the real first sentence starts at 0:00",
+      "standard": "Drop straight into the highest-stakes fact + matching visual action at 0:00",
+      "harder": "Start mid-disaster at 0:00, freeze 0.4s, then jump back to how it started"
+    },
+    "recipe": "Delete every greeting ('Hey guys, today we are...'). Open on the exact concrete stake, number, or weird moment at frame 1 so frame, voice, and on-screen cue say one thing.",
+    "synergies": [
+      "wrd-cut-throat-clearing",
+      "wrd-essay-receipt",
+      "vid-cold-hook"
+    ],
+    "intent": "cut",
+    "visualDemo": "Cuts greetings to drop straight into the 0:00 stake",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "SLOW INTRO",
+      "beforeText": "Hey everyone, welcome back! Today I wanted to talk a little bit about last night...",
+      "afterTag": "3-SEC COLD OPEN",
+      "afterText": "140 filmmakers packed a warehouse in San Antonio and the power cut five minutes before doors.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-callback-payoff",
+    "code": "WRD-08",
+    "name": "CALLBACK PAYOFF PLANT",
+    "proTerm": "Chekhov Setup & Late-Act Payoff",
+    "teachBack": "Slip a throwaway prop or line into act one, then bring it back at the climax when nobody expects it.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "ROOMS"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Shorts, video essays, and comedy cuts that need an ending that clicks like a vault door.",
+    "whenToSkip": "Never plant a detail you do not actually pay off later.",
+    "intensities": {
+      "subtle": "Echo one specific phrase from the opener in the final line with a new meaning",
+      "standard": "Plant a throwaway background object early and make it solve or ruin the climax",
+      "harder": "Triple-beat callback that escalates once in Act 2 and detonates in the closer"
+    },
+    "recipe": "Bury the setup inside an active scene (never spotlight it with dramatic music). When the payoff hits, use the exact same 2 to 3 trigger words so the audience connects the dots themselves.",
+    "synergies": [
+      "wrd-running-gag-seed",
+      "wrd-post-credits-stinger",
+      "wrd-mid-scene-twist"
+    ],
+    "intent": "cut",
+    "visualDemo": "Early throwaway detail returns to seal the ending",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "RANDOM ENDING",
+      "beforeText": "And then the night ended and we all went home tired.",
+      "afterTag": "CALLBACK PAYOFF",
+      "afterText": "0:04: \"Do not touch the green tape.\"\n1:12: [cuts to him holding the green tape, lights dead]",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-kuleshov-subtext",
+    "code": "WRD-09",
+    "name": "KULESHOV SILENT SUBTEXT",
+    "proTerm": "Visual Juxtaposition Over Dialogue",
+    "teachBack": "Cut the line explaining how someone feels and let a deadpan face cut next to one object say it louder.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Any moment where a character is over-explaining anger, regret, or suspicion out loud.",
+    "whenToSkip": "Skip for audio-only VO sections where the listener cannot see the frame.",
+    "intensities": {
+      "subtle": "Cut the last sentence of a speech and hold 1.2s on the listener's eyes",
+      "standard": "Replace 3 lines of dialogue with Face -> Object -> Face cut sequence",
+      "harder": "Entire silent 8-second beat where props tell the whole betrayal"
+    },
+    "recipe": "Circle every line that says 'I feel...' or 'You lied to me.' Delete it. Write: [CU FACE] -> [INSERT OBJECT] -> [CU FACE, nothing changes]. Let the viewer add two plus two.",
+    "synergies": [
+      "wrd-literal-broll-cue",
+      "wrd-cut-throat-clearing",
+      "wrd-deadpan-oneword"
+    ],
+    "intent": "cut",
+    "visualDemo": "Deletes feeling-speech for a silent Face -> Object cut",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "ON-THE-NOSE LINE",
+      "beforeText": "I can't believe you spent our whole rent money on that stupid chrome jacket!",
+      "afterTag": "KULESHOV SUBTEXT",
+      "afterText": "[CU: Gio staring blankly]\n[INSERT: $420 receipt taped to chrome jacket]\n[CU: Gio closes fridge]",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-unreliable-narrator",
+    "code": "WRD-10",
+    "name": "UNRELIABLE NARRATOR SLIP",
+    "proTerm": "Counterpoint VO vs Picture Irony",
+    "teachBack": "The voiceover swears everything is under control while the footage on screen proves the exact opposite.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Vlogs, gaming clips, shoot recaps, and comedy essays where VO should add irony instead of describing the picture.",
+    "whenToSkip": "Never use when reporting real news facts or client deliverables.",
+    "intensities": {
+      "subtle": "Calm VO claim paired with one tiny visual contradiction in the frame",
+      "standard": "Dead-serious VO bragging while the clip shows an instant fail",
+      "harder": "Three straight VO claims contradicted back-to-back by hard-cut receipts"
+    },
+    "recipe": "Billy Wilder rule: VO never describes what we already see. Write the confident claim in the VO column, then put the embarrassing contradictory shot in the B-roll column.",
+    "synergies": [
+      "wrd-self-dep-realtalk",
+      "wrd-literal-broll-cue",
+      "wrd-deadpan-escalation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Confident VO clashes straight against the live footage",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "LITERAL VO",
+      "beforeText": "VO: Here I am messing up the shot because I forgot to hit record.",
+      "afterTag": "UNRELIABLE VO",
+      "afterText": "VO: \"I run a very tight, disciplined set.\"\n[CLIP: lens cap still on for 14 seconds]",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-monologue-knife",
+    "code": "WRD-11",
+    "name": "MONOLOGUE KNIFE-TWIST",
+    "proTerm": "Rhythmic Short-Long-Short Climax",
+    "teachBack": "Build momentum with crisp short lines, stretch one long breath to pull them in, then end on a 4-word blade.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Essay"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Video essay thesis drops, villain speeches, and climax voiceovers.",
+    "whenToSkip": "Skip if the speech runs over 45 seconds without a turn or new fact.",
+    "intensities": {
+      "subtle": "End a 3-sentence thought on a blunt 5-word verdict",
+      "standard": "Provost rhythm: three short punches -> one 20-word sweep -> 3-word closer",
+      "harder": "Pause 0.6s before the final 3 words with music cut to dead silence"
+    },
+    "recipe": "Break runs of same-length sentences. Put the strongest verb in the long sweep, drop music on the pause, and land the thesis in 3 to 5 plain words.",
+    "synergies": [
+      "wrd-essay-receipt",
+      "wrd-cut-throat-clearing",
+      "sty-csm-cold-open"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Short-long-short cadence lands a blunt 4-word closer",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "MONOTONE PARAGRAPH",
+      "beforeText": "Most people think cameras matter most. They buy expensive gear. They forget about lighting and pacing.",
+      "afterTag": "KNIFE-TWIST CADENCE",
+      "afterText": "You bought the body. You bought the glass. You spent four grand chasing a look that dies the second the light goes flat.\nGear cannot save taste.",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-essay-receipt",
+    "code": "WRD-12",
+    "name": "ESSAY RECEIPT ANCHOR",
+    "proTerm": "Concrete Date / Name / Number Proof",
+    "teachBack": "Swap vague hype claims for one verified date, dollar number, or exact quote in every paragraph.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Essay",
+      "0TP"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "VAMPPSYCH video essays, 0TP stories, and culture commentary.",
+    "whenToSkip": "Never invent a number or quote. Verify every receipt the day of writing.",
+    "intensities": {
+      "subtle": "Swap one adjective ('huge crowd') for the real count ('180 heads')",
+      "standard": "Lead with the source before the claim + 1 concrete receipt per beat",
+      "harder": "Full receipt stack: date + track/film credit + exact line + visual screenshot proof"
+    },
+    "recipe": "Mervin Block rule: source before claim, one number per sentence said slowly. Cut 'massive / iconic / legendary' and drop the exact year, minute mark, or dollar count.",
+    "synergies": [
+      "wrd-numbers-over-hype",
+      "wrd-cold-open-hook",
+      "wrd-otp-house-voice"
+    ],
+    "intent": "fix",
+    "visualDemo": "Replaces vague hype adjectives with verified dates & numbers",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "VAGUE CLAIM",
+      "beforeText": "Back in the day, tons of underground artists blew up super fast online.",
+      "afterTag": "RECEIPT ANCHOR",
+      "afterText": "In October 2008, a 360p Windows Movie Maker edit crossed 1.2M views with zero label budget.",
+      "afterStyle": "zine"
+    }
+  },
+  {
+    "id": "wrd-literal-broll-cue",
+    "code": "WRD-13",
+    "name": "LITERAL B-ROLL SYNC CUE",
+    "proTerm": "Word-to-Frame Relevance Lock",
+    "teachBack": "Tag every spoken noun to the exact real shot that matches it so random filler clips never dilute the story.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Interview montages, AFS/event recaps, and video essay scripts (enforces Gio's AFS v3 lesson).",
+    "whenToSkip": "Never cut to generic trees, food, or empty phone-staring shots when someone mentions people or craft.",
+    "intensities": {
+      "subtle": "Tag key nouns in [BRACKETS] to match existing shoot clips",
+      "standard": "2-column VO + literal B-roll table locking every 2.0s cutaway to spoken words",
+      "harder": "Strict frame-accurate match + kill list flagging every unrelated filler clip"
+    },
+    "recipe": "Read the VO line and underline every concrete noun ('colleagues' = crew working, 'local talent' = real attendees talking). Assign exact clip filenames in brackets next to each phrase.",
+    "synergies": [
+      "wrd-kuleshov-subtext",
+      "wrd-cold-open-hook",
+      "vid-lj-cut"
+    ],
+    "intent": "fix",
+    "visualDemo": "Locks spoken nouns directly to literal matching shoot clips",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "RANDOM B-ROLL",
+      "beforeText": "\"Meeting local filmmakers...\" -> [random clip of parking lot tree]",
+      "afterTag": "LITERAL B-ROLL CUE",
+      "afterText": "\"Meeting local filmmakers...\" -> [CLIP_012: two directors trading lenses in lounge]",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-cut-throat-clearing",
+    "code": "WRD-14",
+    "name": "CUT ALL THROAT-CLEARING",
+    "proTerm": "Enter Late / Leave Early Trim (10% Rule)",
+    "teachBack": "Hack off the warm-up sentences at the start and the summary sentences at the end so the scene hits immediately.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Every first draft of a script, essay, interview cut, or caption before shipping.",
+    "whenToSkip": "Never cut a deliberate silent beat (ma) that carries emotional weight.",
+    "intensities": {
+      "subtle": "Stephen King pass: cut 10% of filler adverbs and warm-up clauses",
+      "standard": "Delete the first two sentences and the last sentence; start right on the turn",
+      "harder": "Ruthless 35% compression: keep only lines that flip information or earn a laugh"
+    },
+    "recipe": "Read from sentence 3 onward. Nine times out of ten, sentences 1 and 2 were just warming up. Cut 'hello / basically / I think / in conclusion' and leave on the sharpest line.",
+    "synergies": [
+      "wrd-cold-open-hook",
+      "wrd-funniest-word-trim",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "fix",
+    "visualDemo": "Deletes warm-up filler so the line starts on the punch",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "THROAT-CLEARING",
+      "beforeText": "So basically what happened was, I walked in and honestly I noticed the lights were off.",
+      "afterTag": "ENTER LATE",
+      "afterText": "Walked in. Half the rig was already dead.",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-post-credits-stinger",
+    "code": "WRD-15",
+    "name": "POST-CREDITS STINGER LINE",
+    "proTerm": "Button / Tag Closer After Black",
+    "teachBack": "Cut to black cleanly on the serious ending, wait one beat, then drop a 2-second human punchline tag.",
+    "realm": "words",
+    "school": "Script & Story",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-script",
+    "whenToUse": "Event films, gaming reels, ROOMS shorts, and RELIQUARY episodes that earn a playful replay.",
+    "whenToSkip": "Skip on solemn client edits or when Gio specifically locks a clean dramatic out (like AFS v3).",
+    "intensities": {
+      "subtle": "1.5s audio-only hot-mic line over black right before loop",
+      "standard": "0.5s black beat -> 2.5s candid blooper or deadpan callback button",
+      "harder": "Fake ending -> sudden teaser line setting up next episode"
+    },
+    "recipe": "End the main arc cleanly with full music decay to black. Hold 12 to 18 frames of black, then pop in a single tight 2-to-3-second unscripted moment or callback line.",
+    "synergies": [
+      "wrd-callback-payoff",
+      "wrd-deadpan-oneword",
+      "sty-dabo-vlog"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Beat of black drops a 2-second deadpan closer tag",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "FADE TO NOTHING",
+      "beforeText": "[Music fades out. Thanks for watching! Follow for more!]",
+      "afterTag": "STINGER BUTTON",
+      "afterText": "[0.5s black]\n\"Wait, was my mic on the whole time?\"\n[HARD CUT]",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-cartify-opium",
+    "code": "CAP-01",
+    "name": "CARTIFY / OPIUM CRYPTIC",
+    "proTerm": "Opium Fragmented Lowercase Syntax",
+    "teachBack": "Break a normal caption into icy lowercase fragments with spaced periods, ++, *, and vamp minimalism.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Dark club drops, Carti/Ken/Opium reels, B&W silver-gelatin sets, and midnight fits.",
+    "whenToSkip": "Skip on client business drops, Full Sail work, or warm community nights (AFS).",
+    "intensities": {
+      "subtle": "all lowercase + spaced dots (`last night . no flash`)",
+      "standard": "lowercase fragments + `++` / `*` / `**!` opium punctuation",
+      "harder": "full vamp cryptic: erratic caps/spacing + `slatt` / `++ *` + zero explanation"
+    },
+    "recipe": "Strip full sentences, hashtags, and hype adjectives. Keep 3 to 7 words total, force lowercase, separate beats with ` . ` or ` ++ `, and add `*` or `**!` sparingly. Never explain the photo.",
+    "synergies": [
+      "wrd-cute-goth-combos",
+      "wrd-three-word-tease",
+      "wrd-cryptic-lyric-frag"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Rewrites flat promo copy into icy Opium lowercase",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC CAPTION",
+      "beforeText": "Check out this awesome new video I filmed last night at the show! Link in bio!",
+      "afterTag": "CARTIFIED OPIUM",
+      "afterText": "502 bar . ++ no sleep * !\nstill in the dark .",
+      "afterStyle": "opium"
+    }
+  },
+  {
+    "id": "wrd-cute-goth-combos",
+    "code": "CAP-02",
+    "name": "CUTE GOTH EMOJICOMBOS",
+    "proTerm": "Unicode Kaomoji & Symbol Framing (emojicombos)",
+    "teachBack": "Wrap a short, hype-free caption in authentic emojicombos.com/cute gothic Unicode sparkles, wings, and stars.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "WHIMSI-FEST, creepy-cute drops, jirai/gyaru edits, and @vamppsych carousels (Gio 12/6 lock).",
+    "whenToSkip": "Skip on serious documentary posts, client invoices, or corporate/employer pages.",
+    "intensities": {
+      "subtle": "Single sparkle tail (`✧˖°.` or `⋆.˚ ☾⭒.˚`) next to a 5-word line",
+      "standard": "Wing/star frame (`˚₊‧꒰ა ☆ ໒꒱ ‧₊˚`) + clean lowercase line + `⋆˙⟡♡`",
+      "harder": "Full two-line cute-goth Unicode shrine (`‧₊˚🖇️✩ ₊˚🎧⊹♡` + moon/bat wings)"
+    },
+    "recipe": "Keep the actual words <= 10 words, lowercase, zero corporate hype, zero semicolons. Frame the top/bottom or flanks with authentic emojicombos.com/cute Unicode combos matching the night's palette.",
+    "synergies": [
+      "wrd-cartify-opium",
+      "wrd-gyaru-jirai-kaomoji",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Frames short text in authentic cute-goth Unicode combos",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "PLAIN CAPTION",
+      "beforeText": "Had such a fun night taking photos at Whimsi-Fest!",
+      "afterTag": "CUTE GOTH COMBOS",
+      "afterText": "˚₊‧꒰ა ☆ ໒꒱ ‧₊˚\nwhimsi-fest till 2am ‧₊˚🖇️✩ ₊˚🎧⊹♡",
+      "afterStyle": "cute-goth"
+    }
+  },
+  {
+    "id": "wrd-deadpan-oneliner",
+    "code": "CAP-03",
+    "name": "DEADPAN 1-LINER",
+    "proTerm": "Understated 7-Word Caption Lock",
+    "teachBack": "Say one blunt, dry thing in 7 words or fewer and let the photo or reel do all the heavy lifting.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Default @vamppsych photo drops, carousels, and edits (matches Gio's 12-word max / 7-word target).",
+    "whenToSkip": "Skip if an event drop genuinely requires a date or credit tag underneath.",
+    "intensities": {
+      "subtle": "Simple factual 6-word observation, lowercase",
+      "standard": "One dry twist in 7 words with zero explanation + 1 emoji",
+      "harder": "Blunt 4-word understatement against a chaotic hero frame"
+    },
+    "recipe": "Cap at 12 words (aim for 5 to 7). Zero process talk ('graded in Resolve'), zero CTAs, lowercase, one dry turn never explained.",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-anti-guru-strip",
+      "wrd-dry-understatement"
+    ],
+    "intent": "cut",
+    "visualDemo": "Trims wordy captions to one dry 6-word line",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "OVER-EXPLAINED",
+      "beforeText": "Swipe through to see all the crazy moments we captured from this unforgettable night!",
+      "afterTag": "DEADPAN 1-LINER",
+      "afterText": "nobody went home on time 🥀",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-gyaru-jirai-kaomoji",
+    "code": "CAP-04",
+    "name": "TOKYO GYARU / JIRAI TRIM",
+    "proTerm": "Jirai Kei & Heisei Kaomoji Ornament",
+    "teachBack": "Add nostalgic 2000s Tokyo blog / jirai kei kaomoji and tiny star dividers around a clean short line.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Akihabara mag carousels, digicam cyber-pop cuts, jirai/gyaru fits, and YORUNE drops.",
+    "whenToSkip": "Skip on gritty punk/metal nights or formal film-society posts.",
+    "intensities": {
+      "subtle": "One clean kaomoji sign-off (`( ˘͈ ᵕ ˘͈♡)` or `(¬_¬\")`)",
+      "standard": "Ribbon/bow kaomoji header + short lowercase line + star divider",
+      "harder": "Full Heisei blog micro-box (`☆.｡.:*` + jirai ribbons + tiny katakana mood tag)"
+    },
+    "recipe": "Pair 1 authentic Japanese kaomoji with a crisp 4-to-8 word line. Keep spacing airy so it reads clean on an S25 Ultra screen without wrapping awkwardly.",
+    "synergies": [
+      "wrd-cute-goth-combos",
+      "wrd-brainrot-gag",
+      "sty-2008-amv-chaos"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Adds crisp Tokyo jirai kei kaomoji & Heisei star trim",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC Y2K",
+      "beforeText": "Serving Y2K Tokyo vibes in this new photoshoot!!",
+      "afterTag": "JIRAI KAOMOJI",
+      "afterText": "☆.｡.:* digicam flash only ( ˶ˆᗜˆ˵ ) 🎀\nissue 04 out now",
+      "afterStyle": "cute-goth"
+    }
+  },
+  {
+    "id": "wrd-cryptic-lyric-frag",
+    "code": "CAP-05",
+    "name": "CRYPTIC SONG-LYRIC FRAGMENT",
+    "proTerm": "Cut-Mid-Bar Track Line Pull",
+    "teachBack": "Drop one real half-line from the exact underground song playing on the post with zero quotation-mark preachiness.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Music-led photo carousels and 5:4 performance reels where the track carries the mood.",
+    "whenToSkip": "Never guess a misheard lyric. Confirm the exact bar from two sources or Gio first.",
+    "intensities": {
+      "subtle": "3 to 5 lowercase words pulled straight from the hook",
+      "standard": "Half-bar lyric fragment + subtle moon/star symbol",
+      "harder": "Split across two staggered lines matching the song's cadence"
+    },
+    "recipe": "Verify the exact lyric spelling first (Gio lock: two transcripts agree or Gio confirms). Pull the sharpest 4 to 7 word fragment, lowercase it, drop quotes, and stop.",
+    "synergies": [
+      "wrd-cartify-opium",
+      "wrd-midnight-confessional",
+      "wrd-three-word-tease"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Pulls one verified half-bar from the post's track",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "EXPLAINING THE SONG",
+      "beforeText": "Listening to this amazing underground song on repeat all week!!",
+      "afterTag": "LYRIC FRAGMENT",
+      "afterText": "lights off in the back room ⋆.˚ ☾⭒.˚",
+      "afterStyle": "opium"
+    }
+  },
+  {
+    "id": "wrd-gianni-humanizer",
+    "code": "CAP-06",
+    "name": "RAW GIANNI HUMANIZER",
+    "proTerm": "Anti-AI-Slop Voice Hygiene Pass",
+    "teachBack": "Strip every AI tell word ('passionate', 'cinematic', 'elevate'), kill all semicolons and em dashes, and speak like Gio.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Captions",
+      "DMs",
+      "Script"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Run this on ANY caption, DM, email, bio, or script before it ever touches Gio's eyes.",
+    "whenToSkip": "Never skip. This is the permanent house hygiene filter.",
+    "intensities": {
+      "subtle": "Kill em/en dashes, semicolons, and banned hype words",
+      "standard": "Full Gianni rewrite: contractions on, plain verbs, concrete facts, zero 'it's not X, it's Y'",
+      "harder": "Run prose_read.py audit + compress to raw spoken texting cadence"
+    },
+    "recipe": "Delete every em/en dash, semicolon, and tell word (passionate, cinematic, iconic, delve, elevate, tapestry, great fit, testament). Turn zombie nouns into plain verbs. Read aloud at normal speech speed.",
+    "synergies": [
+      "wrd-anti-guru-strip",
+      "wrd-numbers-over-hype",
+      "wrd-cut-throat-clearing"
+    ],
+    "intent": "fix",
+    "visualDemo": "Strips AI-smell hype words, dashes, and semicolons",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "AI SLOP DRAFT",
+      "beforeText": "I am a passionate filmmaker crafting cinematic visuals; it's not just video, it's a testament to craft.",
+      "afterTag": "RAW GIANNI VOICE",
+      "afterText": "I shoot and cut shows in San Antonio. Turned around 11 promos this fall.",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-hairzine-micro",
+    "code": "CAP-07",
+    "name": "HAIR-ZINE MICRO NOTE",
+    "proTerm": "Indie Print Issue Captioning (DFTS)",
+    "teachBack": "Format the caption like a numbered underground print zine colophon with issue number, subject, and 1 blunt line.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "0TP"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "DYE FOR THE SCENE, 0TP editorial drops, and numbered series carousels.",
+    "whenToSkip": "Skip for casual personal photo dumps that are not part of a numbered issue.",
+    "intensities": {
+      "subtle": "`issue 03 //` prefix + 5-word note",
+      "standard": "Issue stamp + crisp 1-sentence editorial observation + clean @ tag",
+      "harder": "Full micro-colophon: issue #, date, room/city, and 1 real quote from the shoot"
+    },
+    "recipe": "Lead with `ISSUE 0X //` or lowercase `issue 0x`, follow with one plain concrete detail from the room (verified accurate, zero invented room titles), and close with clean credits.",
+    "synergies": [
+      "wrd-otp-house-voice",
+      "wrd-clean-credit-tag",
+      "wrd-date-city-stamp"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Turns captions into numbered underground zine notes",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC SERIES",
+      "beforeText": "Part 3 of our cool hair salon series is finally live! Hope you love it!",
+      "afterTag": "HAIR-ZINE NOTE",
+      "afterText": "issue 03 // bleach + black dye at midnight.\nshot in san antonio with @cam",
+      "afterStyle": "zine"
+    }
+  },
+  {
+    "id": "wrd-date-city-stamp",
+    "code": "CAP-08",
+    "name": "DATE & CITY MINIMAL STAMP",
+    "proTerm": "Archival Timecode Metadata Caption",
+    "teachBack": "Strip the caption down to the real date, venue or city, and one quiet tag like an archival contact sheet.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "0TP"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Strong self-explanatory photo carousels, AFS prestige recaps, and film-strip drops.",
+    "whenToSkip": "Verify the real room/venue name first (never inflate 'lounge' into 'soundstage').",
+    "intensities": {
+      "subtle": "`12.13.26 / san antonio`",
+      "standard": "Event name + date + city on two clean tabular lines",
+      "harder": "Full contact-sheet stamp: date, venue, roll/drop #, verified org tag"
+    },
+    "recipe": "Use exact verified date (`12.13.26`), real venue or city name, and optional clean handle. Zero adjectives, zero hashtags, zero links.",
+    "synergies": [
+      "wrd-clean-credit-tag",
+      "wrd-deadpan-oneliner",
+      "wrd-hairzine-micro"
+    ],
+    "intent": "fix",
+    "visualDemo": "Archival date + city stamp with zero fluff",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "WORDY RECAP",
+      "beforeText": "What an incredible evening celebrating local film in San Antonio on December 13th!",
+      "afterTag": "ARCHIVE STAMP",
+      "afterText": "alamo film society\n12.13.26 · san antonio",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-midnight-confessional",
+    "code": "CAP-09",
+    "name": "LOWERCASE MIDNIGHT CONFESSIONAL",
+    "proTerm": "Late-Night Parasocial Honesty Note",
+    "teachBack": "Write one small, unpolished 2am real thought in lowercase that sounds like a text to a close friend.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Personal @vamppsych reels, solo portrait dumps, and moody 35mm night walks.",
+    "whenToSkip": "Never trauma-dump or sound forced/dramatic. Keep it brief and grounded.",
+    "intensities": {
+      "subtle": "One quiet 6-word observation at night",
+      "standard": "Two short lowercase lines with real timing/place detail",
+      "harder": "Blunt honest thought followed by a tiny dry joke to keep it grounded"
+    },
+    "recipe": "All lowercase, contractions on, zero inspirational-quote energy. Sound like a 2:14am voice memo shrunk to 9 words.",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-self-dep-realtalk",
+      "wrd-cryptic-lyric-frag"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Quiet 2am lowercase thought with zero fake drama",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "INSPIRATIONAL QUOTE",
+      "beforeText": "Never give up on your dreams even when the nights get dark! Keep grinding!",
+      "afterTag": "2AM CONFESSIONAL",
+      "afterText": "edited till the sun came up again. worth it i think ☾",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-clean-credit-tag",
+    "code": "CAP-10",
+    "name": "CLEAN EVENT CREDIT TAG",
+    "proTerm": "Minimal Production Roll-Call Block",
+    "teachBack": "Credit the host, bands, or venue cleanly underneath a short caption with zero messy hashtag spam.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "0TP"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Party drops, band MVs, collab carousels, and community nights where handles matter.",
+    "whenToSkip": "Never tag or name random private crowd members (Texas privacy rule).",
+    "intensities": {
+      "subtle": "One-line `w/ @host` tucked cleanly below the caption",
+      "standard": "2-line role credits (`shot + cut: @vamppsych`, `sound/host: @...`)",
+      "harder": "Structured zine credit stack for multi-band nights with zero clutter"
+    },
+    "recipe": "Keep credits strictly to confirmed performers, hosts, venues, and crew. Zero hashtag clouds, zero links in IG caption body.",
+    "synergies": [
+      "wrd-date-city-stamp",
+      "wrd-hairzine-micro",
+      "wrd-anti-guru-strip"
+    ],
+    "intent": "fix",
+    "visualDemo": "Clean 2-line handle credits with zero hashtag clutter",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "HASHTAG SPAM",
+      "beforeText": "Shoutout to everyone! #filmmaker #sanantonio #nightlife #photography #viral #fyp",
+      "afterTag": "CLEAN CREDIT TAG",
+      "afterText": "502 bar · 11.28\nw/ @502bar @0fftheprint",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-three-word-tease",
+    "code": "CAP-11",
+    "name": "MYSTERIOUS 3-WORD TEASE",
+    "proTerm": "High-Curiosity Micro-Teaser",
+    "teachBack": "Drop literally three eerie or loaded words that make people stop and swipe to figure out what happened.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "RELIQUARY lore drops, horror-coded shoots, and unreleased MV teasers.",
+    "whenToSkip": "Skip if the audience needs actual event date/time logistics.",
+    "intensities": {
+      "subtle": "3 quiet words (`door stayed open`)",
+      "standard": "3 sharp words with double meaning (syllepsis)",
+      "harder": "3 words + one tiny date stamp (`friday.`) underneath"
+    },
+    "recipe": "Write 10 three-word options. Cut every cliché ('coming soon', 'stay tuned'). Keep the one that makes a picture form in your head.",
+    "synergies": [
+      "wrd-cartify-opium",
+      "wrd-cute-goth-combos",
+      "wrd-reliquary-heist"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Shrinks promos down to three loaded words",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "CLICHE TEASER",
+      "beforeText": "Something big is coming soon! Stay tuned you don't want to miss this!!",
+      "afterTag": "3-WORD TEASE",
+      "afterText": "chancery locks friday.",
+      "afterStyle": "opium"
+    }
+  },
+  {
+    "id": "wrd-brainrot-gag",
+    "code": "CAP-12",
+    "name": "INTERNET BRAINROT GAG LINE",
+    "proTerm": "Chronically Online Deadpan Punchline",
+    "teachBack": "Drop a fast, internet-raised gag that hits like an Adult Swim bump or group-chat screenshot without trying too hard.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Fortnite clips, meme reels, party vlogs, and funny interview moments.",
+    "whenToSkip": "Never force stale 2019 slang or try-hard brand-account memes.",
+    "intensities": {
+      "subtle": "One dry internet-brained observation in lowercase",
+      "standard": "Tight meme-caption framing (`bro spawned in...` / `ps2 cutscene energy`)",
+      "harder": "Full chaotic pairing with a straight-faced 1-word closer"
+    },
+    "recipe": "Pull from Gio's real world (games, anime, streamers, PS2/2008 internet, club chaos). Keep it under 9 words and never over-explain the reference.",
+    "synergies": [
+      "wrd-niche-net-ref",
+      "wrd-deadpan-oneword",
+      "sty-dabo-vlog"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hits like an Adult Swim bump or group-chat caption",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "BRAND MEME",
+      "beforeText": "POV: When the weekend vibes hit different am I right guys?! 😂🔥",
+      "afterTag": "BRAINROT GAG",
+      "afterText": "locked in on 12fps and a monster zero",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-otp-house-voice",
+    "code": "CAP-13",
+    "name": "0TP EDITORIAL HOUSE VOICE",
+    "proTerm": "0FF THE PRINT Zine Column Register",
+    "teachBack": "Write like an underground night-paper reporting the room itself, with receipts, short sentences, and zero PR fluff.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "0TP",
+      "IG"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "0fftheprint.com drops, THE WALL event posts, SEEN / THE HOUR AFTER, and zine infographics.",
+    "whenToSkip": "Skip for private gossip without verified facts (respect Dallas Morning News v. Tatum).",
+    "intensities": {
+      "subtle": "Tight 2-sentence room report with 1 real number",
+      "standard": "Full 0TP short-sentence cadence (60% under 8 words) + receipt + verdict",
+      "harder": "Lede + nut detail + sharp kicker ready for 0fftheprint.com story page"
+    },
+    "recipe": "Report the room, not just the stage. Keep 60% of sentences 8 words or fewer. Include one verified receipt (time, room count, real quote). Never sound like a paid press release.",
+    "synergies": [
+      "wrd-essay-receipt",
+      "wrd-hairzine-micro",
+      "wrd-anti-guru-strip"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Underground night-paper voice with short sentences & receipts",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "PR BLURB",
+      "beforeText": "0FF THE PRINT is thrilled to present an unforgettable showcase of San Antonio's finest talent!",
+      "afterTag": "0TP HOUSE VOICE",
+      "afterText": "Doors opened at 9. Floor packed by 10:15. Four sets, zero dead air. Pull your photos on 0TP.",
+      "afterStyle": "zine"
+    }
+  },
+  {
+    "id": "wrd-anti-guru-strip",
+    "code": "CAP-14",
+    "name": "ANTI-GURU ARTIST STRIP",
+    "proTerm": "Funnel & Influencer CTA Removal",
+    "teachBack": "Rip out every 'DM me BOOK', 'follow for filmmaking tips', and course-bro hook so you read like an artist, not a guru.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "TikTok",
+      "0TP"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Any caption, reel script, or bio that accidentally drifted into LinkedIn/influencer funnel talk.",
+    "whenToSkip": "Only allowed CTA on art posts: next episode, tip box, 'pull your photos', or nothing.",
+    "intensities": {
+      "subtle": "Delete the trailing 'comment/DM/link in bio' line",
+      "standard": "Strip all guru framing ('3 secrets to...') and replace with pure work/story",
+      "harder": "Full artist reset: zero sell, zero advice lecture, pure piece + credit"
+    },
+    "recipe": "Hunt and delete: 'DM me', 'comment X for', '3 tips', 'level up your', 'book now', 'link in bio'. Leave only the art, the night, or the next episode.",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-deadpan-oneliner",
+      "wrd-otp-house-voice"
+    ],
+    "intent": "fix",
+    "visualDemo": "Kills influencer CTAs and guru framing cleanly",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GURU FUNNEL",
+      "beforeText": "Want to level up your edits? Comment 'LUT' below and DM me to book your next shoot!",
+      "afterTag": "ARTIST STRIP",
+      "afterText": "cut this at 3am. ep 02 friday.",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-tagalog-wink",
+    "code": "CAP-15",
+    "name": "SUBTLE TAGALOG / ENGLISH WINK",
+    "proTerm": "Natural Bilingual Code-Switch Drop",
+    "teachBack": "Slip one effortless Filipino/Tagalog word or family-coded wink into a line without over-explaining it.",
+    "realm": "words",
+    "school": "IG Captions & Voice",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG",
+      "Script"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "caption-voice",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-caption",
+    "whenToUse": "Personal @vamppsych captions, ROOMS comedy lines, or playful BTS drops where it fits naturally.",
+    "whenToSkip": "Never force it or turn it into a tourist cliché. Use only when it lands cleanly.",
+    "intensities": {
+      "subtle": "One casual Tagalog tag (`grabe`, `tara`, `sige`) tucked inside an English line",
+      "standard": "Dry code-switch punchline that reads natural to both crowds",
+      "harder": "Deadpan bilingual reaction line in a comedy script beat"
+    },
+    "recipe": "Keep the switch effortless and un-glossed (no parentheses translating the joke). One natural word at the rhythm break is enough.",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-self-dep-realtalk",
+      "wrd-deadpan-oneliner"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Effortless natural Tagalog wink with zero forced translation",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "FLAT LINE",
+      "beforeText": "Wow that crowd was really wild last night, let's go again soon.",
+      "afterTag": "TAGALOG WINK",
+      "afterText": "grabe that room was loud. tara next week",
+      "afterStyle": "minimal"
+    }
+  },
+  {
+    "id": "wrd-cold-dm-yes",
+    "code": "DMP-01",
+    "name": "20-WORD COLD DM YES-QUESTION",
+    "proTerm": "Zero-Friction Cold Outreach Opener",
+    "teachBack": "Send 1 to 2 lines (~20 words), lead with what you will shoot for them, end on one easy yes-question, zero links or prices.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Cold DMs to local brands, bands, venues, or promoters for $125/hr freelance work.",
+    "whenToSkip": "Never attach links, rate sheets, or resumes in DM #1.",
+    "intensities": {
+      "subtle": "15-word casual opener naming one real detail from their page",
+      "standard": "20-word 2-liner: what I noticed + what I can shoot + 1 yes-question",
+      "harder": "Same 20-word cap with specific date/event hook ('shooting Friday at...') "
+    },
+    "recipe": "Hard cap: 1 to 2 lines (~20 words). No links, no prices, no 'passionate filmmaker', no semicolons. Lead with what you will do for them and end on one simple yes/no question.",
+    "synergies": [
+      "wrd-easy-out-closer",
+      "wrd-numbers-over-hype",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "cut",
+    "visualDemo": "Cuts bloated pitch paragraphs to a 20-word yes-question",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "WALL-OF-TEXT DM",
+      "beforeText": "Hey!! I'm a passionate local videographer! Here is my portfolio link and my $125/hr packages if you ever need cinematic content!",
+      "afterTag": "20-WORD YES-DM",
+      "afterText": "Hey, saw your Friday pop-up lineup. Want me to pull up and cut a 30s recap reel + stills for the drop?",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-warm-mutual-liner",
+    "code": "DMP-02",
+    "name": "WARM LOCAL MUTUAL 1-LINER",
+    "proTerm": "Zero-Overpitch Scene Check-In",
+    "teachBack": "Text local scene mutuals like a real human (1 to 2 casual lines, zero links, zero 0TP pitch, zero turnaround promises).",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Post-event thank-yous and warm local scene mutuals (enforces Gio's 12/13 & 12/14 lessons).",
+    "whenToSkip": "Never go over a mutual's head to venue press desks or pitch 0TP unsolicited.",
+    "intensities": {
+      "subtle": "1-line genuine thank-you ('had a great time last night, appreciate you')",
+      "standard": "2 casual lines referencing one real moment from the night",
+      "harder": "Warm check-in + light offer to send photos when ready (no hard deadline promise)"
+    },
+    "recipe": "Write like you just saw them in the courtyard. Max 2 short lines, zero links, zero portfolio pitch, zero over-promising turnaround before the edit is ready.",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-easy-out-closer",
+      "wrd-zero-desperation-fu"
+    ],
+    "intent": "fix",
+    "visualDemo": "Turns stiff networking DMs into real 1-line mutual talk",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "OVER-PITCHED DM",
+      "beforeText": "Great connecting! I run 0FF THE PRINT media house and can deliver 50 edited photos in 24h, check my link!",
+      "afterTag": "WARM MUTUAL 1-LINER",
+      "afterText": "Yo had a great time last night, appreciate you having me out. Gonna send over a few shots once I pull them.",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-client-delivery-drop",
+    "code": "DMP-03",
+    "name": "CLIENT SHOOT DELIVERY DROP",
+    "proTerm": "Clean Drive Drop + Usage Note",
+    "teachBack": "Deliver finished photos or reels in 3 crisp lines with the exact count, Drive folder link, and tag handle.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Sending final verified Google Drive links after invoice payment clears.",
+    "whenToSkip": "Never send full finals before invoice clears (Gio rule: invoice before delivery).",
+    "intensities": {
+      "subtle": "Short DM with count + verified link + 'let me know if anything needs a tweak'",
+      "standard": "Structured 3-line delivery: exact asset counts + Natural/Creative folder note + @vamppsych credit",
+      "harder": "Full client email signed Gianni Ortiz with mobile download tip and 48h tweak window"
+    },
+    "recipe": "List exact delivered counts (e.g., 28 selects in Natural + Creative folders, 1 5:4 phone master). Sign Gianni Ortiz on email. Keep it warm, brief, and zero fluff.",
+    "synergies": [
+      "wrd-pre-delivery-invoice",
+      "wrd-numbers-over-hype",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "fix",
+    "visualDemo": "Clean 3-line final delivery with exact asset counts",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "MESSY DELIVERY",
+      "beforeText": "Hey!! Here are some of the pics I edited, sorry if some are big files, hope you like them!!",
+      "afterTag": "CLEAN DELIVERY DROP",
+      "afterText": "Your finals are up: 32 graded stills (Natural + Night City folders) and the 5:4 phone reel.\n[Drive link]\nTag @vamppsych when you post. - Gianni Ortiz",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-rate-applepay-quote",
+    "code": "DMP-04",
+    "name": "RATE & APPLE PAY CLEAN QUOTE",
+    "proTerm": "Transparent Freelance Scope & Rate Block",
+    "teachBack": "State the $125/hr rate, exact deliverables, turnaround, and Apple Pay terms cleanly with zero apologetic filler.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "When a lead explicitly asks 'what are your rates?' or confirms interest after DM #1.",
+    "whenToSkip": "Never include drone on paid quotes (no Part 107) and never claim gear insurance.",
+    "intensities": {
+      "subtle": "2-line DM rate reply ($125/hr + what is included)",
+      "standard": "Clean 3-part quote: hours/rate, exact deliverables + turnaround, Apple Pay invoice before delivery",
+      "harder": "Two clean scope options (Photo Only vs Photo + 30s Reel) so client picks A or B"
+    },
+    "recipe": "State $125/hr plainly (no 'sorry if that's too much'). List deliverables by number, note Apple Pay invoice before final file release, and end with an easy out.",
+    "synergies": [
+      "wrd-pre-delivery-invoice",
+      "wrd-easy-out-closer",
+      "wrd-numbers-over-hype"
+    ],
+    "intent": "fix",
+    "visualDemo": "States $125/hr, deliverables, and Apple Pay with zero apology",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "APOLOGETIC QUOTE",
+      "beforeText": "I usually charge around $125/hr if that's okay with your budget, totally flexible though!",
+      "afterTag": "CLEAN RATE QUOTE",
+      "afterText": "My rate is $125/hr. For a 2-hour set that covers 25 graded stills + a 30s recap reel, delivered in 48h. Invoice goes out via Apple Pay before final drop.",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-easy-out-closer",
+    "code": "DMP-05",
+    "name": "EASY-OUT LOW-PRESSURE CLOSER",
+    "proTerm": "Zero-Push Permission Close",
+    "teachBack": "Give the person a clean one-line exit at the end of a DM or email so replying feels easy instead of salesy.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Cold DMs, job follow-ups, booking replies, and collab invites.",
+    "whenToSkip": "Skip on urgent confirmed shoot-day logistics where you need a direct answer.",
+    "intensities": {
+      "subtle": "`no stress if you're already covered.`",
+      "standard": "`if timing isn't right this month, all good.`",
+      "harder": "`if you're locked in with another shooter, no worries at all, catch you at the next one.`"
+    },
+    "recipe": "Add one calm 7-to-10-word exit line. Never sound needy ('just checking in!!') or pushy ('spots filling fast!').",
+    "synergies": [
+      "wrd-cold-dm-yes",
+      "wrd-zero-desperation-fu",
+      "wrd-rate-applepay-quote"
+    ],
+    "intent": "fix",
+    "visualDemo": "Replaces pushy sales closers with a calm easy out",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "PUSHY CLOSER",
+      "beforeText": "Let me know ASAP because my calendar is filling up super fast this week!!",
+      "afterTag": "EASY-OUT CLOSER",
+      "afterText": "If you already have photo/video covered for Friday, no stress at all.",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-numbers-over-hype",
+    "code": "DMP-06",
+    "name": "NUMBERS-OVER-HYPE REWRITE",
+    "proTerm": "Quantified Proof Replacement",
+    "teachBack": "Delete every hollow adjective ('hardworking', 'creative', 'amazing') and replace it with real counts, turnaround hours, and shipped work.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Email",
+      "Resume",
+      "Portfolio"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Job applications, cover notes, portfolio copy, and brand pitch decks.",
+    "whenToSkip": "Use only true verified numbers from Gio's actual shipped work.",
+    "intensities": {
+      "subtle": "Swap 2 vague adjectives for real shoot counts and turnaround hours",
+      "standard": "Rewrite whole bio/email around shipped promos (11), 24-48h delivery, and named tools",
+      "harder": "Employer-grade bullet table: deliverable, turnaround, tool chain, zero buzzwords"
+    },
+    "recipe": "Highlight every adjective in the draft. Ask 'what number proves this?' Replace 'fast, reliable editor' with 'delivered 11 retail promos on 24 to 48h turnaround in Resolve Studio and Photoshop.'",
+    "synergies": [
+      "wrd-gianni-humanizer",
+      "wrd-festival-epk-bio",
+      "wrd-essay-receipt"
+    ],
+    "intent": "fix",
+    "visualDemo": "Swaps hollow buzzwords for real shipped counts & turnaround",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "BUZZWORD BIO",
+      "beforeText": "Passionate, creative, fast-working shooter and editor who would be a great fit for your team!",
+      "afterTag": "NUMBERS OVER HYPE",
+      "afterText": "Shot and cut 11 promos for Thrift @ The Warehouse with 24 to 48h Resolve + Photoshop turnaround. - Gianni Ortiz",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-zero-desperation-fu",
+    "code": "DMP-07",
+    "name": "ZERO-DESPERATION FOLLOW-UP",
+    "proTerm": "One-Line Cool-Headed Bump",
+    "teachBack": "Bump an unanswered thread in 12 words flat with zero guilt-tripping, zero 'just circling back', and zero needy energy.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "4 to 7 days after a warm lead or hiring manager goes quiet.",
+    "whenToSkip": "Never double-bump within 24 hours. Wait at least 4 days.",
+    "intensities": {
+      "subtle": "Short 1-line check-in (`floating this back up in case it got buried`)",
+      "standard": "Bump with one fresh angle or open date window + easy out",
+      "harder": "Final polite close-the-loop note that often pulls the fastest reply"
+    },
+    "recipe": "Kill 'just checking in', 'circling back', and 'sorry to bother you'. One calm sentence + one clean exit. Sign Gianni Ortiz on email.",
+    "synergies": [
+      "wrd-easy-out-closer",
+      "wrd-warm-mutual-liner",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "fix",
+    "visualDemo": "12-word calm bump with zero needy filler",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "NEEDY FOLLOW-UP",
+      "beforeText": "Hey sorry to bother you again!! Just circling back to see if you saw my last message??",
+      "afterTag": "COOL BUMP",
+      "afterText": "Bumping this once in case it got buried. Still open for next weekend if you need coverage, no stress either way.",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-collab-invite-two",
+    "code": "DMP-08",
+    "name": "COLLAB INVITE 2-LINER",
+    "proTerm": "Concrete Creative Spec Pitch",
+    "teachBack": "Invite an artist, band, or stylist to shoot in two crisp lines naming the exact visual idea so they picture it instantly.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Pitching artists, local bands, stylists, or creatives on a focused visual piece.",
+    "whenToSkip": "Never say 'let's collab sometime!' with no concrete visual concept.",
+    "intensities": {
+      "subtle": "1 specific location/look hook + 1 casual yes-question",
+      "standard": "2 lines: exact look/concept + shoot length (45 mins) + easy out",
+      "harder": "Named concept + exact track/mood reference (zero link dump)"
+    },
+    "recipe": "Name the concrete visual hook (e.g., '30-minute parking garage flash set + 20s 5:4 clip'), never generic 'let's work'. Do not name-drop FX6 on casual talent DMs (Gio 12/7 lock).",
+    "synergies": [
+      "wrd-cold-dm-yes",
+      "wrd-easy-out-closer",
+      "wrd-warm-mutual-liner"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Pitches one concrete visual hook instead of vague 'let's work'",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "VAGUE COLLAB",
+      "beforeText": "Yo love your music!! We should totally collab sometime and make something crazy!",
+      "afterTag": "2-LINE SPEC PITCH",
+      "afterText": "Yo your new track goes crazy. Want to shoot a 45-min night garage flash set + 20s 5:4 visualizer next week?",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-festival-epk-bio",
+    "code": "DMP-09",
+    "name": "FESTIVAL / EPK CLEAN BIO",
+    "proTerm": "3-Sentence Third-Person Director Bio",
+    "teachBack": "Distill Gio's credits, San Antonio base, and signature visual world into three crisp festival-ready sentences with zero fluff.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "EPK",
+      "Portfolio"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "FilmFreeway submissions, press kits, 0fftheprint.com/portfolio doors, and employer bios.",
+    "whenToSkip": "Skip Spotify stats or generic student clichés (Gio 12/1 lesson).",
+    "intensities": {
+      "subtle": "2-sentence micro-bio (40 words) for festival programs",
+      "standard": "3-sentence EPK bio (75 words): base, craft/credits, visual register",
+      "harder": "Dual-pack: 35-word short bio + 90-word full EPK + clean director statement"
+    },
+    "recipe": "Sentence 1: Gianni Ortiz is a San Antonio filmmaker, photographer, and editor (VAMPPSYCH / 0FF THE PRINT). Sentence 2: Concrete shipped credits and real pipeline. Sentence 3: Visual world in plain words. Zero 'visionary' or 'passionate'.",
+    "synergies": [
+      "wrd-numbers-over-hype",
+      "wrd-gianni-humanizer",
+      "wrd-anti-guru-strip"
+    ],
+    "intent": "fix",
+    "visualDemo": "Crisp 3-sentence festival bio built on real shipped credits",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "PRETENTIOUS BIO",
+      "beforeText": "An innovative visionary storyteller pushing the boundaries of cinematic visual artistry through passionate narratives.",
+      "afterTag": "CLEAN EPK BIO",
+      "afterText": "Gianni Ortiz is a San Antonio filmmaker, photographer, and editor behind VAMPPSYCH and 0FF THE PRINT. He shoots and cuts live music, narrative shorts, and brand work in DaVinci Resolve Studio and Photoshop.",
+      "afterStyle": "zine"
+    }
+  },
+  {
+    "id": "wrd-pre-delivery-invoice",
+    "code": "DMP-10",
+    "name": "PRE-DELIVERY INVOICE NOTE",
+    "proTerm": "Polite Payment-Before-Files Gate",
+    "teachBack": "Let the client know their files are finished and ready to drop the second Apple Pay clears, friendly and firm.",
+    "realm": "words",
+    "school": "DMs & Pitch Copy",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "IG DM",
+      "Email"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "dm-register",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-dm",
+    "whenToUse": "Every paid freelance shoot right before sharing the final Google Drive download link.",
+    "whenToSkip": "Never feel weird asking for payment on completed work. Money only moves toward Gio.",
+    "intensities": {
+      "subtle": "Casual 2-line DM: finals done + Apple Pay info + instant link drop",
+      "standard": "Invoice # + total + exact finished asset count + Apple Pay handoff",
+      "harder": "Include 2 watermarked preview frames so they see the heat before paying"
+    },
+    "recipe": "Lead with the good news ('Your set is finished: 30 stills + 45s cut'). State the invoice total and Apple Pay handle cleanly, then confirm the full Drive folder unlocks right after.",
+    "synergies": [
+      "wrd-client-delivery-drop",
+      "wrd-rate-applepay-quote",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "fix",
+    "visualDemo": "Friendly, firm Apple Pay gate before final file release",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "AWKWARD ASK",
+      "beforeText": "Hey umm the photos are done whenever you get a chance to pay me, no rush sorry!",
+      "afterTag": "CLEAN INVOICE GATE",
+      "afterText": "Your set is wrapped: 30 graded stills + the 45s reel. Sending over the $250 invoice now (Apple Pay works), and I will drop the full-res Drive link right after.",
+      "afterStyle": "dm"
+    }
+  },
+  {
+    "id": "wrd-antijoke-wall",
+    "code": "CMD-01",
+    "name": "ANTI-JOKE BRICK WALL",
+    "proTerm": "Expectation Deflation / Literal Stop",
+    "teachBack": "Build up a dramatic setup like a huge punchline is coming, then slam straight into a boring literal truth.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "comedy-move",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "ROOMS sketches, interview punch-ins, and deadpan @vamppsych captions.",
+    "whenToSkip": "Skip if the setup wasn't dramatic enough to create contrast.",
+    "intensities": {
+      "subtle": "Dramatic question answered with a dry literal schedule detail",
+      "standard": "Big movie-trailer setup cut flat by mundane reality",
+      "harder": "Full silent stare after the brick-wall answer with zero music cue"
+    },
+    "recipe": "Sell the setup 100% straight so the audience braces for something epic. Hit the landing with the most mundane, painfully accurate literal fact possible.",
+    "synergies": [
+      "wrd-deadpan-oneword",
+      "wrd-deadpan-escalation",
+      "wrd-abrupt-tone-cut"
+    ],
+    "intent": "cut",
+    "visualDemo": "Dramatic buildup hits a deadpan literal brick wall",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "CHEESY PUNCHLINE",
+      "beforeText": "What drives me to shoot at 3am? The relentless fire of cinema burning in my soul!",
+      "afterTag": "ANTI-JOKE WALL",
+      "afterText": "What drives me to shoot at 3am?\nMy sleep schedule is broken.",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-escalating-absurdity",
+    "code": "CMD-02",
+    "name": "ESCALATING ABSURDITY",
+    "proTerm": "George Meyer Step-Jump Escalation",
+    "teachBack": "Skip the obvious next joke and jump two steps further down the weird logic chain.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "RELIQUARY"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "comedy-move",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Punching up comedy scripts, Adult Swim spots, and RELIQUARY dialogue that feels too predictable.",
+    "whenToSkip": "Keep it anchored to the scene's original logic; never just yell random words.",
+    "intensities": {
+      "subtle": "Push a normal excuse one notch past believable",
+      "standard": "Skip the obvious beat 2 and jump straight to the logical extreme",
+      "harder": "Double-down commit (Tim Robinson style): caught wrong, refuses to back down"
+    },
+    "recipe": "Write the first funny idea that comes to mind, then throw it away because the viewer already guessed it. Ask: 'if they actually committed to this 100%, what weird thing happens next?'",
+    "synergies": [
+      "wrd-deadpan-escalation",
+      "wrd-hyper-specific-swap",
+      "wrd-running-gag-seed"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Jumps past the obvious joke straight to the wild logic extreme",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "OBVIOUS JOKE",
+      "beforeText": "The venue was so packed I couldn't even move my arms.",
+      "afterTag": "STEP-JUMP ABSURDITY",
+      "afterText": "Room was so packed I accidentally filmed three minutes of some guy's collarbone and it's my best shot.",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-self-dep-realtalk",
+    "code": "CMD-03",
+    "name": "SELF-DEPRECATING REAL TALK",
+    "proTerm": "Truth + Pain Comedy Grounding",
+    "teachBack": "Poke fun at your own tiny real-life struggle in one crisp sentence so you stay likable, sharp, and human.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Captions",
+      "Script",
+      "VO"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Gaming reels, BTS vlogs, @vamppsych voiceovers, and personal captions.",
+    "whenToSkip": "Never punch down on your own craft in client quotes or job applications.",
+    "intensities": {
+      "subtle": "Small honest jab at sleep, caffeine, or fanless laptop heat",
+      "standard": "Non-hero confession paired with high-craft finished visual",
+      "harder": "Unreliable hero VO immediately roasted by the edit cut"
+    },
+    "recipe": "Vorhaus rule: comedy is truth plus pain. Keep the joke on a minor real habit (3am edits, dead battery, missed shot), never on actual competence.",
+    "synergies": [
+      "wrd-unreliable-narrator",
+      "wrd-midnight-confessional",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Grounds a flex with one sharp, honest self-roast",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "FAKE FLEX",
+      "beforeText": "Another effortless masterpiece cooked up in the studio today.",
+      "afterTag": "REAL-TALK PUNCH",
+      "afterText": "my macbook air got hot enough to grill a quesadilla for this 18-second cut",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-hyper-specific-swap",
+    "code": "CMD-04",
+    "name": "HYPER-SPECIFIC DETAIL SWAP",
+    "proTerm": "Concrete Noun Upgrade (Specific = Funny)",
+    "teachBack": "Swap every generic noun ('a car', 'a drink', 'a guy') for one painfully exact real detail that makes the picture pop.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Any joke or story line that feels soft, vague, or forgettable.",
+    "whenToSkip": "Do not overload a sentence with three specific brands; pick ONE killer detail.",
+    "intensities": {
+      "subtle": "Swap one generic noun for an exact model, flavor, or minute count",
+      "standard": "Replace vague setting with a vivid hyper-specific object + weird time",
+      "harder": "Precision roast detail that reveals a character's whole personality in 3 words"
+    },
+    "recipe": "Underline every generic noun ('food', 'store', 'music', 'phone'). Swap the best one for an exact concrete image ('a lukewarm gas-station taquito', 'a cracked 2009 Cyber-shot').",
+    "synergies": [
+      "wrd-tarantino-banter",
+      "wrd-rule-of-three",
+      "wrd-funniest-word-trim"
+    ],
+    "intent": "fix",
+    "visualDemo": "Generic nouns become vivid, instantly funny specifics",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC NOUNS",
+      "beforeText": "He was standing outside holding a drink and staring at his phone.",
+      "afterTag": "HYPER-SPECIFIC",
+      "afterText": "Standing by the dumpster clutching a white Monster and an iPhone at 2%.",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-deadpan-oneword",
+    "code": "CMD-05",
+    "name": "DEADPAN ONE-WORD ANSWER",
+    "proTerm": "Manzai Straight-Man One-Word Button",
+    "teachBack": "Follow a wild setup or question with the shortest, flattest single-word answer possible.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "comedy-move",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Interview punch-ins (like 'the internet?' -> 'Depression.'), ROOMS reactions, and tight reel tags.",
+    "whenToSkip": "Never add a second sentence after the one-word button.",
+    "intensities": {
+      "subtle": "Flat 1-word reply with normal cut",
+      "standard": "0.5s beat pause -> deadpan 1-word answer -> hard cut out",
+      "harder": "Rapid-fire visual gag burst right before the flat 1-word drop"
+    },
+    "recipe": "Manzai straight-man law: the straight man gets the last, shortest, flattest line. Cut right after the single word lands, before anyone laughs.",
+    "synergies": [
+      "wrd-antijoke-wall",
+      "wrd-brainrot-gag",
+      "wrd-funniest-word-trim"
+    ],
+    "intent": "cut",
+    "visualDemo": "Wild setup drops dead onto one flat word",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "RAMBLING ANSWER",
+      "beforeText": "Q: What inspired this whole look?\nA: Well honestly I think it's just a lot of stress and late nights online.",
+      "afterTag": "1-WORD BUTTON",
+      "afterText": "Q: What inspired the look?\nA: Depression.\n[HARD CUT]",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-niche-net-ref",
+    "code": "CMD-06",
+    "name": "NICHE INTERNET REFERENCE DROP",
+    "proTerm": "Deep-Cut Online Culture Callback",
+    "teachBack": "Drop one ultra-specific anime, PS2, Fortnite, or underground-internet reference that rewards real heads without pausing to explain.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "VAMPPSYCH reels, gaming edits, ROOMS banter, and internet-raised essays.",
+    "whenToSkip": "Never use outdated Reddit memes or explain the reference inside the joke.",
+    "intensities": {
+      "subtle": "Casual passing nod ('Shinji chair posture', 'PS2 save-file screen')",
+      "standard": "Specific visual + line pairing from anime/games/2008 web",
+      "harder": "Dead-serious metaphor comparing a real event to an obscure game mechanic"
+    },
+    "recipe": "Pull straight from Gio's real taste shelf (Soul Eater, Chainsaw Man, JSRF, Fortnite lobbies, PS2 menus, 2008 AMVs, underground rap). Deliver it completely casually.",
+    "synergies": [
+      "wrd-brainrot-gag",
+      "wrd-hyper-specific-swap",
+      "vid-dabo-freeze"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Drops deep-cut anime/PS2/web references completely deadpan",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "GENERIC SIMILE",
+      "beforeText": "I was sitting alone in the green room feeling super tired.",
+      "afterTag": "NICHE NET REF",
+      "afterText": "hit full shinji chair posture in the green room by 11:40",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-dry-understatement",
+    "code": "CMD-07",
+    "name": "DRY UNDERSTATEMENT",
+    "proTerm": "Litotes / Low-Key Chaos Framing",
+    "teachBack": "Describe a massive, loud, chaotic scene as mildly inconvenient or 'pretty chill' so the visual contrast makes it hit twice as hard.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Captions",
+      "Script"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "comedy-move",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Mosh pits, guitar smashes, crazy party drops, and clutch Fortnite wins.",
+    "whenToSkip": "Skip when the visual itself is already quiet (understatement needs big visual contrast).",
+    "intensities": {
+      "subtle": "Call a wild mosh pit 'a polite crowd'",
+      "standard": "Deadpan 5-word mild label over peak chaos frame",
+      "harder": "Full calm documentary voice describing complete mayhem as 'routine'"
+    },
+    "recipe": "Look at the loudest frame in the drop. Describe it at 10% volume using polite, everyday words ('light cardio', 'quiet tuesday', 'minor audio issue').",
+    "synergies": [
+      "wrd-deadpan-oneliner",
+      "wrd-unreliable-narrator",
+      "wrd-antijoke-wall"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Polite calm words clash against peak visual chaos",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "HYPE OVERSELL",
+      "beforeText": "THE MOST INSANE CRAZY WILD MOSH PIT YOU HAVE EVER SEEN IN YOUR LIFE!!",
+      "afterTag": "DRY UNDERSTATEMENT",
+      "afterText": "light cardio at 502 bar",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-abrupt-tone-cut",
+    "code": "CMD-08",
+    "name": "ABRUPT TONE HARD-CUT",
+    "proTerm": "Mid-Thought Register Snap",
+    "teachBack": "Cut straight out of a serious, poetic thought into a blunt practical line (or vice versa) with zero transition word.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Essays, comedy shorts, Adult Swim-style spots, and RELIQUARY dialogue.",
+    "whenToSkip": "Never add 'anyway,' or 'on a lighter note' between the two tones; the bare seam is the joke.",
+    "intensities": {
+      "subtle": "Two sentences side by side with zero bridge word",
+      "standard": "Serious gothic thought immediately snapped by blunt practical problem",
+      "harder": "Hard audio + picture cut mid-syllable into dead silence"
+    },
+    "recipe": "Delete the bridge word ('but anyway', 'lol'). Place the solemn line right against the blunt line on the next beat so the contrast snaps clean.",
+    "synergies": [
+      "wrd-csm-quiet-chaos",
+      "wrd-antijoke-wall",
+      "sty-csm-cold-open"
+    ],
+    "intent": "cut",
+    "visualDemo": "Snaps between gothic drama and blunt reality with zero bridge",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "SOFT TRANSITION",
+      "beforeText": "Art is a haunting mirror of memory. Anyway, I also need to validate my parking.",
+      "afterTag": "TONE HARD-CUT",
+      "afterText": "Every frame is a ghost you keep in a jar.\nAlso who parked behind my Honda.",
+      "afterStyle": "comedy"
+    }
+  },
+  {
+    "id": "wrd-running-gag-seed",
+    "code": "CMD-09",
+    "name": "RUNNING GAG SEED",
+    "proTerm": "3-Beat Recurring Comic Motif",
+    "teachBack": "Drop one tiny weird detail three times across a video or series so it gets funnier every time it comes back.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "ROOMS"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Multi-scene vlogs, ROOMS episodes, gaming series, and RELIQUARY episodes.",
+    "whenToSkip": "Retire the gag after hit #3 before it wears out.",
+    "intensities": {
+      "subtle": "Tiny visual/line motif hitting at 0:08 and paying off at 0:52",
+      "standard": "3 hits: Establish -> Heighten -> Invert on the closer",
+      "harder": "Cross-episode running gag tracked across a numbered series"
+    },
+    "recipe": "Hit 1: pass by it casually. Hit 2: escalate slightly without commenting. Hit 3: flip who is stuck with it right at the end.",
+    "synergies": [
+      "wrd-callback-payoff",
+      "wrd-rule-of-three",
+      "wrd-escalating-absurdity"
+    ],
+    "intent": "cut",
+    "visualDemo": "Plants a tiny motif that escalates across 3 beats",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "ONE-OFF BIT",
+      "beforeText": "Haha the mic stand fell over once in the middle of the shoot.",
+      "afterTag": "RUNNING GAG (3x)",
+      "afterText": "0:06: mic stand leans left\n0:28: taped to a brick\n0:54: entire band holding it upright",
+      "afterStyle": "script"
+    }
+  },
+  {
+    "id": "wrd-funniest-word-trim",
+    "code": "CMD-10",
+    "name": "CUT-TO-THE-FUNNIEST-WORD TRIM",
+    "proTerm": "Seinfeld Stress-Position Syllable Shave",
+    "teachBack": "Move the funniest word to the dead end of the sentence and shave off every extra syllable after it.",
+    "realm": "words",
+    "school": "Comedy & Punch-Ups",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Script",
+      "Captions",
+      "VO"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "words-diff",
+    "stackLayer": "words-comedy",
+    "whenToUse": "Final punch-up pass on every single joke line, title, or caption.",
+    "whenToSkip": "Never leave a trailing phrase ('you know', 'in my opinion') after the punch word.",
+    "intensities": {
+      "subtle": "Chop trailing filler words after the joke lands",
+      "standard": "Reorder sentence so the reveal word sits dead last + trim 30% of syllables",
+      "harder": "Read aloud with stopwatch: cut until the line snaps in under 2.0 seconds"
+    },
+    "recipe": "Seinfeld + Gopen/Swan stress-position rule: find the one word that triggers the laugh, move it to the absolute end of the line, and delete every single word that comes after it.",
+    "synergies": [
+      "wrd-rule-of-three",
+      "wrd-cut-throat-clearing",
+      "wrd-deadpan-oneword"
+    ],
+    "intent": "fix",
+    "visualDemo": "Moves the reveal word dead last and shaves trailing syllables",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "wall",
+      "overlay": "words-diff",
+      "beforeTag": "BURIED PUNCH",
+      "beforeText": "He tried to pay me in exposure which honestly made me want to walk out immediately.",
+      "afterTag": "FUNNIEST WORD LAST",
+      "afterText": "He offered exposure. I packed the tripod.",
+      "afterStyle": "comedy"
+    }
   }
 ]

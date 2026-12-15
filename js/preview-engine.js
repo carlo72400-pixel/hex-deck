@@ -148,7 +148,27 @@ window.HexPreview = (() => {
     return `<div class="vp-audio-viz ${modeClass}">${bars}</div>`;
   }
 
-  function buildOverlay(name, label, plate) {
+  function escapePreviewText(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function buildWordsPane(spec, isAfter) {
+    const tag = escapePreviewText(isAfter ? (spec.afterTag || "CAST") : (spec.beforeTag || "RAW DRAFT"));
+    const body = escapePreviewText(isAfter ? (spec.afterText || "") : (spec.beforeText || ""));
+    const styleCls = isAfter ? `style-${spec.afterStyle || "minimal"}` : "";
+    return `
+      <div class="vp-words-card ${isAfter ? "is-after" : "is-before"} ${styleCls}">
+        <span class="vp-words-pill">${tag}</span>
+        <div class="vp-words-body">${body}</div>
+      </div>
+    `;
+  }
+
+  function buildOverlay(name, label, plate, spec) {
     const sub = plate.subject || PLATES.hero.subject;
     const pos = plate.pos || "center 24%";
     switch (name) {
@@ -526,6 +546,8 @@ window.HexPreview = (() => {
         return `<div class="vp-fx-iso"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "ISO CUTAWAY"}</div>`;
       case "td-wire-wipe":
         return `<div class="vp-fx-wirewipe"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "WIRE -> SHADED"}</div>`;
+      case "words-diff":
+        return buildWordsPane(spec || {}, true);
       case "td-turntable":
         return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><ellipse cx="100" cy="122" rx="68" ry="14" fill="none" stroke="#f7d27a" stroke-dasharray="5 3" stroke-width="1.4"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "360° TURNTABLE"}</text></svg>`;
       default:
@@ -544,7 +566,7 @@ window.HexPreview = (() => {
       const spec = sp.previewSpec || { mode: "wipe", overlay: sp.previewType };
       const filterCSS = spec.afterFilter ? `filter:${spec.afterFilter};` : "";
       const tintHTML = spec.tint ? `<div class="vp-tint" style="background:${spec.tint};"></div>` : "";
-      const overlayHTML = spec.overlay ? buildOverlay(spec.overlay, spec.label, plate) : "";
+      const overlayHTML = spec.overlay ? buildOverlay(spec.overlay, spec.label, plate, spec) : "";
       const subjectHTML = spec.useSubjectCutout && plate.subject
         ? `<img class="vp-subject-cutout" src="${plate.subject}" style="object-position:${plate.pos};" alt="" loading="lazy" />`
         : "";
@@ -604,12 +626,16 @@ window.HexPreview = (() => {
       `;
     }
 
+    const wordsSpell = list.find((s) => s.previewSpec?.overlay === "words-diff");
+    const beforeWordsHTML = wordsSpell ? buildWordsPane(wordsSpell.previewSpec, false) : "";
+
     // Always manual user-draggable RAW | FX comparison (starts clean at 50%, zero distracting auto-sweep!)
     return `
       <div class="vp-stage mode-wipe manual-split ${motionClasses.join(" ")}" style="--split:${splitPct}%;">
         <div class="vp-pane vp-before-pane">
           <img class="vp-plate-img" src="${plate.base}" style="object-position:${plate.pos};${beforeFilterCSS}" alt="" loading="lazy" />
           ${hasDefringeBefore && plate.subject ? `<img class="vp-subject-cutout vp-fx-defringe-before" src="${plate.subject}" style="object-position:${plate.pos};" alt="" />` : ""}
+          ${beforeWordsHTML}
         </div>
 
         <div class="vp-pane vp-after-pane">

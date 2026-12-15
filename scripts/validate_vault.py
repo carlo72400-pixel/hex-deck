@@ -17,7 +17,7 @@ REQUIRED_SPELL_KEYS = {
     "previewType", "stackLayer", "whenToUse", "whenToSkip", "intensities",
     "recipe", "synergies", "intent", "visualDemo", "previewSpec"
 }
-VALID_REALMS = {"video", "style", "text", "photo", "camera", "3d"}
+VALID_REALMS = {"video", "style", "text", "photo", "camera", "3d", "words"}
 VALID_RARITIES = {"common", "rare", "mythic"}
 VALID_INTENTS = {"fix", "cut", "vfx", "vibe", "grade"}
 FORBIDDEN_RE = re.compile(

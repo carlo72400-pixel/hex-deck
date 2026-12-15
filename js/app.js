@@ -375,6 +375,8 @@ const HexApp = (() => {
     $("cnt-photo").textContent = String(visiblePool.filter((s) => s.realm === "photo").length);
     $("cnt-camera").textContent = String(visiblePool.filter((s) => s.realm === "camera").length);
     $("cnt-3d").textContent = String(visiblePool.filter((s) => s.realm === "3d").length);
+    const cntWords = $("cnt-words");
+    if (cntWords) cntWords.textContent = String(visiblePool.filter((s) => s.realm === "words").length);
     $("cnt-favs").textContent = String(visiblePool.filter((s) => favs.has(s.id)).length);
   }
 
