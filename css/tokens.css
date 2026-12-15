@@ -1,0 +1,122 @@
+/* HEX DECK: PS2 Occult TCG / Dark RPG Compendium Tokens */
+:root {
+  /* Core Surfaces */
+  --ink-void: #060509;
+  --ink-deep: #0b0912;
+  --slab: #110f1b;
+  --slab-elev: #181426;
+  --slab-card: #12101c;
+  --slab-hover: #1b172c;
+
+  /* Typography */
+  --bone: #f0eae0;
+  --silver: #c2cadb;
+  --slate: #8c94aa;
+  --slate-dim: #5d6478;
+
+  /* Arcane Accents */
+  --violet: #9548ff;
+  --violet-soft: rgba(149, 72, 255, 0.22);
+  --crimson: #e03163;
+  --crimson-soft: rgba(224, 49, 99, 0.22);
+  --mythic: #ebb954;
+  --mythic-soft: rgba(235, 185, 84, 0.2);
+  --emerald: #3ce8a4;
+  --emerald-soft: rgba(60, 232, 164, 0.16);
+  --cyan: #4cd8ff;
+
+  /* Realm Identity Colors */
+  --realm-video: #9548ff;
+  --realm-photo: #e03163;
+  --realm-camera: #ebb954;
+  --realm-3d: #4cd8ff;
+
+  /* Bevels & Borders (PS2 RPG Hardware) */
+  --border-subtle: rgba(194, 202, 219, 0.14);
+  --border-chrome: rgba(194, 202, 219, 0.28);
+  --border-bright: rgba(240, 234, 224, 0.5);
+  --bevel-top: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  --bevel-btm: inset 0 -1px 0 rgba(0, 0, 0, 0.65);
+
+  /* Fonts */
+  --font-display: "Cinzel", "Bodoni 72", "Didot", "Baskerville", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+
+  /* Radii & Spacing */
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --tray-h: 72px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ink-void);
+  color: var(--bone);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100dvh;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(149, 72, 255, 0.15), transparent 65%),
+    radial-gradient(ellipse 60% 40% at 85% 95%, rgba(224, 49, 99, 0.09), transparent 65%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.014) 0px,
+      rgba(255, 255, 255, 0.014) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  background-attachment: fixed;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--violet);
+  color: var(--bone);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ink-void);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(194, 202, 219, 0.22);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(149, 72, 255, 0.5);
+}

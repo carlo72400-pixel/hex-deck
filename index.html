@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#060509" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="HEX DECK" />
+  <title>HEX DECK // VAMPPSYCH Creative Spellbook</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/cards.css" />
+  <link rel="stylesheet" href="./css/previews.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-sigil" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none">
+            <polygon points="14,2 25,8.5 25,19.5 14,26 3,19.5 3,8.5" stroke="#c2cadb" stroke-width="1.4" fill="rgba(149,72,255,0.16)" />
+            <polygon points="14,6 21,14 14,22 7,14" stroke="#ebb954" stroke-width="1.3" fill="rgba(224,49,99,0.22)" />
+            <circle cx="14" cy="14" r="2.2" fill="#f0eae0" />
+          </svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">HEX DECK</span>
+          <span class="brand-sub">VAMPPSYCH // OCCULT CRAFT COMPENDIUM</span>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <button id="btn-compendium" class="hud-pill" type="button" title="Discovered Secret Rituals">
+          <span class="status-dot mythic"></span>
+          <span id="compendium-count">RITUALS 0/14</span>
+        </button>
+        <button id="btn-decks" class="hud-pill" type="button" title="Saved Decks and Favs">
+          DECKS (<span id="deck-count">0</span>)
+        </button>
+        <button id="btn-warroom" class="hud-pill" type="button" title="WarRoom OS LAN Bridge Status">
+          <span id="warroom-dot" class="status-dot"></span>
+          <span id="warroom-label">WARROOM</span>
+        </button>
+        <button id="btn-mute" class="hud-pill" type="button" title="Toggle PS2 Menu SFX">
+          SFX: ON
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- HEARTHSTONE 2-TO-3 CARD FUSION MAT -->
+    <section id="fusion-section" class="fusion-mat-section" aria-label="Hearthstone Card Fusion Mat">
+      <div class="fusion-header">
+        <div class="fusion-title-group">
+          <h2 class="fusion-heading">FUSION MAT // ALTAR</h2>
+          <span class="fusion-hint">Tap +FUSE or drag 2 to 3 cards here to forge a new outcome</span>
+        </div>
+        <div class="fusion-header-actions">
+          <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
+          <button id="btn-fusion-toggle" class="hud-pill" type="button">HIDE</button>
+        </div>
+      </div>
+
+      <div class="fusion-body">
+        <div>
+          <div id="fusion-slots" class="fusion-slots-row">
+            <div class="fusion-slot" data-slot="0">
+              <span class="slot-empty-num">SLOT I</span>
+              <span class="slot-empty-plus">+</span>
+              <span class="slot-empty-num">CARD 1</span>
+            </div>
+            <div class="fusion-slot" data-slot="1">
+              <span class="slot-empty-num">SLOT II</span>
+              <span class="slot-empty-plus">+</span>
+              <span class="slot-empty-num">CARD 2</span>
+            </div>
+            <div class="fusion-slot" data-slot="2">
+              <span class="slot-empty-num">SLOT III</span>
+              <span class="slot-empty-plus">+</span>
+              <span class="slot-empty-num">OPTIONAL</span>
+            </div>
+          </div>
+
+          <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Examples">
+            <!-- Populated with 1-tap try-a-combo pills -->
+          </div>
+        </div>
+
+        <div id="fusion-outcome-box" class="fusion-outcome-box">
+          <div class="fusion-flash-overlay" aria-hidden="true"></div>
+          <div id="fusion-preview" class="fusion-preview-frame"></div>
+          <div id="fusion-outcome-meta" class="fusion-outcome-meta">
+            <div class="outcome-badge-row">
+              <span class="outcome-badge">AWAITING CARDS</span>
+            </div>
+            <h3 class="outcome-title">DROP 2 OR 3 SPELLS TO FUSE</h3>
+            <p class="outcome-vibe">Combine any Transition, FX, Title, Grade, Audio, Photo, Lighting, or 3D card. Effects stack LIVE in the preview and unlock Secret Mythic Rituals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REALM TABS & SEARCH -->
+    <section class="filter-dock" aria-label="Spell Filters">
+      <div class="realm-tabs" role="tablist" id="realm-tabs">
+        <button class="realm-tab" role="tab" data-realm="all" aria-selected="true" type="button">
+          ALL REALMS <span class="tab-count" id="cnt-all">0</span>
+        </button>
+        <button class="realm-tab" role="tab" data-realm="video" aria-selected="false" type="button">
+          VIDEO CRAFT <span class="tab-count" id="cnt-video">0</span>
+        </button>
+        <button class="realm-tab" role="tab" data-realm="photo" aria-selected="false" type="button">
+          PHOTO &amp; PS <span class="tab-count" id="cnt-photo">0</span>
+        </button>
+        <button class="realm-tab" role="tab" data-realm="camera" aria-selected="false" type="button">
+          CAMERA &amp; LIGHT <span class="tab-count" id="cnt-camera">0</span>
+        </button>
+        <button class="realm-tab" role="tab" data-realm="3d" aria-selected="false" type="button">
+          3D &amp; BLENDER <span class="tab-count" id="cnt-3d">0</span>
+        </button>
+        <button class="realm-tab" role="tab" data-realm="favs" aria-selected="false" type="button">
+          FAVS <span class="tab-count" id="cnt-favs">0</span>
+        </button>
+      </div>
+
+      <div class="subfilter-row">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+          <input id="spell-search" class="search-input" type="search" placeholder="Search spells, pro terms, LUTs, or vibes (e.g. halation, 2383, mask, CRT)..." autocomplete="off" />
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+        </div>
+        <div id="school-chips" class="school-chips"></div>
+      </div>
+    </section>
+
+    <!-- CARD GRID -->
+    <div class="grid-meta-bar">
+      <span id="grid-status">Loading Spell Vault...</span>
+      <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+        <input id="toggle-show-banned" type="checkbox" />
+        <span>Show Banned</span>
+      </label>
+    </div>
+
+    <section id="spell-grid" class="spell-grid" aria-label="Spell Card Compendium"></section>
+  </main>
+
+  <!-- STICKY BOTTOM CAST TRAY -->
+  <footer class="cast-tray" aria-label="Cast Loadout Tray">
+    <div class="cast-tray-inner">
+      <div class="tray-summary">
+        <div id="tray-count" class="tray-count-badge">0</div>
+        <div id="tray-chips" class="tray-chips">
+          <span class="tray-empty-msg">Tap +CAST on cards or fuse a ritual to build your loadout</span>
+        </div>
+      </div>
+      <div class="tray-actions">
+        <button id="btn-open-cast" class="btn-rpg primary" type="button">OPEN CAST</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL / DRAWER (Reused for Spell Page, Cast Sheet, Saved Decks, Ritual Compendium, WarRoom Settings) -->
+  <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div id="drawer-sheet" class="drawer-sheet"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/sfx.js"></script>
+  <script src="./js/preview-engine.js"></script>
+  <script src="./js/fusion-engine.js"></script>
+  <script src="./js/cast-bridge.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
