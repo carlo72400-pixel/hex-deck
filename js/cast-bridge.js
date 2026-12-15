@@ -40,6 +40,10 @@ window.HexCast = (() => {
   }
 
   function getWarRoomURL() {
+    // When opened directly off WarRoom OS LAN (http://192.168.x.x:8970/hex-deck/), ALWAYS target same origin!
+    if (window.location.pathname.startsWith("/hex-deck") || window.location.port === "8970" || window.location.port === "8971") {
+      return window.location.origin;
+    }
     try {
       const saved = localStorage.getItem(WR_URL_KEY);
       if (saved) return saved;
@@ -70,7 +74,7 @@ window.HexCast = (() => {
     try {
       const ctrl = new AbortController();
       const timer = setTimeout(() => ctrl.abort(), 1400);
-      const res = await fetch(`${base}/api/status`, { mode: "cors", signal: ctrl.signal });
+      const res = await fetch(`${base}/api/health`, { mode: "cors", signal: ctrl.signal });
       clearTimeout(timer);
       warRoomOnline = res.ok;
       return warRoomOnline;

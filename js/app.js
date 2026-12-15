@@ -129,7 +129,7 @@ const HexApp = (() => {
 
     if (window.HexCast) {
       HexCast.init(spellMap, updateAllUI);
-      if (window.location.port === "8970") {
+      if (window.location.pathname.startsWith("/hex-deck") || window.location.port === "8970" || window.location.port === "8971") {
         HexCast.pingWarRoom().then(updateWarRoomHUD);
       }
     }
@@ -649,6 +649,18 @@ const HexApp = (() => {
     renderGrid();
   }
 
+  let autoSyncTimer = null;
+  function scheduleLiveAutoSync() {
+    if (!window.HexCast) return;
+    const onWarRoomLAN = window.location.pathname.startsWith("/hex-deck") || window.location.port === "8970" || window.location.port === "8971" || HexCast.isWarRoomOnline();
+    if (!onWarRoomLAN) return;
+    clearTimeout(autoSyncTimer);
+    autoSyncTimer = setTimeout(async () => {
+      const res = await HexCast.syncPocketAltar(currentFusionResult, fusionSlots);
+      if (res && res.ok) updateWarRoomHUD();
+    }, 180);
+  }
+
   async function syncAltarToWarRoom() {
     if (!window.HexCast) return;
     HexSFX.cast();
@@ -737,6 +749,7 @@ const HexApp = (() => {
         <h3 class="outcome-title">TAP 1, 2, OR 3 ON ANY CARD</h3>
         <p class="outcome-vibe">Order changes the spell! Slot Node 1 (BASE) -> Node 2 (MUTATE) -> Node 3 (FINISH), drag the RAW | FX divider left/right on any card, and unlock ${rituals.length} Secret Rituals.</p>
       `;
+      scheduleLiveAutoSync();
       return;
     }
 
@@ -753,6 +766,7 @@ const HexApp = (() => {
         <h3 class="outcome-title">${escapeHTML(s.name)} + ???</h3>
         <p class="outcome-vibe">Slam 1 or 2 more cards onto the pedestals to flip the outcome card. Try pairing with: ${(s.synergies || []).map((id) => spellMap.get(id)?.name).filter(Boolean).join(", ")}.</p>
       `;
+      scheduleLiveAutoSync();
       return;
     }
 
@@ -876,6 +890,7 @@ const HexApp = (() => {
     });
 
     $("btn-sync-pocket").addEventListener("click", syncAltarToWarRoom);
+    scheduleLiveAutoSync();
   }
 
   /* === DUAL-LAYER SPELL PAGE DRAWER (WITH INTERACTIVE DRAGGABLE RAW <-> FX SLIDER!) === */
