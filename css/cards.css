@@ -236,6 +236,7 @@
   display: inline-block;
 }
 .realm-dot.video { background: var(--realm-video); box-shadow: 0 0 6px var(--realm-video); }
+.realm-dot.style { background: #ff52b8; box-shadow: 0 0 6px #ff52b8; }
 .realm-dot.text { background: #f3b546; box-shadow: 0 0 6px #f3b546; }
 .realm-dot.photo { background: var(--realm-photo); box-shadow: 0 0 6px var(--realm-photo); }
 .realm-dot.camera { background: var(--realm-camera); box-shadow: 0 0 6px var(--realm-camera); }

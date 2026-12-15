@@ -341,6 +341,8 @@ const HexApp = (() => {
     const visiblePool = spells.filter((s) => showBanned || !bans.has(s.id));
     $("cnt-all").textContent = String(visiblePool.length);
     $("cnt-video").textContent = String(visiblePool.filter((s) => s.realm === "video").length);
+    const cntStyle = $("cnt-style");
+    if (cntStyle) cntStyle.textContent = String(visiblePool.filter((s) => s.realm === "style").length);
     $("cnt-text").textContent = String(visiblePool.filter((s) => s.realm === "text").length);
     $("cnt-photo").textContent = String(visiblePool.filter((s) => s.realm === "photo").length);
     $("cnt-camera").textContent = String(visiblePool.filter((s) => s.realm === "camera").length);

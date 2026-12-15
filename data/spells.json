@@ -3546,5 +3546,549 @@
       "afterFilter": "contrast(1.16) saturate(1.14)",
       "overlay": "prism"
     }
+  },
+  {
+    "id": "sty-match-cut",
+    "code": "STY-01",
+    "name": "MATCH CUT ENGINE",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "intent": "cut",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "Graphic / Motion / Sound Match Cut",
+    "teachBack": "Connects two totally different scenes by matching exact shape, movement direction, or sound across the cut seam so your brain glides right through.",
+    "visualDemo": "Matches silhouette, gesture arc, or prop shape seamlessly across the cut",
+    "whenToUse": "Jumping between venue rooms, outfits, or time periods while keeping insane cinematic flow.",
+    "whenToSkip": "Skip when forcing a clunky match on two shots with unrelated motion.",
+    "recipe": "Align frame-out pose/shape with frame-in pose/shape (50% opacity onion-skin check) -> hard cut on peak velocity + unified SFX bridge.",
+    "apps": [
+      "Resolve 21.2",
+      "Premiere"
+    ],
+    "intensities": {
+      "subtle": "1 clean motion match cut linking intro into the main beat.",
+      "standard": "3-4 graphic & motion match cuts locking scene transitions.",
+      "harder": "Satoshi Kon chain: continuous match-cut sequence across locations."
+    },
+    "synergies": [
+      "optical-whip",
+      "sty-edgar-wright",
+      "sty-anime-op"
+    ],
+    "faceRisk": false,
+    "previewType": "match-action",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.14) saturate(1.06)",
+      "overlay": "match-action"
+    }
+  },
+  {
+    "id": "sty-disney-channel",
+    "code": "STY-02",
+    "name": "DISNEY CHANNEL ERA",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "2000s Sitcom / Disney Channel Bumper Pacing",
+    "teachBack": "Snappy 2000s TV comedy rhythm: whip-pan scene changes, freeze-frame record-scratch intros, bright pop-in sticker callouts, and bouncy sting cues.",
+    "visualDemo": "Snappy sitcom whip-swipes, freeze-frame intro tags, and bouncy pop stings",
+    "whenToUse": "Comedy skits, friend group vlogs, playful behind-the-scenes, or nostalgic Y2K story reels.",
+    "whenToSkip": "Skip on dark Opium, serious gothic, or raw horrorcore tracks.",
+    "recipe": "Fast sitcom whip-pan transitions + freeze-frame hero intro + 0.5s punchy sound stings + playful pop-in callouts clear of faces.",
+    "apps": [
+      "Resolve 21.2",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "intensities": {
+      "subtle": "Just the freeze-frame record-scratch intro + snappy sting.",
+      "standard": "Full 2000s Disney/Nick sitcom pacing with bouncy transitions & callouts.",
+      "harder": "Max wand-sparkle bumper parody + rapid multi-angle reaction cuts."
+    },
+    "synergies": [
+      "sty-dabo-vlog",
+      "dabo-freeze",
+      "optical-whip"
+    ],
+    "faceRisk": false,
+    "previewType": "dabo-freeze",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "saturate(1.24) brightness(1.08) contrast(1.1)",
+      "overlay": "dabo-freeze",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "sty-mtv2-trl",
+    "code": "STY-03",
+    "name": "2000s MTV2 / TRL",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "intent": "vibe",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "2000s MTV2 Punk / Mixed-Media Tape Grammar",
+    "teachBack": "Raw 2000s music-TV energy: fast lip-sync intercut with VX1000 chaos, hand-ripped paper wipes, 2-frame Xerox snare hits, and neutral-cool film contrast.",
+    "visualDemo": "Fast 2000s MTV2 rock/punk cut pace with torn paper wipes and Xerox snare hits",
+    "whenToUse": "Punk, emo, alt-rap, skate, house-party, and underground live show music videos.",
+    "whenToSkip": "Skip on clean luxury brand promos or calm sit-down interviews.",
+    "recipe": "60% performance / 40% chaos B-roll + torn paper wipes + 2-frame Xerox hits on snares + crisp neutral-cool MTV grade (zero pissy yellow).",
+    "apps": [
+      "Resolve 21.2",
+      "Photoshop",
+      "Fusion"
+    ],
+    "intensities": {
+      "subtle": "Clean fast MTV cutting rhythm with 2-3 restrained paper wipes.",
+      "standard": "Full Ashton v5 standard: paper rips, 35mm burns, 2-frame Xerox snares.",
+      "harder": "Full TRL / Jackass mixed-media collage blitz with triptych splits."
+    },
+    "synergies": [
+      "paper-rip-wipe",
+      "xerox-snare-hit",
+      "film-burn-transition"
+    ],
+    "faceRisk": false,
+    "previewType": "paper-rip",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.22) saturate(0.92)",
+      "overlay": "paper-rip"
+    }
+  },
+  {
+    "id": "sty-edgar-wright",
+    "code": "STY-04",
+    "name": "EDGAR WRIGHT SNAP",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "Rhythmic Foley Micro-Montage (Hot Fuzz / Shaun)",
+    "teachBack": "Turns boring setup actions (grabbing camera, lacing boots, locking door, pouring a drink) into a rapid 4-to-6 shot percussion sequence timed to loud foley clicks.",
+    "visualDemo": "Rapid 0.25s-0.4s tight prop close-ups locked to punchy foley hits",
+    "whenToUse": "Opening 3 seconds of a vlog, shoot-prep reel, or getting-ready montage to hook viewers instantly.",
+    "whenToSkip": "Skip if you didn't film tight close-up insert shots of hands/props.",
+    "recipe": "Cut 4-6 tight CU action inserts (6-10 frames each) -> whip-zoom in/out -> layer punchy diegetic foley hits (click, zip, clack, whoosh) on every cut.",
+    "apps": [
+      "Resolve 21.2",
+      "Premiere"
+    ],
+    "intensities": {
+      "subtle": "3-shot snappy prop setup bridge (1.5s total).",
+      "standard": "5-shot rhythmic micro-montage with crisp foley stings.",
+      "harder": "Full 10-shot musical percussion sequence locked to song BPM."
+    },
+    "synergies": [
+      "sty-match-cut",
+      "zoom-punch",
+      "velocity-beat-ramp"
+    ],
+    "faceRisk": false,
+    "previewType": "burst-hold",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.18) saturate(1.12)",
+      "overlay": "burst-hold"
+    }
+  },
+  {
+    "id": "sty-adult-swim",
+    "code": "STY-05",
+    "name": "ADULT SWIM BUMP",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 4,
+    "proTerm": "Late-Night Deadpan Minimalist Bump Card",
+    "teachBack": "3AM cable nostalgia: calm moody b-roll or stark black screen, chilled lo-fi hip-hop instrumental loop, and dry witty white Helvetica Neue text that drops deadpan.",
+    "visualDemo": "Minimalist 3AM cable bumper typography over moody still or dark room",
+    "whenToUse": "Chapter breaks, sarcastic deadpan comedy transitions, late-night city dumps, or 0FF THE PRINT promos.",
+    "whenToSkip": "Skip during high-energy mosh-pit chorus drops.",
+    "recipe": "Cut to clean Helvetica Neue Bold lowercase white centered on matte black (or calm dusk footage) + dusty lo-fi beat + 2.2s deadpan hold.",
+    "apps": [
+      "Resolve 21.2",
+      "HyperFrames"
+    ],
+    "intensities": {
+      "subtle": "Single 2-second deadpan text bump closing the reel.",
+      "standard": "3-beat rhythmic text conversation timed to a dusty snare loop.",
+      "harder": "Full 15-second 3AM [vamppsych] broadcast bumper with CRT hum."
+    },
+    "synergies": [
+      "film-grotesk-hud",
+      "crt-phosphor",
+      "club-door-muffle"
+    ],
+    "faceRisk": false,
+    "previewType": "film-grotesk",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(0.82) contrast(1.28) brightness(0.88)",
+      "overlay": "film-grotesk",
+      "label": "[vamppsych] · 3:14 AM"
+    }
+  },
+  {
+    "id": "sty-dabo-vlog",
+    "code": "STY-06",
+    "name": "DABO / DOBRIK VLOG",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "intent": "cut",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "Hybrid High-Velocity 5:4 Story Vlog Spine",
+    "teachBack": "Your locked underground vlog grammar: instant cold hook, zero dead air, B&W-room/color-subject freeze punchins, stylized punchline words, and hard cuts right on laughs.",
+    "visualDemo": "B&W room + glowing color subject freeze-frame punchin on punchlines",
+    "whenToUse": "Party recaps, street interviews, behind-the-scenes nights, and personality-first @vamppsych reels.",
+    "whenToSkip": "Skip on serious prestige org/corporate deliverables.",
+    "recipe": "5:4 framing + cut straight on cold hook + RoFormer stem-ducked underground rap bed + Dabo freeze punchins + meme visual gags on funniest words.",
+    "apps": [
+      "Resolve 21.2",
+      "CapCut",
+      "Photoshop"
+    ],
+    "intensities": {
+      "subtle": "Tight zero-dead-air pacing + 1 hero Dabo freeze intro.",
+      "standard": "Full hybrid Dabo/Dobrik rhythm with freeze punchins + pop-in flyers.",
+      "harder": "Maximum chaos: rapid internet meme flashes + beat-drop dancefloor mashup."
+    },
+    "synergies": [
+      "dabo-freeze",
+      "roformer-stem-duck",
+      "r21-ripple-silence"
+    ],
+    "faceRisk": false,
+    "previewType": "dabo-freeze",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.16)",
+      "overlay": "dabo-freeze",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "sty-evanescence-mv",
+    "code": "STY-07",
+    "name": "2000s GOTH ROCK MV",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "4-Scale Onset-Locked Rock MV Grammar (46 cuts/min)",
+    "teachBack": "Dramatic Evanescence/MCR music-video rhythm: ~1.28s average shot length rotating tight vocalist close-ups, instruments, wide crowd seas, and moody dream B-roll on beat hits.",
+    "visualDemo": "4-scale onset-locked cut rhythm rotating CU, band, crowd, and dream B-roll",
+    "whenToUse": "Live rock/emo/goth band music videos and dramatic performance edits.",
+    "whenToSkip": "Skip on chill ambient tracks that need long unbroken holds.",
+    "recipe": "Lock 60%+ cuts to drum onsets (~1.28s ASL) -> strictly rotate 4 shot scales (vocal CU -> instrument -> crowd wide -> moody B-roll) -> never repeat same angle.",
+    "apps": [
+      "Resolve 21.2",
+      "Premiere"
+    ],
+    "intensities": {
+      "subtle": "Verse breathing room (~2.0s ASL) building into chorus cuts.",
+      "standard": "Locked 46 cuts/min Evanescence grammar cycling all 4 shot scales.",
+      "harder": "Double-time final chorus intercuts with optical whip blurs & 35mm burns."
+    },
+    "synergies": [
+      "remjet-halation",
+      "500t-memory-grain",
+      "burst-and-hold"
+    ],
+    "faceRisk": false,
+    "previewType": "beat-switch",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.24) saturate(0.85) hue-rotate(-8deg)",
+      "overlay": "beat-switch"
+    }
+  },
+  {
+    "id": "sty-opium-sleek",
+    "code": "STY-08",
+    "name": "OPIUM / CARTI SLEEK",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "intent": "vibe",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "High-Contrast Minimalist Underground Rap Aura Cut",
+    "teachBack": "Cold, confident underground rap pacing: fewer cuts, wide establishing shot then smooth push-in, crowd low and artist towering high, deep pitch blacks, and zero goofy graphics.",
+    "visualDemo": "Stark pitch-black high-contrast framing with restrained crimson aura",
+    "whenToUse": "Carti/Ken Carson/2hollis/OsamaSon/Nettspend type beats, dark fashion fits, and tough solo reels.",
+    "whenToSkip": "Skip on bright comedic or colorful whimsical drops.",
+    "recipe": "5:4 aspect + restrained cut count + wide -> smooth push-in (zero zoom stairs, zero shake) + deep obsidian blacks + silver/crimson highlights + zero text clutter.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Clean dark aura pacing with subtle 500T grain.",
+      "standard": "Full Opium sleek: pitch blacks, stark flash moments, zero clutter text.",
+      "harder": "Heavy contrast + bass-stopdown blackout hits + chrome rim glow."
+    },
+    "synergies": [
+      "silver-gelatin",
+      "bass-stopdown",
+      "remjet-halation"
+    ],
+    "faceRisk": false,
+    "previewType": "halation",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(0.75) contrast(1.42) brightness(0.88)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "sty-wkw-stepprint",
+    "code": "STY-09",
+    "name": "WONG KAR-WAI SMEAR",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "intent": "vibe",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 3,
+    "proTerm": "Step-Printed Slow-Shutter Optical Motion Smear",
+    "teachBack": "Iconic Fallen Angels / Chungking Express look: stretches 6-to-12 fps footage into dreamy neon motion trails while the hero stays locked in aching slow motion.",
+    "visualDemo": "Left: clean crisp motion | Right: dreamy step-printed slow-shutter ghost trails",
+    "whenToUse": "Neon night walks, crowded club slow-mo bridges, longing solo portraits, and emotional beat switches.",
+    "whenToSkip": "Skip on fast lip-sync lyrics where mouth clarity is required.",
+    "recipe": "Drop clip to 8-12fps posterize time + frame-blend ghost trails (25-40% opacity) + emerald/amber neon tungsten grade + warm halation.",
+    "apps": [
+      "Resolve 21.2",
+      "Fusion"
+    ],
+    "intensities": {
+      "subtle": "12fps gentle poetic smear on one emotional bridge shot.",
+      "standard": "8fps Wong Kar-Wai step-print + luminous cyan/amber trails.",
+      "harder": "6fps heavy Fallen Angels wide-angle neon blur wash."
+    },
+    "synergies": [
+      "shutter-drag-ghost",
+      "remjet-halation",
+      "500t-memory-grain"
+    ],
+    "faceRisk": true,
+    "previewType": "shutter-ghost",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(1.28) hue-rotate(-14deg)",
+      "tint": "rgba(18, 128, 96, 0.16)",
+      "overlay": "shutter-ghost",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "sty-tarantino-chapter",
+    "code": "STY-10",
+    "name": "TARANTINO / RITCHIE",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 2,
+    "stageOrder": 2,
+    "proTerm": "Chapter-Card + Freeze-Intro Narrative Swagger",
+    "teachBack": "Bold story-film swagger: sudden needle-drop music cue, chapter title cards in Kodachrome gold, speed-ramp character freeze intros, and low-angle hero framing.",
+    "visualDemo": "70s/90s Kodachrome marigold chapter card + freeze-frame swagger",
+    "whenToUse": "Short films, AFS/filmmaker night recaps, character spotlights, and multi-act story reels.",
+    "whenToSkip": "Skip on pure non-narrative music visualizers.",
+    "recipe": "Structure cut in 2-3 punchy Acts -> bold Kodachrome marigold optical-print chapter titles -> sudden song needle-drops + L-cut dialogue bleed.",
+    "apps": [
+      "Resolve 21.2",
+      "Fusion"
+    ],
+    "intensities": {
+      "subtle": "One bold Chapter I optical title card + needle-drop opener.",
+      "standard": "Full 3-act narrative structure + character freeze tags + 35mm grain.",
+      "harder": "Non-linear cold-open climax -> rewind whip -> Chapter I backstory."
+    },
+    "synergies": [
+      "tarantino-optical-type",
+      "500t-memory-grain",
+      "lj-dialogue-cut"
+    ],
+    "faceRisk": false,
+    "previewType": "tarantino",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) sepia(0.14) saturate(1.18)",
+      "overlay": "tarantino",
+      "label": "CHAPTER I"
+    }
+  },
+  {
+    "id": "sty-2008-amv-chaos",
+    "code": "STY-11",
+    "name": "2008 AMV / INTERNET",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 2,
+    "stageOrder": 4,
+    "proTerm": "2008 Web-Rip AMV / Cyber-Pop Maximalist Edit",
+    "teachBack": "Pure early-YouTube / cyber-pop chaos: beat-synced flash hits, masked neon clone trails, 3D photo tunnels, and crunchy 2008 web-rip charm (keeping faces clean).",
+    "visualDemo": "2008 AMV prism pulse, web-rip scanline energy, and cyber-pop color kick",
+    "whenToUse": "Hyperpop, scenecore, draincore, Snow Strippers, Machine Girl, or nostalgic anime/internet edits.",
+    "whenToSkip": "Skip on clean prestige client shoots or subtle indie cinema.",
+    "recipe": "Hard beat-locked cuts + 35% prism pulses + masked neon clones + face-guarded 2008 web-rip texture + zero generic template repeats.",
+    "apps": [
+      "Resolve 21.2",
+      "Blender",
+      "HyperFrames"
+    ],
+    "intensities": {
+      "subtle": "Light prism pulse on chorus hits + crisp digicam contrast.",
+      "standard": "Full Circus Act v7 energy: prism, clone trails, 2008 web-rip polish.",
+      "harder": "Max Internet Angel overload: 3D card tunnel + rapid flash cuts (flash-safe!)."
+    },
+    "synergies": [
+      "prism-pulse",
+      "crt-phosphor",
+      "3d-card-tunnel"
+    ],
+    "faceRisk": true,
+    "previewType": "prism",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.26) saturate(1.38)",
+      "overlay": "prism"
+    }
+  },
+  {
+    "id": "sty-a24-slowburn",
+    "code": "STY-12",
+    "name": "A24 SLOW BURN",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 2,
+    "proTerm": "Unbroken Atmospheric Hold + Pre-Lap Sound Dread",
+    "teachBack": "Lets the frame breathe like an A24 trailer: symmetrical centered framing, long quiet holds, and eerie room tone/sound design creeping in 3 seconds before the cut.",
+    "visualDemo": "Symmetrical atmospheric framing with deep moody grade and pre-lap audio",
+    "whenToUse": "Horror shorts, gothic film teasers, quiet eerie intros right before an explosive beat switch.",
+    "whenToSkip": "Skip for high-speed 15-second TikTok party dumps.",
+    "recipe": "Hold wide symmetrical shots 3-5s -> pre-lap dark room tone / J-cut 2.5s early -> restrained tracked serif title -> sudden hard cut to silence or drop.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "3-second atmospheric teaser opener before normal cut pace.",
+      "standard": "Full slow-burn tension arc with pre-lap J-cuts and serif titles.",
+      "harder": "Complete A24 trailer rhythm: ticking dread -> breath -> smash cut black."
+    },
+    "synergies": [
+      "serif-cinema-title",
+      "lj-dialogue-cut",
+      "r21-ai-cinefocus"
+    ],
+    "faceRisk": false,
+    "previewType": "serif-cinema",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(0.82) brightness(0.92)",
+      "overlay": "serif-cinema",
+      "label": "A24 · ACT I"
+    }
+  },
+  {
+    "id": "sty-anime-op",
+    "code": "STY-13",
+    "name": "ANIME OPENING (OP)",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "intent": "cut",
+    "rarity": "mythic",
+    "cost": 3,
+    "stageOrder": 2,
+    "proTerm": "90-Second Anime OP Narrative Arc Structure",
+    "teachBack": "Cuts real people or OCs like a real Soul Eater / Chainsaw Man opening: quiet silhouette hook -> logo slam -> crew roll-call -> explosive chorus montage -> calm closing shot.",
+    "visualDemo": "Anime OP beat structure: teaser -> title behind subject -> rapid chorus roll-call",
+    "whenToUse": "Crew spotlights, RELIQUARY promos, festival recaps, or multi-artist night films.",
+    "whenToSkip": "Skip on single-person 10-second clips.",
+    "recipe": "Act 1 quiet sky/silhouette teaser -> title tucked behind hero on drop -> rapid 1.0s character/friend roll-call -> peak action chorus -> calm sunset/night final hold.",
+    "apps": [
+      "Resolve 21.2",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "intensities": {
+      "subtle": "15s mini-OP: teaser -> 2.5D title slam -> 4-person crew roll-call.",
+      "standard": "30-45s full social OP with kinetic Japanese/English dual credits.",
+      "harder": "Full 90s TV-size anime opening with 2.5D parallax & match-cut transitions."
+    },
+    "synergies": [
+      "text-behind-subject",
+      "sty-match-cut",
+      "kinetic-lyric-slam"
+    ],
+    "faceRisk": false,
+    "previewType": "text-behind",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(1.14)",
+      "overlay": "text-behind",
+      "label": "OPENING",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "sty-found-footage",
+    "code": "STY-14",
+    "name": "FOUND FOOTAGE / HI8",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "intent": "vibe",
+    "rarity": "common",
+    "cost": 1,
+    "stageOrder": 4,
+    "proTerm": "Unscripted 90s/2000s Camcorder Archival Grammar",
+    "teachBack": "Feels like a lost tape pulled out of a shoebox: raw camera-mic room energy, subtle zoom/focus hunts, vintage date stamp, and zero polished corporate transitions.",
+    "visualDemo": "Left: clean modern digital | Right: raw 2000s Hi8 camcorder tape look",
+    "whenToUse": "Backstage hangs, secret-show teasers, horrorcore/Sematary cuts, or nostalgic memory dumps.",
+    "whenToSkip": "Skip on crisp 4K commercial/client brand reels.",
+    "recipe": "Hard raw cuts + authentic Hi8/MiniDV tape roll + muted camera-mic ambience mixed under track + understated corner REC/date stamp (no goofy fake glitch).",
+    "apps": [
+      "Resolve 21.2",
+      "Fusion"
+    ],
+    "intensities": {
+      "subtle": "Clean modern cut with light tape grain + subtle date stamp.",
+      "standard": "Full Hi8 archival memory texture + raw in-room sound bed.",
+      "harder": "Deep CRT/VHS dub pass with head-switching bar + monochrome night vision."
+    },
+    "synergies": [
+      "crt-phosphor",
+      "cassette-tracking",
+      "club-door-muffle"
+    ],
+    "faceRisk": false,
+    "previewType": "cassette",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(0.86) sepia(0.12)",
+      "overlay": "cassette"
+    }
   }
 ]

@@ -675,5 +675,69 @@
       "Node 1 (VFX): Build procedural Krokodove motion graphics in Fusion 21.2.",
       "Node 2 (CONTAINER): Wrap into a named 21.2.2 CompoundClip (HEX_*) with verified clip markers & instant DecomposeInPlace."
     ]
+  },
+  {
+    "id": "rit-sty-nostalgia-vlog",
+    "code": "STY-R1",
+    "name": "NOSTALGIA VLOG FEVER",
+    "subtitle": "Disney Channel Era -> Dabo / Dobrik Vlog Spine",
+    "ordered": true,
+    "ingredients": [
+      "sty-disney-channel",
+      "sty-dabo-vlog"
+    ],
+    "vibe": "Opens with a snappy 2000s sitcom freeze-frame sting, THEN locks straight into your high-velocity 5:4 underground vlog spine with zero dead air.",
+    "executionPlan": [
+      "Node 1 (OPENER): 2000s Disney Channel freeze-frame intro + punchy pop sting.",
+      "Node 2 (SPINE): Cut zero-dead-air 5:4 Dabo/Dobrik vlog rhythm with stem-ducked rap bed."
+    ]
+  },
+  {
+    "id": "rit-sty-trl-backstage",
+    "code": "STY-R2",
+    "name": "TRL BACKSTAGE TAPE",
+    "subtitle": "2000s MTV2 / TRL -> Paper Rip Wipe",
+    "ordered": true,
+    "ingredients": [
+      "sty-mtv2-trl",
+      "paper-rip-wipe"
+    ],
+    "vibe": "Locks a raw 60/40 punk performance + crowd chaos spine FIRST, THEN slams hand-torn scanned paper wipes across every section switch.",
+    "executionPlan": [
+      "Node 1 (PACE): 2000s MTV2 fast cut rhythm (cool neutral grade, zero yellow cast).",
+      "Node 2 (SEAMS): Real scanned torn-paper matte wipes + 2-frame Xerox snare hits."
+    ]
+  },
+  {
+    "id": "rit-sty-chungking-35mm",
+    "code": "STY-R3",
+    "name": "CHUNGKING MIDNIGHT 35MM",
+    "subtitle": "Wong Kar-Wai Smear -> Remjet Halation",
+    "ordered": true,
+    "ingredients": [
+      "sty-wkw-stepprint",
+      "remjet-halation"
+    ],
+    "vibe": "Step-prints neon night footage into dreamy 8fps motion trails FIRST, THEN blooms crimson 35mm remjet halation across every smeared headlight and sign.",
+    "executionPlan": [
+      "Node 1 (MOTION): 8fps Wong Kar-Wai step-print optical ghost trails.",
+      "Node 2 (LIGHT): Resolve Fusion crimson remjet halation over smeared neon highlights."
+    ]
+  },
+  {
+    "id": "rit-sty-wright-chain",
+    "code": "STY-R4",
+    "name": "EDGAR WRIGHT SEAMLESS CHAIN",
+    "subtitle": "Match Cut Engine -> Edgar Wright Snap",
+    "ordered": true,
+    "ingredients": [
+      "sty-match-cut",
+      "sty-edgar-wright"
+    ],
+    "vibe": "Chains graphic shape match cuts directly into a rapid 5-shot foley prop montage so two different rooms fuse into one hypnotic rhythm.",
+    "executionPlan": [
+      "Node 1 (LINK): Align frame-out silhouette to frame-in shape for seamless graphic match cut.",
+      "Node 2 (SNAP): Fire 5 rapid 8-frame close-up prop inserts locked to punchy diegetic foley."
+    ]
   }
 ]
