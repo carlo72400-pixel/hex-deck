@@ -23,6 +23,52 @@ const HexApp = (() => {
 
   const PEDESTAL_TITLES = ["1 · BASE", "2 · MUTATE", "3 · FINISH"];
 
+  const VIBE_PACKS = [
+    {
+      id: "opium-night",
+      name: "🖤 OPIUM NIGHT DROP",
+      desc: "Dark club glow + rage beat + chrome 3D + cold hook",
+      altar: ["vid-remjet-halation", "sty-opium-sleek", "mus-carti-rage"],
+      stack: ["vid-remjet-halation", "sty-opium-sleek", "wrd-cold-open-hook", "mus-carti-rage", "3d-chrome-orbit"]
+    },
+    {
+      id: "whimsi-goth",
+      name: "🎀 WHIMSI CUTE-GOTH",
+      desc: "Dreamy whimsy + soft aura + 2hollis synth + anime cel",
+      altar: ["pho-env-whimsy", "vid-subject-halo", "3d-ohkubo-cel"],
+      stack: ["pho-env-whimsy", "vid-subject-halo", "wrd-rule-of-three", "mus-2hollis-flex", "3d-ohkubo-cel"]
+    },
+    {
+      id: "afs-35mm",
+      name: "🎞 AFS 35MM STORY",
+      desc: "35mm film burn + dreamy smear + moody key light + night drive",
+      altar: ["vid-film-burn", "sty-wkw-stepprint", "cam-rembrandt"],
+      stack: ["vid-film-burn", "sty-wkw-stepprint", "cam-rembrandt", "wrd-kuleshov-subtext", "mus-0way-radio"]
+    },
+    {
+      id: "reliquary-pilot",
+      name: "⚔️ RELIQUARY ANIME PILOT",
+      desc: "2-tone cel + thick ink outline + heist beat + beat switch",
+      altar: ["3d-ohkubo-cel", "3d-inverted-hull", "vid-text-behind"],
+      stack: ["3d-ohkubo-cel", "3d-inverted-hull", "wrd-reliquary-heist", "mus-beat-switch-arc", "vid-text-behind"]
+    },
+    {
+      id: "cursed-2008",
+      name: "📼 2008 CURSED AMV",
+      desc: "Old CRT scanlines + goth rock cuts + haunted grit + ink hatch",
+      altar: ["vid-crt-phosphor", "sty-evanescence-mv", "mus-sematary-mound"],
+      stack: ["vid-crt-phosphor", "sty-evanescence-mv", "wrd-csm-quiet-chaos", "mus-sematary-mound", "3d-pen-ink"]
+    },
+    {
+      id: "0tp-dispatch",
+      name: "🗞 0TP NIGHT DISPATCH",
+      desc: "Zine print texture + ransom type + dry punchline + 3D tunnel",
+      altar: ["pho-riso-halftone", "vid-ransom-type", "3d-card-tunnel"],
+      stack: ["pho-riso-halftone", "vid-ransom-type", "wrd-deadpan-escalation", "mus-vampworld-crate", "3d-card-tunnel"]
+    }
+  ];
+  let activeVibePackId = null;
+
   const FRAME_BY_RARITY = {
     common: "./art/frame-common.webp",
     rare: "./art/frame-rare.webp",
@@ -159,9 +205,55 @@ const HexApp = (() => {
     }
 
     bindStaticControls();
+    renderVibePacksBar();
     renderRitualQuickStrip();
     updateAllUI();
     registerPWA();
+  }
+
+  function renderVibePacksBar() {
+    const bar = $("vibe-packs-bar");
+    if (!bar) return;
+    bar.innerHTML = VIBE_PACKS.map((pk) => `
+      <button type="button" class="vibe-pack-btn ${activeVibePackId === pk.id ? "active" : ""}" data-vibe-pack="${pk.id}" title="${escapeHTML(pk.desc)}">
+        <span class="vp-btn-name">${escapeHTML(pk.name)}</span>
+        <span class="vp-btn-desc">${escapeHTML(pk.desc)}</span>
+      </button>
+    `).join("");
+    if (!bar._bound) {
+      bar._bound = true;
+      bar.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-vibe-pack]");
+        if (!btn) return;
+        loadVibePack(btn.dataset.vibePack);
+      });
+    }
+  }
+
+  async function loadVibePack(packId) {
+    const pk = VIBE_PACKS.find((p) => p.id === packId);
+    if (!pk) return;
+    activeVibePackId = pk.id;
+    renderVibePacksBar();
+
+    const altarIds = pk.altar.filter((id) => spellMap.has(id));
+    fusionSlots = [altarIds[0] || null, altarIds[1] || null, altarIds[2] || null];
+    if (window.HexCast) {
+      HexCast.clearTray();
+      pk.stack.forEach((id) => {
+        const sp = spellMap.get(id);
+        if (sp) HexCast.addSpellToTray(sp, "standard");
+      });
+    }
+    HexSFX.fusionSecret();
+    spawnIncensePuffs(6);
+    renderFusionMat(true);
+    renderCastTray();
+    renderGrid();
+    if (window.HexCast) {
+      await HexCast.syncPocketAltar(currentFusionResult, fusionSlots);
+    }
+    showToast(`Loaded ${pk.name}: ${pk.stack.length} spells ready on Altar & WarRoom!`);
   }
 
   function registerPWA() {
@@ -494,9 +586,12 @@ const HexApp = (() => {
           </div>
 
           <div class="card-body">
+            <p class="card-plain-lead">${escapeHTML(sp.teachBack)}</p>
+            <div class="card-pro-tag">
+              <span class="card-pro-lbl">PRO</span>
+              <span>${escapeHTML(sp.proTerm)}</span>
+            </div>
             ${sp.visualDemo ? `<div class="card-visual-cue">${escapeHTML(sp.visualDemo)}</div>` : ""}
-            <div class="card-pro-term">${escapeHTML(sp.proTerm)}</div>
-            <p class="card-teachback">${escapeHTML(sp.teachBack)}</p>
             <div class="card-apps">
               <span class="intent-tag ${intentKey}">${INTENT_LABELS[intentKey] || "FX"}</span>
               ${(sp.apps || []).map((a) => `<span class="app-tag">${escapeHTML(a)}</span>`).join("")}
@@ -1064,7 +1159,8 @@ const HexApp = (() => {
             <span>${costGems(sp.cost)}</span>
           </div>
           <h2 class="outcome-title" style="font-size:1.25rem;">${escapeHTML(sp.name)}</h2>
-          <div class="card-pro-term" style="font-size:0.78rem;margin-top:3px;">${escapeHTML(sp.proTerm)}</div>
+          <p style="margin:5px 0 3px;color:#fff7ea;font-size:0.94rem;font-weight:600;line-height:1.4;">${escapeHTML(sp.teachBack)}</p>
+          <div class="card-pro-tag" style="margin-top:2px;"><span class="card-pro-lbl">PRO TERM</span><span>${escapeHTML(sp.proTerm)}</span></div>
         </div>
         <button class="drawer-close" id="btn-close-modal" type="button" aria-label="Close">&times;</button>
       </div>
@@ -1075,12 +1171,7 @@ const HexApp = (() => {
       ${sp.visualDemo ? `<div class="card-visual-cue" style="margin-top:8px;">${isWipe ? "DRAG LEFT / RIGHT TO COMPARE · " : ""}${escapeHTML(sp.visualDemo)}</div>` : ""}
 
       <div class="drawer-section">
-        <div class="drawer-label">Plain-English Teach-Back</div>
-        <p style="margin:0;color:var(--bone);font-size:0.9rem;">${escapeHTML(sp.teachBack)}</p>
-      </div>
-
-      <div class="drawer-section">
-        <div class="drawer-label">Intensity Dial (Cast Default)</div>
+        <div class="drawer-label">How Strong? (Intensity Dial)</div>
         <div class="intensity-tabs">
           <button class="intensity-btn" data-int="subtle" type="button">SUBTLE (25%)</button>
           <button class="intensity-btn active" data-int="standard" type="button">STANDARD</button>
