@@ -2,7 +2,7 @@
 
 - **Last Updated:** 2026-12-14
 - **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
-- **Active Version:** v5.0 (300 Pro Spells across 6 Binder Tabs [50 each] + 85 Secret Fusion Rituals [40 Order-Locked] + 60fps Delegated Batch Grid + Reusable xxxHOLiC Anime Preview Primitives + Direct 1/2/3 Slot Buttons + Manual Draggable 50% RAW/FX Wipes + Resolve 21.2.2 Live Cast)
+- **Active Version:** v6.0 (400 Pro Spells across 8 Binder Tabs [50 each] + 120 Secret Fusion Rituals [60 Order-Locked] + `words-diff` RAW/FX Text Wipes + `music-wave` EQ/BPM Wipes + 60fps Delegated Batch Grid + xxxHOLiC Anime Layered Plates + Direct 1/2/3 Slot Buttons + Manual Draggable 50% RAW/FX Wipes + Resolve 21.2.2 Live Cast)
 - **Vault Totals:**
   - `VIDEO & VFX`: 50
   - `EDIT STYLES`: 50
@@ -10,14 +10,16 @@
   - `PHOTO & PS`: 50
   - `CAMERA`: 50
   - `3D`: 50
-  - **Total Spells:** 300 (0 validation errors, 0 broken synergies, 0 em/en dashes)
-  - **Secret Fusion Rituals:** 85 (40 order-locked including 12 new reversible cross-realm SWAP pairs; 0 broken ingredient IDs)
-- **Performance Architecture (60fps at 300 Cards):**
-  - Event delegation on `#spell-grid` (cuts ~1,500 per-card listeners down to 4 delegated handlers)
-  - Progressive 30-card batch rendering with automatic `IntersectionObserver` bottom sentinel (`rootMargin: 900px`) + `content-visibility: auto` + `body.is-scrolling` animation freezer
-  - Pre-indexed `sp._search` strings + 75ms debounced search + live school sub-filter count pills inside every 50-card tab
-  - Searchable 85-ritual Secret Compendium modal
-  - Service worker cache bumped to `hex-deck-v13`
+  - `SCRIPTS & CAPTIONS` (`words`): 50
+  - `MUSIC & SOUND` (`music`): 50
+  - **Total Spells:** 400 (0 validation errors, 0 broken synergies, 0 em/en dashes, zero 2slimey, zero AI music gen)
+  - **Secret Fusion Rituals:** 120 (60 order-locked including 22 reversible cross-realm SWAP pairs; 0 broken ingredient IDs)
+- **Performance Architecture (60fps at 400 Cards):**
+  - Event delegation on `#spell-grid` + progressive 30-card batch rendering via `IntersectionObserver` + `content-visibility: auto` + `body.is-scrolling` animation freezer
+  - Explicit `.vp-before-pane` (`z-index: 1`) / `.vp-after-pane` (`z-index: 2`) stacking isolation so `words-diff` and `music-wave` RAW | FX wipes slice razor-clean across the sculpted xxxHOLiC frames
+  - 2-row wrapped binder divider tabs on desktop so all 8 tabs + `ALL` + `FAVS` stay visible without clipping
+  - Searchable 120-ritual Secret Compendium modal
+  - Service worker cache bumped to `hex-deck-v14`
 - **Self-Play Proof (2026-12-14):**
-  - `scripts/validate_vault.py`: PASSED (300 spells, 50/tab, 85 rituals, 0 errors, 0 warnings).
-  - Headless Chrome CDP verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with **0 console errors** and **0 failed HTTP requests**: all 6 tabs report exact `50` counts, `ALL` reports `300`, school sub-filters filter cleanly (`Lighting (16)`), live Fusion Altar `SWAP` switches `MIDNIGHT NOIR VENETIAN` <-> `SLATTED CATHEDRAL WALL`, and screenshots visually verified.
+  - `scripts/validate_vault.py`: PASSED (400 spells, exact 50/tab across 8 tabs, 120 rituals, 0 errors, 0 warnings).
+  - Headless Chrome CDP verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with **0 console errors** and **0 failed HTTP requests**: all 8 tabs report exact `50` counts, `ALL` reports `400`, `RITUALS 0/120`, `words-diff` slider wipes cleanly (`28%`), `music-wave` renders EQ/BPM plates, live Fusion Altar `SWAP` switches `CARTIFIED CUTE GOTH CAPTION` <-> `KAWAII OPIUM CORRUPTION`, and screenshots visually verified.

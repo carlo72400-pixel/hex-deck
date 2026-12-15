@@ -151,27 +151,29 @@
 /* === PHYSICAL DIE-CUT SCHOOL BINDER DIVIDER TABS === */
 .binder-dividers {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-end;
   gap: 4px;
   padding: 0 12px 0 30px;
-  overflow-x: auto;
-  scrollbar-width: none;
   position: relative;
   z-index: 5;
   margin-bottom: -2px;
 }
 .binder-dividers::-webkit-scrollbar { display: none; }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .binder-dividers {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     padding: 0 6px 0 14px;
   }
 }
 
 .binder-tab {
   position: relative;
-  min-height: 40px;
-  padding: 6px 12px 7px;
+  min-height: 36px;
+  padding: 5px 9px 6px;
   border-radius: 10px 14px 0 0;
   border: 1.5px solid rgba(255, 255, 255, 0.22);
   border-bottom: none;
