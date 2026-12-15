@@ -110,15 +110,16 @@ body.is-scrolling .cast-orb-btn {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   background: #140d1d;
   border: 1.5px solid #f7d27a;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.95), 0 0 8px rgba(243, 196, 95, 0.45);
   display: grid;
   place-items: center;
-  font-size: 0.52rem;
+  font-size: 0.62rem;
+  font-weight: 800;
   color: #f7d27a;
 }
 
@@ -144,7 +145,7 @@ body.is-scrolling .cast-orb-btn {
   color: #f7d27a;
 }
 
-/* Interactive Range Input Inside Drawer Preview */
+/* Interactive Range Input on Every Card + Altar + Drawer Preview */
 .vp-range-slider {
   position: absolute;
   inset: 0;
@@ -153,6 +154,7 @@ body.is-scrolling .cast-orb-btn {
   margin: 0;
   opacity: 0;
   cursor: ew-resize;
+  touch-action: pan-y;
   z-index: 15;
 }
 

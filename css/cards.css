@@ -317,7 +317,7 @@
 .intent-tag.grade { background: rgba(243, 196, 95, 0.14); border-color: rgba(243, 196, 95, 0.48); color: #fae09e; }
 
 .card-actions {
-  padding: 7px 9px 8px;
+  padding: 7px 9px 9px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -328,37 +328,66 @@
   background: linear-gradient(180deg, #130c1b, #08050d);
 }
 
-.card-drag-cue {
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
-  color: rgba(247, 210, 122, 0.78);
+.card-slot-group {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
-.card-quick-slot {
-  height: 28px;
-  padding: 0 9px;
-  border-radius: 4px;
+.card-slot-lbl {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--slate);
+  margin-right: 2px;
+}
+
+.card-slot-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  border: 1px solid rgba(217, 167, 74, 0.38);
+  background: linear-gradient(180deg, #251731, #120b1a);
+  color: var(--bone);
+  box-shadow: var(--bevel-top), var(--bevel-btm);
+  display: grid;
+  place-items: center;
+  transition: all 0.14s;
+}
+.card-slot-num:hover {
+  border-color: var(--gold-bright);
+  color: #fff6e6;
+  transform: translateY(-1px);
+}
+.card-slot-num.active {
+  border-color: var(--emerald);
+  background: linear-gradient(180deg, rgba(68, 232, 166, 0.34), rgba(14, 42, 32, 0.94));
+  color: #b4ffe0;
+  box-shadow: 0 0 12px rgba(68, 232, 166, 0.45);
+}
+
+.card-cast-mini {
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   border: 1px solid rgba(217, 167, 74, 0.36);
-  background: linear-gradient(180deg, #24172e, #120b1a);
-  color: var(--bone);
+  background: linear-gradient(180deg, #2a1426, #140914);
+  color: var(--gold-bright);
   flex-shrink: 0;
   transition: all 0.14s;
 }
-.card-quick-slot:hover { border-color: var(--gold-bright); color: #fff6e6; }
-.card-quick-slot.fuse-active {
-  border-color: var(--emerald);
-  background: linear-gradient(180deg, rgba(68, 232, 166, 0.26), rgba(14, 40, 30, 0.9));
-  color: var(--emerald);
+.card-cast-mini:hover { border-color: var(--gold-bright); color: #fff6e6; }
+.card-cast-mini.cast-active {
+  border-color: var(--gold-bright);
+  background: linear-gradient(180deg, #b01e41, #5a0d22);
+  color: #fff6e6;
 }

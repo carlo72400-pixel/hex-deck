@@ -353,9 +353,9 @@ window.HexPreview = (() => {
       `;
     }
 
-    const modeClass = interactive ? "mode-wipe manual-split" : "mode-wipe auto-sweep";
+    // Always manual user-draggable RAW | FX comparison (starts clean at 50%, zero distracting auto-sweep!)
     return `
-      <div class="vp-stage ${modeClass} ${motionClasses.join(" ")}" style="--split:${splitPct}%;">
+      <div class="vp-stage mode-wipe manual-split ${motionClasses.join(" ")}" style="--split:${splitPct}%;">
         <div class="vp-pane vp-before-pane">
           <img class="vp-plate-img" src="${plate.base}" style="object-position:${plate.pos};${beforeFilterCSS}" alt="" loading="lazy" />
           ${hasDefringeBefore && plate.subject ? `<img class="vp-subject-cutout vp-fx-defringe-before" src="${plate.subject}" style="object-position:${plate.pos};" alt="" />` : ""}
@@ -368,7 +368,7 @@ window.HexPreview = (() => {
         <span class="vp-corner-tag raw">RAW</span>
         <span class="vp-corner-tag fx">FX</span>
         <div class="vp-wipe-line"><div class="vp-wipe-knob">↔</div></div>
-        ${interactive ? `<input class="vp-range-slider" type="range" min="8" max="92" value="${splitPct}" aria-label="Drag to compare Before and After" />` : ""}
+        <input class="vp-range-slider" type="range" min="6" max="94" value="${splitPct}" aria-label="Drag left or right to compare RAW and FX" />
       </div>
     `;
   }
