@@ -8,6 +8,7 @@ const HexApp = (() => {
   let activeRealm = "all";
   let activeIntent = "all";
   let activeSchool = "all";
+  let active3DEngine = "all"; // all | blender | unreal | both
   let searchQuery = "";
   let showBanned = false;
   let fusionSlots = [null, null, null];
@@ -288,6 +289,7 @@ const HexApp = (() => {
       HexSFX.click();
       activeRealm = btn.dataset.realm;
       activeSchool = "all";
+      active3DEngine = "all";
       document.querySelectorAll(".binder-tab").forEach((t) => {
         t.setAttribute("aria-selected", t === btn ? "true" : "false");
       });
@@ -492,7 +494,21 @@ const HexApp = (() => {
       activeSchool = "all";
     }
     const wrap = $("school-chips");
-    wrap.innerHTML = schools.map((sc) => {
+    let engHtml = "";
+    if (activeRealm === "3d") {
+      const engDefs = [
+        ["all", "ALL 3D"],
+        ["blender", "🧊 BLENDER 5.2/5.3"],
+        ["unreal", "⚡ UNREAL 5.8"],
+        ["both", "✦ BLENDER + UNREAL"]
+      ];
+      engHtml = engDefs.map(([k, lbl]) => `
+        <button class="school-chip ${active3DEngine === k ? "active" : ""}" data-3d-engine="${k}" type="button">
+          ${lbl}
+        </button>
+      `).join("");
+    }
+    wrap.innerHTML = engHtml + schools.map((sc) => {
       const n = sc === "all" ? pool.length : counts.get(sc);
       const label = sc === "all" ? `ALL SCHOOLS (${n})` : `${escapeHTML(sc.toUpperCase())} (${n})`;
       return `
@@ -502,7 +518,16 @@ const HexApp = (() => {
       `;
     }).join("");
 
-    wrap.querySelectorAll(".school-chip").forEach((btn) => {
+    wrap.querySelectorAll("[data-3d-engine]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        HexSFX.click();
+        active3DEngine = btn.dataset["3dEngine"] || btn.getAttribute("data-3d-engine") || "all";
+        renderSchoolChips();
+        renderGrid();
+      });
+    });
+
+    wrap.querySelectorAll("[data-school]").forEach((btn) => {
       btn.addEventListener("click", () => {
         HexSFX.click();
         activeSchool = btn.dataset.school;
@@ -522,6 +547,14 @@ const HexApp = (() => {
       if (activeRealm !== "all" && activeRealm !== "favs" && s.realm !== activeRealm) return false;
       if (activeIntent !== "all" && s.intent !== activeIntent) return false;
       if (activeSchool !== "all" && s.school !== activeSchool) return false;
+      if (activeRealm === "3d" && active3DEngine !== "all") {
+        const appsStr = (s.apps || []).join(" ").toLowerCase();
+        const isBl = appsStr.includes("blender");
+        const isUe = appsStr.includes("unreal") || appsStr.includes("vplab") || appsStr.includes("niagara") || appsStr.includes("mrq") || appsStr.includes("sequencer");
+        if (active3DEngine === "blender" && !isBl) return false;
+        if (active3DEngine === "unreal" && !isUe) return false;
+        if (active3DEngine === "both" && !(isBl && isUe)) return false;
+      }
       if (searchQuery && !(s._search || "").includes(searchQuery)) return false;
       return true;
     });

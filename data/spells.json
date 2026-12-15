@@ -10902,37 +10902,38 @@
   {
     "id": "3d-triplanar-concrete",
     "code": "3D-23",
-    "name": "TRI-PLANAR CONCRETE / BRICK",
-    "proTerm": "Zero-UV Seamless Box-Mapped Architectural Surface",
-    "teachBack": "Projects concrete, gothic stone, or brick textures seamlessly from X/Y/Z axes so kitbashed walls and arches have zero ugly UV stretching.",
+    "name": "FAB FREE KITBASH RELIGHT",
+    "proTerm": "Fab Standard Megascans + Real Asset Kitbash Relighting",
+    "teachBack": "Builds real stone halls, stages, and gritty props from free Fab Megascans and Poly Haven assets, then relights them dark and moody.",
     "realm": "3d",
-    "school": "Shaders & NPR",
+    "school": "Blender & Unreal World",
     "rarity": "common",
     "cost": 1,
     "apps": [
-      "Blender",
-      "Unreal 5.8"
+      "Unreal 5.8",
+      "Blender 5.3",
+      "Fab"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-matcap",
     "stackLayer": "td-triplanar",
-    "whenToUse": "Rapidly dressing dark alleyways, cathedral walls, brutalist stages, and UE5/Blender sets without wasting hours unwrapping UVs.",
-    "whenToSkip": "Use strictly on static environment architecture; hero animated characters still require proper UV maps.",
+    "whenToUse": "When you want realistic, grounded 3D environments built from real legal assets (never AI 3D meshes).",
+    "whenToSkip": "Always physics-settle loose props with gravity before rendering and get Gio OK before downloading large packs.",
     "intensities": {
       "subtle": "Clean Object-coordinate Box Projection on a single background wall.",
       "standard": "Blender Image Texture Box Projection (Blend 0.22) + subtle world-space grime Noise breakup so tiling vanishes.",
       "harder": "Full wet gothic stone shader: tri-planar concrete albedo + bump + puddle roughness mask on ground planes."
     },
-    "recipe": "Blender 5.3: Texture Coordinate (Object) -> Image Texture set to Box (Blend 0.2) -> multiply subtle large-scale Noise Texture for organic dirt breakup + Bump.",
+    "recipe": "Pull free Fab Standard Megascans or CC0 Poly Haven props into VPLab/Import/<set>/, physics-settle loose props in Blender, export world-baked GLB, and relight with practical fixtures.",
     "synergies": [
       "3d-gothic-cathedral",
       "3d-bevel-edgewear",
       "3d-shadow-catcher"
     ],
     "intent": "fix",
-    "visualDemo": "Seamless UV-free stone and concrete mapping across kitbashed walls",
+    "visualDemo": "Default gray blocks -> Real stone & metal kitbashed room lit with warm lamps",
     "previewSpec": {
       "mode": "wipe",
       "afterFilter": "contrast(1.18) saturate(0.82)",
@@ -11023,38 +11024,37 @@
   {
     "id": "3d-fog-card-stack",
     "code": "3D-26",
-    "name": "3D FOG CARD DEPTH STACK",
-    "proTerm": "Lightweight Z-Layered Drifting Mist Planes",
-    "teachBack": "Stages 3 to 5 translucent drifting smoke cards at staggered Z-depths inside Blender, UE5, or Fusion for massive cinematic atmosphere at tiny GPU cost.",
+    "name": "LUMEN NIGHT MOOD & FOG",
+    "proTerm": "UE 5.8 Lumen GI + ExponentialHeightFog Volumetric",
+    "teachBack": "Turns a flat dark 3D room into a moody night set with soft bounce light from lamps and glowing volumetric fog beams.",
     "realm": "3d",
-    "school": "3D Compositing",
+    "school": "Unreal 5.8 Stage",
     "rarity": "common",
     "cost": 1,
     "apps": [
-      "Blender",
-      "Fusion",
-      "Unreal 5.8"
+      "Unreal 5.8",
+      "VPLab"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "depth-fog",
     "stackLayer": "td-fogcards",
-    "whenToUse": "M3 Air friendly moody sets, cathedral hallways, haunted graveyards, and 2.5D parallax depth scenes.",
-    "whenToSkip": "Keep opacity low (10-25% per card) and feather edges softly so you never see hard rectangular card borders.",
+    "whenToUse": "Night club sets, CRT Cathedral, Whiterun 3 AM, or any dark Unreal 5.8 scene that feels flat.",
+    "whenToSkip": "Never enable heavy multi-bounce Lumen alongside an ffmpeg encode on the fanless M3 Air.",
     "intensities": {
       "subtle": "2 slow-drifting low-opacity mist cards floating behind a 3D hero.",
       "standard": "4 Z-staggered drifting fog cards tinted to match practical venue lights with soft Z-depth fade.",
       "harder": "Full parallax cathedral mist stack drifting cleanly as the 3D camera pushes past foreground pillars."
     },
-    "recipe": "Blender / Fusion 3D: place 3-5 ImagePlane3D cards with real soft smoke alpha at staggered Z distances, animate slow opposite X drift, blend Screen 18%.",
+    "recipe": "Unreal 5.8 VPLab: enable ExponentialHeightFog Volumetric Fog (extinction 0.015), turn viewport throttle off before capture, and motivate light from practical lanterns or CRT screens. Zero AI 3D meshes.",
     "synergies": [
       "vfx-ai-depth-fog",
       "3d-volumetric-godray",
       "3d-gothic-cathedral"
     ],
     "intent": "vfx",
-    "visualDemo": "M3-friendly Z-layered mist cards delivering instant atmospheric depth",
+    "visualDemo": "Flat dark 3D room -> Glowing Lumen bounce light + thick moonlight beams",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "depth-fog"
@@ -11302,38 +11302,38 @@
   {
     "id": "3d-spark-trail",
     "code": "3D-33",
-    "name": "NIAGARA / FUSION SPARKS",
-    "proTerm": "Velocity-Streaked Metallic Sparks & Kinetic Trails",
-    "teachBack": "Emits crisp glowing metallic sparks or neon light ribbons trailing off moving props, gestures, or 3D weapons with real gravity bounce.",
+    "name": "NIAGARA ASH, RAIN & SPARKS",
+    "proTerm": "UE 5.8 Niagara GPU Particle Emitter (Ash / Rain / Sparks)",
+    "teachBack": "Adds real falling rain streaks, slow drifting gothic ash, or bright sparks floating in front of your 3D camera.",
     "realm": "3d",
-    "school": "3D Compositing",
+    "school": "Unreal 5.8 Stage",
     "rarity": "rare",
     "cost": 2,
     "apps": [
       "Unreal 5.8",
-      "Fusion",
-      "Blender"
+      "Niagara",
+      "Fusion"
     ],
     "stageOrder": 4,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-particles",
     "stackLayer": "td-sparks",
-    "whenToUse": "Action-comedy RELIQUARY promos, guitar-smash climaxes, UE5 VPLab stage drops, and hyper-kinetic transitions.",
-    "whenToSkip": "Keep bursts brief and motivated by real physical impact or motion (never constant fireworks across a whole video).",
+    "whenToUse": "To make a still 3D set or avatar clip feel alive with real weather and depth.",
+    "whenToSkip": "Skip if particles cover the character face or flash faster than 3 pulses per second.",
     "intensities": {
       "subtle": "Tiny subtle spark kiss flashing off a metallic title slam.",
       "standard": "UE5 Niagara / Fusion 3D pEmitter burst with real velocity stretch, gravity arc, and floor collision bounce.",
       "harder": "Full anime-action kinetic ribbon + metallic spark shower synced dead-on a beat drop."
     },
-    "recipe": "UE5 Niagara Ribbon/Sprite Emitter or Fusion pEmitter (Velocity stretch ON, pDirectionalForce gravity, pBounce floor) -> render alpha pass -> Resolve glow.",
+    "recipe": "Unreal 5.8: spawn a lightweight Niagara GPU emitter in front of the CineCamera with slow downward drag for rain or gentle upward curl noise for glowing ash. Render via MRQ with throttle off.",
     "synergies": [
       "3d-rigid-shatter",
       "3d-emissive-neon",
       "vid-dctl-starglow"
     ],
     "intent": "vfx",
-    "visualDemo": "Gravity-driven metallic sparks streaking off kinetic impacts",
+    "visualDemo": "Empty dark air -> Drifting glowing ash embers & rain streaks in 3D depth",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "td-particles",
@@ -11503,37 +11503,38 @@
   {
     "id": "3d-mixamo-retarget",
     "code": "3D-38",
-    "name": "MIXAMO RETARGET SWAGGER",
-    "proTerm": "Clean Humanoid Retarget + Clamped 1-DOF Hands",
-    "teachBack": "Transfers cool underground-rap stances, walk cycles, and hip-hop grooves onto custom VRM/Blender rigs with clamped anatomical finger curl (zero splayed hands).",
+    "name": "MIXAMO & MOCAP RETARGET",
+    "proTerm": "Blender / UE 5.8 Retarget Override Sets (Mixamo + Game Anim Sample)",
+    "teachBack": "Puts real hip-hop stances, walk cycles, and body movement onto your custom 3D avatar without stiff hand-keyed poses.",
     "realm": "3d",
-    "school": "Character & World",
+    "school": "Blender & Unreal World",
     "rarity": "common",
     "cost": 1,
     "apps": [
-      "Blender",
-      "Unreal 5.8"
+      "Blender 5.3",
+      "Unreal 5.8",
+      "Mixamo"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-spring-bone",
     "stackLayer": "td-retarget",
-    "whenToUse": "Rapidly animating YOU, VAMPED or YORUNE avatars with tough cool swagger (never cutesy dances for Gio's avatar).",
-    "whenToSkip": "ALWAYS verify thumb chirality and clamp fingers to 1-DOF anatomical curl + run a 1:1 macro hand/prop clip audit.",
+    "whenToUse": "Anytime a 3D character needs believable swagger, idle breathing, or performance movement.",
+    "whenToSkip": "Always use one real motion clip per character; never hand-key fake walk cycles.",
     "intensities": {
       "subtle": "Subtle cool idle breathing & head-nod loop for talking-head VAMP TV takes.",
       "standard": "Blender Rokoko/Auto-Rig retarget from Mixamo/mocap -> locked 1-DOF finger curl -> clean seamless hip-hop loop.",
       "harder": "Full choreographed multi-clip NLA blend (idle -> swagger walk -> mic stance) with zero foot sliding."
     },
-    "recipe": "Blender 5.3: retarget humanoid skeleton in NLA Editor, bake clean root motion, clamp finger bones strictly to 1-DOF X-curl, visually inspect hands at 1:1 zoom.",
+    "recipe": "Import Mixamo FBX or free UE 5.8 Game Animation Sample clip, retarget onto VRM/Blender rig with foot lock enabled, and bake clean keyframes before exporting GLB/FBX.",
     "synergies": [
       "3d-spring-bones",
       "3d-stepped-12fps",
       "3d-arkit-livelink"
     ],
     "intent": "cut",
-    "visualDemo": "Cool humanoid motion retarget with clean anatomical hand curl",
+    "visualDemo": "Stiff T-pose avatar -> Natural weight-shifted stance and smooth walk loop",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "td-spring-bone",
@@ -11623,37 +11624,38 @@
   {
     "id": "3d-bevel-edgewear",
     "code": "3D-41",
-    "name": "BEVEL & EDGE WEAR",
-    "proTerm": "Micro-Bevel Catchlights + Procedural Edge Scuff",
-    "teachBack": "Adds razor-fine 1-2mm bevels and subtle metallic edge wear to hard-surface 3D props so every edge catches realistic light instead of looking CG-sharp.",
+    "name": "SEQUENCER ZERO-SHAKE CAMERA RIG",
+    "proTerm": "UE 5.8 LevelSequence CineCamera Linear Dolly (Motion Blur 0)",
+    "teachBack": "Glides a virtual cinema camera smoothly through your 3D room on locked rails with zero fake camera shake.",
     "realm": "3d",
-    "school": "Character & World",
+    "school": "Unreal 5.8 Stage",
     "rarity": "common",
     "cost": 1,
     "apps": [
-      "Blender",
-      "Unreal 5.8"
+      "Unreal 5.8",
+      "Sequencer",
+      "Blender 5.3"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-matcap",
     "stackLayer": "td-bevel",
-    "whenToUse": "Every single built 3D prop (CRTs, cameras, stone arches, weapons, jewelry, console shells).",
-    "whenToSkip": "Nothing in the real world has a 0.000mm razor edge; even tiny 1mm bevels instantly double photorealism.",
+    "whenToUse": "Whenever you want real cinematic camera movement inside VPLab sets or Blender 5.3 scenes.",
+    "whenToSkip": "Never add camera shake or leave Motion Blur > 0 with MRQ temporal samples.",
     "intensities": {
       "subtle": "Subtle Bevel Modifier (2 segments, 1.5mm) catching realistic specular rim lines.",
       "standard": "Bevel Modifier + Weighted Normals + Pointiness/AO procedural edge-wear mask brightening scuffed metallic corners.",
       "harder": "Full battle-worn gothic iron relic: beveled chamfers, brushed silver scratches on edges, and dark dirt inside crevices."
     },
-    "recipe": "Blender 5.3: add Bevel Modifier (Width 0.002, Segments 2, Angle limit 30 deg) + Weighted Normal; in Shader use Geometry Pointiness/AO to drive subtle edge-wear roughness.",
+    "recipe": "Unreal 5.8 Sequencer: key CineCameraActor transform with linear interpolation every beat, set focal length 20mm or 60mm, post Motion Blur 0, and verify camera is outside all geometry.",
     "synergies": [
       "3d-liquid-mercury",
       "3d-triplanar-concrete",
       "3d-matcap-clay"
     ],
     "intent": "fix",
-    "visualDemo": "Realistic micro-bevels and scuffed edge highlights killing CG stiffness",
+    "visualDemo": "Static 3D frame -> Smooth locked 20mm/60mm push-in with crisp depth of field",
     "previewSpec": {
       "mode": "wipe",
       "afterFilter": "contrast(1.2)",
@@ -11664,37 +11666,38 @@
   {
     "id": "3d-diorama-tiltshift",
     "code": "3D-42",
-    "name": "DIORAMA TILT-SHIFT MINI",
-    "proTerm": "Macro Shallow-DOF Miniature World Framing",
-    "teachBack": "Shoots a built 3D street, stage, or room from an elevated telephoto angle with tight narrow focus plane so it looks like a hand-crafted tabletop miniature.",
+    "name": "VPLAB 3D SETS (CATHEDRAL / TV ROOM)",
+    "proTerm": "VPLab Pre-Built UE 5.8 Levels (L_Cathedral, L_TVRoom, L_Whiterun, L_BloodMoon)",
+    "teachBack": "Drops your avatar, prop, or camera straight into your own built Unreal 5.8 worlds (CRT Cathedral, TV Room, Whiterun 3 AM, Blood Moon).",
     "realm": "3d",
-    "school": "Character & World",
+    "school": "Unreal 5.8 Stage",
     "rarity": "rare",
     "cost": 1,
     "apps": [
-      "Blender",
-      "Unreal 5.8"
+      "Unreal 5.8",
+      "VPLab",
+      "Blender 5.3"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-isometric",
     "stackLayer": "td-diorama",
-    "whenToUse": "Cute/creepy ROOMS vignettes, album world teasers, site hero loops, and stylized location transitions.",
-    "whenToSkip": "Keep architectural scale clean and colors rich; overly flat grey scenes just look blurry instead of miniature.",
+    "whenToUse": "Talking-head avatar takes, music-video backdrops, or 3D transitions that need a real world fast.",
+    "whenToSkip": "Never use crosses on sets (keep stained glass abstract) and never stage files in Desktop/Documents/Downloads.",
     "intensities": {
       "subtle": "Subtle telephoto 85mm camera with f/2.0 DOF softening outer edges of a room.",
       "standard": "Elevated 100mm telephoto f/1.4 camera focused dead-center on a built miniature diorama block with cozy rim light.",
       "harder": "Full tabletop reliquary diorama: floating cutaway floor slab rotating gently with drifting dust motes."
     },
-    "recipe": "Blender 5.3: set Camera Focal Length 95-120mm elevated 35 deg, enable Depth of Field (F-Stop 1.4-1.8 focused on hero prop), boost subtle saturation + warm practicals.",
+    "recipe": "Open VPLab in UE 5.8 (MCP port 8000), load /Game/Cathedral/L_Cathedral or /Game/TVRoom/L_TVRoom, turn game view on, throttle off, and capture via ue_mcp.py or Movie Render Queue.",
     "synergies": [
       "3d-isometric-room",
       "3d-turntable-hero",
       "3d-dust-ember"
     ],
     "intent": "vibe",
-    "visualDemo": "Telephoto shallow-focus framing turning 3D worlds into hand-built minis",
+    "visualDemo": "Blank void -> Instant lit CRT Cathedral or 3 AM Whiterun set ready to film",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "td-isometric",
@@ -11704,37 +11707,38 @@
   {
     "id": "3d-isometric-room",
     "code": "3D-43",
-    "name": "ISOMETRIC ROOM CUTAWAY",
-    "proTerm": "Orthographic 2-Wall Cutaway Dollhouse World",
-    "teachBack": "Frames a built bedroom, CRT shrine, or recording studio in crisp orthographic isometric projection with two front walls cut away like a classic RPG map.",
+    "name": "GMOD WORKSHOP PARTY IMPORT",
+    "proTerm": "SteamCMD + GMA + SourceIO Blender ValveBiped Import",
+    "teachBack": "Brings free Gmod Workshop anime characters and club maps into Blender, fixes broken textures, and shoots on-camera flash party reels.",
     "realm": "3d",
-    "school": "Character & World",
+    "school": "Blender & Unreal World",
     "rarity": "rare",
     "cost": 2,
     "apps": [
-      "Blender",
-      "Unreal 5.8"
+      "Blender 5.3",
+      "SourceIO",
+      "Resolve"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-isometric",
     "stackLayer": "td-isoroom",
-    "whenToUse": "VAMP TV set showcases, GAME LAB level art, 0TP site hero graphics, and cozy gothic room loops.",
-    "whenToSkip": "Use a true Orthographic Camera at Rotation (54.736 deg, 0, 45 deg) so every diagonal stays razor-true isometric.",
+    "whenToUse": "Personal VAMPPSYCH meme reels, Gmod party carousels, and nostalgic internet crossovers.",
+    "whenToSkip": "Personal channel only: never use game rips from other studios on paid client work.",
     "intensities": {
       "subtle": "Clean single-corner cutaway desk/TV shrine with glowing CRT screen.",
       "standard": "True orthographic isometric room cutaway built in Blender with glowing practicals, cables, and cozy shadows.",
       "harder": "Full animated looping isometric shrine (flickering CRT, spinning vinyl, drifting incense, blinking LEDs)."
     },
-    "recipe": "Blender 5.3: set Camera Type = Orthographic, Rotation X=54.736 deg / Z=45 deg, build 2-wall cutaway floor slab with chunky bevel thickness and warm/cool practicals.",
+    "recipe": "Pull Workshop item via anonymous SteamCMD, extract GMA, import via SourceIO (keep visible bodygroups only, scale x4/3), rebuild Principled/cel shaders, pose on ValveBiped, shoot with on-camera flash.",
     "synergies": [
       "3d-diorama-tiltshift",
       "3d-emissive-neon",
       "3d-ps1-affine"
     ],
     "intent": "vibe",
-    "visualDemo": "True orthographic isometric 2-wall cutaway room like a dark RPG map",
+    "visualDemo": "Broken pink/black Source map -> Clean posed anime party scene with club flash",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "td-isometric",
@@ -11744,36 +11748,38 @@
   {
     "id": "3d-lowpoly-sprite",
     "code": "3D-44",
-    "name": "3D-TO-PIXEL SPRITE BAKE",
-    "proTerm": "Built 3D Rig Rendered to Crisp 96x96 Pixel Sprites",
-    "teachBack": "Renders an animated low-poly Blender character under Constant cel shading at crisp low resolution (no anti-aliasing) to generate genuine retro game sprites.",
+    "name": "3D-TO-PIXEL SPRITE PASS",
+    "proTerm": "Blender 5.3 Constant Cel Low-Res Orthographic Sprite Sheet Bake",
+    "teachBack": "Turns a built animated 3D Blender character into crisp retro PS1/GBA pixel sprites you can drop into games or edits.",
     "realm": "3d",
-    "school": "Character & World",
+    "school": "Blender & Unreal World",
     "rarity": "mythic",
     "cost": 2,
     "apps": [
-      "Blender"
+      "Blender 5.3",
+      "VAMP-8",
+      "Resolve"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "td-ps1-snap",
     "stackLayer": "td-spritebake",
-    "whenToUse": "VAMP-8 / GAME LAB / CHOP SHOP retro 2D/3D hybrid games, site mascots, and Y2K UI icons.",
-    "whenToSkip": "Set Filter Size to 0.01px (disable anti-aliasing blur) so every single sprite pixel silhouette stays razor sharp.",
+    "whenToUse": "Retro game art, VAMP-8 / GAME LAB characters, or nostalgic HUD stickers in reels.",
+    "whenToSkip": "Always build the 3D model in Blender first (zero AI-generated 3D meshes).",
     "intensities": {
       "subtle": "Static 64x64 or 96x96 crisp cel-shaded mascot icon with clean alpha.",
       "standard": "8-frame animated Blender-to-pixel walk/idle sprite sheet rendered at 96x96 with 0.01px pixel filter + RGB555 palette.",
       "harder": "Full 8-direction isometric retro RPG sprite sheet automated cleanly via Python bpy render loop."
     },
-    "recipe": "Blender 5.3: Standard view transform, Constant 2-tone cel + inverted-hull ink, Render 96x96px, Film Filter Size = 0.01px, Transparent ON -> pack clean PNG sprite sheet.",
+    "recipe": "Blender 5.3: apply Constant 2-tone cel shader, set Film Filter Size to 0.01px (no blur), render transparent PNG frames at 128px or 256px height, and pack into a clean sprite sheet.",
     "synergies": [
       "3d-2tone-anime",
       "3d-ps1-affine",
       "3d-crt-dither"
     ],
     "intent": "vfx",
-    "visualDemo": "Crisp anti-alias-free pixel sprites baked straight from built 3D rigs",
+    "visualDemo": "3D Blender model -> Crisp pixel-art animated sprite sheet with sharp edges",
     "previewSpec": {
       "mode": "wipe",
       "afterFilter": "contrast(1.3)",
@@ -11944,37 +11950,38 @@
   {
     "id": "3d-mrq-sequencer",
     "code": "3D-49",
-    "name": "SEQUENCER MOVIE RENDER",
-    "proTerm": "Unreal Engine 5.8 MRQ Clean 16-Bit Master Render",
-    "teachBack": "Exports crisp anti-aliased 5:4 or 9:16 video/PNG masters straight out of Unreal Engine 5.8 VPLab via Movie Render Queue ready for Resolve's final grade.",
+    "name": "MOVIE RENDER QUEUE 4K MASTER",
+    "proTerm": "UE 5.8 Movie Render Queue (MRQ) PIE Anti-Aliased 4K PNG",
+    "teachBack": "Renders super-clean 4K or 9:16 video frames straight out of Unreal Engine 5.8 ready for your final color pass in Resolve.",
     "realm": "3d",
-    "school": "3D Compositing",
+    "school": "Unreal 5.8 Stage",
     "rarity": "rare",
     "cost": 2,
     "apps": [
       "Unreal 5.8",
-      "Resolve"
+      "MRQ",
+      "Resolve 21.2"
     ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
     "previewType": "usd-hydra",
     "stackLayer": "td-mrq",
-    "whenToUse": "Finalizing YOU, VAMPED clips, YORUNE stages, and UE5 virtual sets before DaVinci Resolve's last pass.",
-    "whenToSkip": "Run UE5 solo (close Resolve/Blender first on 24 GB M3 Air) and use Spatial 1 / Temporal 8 AA so renders stay cool and clean.",
+    "whenToUse": "Final delivery renders from VPLab sets before finishing color and grain in DaVinci Resolve 21.2.",
+    "whenToSkip": "Start from frame 1 in a fresh folder, keep Motion Blur 0, and run one heavy render at a time on M3 Air.",
     "intensities": {
       "subtle": "Fast 1080p Temporal-4 preview master for WarRoom OS review.",
       "standard": "UE5.8 Sequencer + Movie Render Queue (PNG 16-bit or ProRes, Temporal 8 AA, Game Overrides) feeding straight into Resolve.",
       "harder": "Full multi-pass EXR/PNG master with clean motion blur + console warm-up frames for zero Lumen flicker."
     },
-    "recipe": "UE5.8 VPLab: Sequencer -> Movie Render Queue -> Anti-Aliasing (Spatial 1, Temporal 8, Override AA ON), Warm-up 16 frames -> output PNG sequence -> Resolve final pass.",
+    "recipe": "Unreal 5.8 MRQ PIE executor: fresh tag folder under VPLab/Saved/MovieRenders/, frames [1, N], 4 temporal samples (1 for fast drafts), throttle off, then finish in DaVinci Resolve 21.2.",
     "synergies": [
       "3d-arkit-livelink",
       "3d-led-stage-wall",
       "r21-gen6-colorslice"
     ],
     "intent": "fix",
-    "visualDemo": "Clean anti-aliased UE5.8 Movie Render Queue handoff into Resolve",
+    "visualDemo": "Jagged viewport preview -> Razor-clean anti-aliased 4K frames for Resolve",
     "previewSpec": {
       "mode": "wipe",
       "overlay": "usd-hydra",
