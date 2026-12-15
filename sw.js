@@ -1,6 +1,6 @@
 /* HEX DECK v4 Offline-First PWA Service Worker (xxxHOLiC Anime Layered Plates + Drag-Drop + Order Fusion) */
 
-const CACHE_NAME = "hex-deck-v8";
+const CACHE_NAME = "hex-deck-v9";
 const ASSETS = [
   "./",
   "./index.html",

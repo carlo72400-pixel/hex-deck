@@ -611,5 +611,69 @@
       "Node 1 (BASE): Displace and Blend-If text directly into brick wall mortar.",
       "Node 2 (FINISH): Flare 35% Screen 35mm Film Burn across both wall and lettering."
     ]
+  },
+  {
+    "id": "rit-r21-interview-auto-polish",
+    "code": "R21-01",
+    "name": "AUTO-TIGHT INTERVIEW SPINE",
+    "subtitle": "Resolve 21.2 Dead-Air Trim -> -14 LUFS Lock",
+    "ordered": true,
+    "ingredients": [
+      "r21-ripple-silence",
+      "r21-lufs-normalize"
+    ],
+    "vibe": "Cuts all dead air FIRST so dialogue flows tight, THEN locks integrated loudness to -14 LUFS so IG/TikTok never crushes your voices.",
+    "executionPlan": [
+      "Node 1 (BASE): Resolve 21.2 RippleDeleteSilence trims pauses >0.45s with smooth 80ms breathing room.",
+      "Node 2 (FINISH): Resolve 21.2 NormalizeAudioLevel locks clean dialogue straight to -14.0 LUFS."
+    ]
+  },
+  {
+    "id": "rit-r21-photo-drop-native",
+    "code": "R21-02",
+    "name": "ZERO-WAIT PHOTO DELIVERY",
+    "subtitle": "Resolve 21 Photo Album -> 1:1 ROI Face Audit",
+    "ordered": true,
+    "ingredients": [
+      "r21-native-photo-album",
+      "r21-roi-face-audit"
+    ],
+    "vibe": "Builds a native Resolve 21 Photo Page album FIRST (no fake video timelines), THEN pulls instant 1:1 color-managed ROI face zooms straight to WarRoom OS.",
+    "executionPlan": [
+      "Node 1 (BASE): Import shoot DNGs 1-by-1 into Resolve 21 Native PhotoAlbum with Remote Version node tree.",
+      "Node 2 (AUDIT): ExportFrame ROI grabs 1:1 skin/blink close-ups straight into WarRoom OS with zero Deliver wait."
+    ]
+  },
+  {
+    "id": "rit-r21-shallow-noir-rack",
+    "code": "R21-03",
+    "name": "35MM ANAMORPHIC RACK NOIR",
+    "subtitle": "AI CineFocus Depth Bokeh -> Silver-Gelatin B&W",
+    "ordered": true,
+    "ingredients": [
+      "r21-ai-cinefocus",
+      "silver-gelatin"
+    ],
+    "vibe": "Melts the club background into shallow f/1.8 cinema bokeh FIRST, THEN crushes the whole frame into 1920s Silver-Gelatin B&W so the hero pops like medium-format film.",
+    "executionPlan": [
+      "Node 1 (BASE): Resolve 21 AI CineFocus isolates subject plane with natural f/1.8 bokeh falloff.",
+      "Node 2 (GRADE): Crush into Silver-Gelatin B&W monochrome with luminous silver highlights and Tri-X grain."
+    ]
+  },
+  {
+    "id": "rit-r21-compound-glitch-pack",
+    "code": "R21-04",
+    "name": "MODULAR RITUAL CONTAINER",
+    "subtitle": "Krokodove Fusion FX -> 21.2.2 CompoundClip Wrap",
+    "ordered": true,
+    "ingredients": [
+      "r21-krokodove-mograph",
+      "r21-compound-fx-pack"
+    ],
+    "vibe": "Builds procedural Krokodove vector/glitch motion FIRST, THEN seals it inside a 21.2.2 CompoundClip with color markers so you can drag, copy, or unpack it anywhere.",
+    "executionPlan": [
+      "Node 1 (VFX): Build procedural Krokodove motion graphics in Fusion 21.2.",
+      "Node 2 (CONTAINER): Wrap into a named 21.2.2 CompoundClip (HEX_*) with verified clip markers & instant DecomposeInPlace."
+    ]
   }
 ]

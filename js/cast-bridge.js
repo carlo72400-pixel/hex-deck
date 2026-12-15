@@ -326,6 +326,41 @@ window.HexCast = (() => {
     }
   }
 
+  async function castFusionToResolve21(activeFusion, wrapCompound = false) {
+    if (!activeFusion) return { ok: false, error: "No active fusion" };
+    const base = getWarRoomURL();
+    const pin = {
+      id: activeFusion.ritualId || `hex_${Date.now().toString().slice(-6)}`,
+      spell_id: activeFusion.ritualId || "",
+      spell_ids: (activeFusion.ingredients || []).map((s) => s.id),
+      spell_code: activeFusion.code || "HEX",
+      spell_name: activeFusion.name || "HEX RITUAL",
+      signal_chain: activeFusion.signalChain || (activeFusion.ingredients || []).map((s) => s.name).join(" → "),
+      execution_plan: activeFusion.executionPlan || [],
+    };
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 4500);
+      const res = await fetch(`${base}/api/studio/resolve/r21/cast`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ spell_pins: [pin], wrap_compound: Boolean(wrapCompound) }),
+        mode: "cors",
+        signal: ctrl.signal,
+      });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) {
+        return { ok: false, error: data.error || `HTTP ${res.status}` };
+      }
+      warRoomOnline = true;
+      return { ok: true, data };
+    } catch (err) {
+      warRoomOnline = false;
+      return { ok: false, error: err && err.name === "AbortError" ? "Timeout" : "WarRoom Offline" };
+    }
+  }
+
   async function syncPocketAltar(activeFusion, activeSlots) {
     const base = getWarRoomURL();
     const resolveSpellSummary = (id) => {
@@ -412,6 +447,41 @@ window.HexCast = (() => {
     }
   }
 
+  async function castFusionToResolve21(activeFusion, wrapCompound = false) {
+    if (!activeFusion) return { ok: false, error: "No active fusion" };
+    const base = getWarRoomURL();
+    const pin = {
+      id: activeFusion.ritualId || `hex_${Date.now().toString().slice(-6)}`,
+      spell_id: activeFusion.ritualId || "",
+      spell_ids: (activeFusion.ingredients || []).map((s) => s.id),
+      spell_code: activeFusion.code || "HEX",
+      spell_name: activeFusion.name || "HEX RITUAL",
+      signal_chain: activeFusion.signalChain || (activeFusion.ingredients || []).map((s) => s.name).join(" → "),
+      execution_plan: activeFusion.executionPlan || [],
+    };
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 4500);
+      const res = await fetch(`${base}/api/studio/resolve/r21/cast`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ spell_pins: [pin], wrap_compound: Boolean(wrapCompound) }),
+        mode: "cors",
+        signal: ctrl.signal,
+      });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) {
+        return { ok: false, error: data.error || `HTTP ${res.status}` };
+      }
+      warRoomOnline = true;
+      return { ok: true, data };
+    } catch (err) {
+      warRoomOnline = false;
+      return { ok: false, error: err && err.name === "AbortError" ? "Timeout" : "WarRoom Offline" };
+    }
+  }
+
   async function exportStateToClipboard() {
     return copyText(JSON.stringify(state, null, 2));
   }
@@ -464,6 +534,7 @@ window.HexCast = (() => {
     isWarRoomOnline: () => warRoomOnline,
     pushToWarRoom,
     syncPocketAltar,
+    castFusionToResolve21,
     exportStateToClipboard,
     importStateJSON
   };

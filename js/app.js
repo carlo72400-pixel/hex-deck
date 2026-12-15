@@ -832,8 +832,9 @@ const HexApp = (() => {
       </ol>
       <div class="outcome-actions">
         <button id="btn-cast-fusion" class="btn-rpg primary" type="button">+ ADD TO CAST</button>
-        <button id="btn-save-fusion-deck" class="btn-rpg mythic" type="button">SAVE DECK</button>
+        <button id="btn-cast-resolve21" class="btn-rpg mythic" type="button">⚡ CAST RESOLVE 21.2</button>
         <button id="btn-sync-pocket" class="btn-rpg" type="button">✦ SYNC POCKET ALTAR</button>
+        <button id="btn-save-fusion-deck" class="btn-rpg" type="button">SAVE DECK</button>
       </div>
     `;
 
@@ -848,6 +849,19 @@ const HexApp = (() => {
       HexCast.addFusionToTray(currentFusionResult);
       renderCastTray();
       showToast(`Charged Cast Orb with ${currentFusionResult.name}`);
+    });
+
+    $("btn-cast-resolve21").addEventListener("click", async () => {
+      if (!window.HexCast || !currentFusionResult) return;
+      HexSFX.cast();
+      showToast(`Casting ${currentFusionResult.name} straight to Resolve 21.2.2...`);
+      const res = await HexCast.castFusionToResolve21(currentFusionResult, false);
+      updateWarRoomHUD();
+      if (res.ok) {
+        showToast(`✓ Cast live onto Resolve timeline "${res.data?.timeline || "active"}"!`);
+      } else {
+        showToast(`Resolve 21.2: ${res.error}`);
+      }
     });
 
     $("btn-save-fusion-deck").addEventListener("click", () => {

@@ -2833,7 +2833,7 @@
       "mode": "wipe",
       "overlay": "curved-warp",
       "useSubjectCutout": true,
-      "label": "NIGHT SHIFT \u00b7 VAMPPSYCH"
+      "label": "NIGHT SHIFT · VAMPPSYCH"
     },
     "whenToUse": "Wrapping titles around heads like halos, matching wide 20mm/fisheye distortion, or framing carousel covers.",
     "whenToSkip": "Keep letter spacing wide enough on tight curves so letters never collide or become unreadable on phones.",
@@ -3171,5 +3171,380 @@
       "r21-gen6-colorslice",
       "pho-wb-skin-fence"
     ]
+  },
+  {
+    "id": "r21-compound-fx-pack",
+    "code": "R21-05",
+    "name": "COMPOUND FX WRAP",
+    "realm": "video",
+    "school": "Fusion & VFX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 3,
+    "proTerm": "Resolve 21.2.2 CompoundClip Container",
+    "teachBack": "Wraps a whole multi-layer ritual inside one toggleable Compound Clip so you can trim, mute, or unpack it non-destructively.",
+    "visualDemo": "Left: loose messy tracks | Right: clean nested 21.2.2 CompoundClip container",
+    "whenToUse": "When stacking 2 or 3 FX passes on one beat so your main Edit timeline stays clean.",
+    "whenToSkip": "Skip if you only need a single quick LUT on one clip.",
+    "recipe": "Resolve 21.2.2: Timeline.CreateCompoundClip -> GetCompoundClip() -> inner tracks + markers + DecomposeInPlace() anytime.",
+    "apps": [
+      "Resolve 21.2",
+      "Fusion"
+    ],
+    "intensities": {
+      "subtle": "Single-clip Compound wrapper with color tag + marker.",
+      "standard": "Multi-layer Ritual wrapped in named HEX_ CompoundClip with readback marker.",
+      "harder": "Nested CompoundClip + adjustment clip + Fusion comp inside one master block."
+    },
+    "synergies": [
+      "r21-krokodove-mograph",
+      "remjet-halation",
+      "crt-phosphor"
+    ],
+    "faceRisk": false,
+    "previewType": "krokodove",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.12) saturate(1.08)",
+      "overlay": "krokodove"
+    }
+  },
+  {
+    "id": "r21-export-contact-sheet",
+    "code": "R21-06",
+    "name": "ZERO-RENDER SHEET",
+    "realm": "video",
+    "school": "Story & Review",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "stageOrder": 2,
+    "proTerm": "Resolve 21.2 ExportThumbnails Grid",
+    "teachBack": "Spits out a crisp labelled contact sheet of your timeline straight from the viewer with zero Deliver queue waiting.",
+    "visualDemo": "9-frame color-managed contact sheet pushed straight into WarRoom OS",
+    "whenToUse": "Before any client or self-review pass to inspect pacing, shot variety, and color balance in 2 seconds.",
+    "whenToSkip": "Skip when you need full-motion MP4 playback.",
+    "recipe": "Resolve 21.2: Timeline.ExportThumbnails(frames, {columns:3, maxWidth:1920}) -> push to WarRoom OS.",
+    "apps": [
+      "Resolve 21.2",
+      "WarRoom OS"
+    ],
+    "intensities": {
+      "subtle": "6-frame 3x2 quick glance grid.",
+      "standard": "9-frame 3x3 labelled contact sheet at 1920px.",
+      "harder": "16-frame 4x4 full-edit beat map pushed to WarRoom OS."
+    },
+    "synergies": [
+      "r21-roi-face-audit",
+      "r21-native-photo-album"
+    ],
+    "faceRisk": false,
+    "previewType": "split-panels",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.1) brightness(1.04)",
+      "overlay": "split-panels"
+    }
+  },
+  {
+    "id": "r21-roi-face-audit",
+    "code": "R21-07",
+    "name": "1:1 ROI FACE ZOOM",
+    "realm": "photo",
+    "school": "Retouching",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 1,
+    "stageOrder": 6,
+    "proTerm": "Resolve 21.2 ExportFrame Normalized ROI",
+    "teachBack": "Crops a pixel-exact 1:1 close-up of eyes, skin, or edges straight out of Resolve's graded viewer without rendering the whole clip.",
+    "visualDemo": "Left: full frame | Right: 1:1 color-managed macro skin & blink proof",
+    "whenToUse": "Checking skin-tone fencing, noise reduction, blinks, or mask edges before final export.",
+    "whenToSkip": "Skip for wide landscape shots with no faces.",
+    "recipe": "Resolve 21.2: Timeline.ExportFrame(frame, {roiX:0.25, roiY:0.12, roiWidth:0.5, roiHeight:0.55}) -> WarRoom OS.",
+    "apps": [
+      "Resolve 21.2",
+      "WarRoom OS"
+    ],
+    "intensities": {
+      "subtle": "Wide upper-body crop (50% frame).",
+      "standard": "Tight head-and-shoulders ROI crop (35% frame).",
+      "harder": "1:1 eye/skin macro proof crop (20% frame)."
+    },
+    "synergies": [
+      "r21-native-photo-album",
+      "r21-ultranr-clean",
+      "r21-ai-blemish-clean"
+    ],
+    "faceRisk": false,
+    "previewType": "freq-sep",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "brightness(0.88) contrast(0.92)",
+      "afterFilter": "contrast(1.14) saturate(1.06)",
+      "overlay": "freq-sep"
+    }
+  },
+  {
+    "id": "r21-native-photo-album",
+    "code": "R21-08",
+    "name": "PHOTO PAGE ALBUM",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "grade",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 6,
+    "proTerm": "Resolve 21.2 Native PhotoAlbum Pipeline",
+    "teachBack": "Grades real shoot stills inside Resolve 21's dedicated Photo Page with albums, ratings, and Quick Export instead of fake 1-frame video timelines.",
+    "visualDemo": "Left: raw flat DNG still | Right: native Photo Page graded album export",
+    "whenToUse": "Every club, concert, or client photo drop graded in Resolve Studio 21.2.2.",
+    "whenToSkip": "Skip for motion video clips.",
+    "recipe": "Resolve 21.2: Import DNGs 1-by-1 -> CreatePhotoAlbumFromPhotos -> Remote Version tree -> RenderPhotosWithQuickExport.",
+    "apps": [
+      "Resolve 21.2",
+      "WarRoom OS"
+    ],
+    "intensities": {
+      "subtle": "Natural twin album with clean WB + shadow recovery.",
+      "standard": "Dual Natural + Creative VP LUT albums via Remote Versions.",
+      "harder": "Full shoot album + ExportThumbnails sheet + Quick Export JPG batch."
+    },
+    "synergies": [
+      "r21-roi-face-audit",
+      "r21-gen6-colorslice",
+      "silver-gelatin"
+    ],
+    "faceRisk": false,
+    "previewType": "gen6-colorslice",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "saturate(0.72) contrast(0.88)",
+      "afterFilter": "contrast(1.2) saturate(1.16) brightness(1.04)",
+      "overlay": "gen6-colorslice"
+    }
+  },
+  {
+    "id": "r21-ai-intellisearch",
+    "code": "R21-09",
+    "name": "AI INTELLISEARCH",
+    "realm": "video",
+    "school": "Story & Review",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 2,
+    "proTerm": "Resolve 21.2 Neural Semantic Clip Search",
+    "teachBack": "Lets you type what happens in a shot ('crowd jumping', 'neon sign', 'mic check') and pulls matching raw clips instantly without face-ID matching.",
+    "visualDemo": "Semantic clip indexing with Texas-safe identifyFaces=False lock",
+    "whenToUse": "Digging through 200+ raw Luna/FX6 party or interview clips to find exact B-roll beats fast.",
+    "whenToSkip": "Skip on tiny 5-clip projects where you can scrub faster by hand.",
+    "recipe": "Resolve 21.2: Folder.AnalyzeForIntellisearch(identifyFaces=False, isBetterMode=True) -> search Media Pool by scene/dialogue.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Faster mode scan on current selects bin only.",
+      "standard": "Better mode scan across shoot Media Pool (identifyFaces=False).",
+      "harder": "Full shoot Better mode + Extended AI Transcription dialogue search."
+    },
+    "synergies": [
+      "r21-ripple-silence",
+      "r21-export-contact-sheet"
+    ],
+    "faceRisk": false,
+    "previewType": "yolo",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.12)",
+      "overlay": "yolo",
+      "label": "MATCH 0.99"
+    }
+  },
+  {
+    "id": "r21-ai-cinefocus",
+    "code": "R21-10",
+    "name": "AI CINEFOCUS RACK",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "intent": "vfx",
+    "rarity": "mythic",
+    "cost": 2,
+    "stageOrder": 3,
+    "proTerm": "Resolve 21 Studio AI CineFocus Depth Bokeh",
+    "teachBack": "Creates creamy shallow-lens blur and focus racks AFTER the shoot by computing a real AI depth map from flat Luna or wide-lens footage.",
+    "visualDemo": "Left: deep sharp background | Right: subject razor sharp with creamy cinema bokeh",
+    "whenToUse": "When Luna Ultra's wide deep-focus sensor makes a busy club background fight your hero subject.",
+    "whenToSkip": "Skip on shots already filmed wide-open on FX6 with natural shallow DOF.",
+    "recipe": "Resolve 21 Color/FX: AI CineFocus -> pick subject focal plane -> set subtle f/2.0 aperture bokeh -> keep hair edges clean.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Gentle f/2.8 background falloff so room still reads.",
+      "standard": "f/1.8 cinema separation locking eyes razor sharp.",
+      "harder": "Keyframed foreground-to-background dream rack focus."
+    },
+    "synergies": [
+      "silver-gelatin",
+      "remjet-halation",
+      "r21-gen6-colorslice"
+    ],
+    "faceRisk": true,
+    "previewType": "depth-fog",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.12)",
+      "overlay": "depth-fog",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "r21-ai-blemish-clean",
+    "code": "R21-11",
+    "name": "AI SKIN TEXTURE FIX",
+    "realm": "photo",
+    "school": "Retouching",
+    "intent": "fix",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 4,
+    "proTerm": "Resolve 21 Studio AI Blemish Removal",
+    "teachBack": "Cleans stray skin blemishes or harsh flash hotspots on moving video or stills while keeping real skin pores intact (never plastic).",
+    "visualDemo": "Left: harsh flash hotspots | Right: clean natural skin with pores preserved",
+    "whenToUse": "Close-up interviews, portrait reels, or flash club shots needing clean natural skin fast.",
+    "whenToSkip": "Skip on no-AI client nights (use Photoshop Frequency Separation instead).",
+    "recipe": "Resolve 21 Studio Color: AI Blemish Removal at restrained 25-40% strength -> verify 1:1 ROI crop so pores stay real.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "20% gentle spot cleanup, 100% real texture.",
+      "standard": "35% balanced cleanup + shine tame under stage/flash light.",
+      "harder": "50% studio polish paired with subtle dodge/burn."
+    },
+    "synergies": [
+      "r21-roi-face-audit",
+      "r21-ultranr-clean"
+    ],
+    "faceRisk": true,
+    "previewType": "ultranr",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "contrast(1.22) saturate(1.18)",
+      "afterFilter": "contrast(1.06) saturate(1.0) brightness(1.03)",
+      "overlay": "ultranr"
+    }
+  },
+  {
+    "id": "r21-ripple-silence",
+    "code": "R21-12",
+    "name": "RIPPLE DEAD AIR",
+    "realm": "video",
+    "school": "Audio & Stems",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "stageOrder": 2,
+    "proTerm": "Resolve 21.2 RippleDeleteSilence",
+    "teachBack": "Automatically cuts out awkward pauses and dead air in interviews or voiceovers and slides the whole timeline tight with smooth padding.",
+    "visualDemo": "Trims silent gaps below -38 dB and ripples dialogue tight",
+    "whenToUse": "First pass on any sit-down interview, YouTube essay, or talking-head reel before adding B-roll.",
+    "whenToSkip": "Skip on music videos or dramatic pauses where silence is intentional.",
+    "recipe": "Resolve 21.2 Edit: TimelineItem.RippleDeleteSilence({thresholdDb:-38, minDurationSec:0.45, paddingSec:0.08}).",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Only remove long pauses (>0.8s) with 120ms breathing room.",
+      "standard": "Remove pauses >0.45s at -38 dB with 80ms smooth padding.",
+      "harder": "Fast social pace: trim pauses >0.28s with tight 45ms breath tails."
+    },
+    "synergies": [
+      "r21-lufs-normalize",
+      "r21-ai-intellisearch"
+    ],
+    "faceRisk": false,
+    "previewType": "cold-hook",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.06)",
+      "overlay": "cold-hook"
+    }
+  },
+  {
+    "id": "r21-lufs-normalize",
+    "code": "R21-13",
+    "name": "-14 LUFS SOCIAL LOCK",
+    "realm": "video",
+    "school": "Audio & Stems",
+    "intent": "grade",
+    "rarity": "common",
+    "cost": 1,
+    "stageOrder": 5,
+    "proTerm": "Resolve 21.2 NormalizeAudioLevel + ITU-R BS.1770",
+    "teachBack": "Measures and locks your timeline loudness straight to -14 LUFS so IG, TikTok, and YouTube never crush or turn down your mix.",
+    "visualDemo": "Auto-measures loudness and locks integrated mix to -14 LUFS",
+    "whenToUse": "Final audio pass before exporting any reel, interview, or music video.",
+    "whenToSkip": "Skip if delivering broadcast cinema (-24 LUFS) instead of social.",
+    "recipe": "Resolve 21.2: Timeline.NormalizeAudioLevel({targetLevel:-14.0, loudnessStandard:'ITU-R BS.1770-4'}) + AnalyzeAudioLevels readback.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Measure only (AnalyzeAudioLevels) without shifting gain.",
+      "standard": "Lock integrated loudness to -14.0 LUFS (-1 dBTP safe ceiling).",
+      "harder": "Punchy -12.5 LUFS club/MV hit with Fairlight limiter."
+    },
+    "synergies": [
+      "r21-ripple-silence",
+      "club-door-muffle",
+      "roformer-stem-duck"
+    ],
+    "faceRisk": false,
+    "previewType": "stem-duck",
+    "previewSpec": {
+      "mode": "motion",
+      "afterFilter": "contrast(1.06)",
+      "overlay": "stem-duck"
+    }
+  },
+  {
+    "id": "r21-dctl-validate",
+    "code": "R21-14",
+    "name": "DCTL LIVE FORGE",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 1,
+    "stageOrder": 6,
+    "proTerm": "Resolve 21.2 ValidateDCTL Shader Compiler",
+    "teachBack": "Compiles and error-checks custom VP_*.dctl GPU pixel shaders live inside Resolve before installing so broken shaders never freeze your Color page.",
+    "visualDemo": "Live GPU shader verification for custom VAMPPSYCH FX plugins",
+    "whenToUse": "Whenever forging or tuning a new VP_*.dctl look, halation, or glitch shader.",
+    "whenToSkip": "Skip when using already-verified .cube LUTs.",
+    "recipe": "Resolve 21.2: resolve.ValidateDCTL(src) -> install to system LUT/VAMPPSYCH FX -> RefreshLUTList() -> measure ExportFrame diff.",
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "intensities": {
+      "subtle": "Syntax + GPU compile validation only.",
+      "standard": "Validate + install + RefreshLUTList + ExportFrame pixel diff check.",
+      "harder": "Full forge + DCTL encryption + HEX DECK card auto-registration."
+    },
+    "synergies": [
+      "r21-gen6-colorslice",
+      "remjet-halation",
+      "crt-phosphor"
+    ],
+    "faceRisk": false,
+    "previewType": "prism",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.14)",
+      "overlay": "prism"
+    }
   }
 ]
