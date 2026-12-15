@@ -1,7 +1,7 @@
 # HEX DECK: Live State (`STATE.md`)
 
 - **Last Updated:** 2026-12-14
-- **Current Phase:** v2 Shipped & Verified (HOLIC x Hearthstone x Marvel Snap Higgsfield Visual Overhaul, 15/15 art assets meta_clean & HTTP 200, 0 console errors on Desktop 1440x900 & S25 Ultra 412x915)
+- **Current Phase:** v3 Shipped & Verified (76 Pro Spells + 25 Rituals, Dedicated TEXT & TYPE Divider, Physical 3-Ring School Card Binder, Fixed Sticky Fusion Altar on Desktop & S25 Ultra, Data-Driven `RAW | FX` Before/After Engine, WarRoom OS CORS Bridge, `forge_spell.py` CLI, 0 console errors)
 
 ## Module Ledger
 | Module | Owned Files | Status | Last Verified Proof |

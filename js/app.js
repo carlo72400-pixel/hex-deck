@@ -1,4 +1,4 @@
-/* HEX DECK v2: HOLIC x HEARTHSTONE x MARVEL SNAP UI Controller */
+/* HEX DECK v3: HOLIC x HEARTHSTONE x MARVEL SNAP Pro Controller (Clear RAW | FX + Intent Filter + Interactive Slider) */
 
 const HexApp = (() => {
   let spells = [];
@@ -6,6 +6,7 @@ const HexApp = (() => {
   let spellMap = new Map();
 
   let activeRealm = "all";
+  let activeIntent = "all";
   let activeSchool = "all";
   let searchQuery = "";
   let showBanned = false;
@@ -17,6 +18,14 @@ const HexApp = (() => {
     common: "./art/frame-common.webp",
     rare: "./art/frame-rare.webp",
     mythic: "./art/frame-mythic.webp"
+  };
+
+  const INTENT_LABELS = {
+    fix: "FIX",
+    cut: "CUT",
+    vfx: "VFX",
+    vibe: "VIBE",
+    grade: "GRADE"
   };
 
   const $ = (id) => document.getElementById(id);
@@ -47,12 +56,9 @@ const HexApp = (() => {
   }
 
   function pickFrameBreakOverlay(sp) {
+    // Keep outer corners ornate ONLY on Rare/Mythic (center 74% masked clear via CSS so RAW | FX stays razor readable!)
     if (sp.rarity === "common") return "";
-    // Alternate our two ref-locked transparent Marvel Snap x xxxHOLiC Frame-Break overlays!
-    if (sp.realm === "photo" || sp.school === "Color & Looks" || sp.school === "Lighting") {
-      return "./art/popout-lilies.webp";
-    }
-    return "./art/popout-smoke.webp";
+    return "./art/popout-lilies.webp";
   }
 
   function spawnIncensePuffs(count = 4) {
@@ -68,8 +74,19 @@ const HexApp = (() => {
     }
   }
 
+  function syncFixedOffsets() {
+    const tb = document.querySelector(".topbar");
+    const mini = $("mobile-sticky-altar");
+    const tbh = tb ? Math.ceil(tb.getBoundingClientRect().height) : 60;
+    const mh = mini && window.innerWidth < 1040 ? Math.ceil(mini.getBoundingClientRect().height) : 0;
+    document.documentElement.style.setProperty("--topbar-h", `${tbh}px`);
+    document.documentElement.style.setProperty("--header-offset", `${tbh + mh}px`);
+  }
+
   /* === DATA INIT === */
   async function init() {
+    syncFixedOffsets();
+    window.addEventListener("resize", syncFixedOffsets);
     try {
       const [sRes, rRes] = await Promise.all([
         fetch("./data/spells.json"),
@@ -114,7 +131,6 @@ const HexApp = (() => {
       updateMuteLabel();
     });
 
-    // Clickable Hearthstone-style Incense Censer Prop
     const censerBtn = $("btn-censer");
     if (censerBtn) {
       censerBtn.addEventListener("click", () => {
@@ -123,19 +139,42 @@ const HexApp = (() => {
       });
     }
 
-    // Realm tabs
+    // Binder Divider Tabs (Realms)
     $("realm-tabs").addEventListener("click", (e) => {
-      const btn = e.target.closest(".realm-tab");
+      const btn = e.target.closest(".binder-tab");
       if (!btn) return;
       HexSFX.click();
       activeRealm = btn.dataset.realm;
       activeSchool = "all";
-      document.querySelectorAll(".realm-tab").forEach((t) => {
+      document.querySelectorAll(".binder-tab").forEach((t) => {
         t.setAttribute("aria-selected", t === btn ? "true" : "false");
       });
       renderSchoolChips();
       renderGrid();
     });
+
+    const jumpBtn = $("btn-jump-altar");
+    if (jumpBtn) {
+      jumpBtn.addEventListener("click", () => {
+        HexSFX.click();
+        $("fusion-section").classList.remove("collapsed");
+        $("btn-fusion-toggle").textContent = "HIDE";
+        $("fusion-section").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+
+    // 1-Tap Job Intent Chips
+    const intentWrap = $("intent-chips");
+    if (intentWrap) {
+      intentWrap.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-intent]");
+        if (!btn) return;
+        HexSFX.click();
+        activeIntent = btn.dataset.intent;
+        intentWrap.querySelectorAll("[data-intent]").forEach((b) => b.classList.toggle("active", b === btn));
+        renderGrid();
+      });
+    }
 
     // Search
     const searchEl = $("spell-search");
@@ -173,7 +212,6 @@ const HexApp = (() => {
       $("btn-fusion-toggle").textContent = collapsed ? "SHOW ALTAR" : "HIDE";
     });
 
-    // Drag & Drop onto 3 Pedestals
     document.querySelectorAll(".fusion-slot").forEach((slotEl) => {
       slotEl.addEventListener("dragover", (e) => {
         e.preventDefault();
@@ -247,6 +285,7 @@ const HexApp = (() => {
     const visiblePool = spells.filter((s) => showBanned || !bans.has(s.id));
     $("cnt-all").textContent = String(visiblePool.length);
     $("cnt-video").textContent = String(visiblePool.filter((s) => s.realm === "video").length);
+    $("cnt-text").textContent = String(visiblePool.filter((s) => s.realm === "text").length);
     $("cnt-photo").textContent = String(visiblePool.filter((s) => s.realm === "photo").length);
     $("cnt-camera").textContent = String(visiblePool.filter((s) => s.realm === "camera").length);
     $("cnt-3d").textContent = String(visiblePool.filter((s) => s.realm === "3d").length);
@@ -283,9 +322,10 @@ const HexApp = (() => {
       if (!showBanned && bans.has(s.id)) return false;
       if (activeRealm === "favs" && !favs.has(s.id)) return false;
       if (activeRealm !== "all" && activeRealm !== "favs" && s.realm !== activeRealm) return false;
+      if (activeIntent !== "all" && s.intent !== activeIntent) return false;
       if (activeSchool !== "all" && s.school !== activeSchool) return false;
       if (searchQuery) {
-        const hay = `${s.name} ${s.proTerm} ${s.teachBack} ${s.school} ${s.code} ${s.recipe} ${(s.apps || []).join(" ")}`.toLowerCase();
+        const hay = `${s.name} ${s.proTerm} ${s.teachBack} ${s.visualDemo || ""} ${s.school} ${s.code} ${s.recipe} ${(s.apps || []).join(" ")}`.toLowerCase();
         if (!hay.includes(searchQuery)) return false;
       }
       return true;
@@ -300,10 +340,10 @@ const HexApp = (() => {
     const trayIds = new Set((window.HexCast ? HexCast.getTray() : []).map((t) => t.id));
     const fusedIds = new Set(fusionSlots.filter(Boolean));
 
-    $("grid-status").textContent = `Showing ${list.length} of ${spells.length} spells`;
+    $("grid-status").textContent = `Showing ${list.length} of ${spells.length} pro spells`;
 
     if (!list.length) {
-      grid.innerHTML = `<div class="empty-state">NO SPELLS MATCH THAT FILTER. CLEAR SEARCH OR SWITCH REALMS.</div>`;
+      grid.innerHTML = `<div class="empty-state">NO SPELLS MATCH THAT FILTER. CLEAR SEARCH OR SWITCH REALMS / INTENTS.</div>`;
       return;
     }
 
@@ -314,6 +354,7 @@ const HexApp = (() => {
       const isBanned = bans.has(sp.id);
       const frameSrc = FRAME_BY_RARITY[sp.rarity] || FRAME_BY_RARITY.common;
       const breakSrc = pickFrameBreakOverlay(sp);
+      const intentKey = sp.intent || "vibe";
 
       return `
         <div class="spell-card-wrap">
@@ -328,7 +369,6 @@ const HexApp = (() => {
               <div class="card-foil-glint" aria-hidden="true"></div>
               <img class="card-sculpted-frame" src="${frameSrc}" alt="" loading="lazy" />
               ${breakSrc ? `<img class="card-frame-break" src="${breakSrc}" alt="" loading="lazy" />` : ""}
-              ${sp.rarity === "mythic" ? `<div class="card-crackle-embers" aria-hidden="true"></div>` : ""}
 
               <div class="card-mana-gem" title="Pass Weight (${sp.cost}/3)">${sp.cost || 1}</div>
               <button class="card-fav-star ${isFav ? "active" : ""}" data-action="fav" data-id="${sp.id}" type="button" aria-label="Favorite spell">
@@ -347,9 +387,11 @@ const HexApp = (() => {
             </div>
 
             <div class="card-body">
+              ${sp.visualDemo ? `<div class="card-visual-cue">${escapeHTML(sp.visualDemo)}</div>` : ""}
               <div class="card-pro-term">${escapeHTML(sp.proTerm)}</div>
               <p class="card-teachback">${escapeHTML(sp.teachBack)}</p>
               <div class="card-apps">
+                <span class="intent-tag ${intentKey}">${INTENT_LABELS[intentKey] || "FX"}</span>
                 ${(sp.apps || []).map((a) => `<span class="app-tag">${escapeHTML(a)}</span>`).join("")}
               </div>
             </div>
@@ -367,7 +409,7 @@ const HexApp = (() => {
       `;
     }).join("");
 
-    // Bind Marvel Snap 3D Tilt + Parallax + Actions
+    // Bind 3D tilt + actions
     grid.querySelectorAll(".spell-card").forEach((card) => {
       const id = card.dataset.id;
 
@@ -375,16 +417,12 @@ const HexApp = (() => {
         const rect = card.getBoundingClientRect();
         const nx = (e.clientX - rect.left) / rect.width;
         const ny = (e.clientY - rect.top) / rect.height;
-        const rx = (0.5 - ny) * 11;
-        const ry = (nx - 0.5) * 13;
-        const px = (nx - 0.5) * 12;
-        const py = (ny - 0.5) * 10;
         card.style.setProperty("--mx", `${(nx * 100).toFixed(1)}%`);
         card.style.setProperty("--my", `${(ny * 100).toFixed(1)}%`);
-        card.style.setProperty("--rx", `${rx.toFixed(2)}deg`);
-        card.style.setProperty("--ry", `${ry.toFixed(2)}deg`);
-        card.style.setProperty("--px", `${px.toFixed(1)}px`);
-        card.style.setProperty("--py", `${py.toFixed(1)}px`);
+        card.style.setProperty("--rx", `${((0.5 - ny) * 8).toFixed(2)}deg`);
+        card.style.setProperty("--ry", `${((nx - 0.5) * 10).toFixed(2)}deg`);
+        card.style.setProperty("--px", `${((nx - 0.5) * 9).toFixed(1)}px`);
+        card.style.setProperty("--py", `${((ny - 0.5) * 7).toFixed(1)}px`);
       });
 
       card.addEventListener("pointerleave", () => {
@@ -428,13 +466,21 @@ const HexApp = (() => {
     });
   }
 
-  /* === HEARTHSTONE x SNAP FUSION ALTAR === */
+  /* === FUSION ALTAR === */
   function renderRitualQuickStrip() {
     const strip = $("ritual-quick-strip");
     if (!strip) return;
-    const featured = rituals.slice(0, 6);
+    const picks = [
+      "rit-midnight-memory",
+      "rit-clean-club-portrait",
+      "rit-808-cyber-drop",
+      "rit-stage-led-rescue",
+      "rit-graffiti-wall",
+      "rit-mimic-vanish"
+    ].map((id) => rituals.find((r) => r.id === id)).filter(Boolean);
+
     strip.innerHTML = `<span class="fusion-hint" style="margin-right:4px;white-space:nowrap;">TRY COMBO:</span>` +
-      featured.map((r) => `
+      picks.map((r) => `
         <button class="ritual-pill" data-ritual="${r.id}" type="button">
           ✦ ${escapeHTML(r.name)}
         </button>
@@ -527,6 +573,16 @@ const HexApp = (() => {
     });
 
     const activeSpells = fusionSlots.map((id) => spellMap.get(id)).filter(Boolean);
+    const miniSlots = $("mini-altar-slots");
+    if (miniSlots) {
+      const labels = [0, 1, 2].map((i) => {
+        const sp = fusionSlots[i] ? spellMap.get(fusionSlots[i]) : null;
+        return sp
+          ? `<span class="mini-slot-pill filled">${escapeHTML(sp.name)}</span>`
+          : `<span class="mini-slot-pill">${i === 0 ? "I · EMPTY" : i === 1 ? "II · EMPTY" : "III · OPT"}</span>`;
+      });
+      miniSlots.innerHTML = labels.join("");
+    }
     const previewEl = $("fusion-preview");
     const metaEl = $("fusion-outcome-meta");
     const matSection = $("fusion-section");
@@ -543,7 +599,7 @@ const HexApp = (() => {
       metaEl.innerHTML = `
         <div class="outcome-badge-row"><span class="outcome-badge">ALTAR IDLE</span></div>
         <h3 class="outcome-title">SLAM 2 OR 3 CARDS TO FUSE</h3>
-        <p class="outcome-vibe">Combine any Transition, FX, Title, Grade, Audio, Photo, Lighting, or 3D spell. The card flips from the HOLIC card back, stacks live FX, and unlocks 14 Secret Mythic Rituals.</p>
+        <p class="outcome-vibe">Combine any Photo Fix, Text FX, Fusion VFX, Story Cut, Transition, Grade, Audio, Lighting, or 3D spell. Watch the live RAW | FX wipe stack together and unlock 25 Secret Mythic Rituals.</p>
       `;
       return;
     }
@@ -571,7 +627,6 @@ const HexApp = (() => {
       outcomeFrame.src = result.isSecretRitual ? FRAME_BY_RARITY.mythic : FRAME_BY_RARITY.rare;
     }
 
-    // 3D Hearthstone / Snap Card-Back Flip Reveal!
     if (flipper) {
       if (triggerFX) {
         flipper.classList.add("is-facedown");
@@ -587,6 +642,9 @@ const HexApp = (() => {
       if (triggerFX) HexSFX.conflict();
     } else if (result.isSecretRitual) {
       matSection.classList.add("fusion-mythic");
+      if (miniSlots) {
+        miniSlots.innerHTML = `<span class="mini-slot-pill mythic">✦ ${escapeHTML(result.name)}</span>` + miniSlots.innerHTML;
+      }
       if (triggerFX) {
         HexSFX.fusionMythic();
         spawnIncensePuffs(7);
@@ -655,7 +713,16 @@ const HexApp = (() => {
     });
   }
 
-  /* === DUAL-LAYER SPELL PAGE DRAWER === */
+  /* === DUAL-LAYER SPELL PAGE DRAWER (WITH INTERACTIVE DRAGGABLE RAW <-> FX SLIDER!) === */
+  function bindDrawerSlider(container) {
+    const slider = container.querySelector(".vp-range-slider");
+    const stage = container.querySelector(".vp-stage");
+    if (!slider || !stage) return;
+    slider.addEventListener("input", () => {
+      stage.style.setProperty("--split", `${slider.value}%`);
+    });
+  }
+
   function openSpellDrawer(spellId) {
     const sp = spellMap.get(spellId);
     if (!sp) return;
@@ -665,6 +732,7 @@ const HexApp = (() => {
     const bans = window.HexCast ? HexCast.getBanned() : new Set();
     const isFav = favs.has(sp.id);
     const isBanned = bans.has(sp.id);
+    const isWipe = (sp.previewSpec?.mode || "wipe") === "wipe";
 
     const sheet = $("drawer-sheet");
     sheet.innerHTML = `
@@ -685,8 +753,9 @@ const HexApp = (() => {
       </div>
 
       <div id="drawer-preview-box" class="drawer-preview">
-        ${HexPreview.renderStage([sp], { intensity: activeDrawerIntensity })}
+        ${HexPreview.renderStage([sp], { intensity: activeDrawerIntensity, interactive: true, split: 50 })}
       </div>
+      ${sp.visualDemo ? `<div class="card-visual-cue" style="margin-top:8px;">${isWipe ? "DRAG LEFT / RIGHT TO COMPARE · " : ""}${escapeHTML(sp.visualDemo)}</div>` : ""}
 
       <div class="drawer-section">
         <div class="drawer-label">Plain-English Teach-Back</div>
@@ -694,7 +763,7 @@ const HexApp = (() => {
       </div>
 
       <div class="drawer-section">
-        <div class="drawer-label">Intensity Dial (Updates Live Preview + Cast Default)</div>
+        <div class="drawer-label">Intensity Dial (Cast Default)</div>
         <div class="intensity-tabs">
           <button class="intensity-btn" data-int="subtle" type="button">SUBTLE (25%)</button>
           <button class="intensity-btn active" data-int="standard" type="button">STANDARD</button>
@@ -742,6 +811,7 @@ const HexApp = (() => {
     `;
 
     openModal();
+    bindDrawerSlider($("drawer-preview-box"));
     $("btn-close-modal").addEventListener("click", closeModal);
 
     sheet.querySelectorAll(".intensity-btn").forEach((btn) => {
@@ -750,7 +820,6 @@ const HexApp = (() => {
         activeDrawerIntensity = btn.dataset.int;
         sheet.querySelectorAll(".intensity-btn").forEach((b) => b.classList.toggle("active", b === btn));
         $("drawer-intensity-desc").textContent = sp.intensities[activeDrawerIntensity];
-        $("drawer-preview-box").innerHTML = HexPreview.renderStage([sp], { intensity: activeDrawerIntensity });
       });
     });
 
@@ -892,7 +961,7 @@ const HexApp = (() => {
         <div class="outcome-actions" style="margin-top:14px;">
           <button id="btn-copy-cast" class="btn-rpg primary" type="button" ${currentItems.length ? "" : "disabled"}>COPY CAST BLOCK</button>
           <button id="btn-send-warroom" class="btn-rpg ${online ? "mythic" : ""}" type="button" ${currentItems.length ? "" : "disabled"}>
-            ${online ? "SEND TO WARROOM OS LIVE" : "TRY WARROOM OS (LAN)"}
+            ${online ? "SEND TO WARROOM OS LIVE" : "SEND TO WARROOM OS (LAN)"}
           </button>
           <button id="btn-clear-tray" class="btn-rpg danger" type="button" ${currentItems.length ? "" : "disabled"}>CLEAR TRAY</button>
         </div>
@@ -1102,7 +1171,7 @@ const HexApp = (() => {
       <div class="drawer-header">
         <div>
           <h2 class="outcome-title" style="font-size:1.15rem;">WARROOM OS BRIDGE (LAN)</h2>
-          <div class="card-pro-term" style="margin-top:2px;">Direct Wi-Fi link to your Mac WarRoom OS server (zero login)</div>
+          <div class="card-pro-term" style="margin-top:2px;">Direct Wi-Fi link to your Mac WarRoom OS server (CORS enabled)</div>
         </div>
         <button class="drawer-close" id="btn-close-modal" type="button" aria-label="Close">&times;</button>
       </div>

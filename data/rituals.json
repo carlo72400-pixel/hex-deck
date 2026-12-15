@@ -4,7 +4,11 @@
     "code": "MYTH-01",
     "name": "MIDNIGHT MEMORY",
     "subtitle": "Dream-State 35mm Cinema Sequence",
-    "ingredients": ["vid-shutter-ghost", "vid-remjet-halation", "vid-tungsten-2383"],
+    "ingredients": [
+      "vid-shutter-ghost",
+      "vid-remjet-halation",
+      "vid-tungsten-2383"
+    ],
     "rarity": "mythic",
     "vibe": "Late-night Wong Kar-wai memory haze: trailing neon lights, warm red remjet glow, and rich 2383 skin-fenced cinema tones.",
     "whenToUse": "Slow bridges, emotional night recaps, street walks, and dreamlike artist spotlights.",
@@ -19,7 +23,11 @@
     "code": "MYTH-02",
     "name": "CURSED WEB-RIP",
     "subtitle": "2008 Internet-Angel Chaos Burst",
-    "ingredients": ["vid-paper-rip", "vid-xerox-flash", "vid-cursed-amv"],
+    "ingredients": [
+      "vid-paper-rip",
+      "vid-xerox-flash",
+      "vid-cursed-amv"
+    ],
     "rarity": "mythic",
     "vibe": "Maximalist Y2K digicam cyber-pop energy: real torn-paper wipes slamming into 2-frame xerox snare hits under crunchy 2008 AMV color.",
     "whenToUse": "Scenecore, hyperpop, underground rap drops, and crazy party visual climaxes.",
@@ -34,7 +42,11 @@
     "code": "MYTH-03",
     "name": "THEATRICAL SLAM",
     "subtitle": "Backlit 2.5D Headroom Title Drop",
-    "ingredients": ["vid-text-behind", "vid-tarantino-type", "vid-bass-stopdown"],
+    "ingredients": [
+      "vid-text-behind",
+      "vid-tarantino-type",
+      "vid-bass-stopdown"
+    ],
     "rarity": "mythic",
     "vibe": "Music cuts out for 1 dead beat while Kodachrome-gold 35mm movie titles slam behind your silhouette, then the bass detonates.",
     "whenToUse": "Opening 5 seconds of a launch film, story reel hook, or major chapter drop.",
@@ -49,7 +61,11 @@
     "code": "MYTH-04",
     "name": "MIMIC SURVEILLANCE",
     "subtitle": "Wrongness-Coded Found-Footage Dread",
-    "ingredients": ["vid-yolo-box", "vid-crt-phosphor", "vid-club-muffle"],
+    "ingredients": [
+      "vid-yolo-box",
+      "vid-crt-phosphor",
+      "vid-club-muffle"
+    ],
     "rarity": "mythic",
     "vibe": "Clinical AI bounding boxes flickering over a haunted CRT phosphor feed while muffled bass throbs from behind a closed door.",
     "whenToUse": "Horror teasers, MIMIC lore drops, eerie underground promos, and creepy-cool hooks.",
@@ -64,7 +80,11 @@
     "code": "MYTH-05",
     "name": "CLUB FLOOR DROP",
     "subtitle": "WHIMSI Vlog-to-Pit Energy Slam",
-    "ingredients": ["vid-dabo-freeze", "vid-club-muffle", "vid-burst-hold"],
+    "ingredients": [
+      "vid-dabo-freeze",
+      "vid-club-muffle",
+      "vid-burst-hold"
+    ],
     "rarity": "mythic",
     "vibe": "Start on a real human moment under muffled bass, snap a B&W/color Dabo Freeze callout, then blow the doors open into 1.2s onset-locked chaos.",
     "whenToUse": "Party recaps, live band openers, and high-energy event reels.",
@@ -79,7 +99,11 @@
     "code": "MYTH-06",
     "name": "OHKUBO RELIC",
     "subtitle": "Soul Eater 3D Hero Frame",
-    "ingredients": ["3d-ohkubo-cel", "3d-inverted-hull", "3d-chrome-orbit"],
+    "ingredients": [
+      "3d-ohkubo-cel",
+      "3d-inverted-hull",
+      "3d-chrome-orbit"
+    ],
     "rarity": "mythic",
     "vibe": "Razor-sharp 2-tone anime cel shading wrapped in variable black ink outlines with photoreal liquid-chrome rings spinning behind the hero.",
     "whenToUse": "YOU, VAMPED hero drops, anime-coded 3D promos, and stylized title bumpers.",
@@ -94,7 +118,11 @@
     "code": "MYTH-07",
     "name": "HAUNTED DAGUERREOTYPE",
     "subtitle": "1920s Gothic Catholic Portrait Plate",
-    "ingredients": ["vid-silver-gelatin", "pho-ink-engravings", "cam-rembrandt"],
+    "ingredients": [
+      "vid-silver-gelatin",
+      "pho-ink-engravings",
+      "cam-rembrandt"
+    ],
     "rarity": "mythic",
     "vibe": "Dramatic short-side Rembrandt shadow sculpted in stark silver-gelatin B&W, framed by authentic antique woodcut engravings.",
     "whenToUse": "Gothic Catholic drops, dark editorial portraits, album covers, and serious dramatic posters.",
@@ -109,7 +137,11 @@
     "code": "MYTH-08",
     "name": "WHIMSI SHRINE",
     "subtitle": "Ethereal Multi-Pose Carousel Hero",
-    "ingredients": ["pho-env-whimsy", "pho-stacked-hero", "pho-edge-lightwrap"],
+    "ingredients": [
+      "pho-env-whimsy",
+      "pho-stacked-hero",
+      "pho-edge-lightwrap"
+    ],
     "rarity": "mythic",
     "vibe": "3-pose Z-depth hero cutouts seamlessly relit with background rim-wrap and floating 25% Screen stardust in the air.",
     "whenToUse": "1440x1920 IG hero slides, flyer-matched party carousels, and artist spotlight cards.",
@@ -124,7 +156,11 @@
     "code": "MYTH-09",
     "name": "ANALOG PUNK REEL",
     "subtitle": "2000s MTV2 Mixed-Media Sequence",
-    "ingredients": ["vid-film-burn", "vid-whip-blur", "vid-split-panels"],
+    "ingredients": [
+      "vid-film-burn",
+      "vid-whip-blur",
+      "vid-split-panels"
+    ],
     "rarity": "mythic",
     "vibe": "Face-centered 3-panel splits snapping through optical whip blurs and warm 35mm emulsion gate burns at blistering band-cut pace.",
     "whenToUse": "Live punk/emo/alt band music videos, pit recaps, and raw touring reels.",
@@ -139,7 +175,11 @@
     "code": "MYTH-10",
     "name": "CHROME ANGEL PORTAL",
     "subtitle": "3D Cyber-Pop Vortex Dive",
-    "ingredients": ["3d-card-tunnel", "3d-chrome-orbit", "vid-cursed-amv"],
+    "ingredients": [
+      "3d-card-tunnel",
+      "3d-chrome-orbit",
+      "vid-cursed-amv"
+    ],
     "rarity": "mythic",
     "vibe": "Full-frame Blender photo tunnel orbiting with liquid-chrome rings, finished in punchy 2008 Cursed AMV cyber-pop color.",
     "whenToUse": "Thin-air found-asset reels, high-impact visual hooks, and chorus transitions.",
@@ -154,7 +194,10 @@
     "code": "MYTH-11",
     "name": "VAMPIRIC HALO",
     "subtitle": "Blood-Rim Monochrome Silhouette",
-    "ingredients": ["vid-subject-halo", "vid-silver-gelatin"],
+    "ingredients": [
+      "vid-subject-halo",
+      "vid-silver-gelatin"
+    ],
     "rarity": "rare",
     "vibe": "Entire room crushed to stark silver-gelatin B&W while an oxblood-crimson halo glows tightly around the subject's outline.",
     "whenToUse": "Gothic solo artist hooks, eerie bridge shots, and signature VAMPPSYCH brand bumpers.",
@@ -168,7 +211,10 @@
     "code": "MYTH-12",
     "name": "RANSOM TRACKER",
     "subtitle": "Occluded Moving Cutout Wordmark",
-    "ingredients": ["vid-ransom-type", "vid-text-behind"],
+    "ingredients": [
+      "vid-ransom-type",
+      "vid-text-behind"
+    ],
     "rarity": "rare",
     "vibe": "Magazine-cutout ransom lettering point-tracked to the scene and sandwiched cleanly behind the moving subject.",
     "whenToUse": "Punchy hook titles, artist tags, and kinetic lyric beats that feel built into the room.",
@@ -182,7 +228,10 @@
     "code": "MYTH-13",
     "name": "INKED MONOLITH",
     "subtitle": "Signature YOU, VAMPED Manga Render",
-    "ingredients": ["3d-pen-ink", "3d-inverted-hull"],
+    "ingredients": [
+      "3d-pen-ink",
+      "3d-inverted-hull"
+    ],
     "rarity": "rare",
     "vibe": "Your locked npr25 Pen & Ink cross-hatching welded to razor-clean inverted-hull ink outlines on a lightweight M3 Air rig.",
     "whenToUse": "Every YOU, VAMPED master shot, avatar explainer, and manga-coded 3D still.",
@@ -196,13 +245,225 @@
     "code": "MYTH-14",
     "name": "BOOTLEG PRESS",
     "subtitle": "Tactile Zine & Shrink-Wrap Cover",
-    "ingredients": ["pho-riso-halftone", "pho-shrink-wrap"],
+    "ingredients": [
+      "pho-riso-halftone",
+      "pho-shrink-wrap"
+    ],
     "rarity": "rare",
     "vibe": "Two-ink misregistered risograph halftone artwork sealed inside real photographed glossy plastic shrink-wrap.",
     "whenToUse": "0TP story infographics, vinyl/single covers, print cards, and tactile IG carousels.",
     "executionPlan": [
       "Step 1 (Ink): Separate into 2 complementary Bitmap Halftone channels offset by 2px on neutral stock.",
       "Step 2 (Wrap): Overlay real shrink-wrap specular scan in Screen (35%) with faces cleanly masked."
+    ]
+  },
+  {
+    "id": "rit-clean-club-portrait",
+    "code": "MYTH-15",
+    "name": "CLEAN CLUB PORTRAIT",
+    "subtitle": "God-Level Night Photo Master",
+    "ingredients": [
+      "pho-wb-skin-fence",
+      "pho-dng-recovery",
+      "pho-dodge-burn"
+    ],
+    "rarity": "mythic",
+    "vibe": "Dark noisy club shot transformed into a clean editorial portrait: natural fenced skin, rich recovered leather/shadows, and 3D sculpted light.",
+    "whenToUse": "Every single paid client night shoot and hero portrait delivery.",
+    "executionPlan": [
+      "Step 1 (RAW Recovery): Lift DNG shadow texture cleanly while keeping the black toe rich and dark.",
+      "Step 2 (WB + Skin Fence): Balance temp/tint to Vectorscope skin line and fence skin HSV 12 to 42 deg.",
+      "Step 3 (Sculpt): Subtle 50%-gray Dodge & Burn lifting eyes, cheekbones, and jacket highlights."
+    ]
+  },
+  {
+    "id": "rit-magazine-skin",
+    "code": "MYTH-16",
+    "name": "MAGAZINE SKIN MASTER",
+    "subtitle": "Zero-Plastic Editorial Retouch",
+    "ingredients": [
+      "pho-freq-sep",
+      "pho-dodge-burn",
+      "pho-flyaway-clean"
+    ],
+    "rarity": "mythic",
+    "vibe": "Pro fashion retouch keeping 100% real pores and human edge while erasing blemishes, harsh flash glare, flyaways, and venue clutter.",
+    "whenToUse": "IG carousel covers, artist press portraits, and close-up beauty/fashion deliveries.",
+    "executionPlan": [
+      "Step 1 (Clean): Clone-stamp backlit flyaway hairs and distracting bright background junk (zero Adobe AI).",
+      "Step 2 (Frequency Sep): Smooth uneven oil glare/redness on Low layer while keeping real pores on High.",
+      "Step 3 (Dodge & Burn): Hand-sculpt 3D light on cheekbones, jawline, and eyes at 3% brush flow."
+    ]
+  },
+  {
+    "id": "rit-stage-led-rescue",
+    "code": "MYTH-17",
+    "name": "STAGE LED RESCUE",
+    "subtitle": "Clipped Concert Light Recovery",
+    "ingredients": [
+      "pho-gel-fix",
+      "pho-wb-skin-fence",
+      "pho-defringe"
+    ],
+    "rarity": "mythic",
+    "vibe": "Rescues performers drenched in harsh purple/magenta club LEDs without losing the authentic live concert atmosphere.",
+    "whenToUse": "Packed venues, live band sets, and DJ booths with cheap narrow-band LED lights.",
+    "executionPlan": [
+      "Step 1 (De-Fringe): Strip accidental purple/green optical edge fringe off backlit hair and mics.",
+      "Step 2 (Gel Rescue): Run VP_GelFix.dctl + VP_NeonRolloff.dctl to un-clip crushed LED channels.",
+      "Step 3 (Skin Fence): Restore readable natural skin tone separation while leaving stage lights final."
+    ]
+  },
+  {
+    "id": "rit-mimic-vanish",
+    "code": "MYTH-18",
+    "name": "MIMIC VANISH CUT",
+    "subtitle": "Found-Footage Supernatural Disappear",
+    "ingredients": [
+      "vfx-clean-vanish",
+      "vid-crt-phosphor",
+      "vid-club-muffle"
+    ],
+    "rarity": "mythic",
+    "vibe": "Muffled bass throbs behind a haunted CRT feed, then the figure smears out into thin air leaving an eerie empty room.",
+    "whenToUse": "Horror teasers, MIMIC trailers, and surreal music video drops.",
+    "executionPlan": [
+      "Step 1 (Comp): Locked-tripod Clean-Plate Vanish (VP_Vanish_stoptrick.setting) dissolving figure on beat.",
+      "Step 2 (Medium): Full RGB CRT Phosphor Grille + VHS chroma bleed + bottom head-switch static.",
+      "Step 3 (Audio): RoFormer 450Hz Club-Door Muffle cutting dead dry on the exact vanish frame."
+    ]
+  },
+  {
+    "id": "rit-graffiti-wall",
+    "code": "MYTH-19",
+    "name": "GRAFFITI WALL LOCK",
+    "subtitle": "Real-World Surface-Tracked Graphic",
+    "ingredients": [
+      "vfx-planar-decal",
+      "pho-blend-if",
+      "vid-night-city"
+    ],
+    "rarity": "mythic",
+    "vibe": "Your title or VAMPPSYCH sigil looks physically spray-painted onto a moving brick alley wall under punchy night color.",
+    "whenToUse": "Location intros, venue promos, and high-budget moving camera music video shots.",
+    "executionPlan": [
+      "Step 1 (Track): Fusion VP_Decal_integrated.setting PlanarTracker pinning graphic to moving wall.",
+      "Step 2 (Merge): Blend If / Multiply brick mortar and shadows straight through the artwork.",
+      "Step 3 (Grade): Unify everything under Resolve VP_Night_City_v6.cube + matching 35mm grain."
+    ]
+  },
+  {
+    "id": "rit-hollywood-open",
+    "code": "MYTH-20",
+    "name": "HOLLYWOOD OPENING",
+    "subtitle": "Feature-Film Story Reel Hook",
+    "ingredients": [
+      "vid-cold-hook",
+      "vid-lj-cut",
+      "vid-tarantino-type"
+    ],
+    "rarity": "mythic",
+    "vibe": "Zero wasted seconds: hooks before 3s, voices lead seamlessly across moving B-roll, and warm 35mm movie titles stamp the chapter.",
+    "whenToUse": "Launch films, interviews, narrative recaps, and brand mini-docs.",
+    "executionPlan": [
+      "Step 1 (Trim): Cold-Open Hook Trim slamming into the best line before 3.5 seconds.",
+      "Step 2 (Flow): L-Cut / J-Cut dialogue over literal relevant B-roll every 1.5 to 2.5 seconds.",
+      "Step 3 (Title): Tarantino 35mm Kodachrome optical title with heavy drop shadow + 500T grain."
+    ]
+  },
+  {
+    "id": "rit-808-cyber-drop",
+    "code": "MYTH-21",
+    "name": "808 CYBER DROP",
+    "subtitle": "Full VAMPPSYCH DCTL Chorus Explosion",
+    "ingredients": [
+      "vid-dctl-prism",
+      "vid-dctl-starglow",
+      "vid-dctl-zoompunch"
+    ],
+    "rarity": "mythic",
+    "vibe": "Optical Zoom Punch slams into the drop while every club light flashes 4-point starbursts and outer edges split in RGB glass prism.",
+    "whenToUse": "Underground rap chorus drops, rave reels, and maximalist nightlife edits.",
+    "executionPlan": [
+      "Step 1 (Cut): VP_T_ZoomPunch.dctl accelerating smoothly dead-on the chorus kick.",
+      "Step 2 (Glow): VP_StarGlow.dctl turning specular bulbs and chrome into crisp 4-point stars.",
+      "Step 3 (Kick): VP_Prism.dctl 30% outer-edge RGB dispersion pulsing on 808s (center face protected)."
+    ]
+  },
+  {
+    "id": "rit-depth-fog-dream",
+    "code": "MYTH-22",
+    "name": "DEPTH-FOG DREAM",
+    "subtitle": "Anamorphic Z-Haze Cinema Frame",
+    "ingredients": [
+      "vfx-ai-depth-fog",
+      "vid-dctl-anamorphic",
+      "vid-tungsten-2383"
+    ],
+    "rarity": "mythic",
+    "vibe": "AI Depth Map rolls atmospheric fog behind your subject while sleek anamorphic streaks glow across rich Kodak 2383 cinema tones.",
+    "whenToUse": "Cinematic night portraits, solo vocalist spotlights, and dreamy film bridges.",
+    "executionPlan": [
+      "Step 1 (Depth): Resolve AI Depth Map rolling subtle Z-haze + background blur behind subject.",
+      "Step 2 (Flare): VP_AnamorphicFlare.dctl stretching practical lights into horizontal cinema streaks.",
+      "Step 3 (Grade): VP_AFS_01_Tungsten2383.cube + skin hue fence."
+    ]
+  },
+  {
+    "id": "rit-living-brick-title",
+    "code": "MYTH-23",
+    "name": "LIVING WALL TITLE",
+    "subtitle": "Surface-Morphed Moving World Typography",
+    "ingredients": [
+      "txt-env-morph",
+      "vfx-planar-decal",
+      "vid-remjet-halation"
+    ],
+    "rarity": "mythic",
+    "vibe": "Your title bends physically into the brick mortar, sticks to the moving camera plane, and catches warm 35mm optical halation.",
+    "whenToUse": "Next-level music video opening titles and venue street intros.",
+    "executionPlan": [
+      "Step 1 (Track): PlanarTracker pins the title plane cleanly to the moving wall.",
+      "Step 2 (Morph): Displace letters into brick luminance + Blend If real wall shadows through.",
+      "Step 3 (Polish): Unify with 35mm Remjet Halation + matching 500T film grain."
+    ]
+  },
+  {
+    "id": "rit-halo-monarch",
+    "code": "MYTH-24",
+    "name": "HALO MONARCH TYPE",
+    "subtitle": "Curved Occluded Crown Typography",
+    "ingredients": [
+      "txt-curved-warp",
+      "vid-text-behind",
+      "vid-subject-halo"
+    ],
+    "rarity": "mythic",
+    "vibe": "Arched theatrical lettering wraps behind the subject's head like a glowing stained-glass saint halo.",
+    "whenToUse": "Gothic solo artist hooks, hero portraits, and signature VAMPPSYCH title intros.",
+    "executionPlan": [
+      "Step 1 (Matte): Pixel-exact hair_matte.py cutout isolating head and shoulders.",
+      "Step 2 (Curve): Bend wide-tracked theatrical title into an arch behind the silhouette.",
+      "Step 3 (Glow): Add subtle crimson/amber Subject Halo Aura uniting letters and hair rim."
+    ]
+  },
+  {
+    "id": "rit-chrome-anthem",
+    "code": "MYTH-25",
+    "name": "CHROME ANTHEM COVER",
+    "subtitle": "Pen & Pixel 3D Liquid-Metal Hero Lockup",
+    "ingredients": [
+      "txt-liquid-chrome",
+      "vid-dctl-starglow",
+      "vid-cursed-amv"
+    ],
+    "rarity": "mythic",
+    "vibe": "Heavy beveled 3D reflective chrome wordmark sparkling with 4-point optical starbursts over punchy cyber-pop color.",
+    "whenToUse": "Single/album covers, Y2K Akihabara carousels, and explosive MV title cards.",
+    "executionPlan": [
+      "Step 1 (3D Type): Extrude beveled reflective HDRI chrome wordmark in Blender 5.2.",
+      "Step 2 (Glint): Hit specular metal edges with VP_StarGlow.dctl 4-point starbursts.",
+      "Step 3 (Grade): Finish under VP_ArtOuting_2008CursedAMV.cube with fenced skin."
     ]
   }
 ]

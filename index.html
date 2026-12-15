@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="HEX DECK" />
-  <title>HEX DECK // HOLIC Creative Spellbook</title>
+  <title>HEX DECK // HOLIC Pro Card Binder</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
@@ -28,14 +28,14 @@
         </div>
         <div class="brand-titles">
           <span class="brand-name">HEX DECK</span>
-          <span class="brand-sub">HOLIC // HEARTHSTONE x SNAP GRIMOIRE</span>
+          <span class="brand-sub">HOLIC // PRO EDIT, TYPE &amp; VFX CARD BINDER</span>
         </div>
       </div>
 
       <div class="topbar-controls">
         <button id="btn-compendium" class="hud-pill" type="button" title="Discovered Secret Rituals">
           <span class="status-dot mythic"></span>
-          <span id="compendium-count">RITUALS 0/14</span>
+          <span id="compendium-count">RITUALS 0/25</span>
         </button>
         <button id="btn-decks" class="hud-pill" type="button" title="Saved Decks and Favs">
           DECKS (<span id="deck-count">0</span>)
@@ -51,116 +51,159 @@
     </div>
   </header>
 
+  <!-- MOBILE STICKY MINI-ALTAR (stays pinned on S25 Ultra while scrolling the binder!) -->
+  <div id="mobile-sticky-altar" class="mobile-sticky-altar" aria-label="Sticky Mini Fusion Altar">
+    <div id="mini-altar-slots" class="mini-altar-slots">
+      <span class="mini-slot-pill">I · EMPTY</span>
+      <span class="mini-slot-pill">II · EMPTY</span>
+      <span class="mini-slot-pill">III · OPT</span>
+    </div>
+    <button id="btn-jump-altar" class="mini-altar-btn" type="button">ALTAR ↑</button>
+  </div>
+
   <main class="app-shell">
-    <!-- SCULPTED HOLIC x HEARTHSTONE FUSION ALTAR -->
-    <section id="fusion-section" class="fusion-mat-section" aria-label="Hearthstone x Snap Fusion Altar">
-      <div class="altar-crest-banner">
-        <div id="incense-puff-layer" class="incense-puff-layer" aria-hidden="true"></div>
-        <img class="altar-crest-img" src="./art/fusion-altar.webp" alt="Forged HOLIC Ritual Altar" />
-        <button id="btn-censer" class="censer-btn" type="button" title="Tap the brass censer">✦ INCENSE</button>
-      </div>
+    <div class="binder-workspace">
+      <!-- LEFT STICKY COLUMN (Desktop/iPad): FUSION ALTAR STAYS LOCKED WHILE SCROLLING BINDER! -->
+      <aside class="altar-sticky-col">
+        <section id="fusion-section" class="fusion-mat-section" aria-label="Sticky Fusion Altar">
+          <div class="altar-crest-banner">
+            <div id="incense-puff-layer" class="incense-puff-layer" aria-hidden="true"></div>
+            <img class="altar-crest-img" src="./art/fusion-altar.webp" alt="Forged HOLIC Ritual Altar" />
+            <button id="btn-censer" class="censer-btn" type="button" title="Tap the brass censer">✦ INCENSE</button>
+          </div>
 
-      <div class="fusion-header">
-        <div class="fusion-title-group">
-          <h2 class="fusion-heading">FUSION ALTAR // 3 PEDESTALS</h2>
-          <span class="fusion-hint">Tap +FUSE or drag 2 to 3 cards to slam &amp; flip a new outcome</span>
-        </div>
-        <div class="fusion-header-actions">
-          <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
-          <button id="btn-fusion-toggle" class="hud-pill" type="button">HIDE</button>
-        </div>
-      </div>
-
-      <div class="fusion-body">
-        <div>
-          <div id="fusion-slots" class="fusion-slots-row">
-            <div class="fusion-slot" data-slot="0">
-              <span class="slot-empty-num">PEDESTAL I</span>
-              <span class="slot-empty-plus">+</span>
-              <span class="slot-empty-num">TAP +FUSE</span>
+          <div class="fusion-header">
+            <div class="fusion-title-group">
+              <h2 class="fusion-heading">FUSION ALTAR</h2>
+              <span class="fusion-hint">Stays pinned as you browse the binder</span>
             </div>
-            <div class="fusion-slot" data-slot="1">
-              <span class="slot-empty-num">PEDESTAL II</span>
-              <span class="slot-empty-plus">+</span>
-              <span class="slot-empty-num">TAP +FUSE</span>
-            </div>
-            <div class="fusion-slot" data-slot="2">
-              <span class="slot-empty-num">PEDESTAL III</span>
-              <span class="slot-empty-plus">+</span>
-              <span class="slot-empty-num">OPTIONAL</span>
+            <div class="fusion-header-actions">
+              <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
+              <button id="btn-fusion-toggle" class="hud-pill" type="button">HIDE</button>
             </div>
           </div>
 
-          <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Combos"></div>
-        </div>
+          <div class="fusion-body">
+            <div>
+              <div id="fusion-slots" class="fusion-slots-row">
+                <div class="fusion-slot" data-slot="0">
+                  <span class="slot-empty-num">SLOT I</span>
+                  <span class="slot-empty-plus">+</span>
+                  <span class="slot-empty-num">+FUSE</span>
+                </div>
+                <div class="fusion-slot" data-slot="1">
+                  <span class="slot-empty-num">SLOT II</span>
+                  <span class="slot-empty-plus">+</span>
+                  <span class="slot-empty-num">+FUSE</span>
+                </div>
+                <div class="fusion-slot" data-slot="2">
+                  <span class="slot-empty-num">SLOT III</span>
+                  <span class="slot-empty-plus">+</span>
+                  <span class="slot-empty-num">OPT</span>
+                </div>
+              </div>
 
-        <div id="fusion-outcome-box" class="fusion-outcome-box">
-          <div class="fusion-flash-overlay" aria-hidden="true"></div>
+              <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Combos"></div>
+            </div>
 
-          <div class="fusion-card-flip-wrap">
-            <div id="fusion-card-flipper" class="fusion-card-flipper is-facedown">
-              <div class="flip-face flip-back" aria-label="HOLIC Card Back"></div>
-              <div class="flip-face flip-front">
-                <div id="fusion-preview" class="fusion-preview-frame"></div>
-                <img id="fusion-outcome-frame" class="fusion-outcome-frame-overlay" src="./art/frame-rare.webp" alt="" />
+            <div id="fusion-outcome-box" class="fusion-outcome-box">
+              <div class="fusion-flash-overlay" aria-hidden="true"></div>
+
+              <div class="fusion-card-flip-wrap">
+                <div id="fusion-card-flipper" class="fusion-card-flipper is-facedown">
+                  <div class="flip-face flip-back" aria-label="HOLIC Card Back"></div>
+                  <div class="flip-face flip-front">
+                    <div id="fusion-preview" class="fusion-preview-frame"></div>
+                    <img id="fusion-outcome-frame" class="fusion-outcome-frame-overlay" src="./art/frame-rare.webp" alt="" />
+                  </div>
+                </div>
+              </div>
+
+              <div id="fusion-outcome-meta" class="fusion-outcome-meta">
+                <div class="outcome-badge-row">
+                  <span class="outcome-badge">ALTAR IDLE</span>
+                </div>
+                <h3 class="outcome-title">SLAM 2 OR 3 CARDS</h3>
+                <p class="outcome-vibe">Scroll your binder and tap +FUSE on any spells. Watch the live RAW | FX wipe stack together and unlock 25 Secret Mythic Rituals.</p>
               </div>
             </div>
           </div>
+        </section>
+      </aside>
 
-          <div id="fusion-outcome-meta" class="fusion-outcome-meta">
-            <div class="outcome-badge-row">
-              <span class="outcome-badge">ALTAR IDLE</span>
-            </div>
-            <h3 class="outcome-title">SLAM 2 OR 3 CARDS TO FUSE</h3>
-            <p class="outcome-vibe">Combine any Transition, FX, Title, Grade, Audio, Photo, Lighting, or 3D spell. The card flips from the HOLIC card back, stacks live FX, and unlocks 14 Secret Mythic Rituals.</p>
+      <!-- RIGHT COLUMN: PHYSICAL 3-RING SCHOOL CARD BINDER WITH DIE-CUT DIVIDER TABS -->
+      <div class="binder-column">
+        <!-- PHYSICAL SCHOOL BINDER DIVIDER TABS -->
+        <nav class="binder-dividers" role="tablist" id="realm-tabs" aria-label="Binder Section Dividers">
+          <button class="binder-tab tab-all" role="tab" data-realm="all" aria-selected="true" type="button">
+            <span class="tab-label-insert">ALL <b id="cnt-all">0</b></span>
+          </button>
+          <button class="binder-tab tab-video" role="tab" data-realm="video" aria-selected="false" type="button">
+            <span class="tab-label-insert">VIDEO &amp; VFX <b id="cnt-video">0</b></span>
+          </button>
+          <button class="binder-tab tab-text" role="tab" data-realm="text" aria-selected="false" type="button">
+            <span class="tab-label-insert">TEXT &amp; TYPE <b id="cnt-text">0</b></span>
+          </button>
+          <button class="binder-tab tab-photo" role="tab" data-realm="photo" aria-selected="false" type="button">
+            <span class="tab-label-insert">PHOTO &amp; PS <b id="cnt-photo">0</b></span>
+          </button>
+          <button class="binder-tab tab-camera" role="tab" data-realm="camera" aria-selected="false" type="button">
+            <span class="tab-label-insert">CAMERA <b id="cnt-camera">0</b></span>
+          </button>
+          <button class="binder-tab tab-3d" role="tab" data-realm="3d" aria-selected="false" type="button">
+            <span class="tab-label-insert">3D <b id="cnt-3d">0</b></span>
+          </button>
+          <button class="binder-tab tab-favs" role="tab" data-realm="favs" aria-selected="false" type="button">
+            <span class="tab-label-insert">★ FAVS <b id="cnt-favs">0</b></span>
+          </button>
+        </nav>
+
+        <!-- PHYSICAL 3-RING BINDER SLEEVE PAGE -->
+        <section class="binder-page" aria-label="TCG Binder Sleeve Page">
+          <div class="binder-spine" aria-hidden="true">
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
+            <span class="binder-ring"></span>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- REALM TABS & SEARCH -->
-    <section class="filter-dock" aria-label="Spell Filters">
-      <div class="realm-tabs" role="tablist" id="realm-tabs">
-        <button class="realm-tab" role="tab" data-realm="all" aria-selected="true" type="button">
-          ALL REALMS <span class="tab-count" id="cnt-all">0</span>
-        </button>
-        <button class="realm-tab" role="tab" data-realm="video" aria-selected="false" type="button">
-          VIDEO CRAFT <span class="tab-count" id="cnt-video">0</span>
-        </button>
-        <button class="realm-tab" role="tab" data-realm="photo" aria-selected="false" type="button">
-          PHOTO &amp; PS <span class="tab-count" id="cnt-photo">0</span>
-        </button>
-        <button class="realm-tab" role="tab" data-realm="camera" aria-selected="false" type="button">
-          CAMERA &amp; LIGHT <span class="tab-count" id="cnt-camera">0</span>
-        </button>
-        <button class="realm-tab" role="tab" data-realm="3d" aria-selected="false" type="button">
-          3D &amp; BLENDER <span class="tab-count" id="cnt-3d">0</span>
-        </button>
-        <button class="realm-tab" role="tab" data-realm="favs" aria-selected="false" type="button">
-          FAVS <span class="tab-count" id="cnt-favs">0</span>
-        </button>
-      </div>
+          <div class="binder-page-inner">
+            <!-- 1-TAP JOB INTENT BAR + SEARCH + SUB-SCHOOLS -->
+            <div class="filter-dock">
+              <div class="intent-chips" id="intent-chips" aria-label="Job Intent Filter">
+                <button class="school-chip active" data-intent="all" type="button">ALL JOBS</button>
+                <button class="school-chip" data-intent="fix" type="button">✦ FIX &amp; CLEAN</button>
+                <button class="school-chip" data-intent="cut" type="button">✂ CUT &amp; STORY</button>
+                <button class="school-chip" data-intent="vfx" type="button">❖ VFX &amp; FUSION</button>
+                <button class="school-chip" data-intent="vibe" type="button">⚡ MV &amp; VIBE</button>
+                <button class="school-chip" data-intent="grade" type="button">◉ GRADE &amp; FINISH</button>
+              </div>
 
-      <div class="subfilter-row">
-        <div class="search-wrap">
-          <span class="search-icon" aria-hidden="true">&#8981;</span>
-          <input id="spell-search" class="search-input" type="search" placeholder="Search spells, pro terms, LUTs, or vibes (e.g. halation, 2383, mask, CRT)..." autocomplete="off" />
-          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
-        </div>
-        <div id="school-chips" class="school-chips"></div>
-      </div>
-    </section>
+              <div class="subfilter-row">
+                <div class="search-wrap">
+                  <span class="search-icon" aria-hidden="true">&#8981;</span>
+                  <input id="spell-search" class="search-input" type="search" placeholder="Search spells, fonts, text warps, Fusion, retouching, DCTLs..." autocomplete="off" />
+                  <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+                </div>
+                <div id="school-chips" class="school-chips"></div>
+              </div>
+            </div>
 
-    <!-- CARD GRID -->
-    <div class="grid-meta-bar">
-      <span id="grid-status">Loading Spell Vault...</span>
-      <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
-        <input id="toggle-show-banned" type="checkbox" />
-        <span>Show Banned</span>
-      </label>
+            <div class="grid-meta-bar">
+              <span id="grid-status">Loading Binder...</span>
+              <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+                <input id="toggle-show-banned" type="checkbox" />
+                <span>Show Banned</span>
+              </label>
+            </div>
+
+            <!-- 3-COLUMN BINDER POCKET SLEEVE GRID -->
+            <section id="spell-grid" class="spell-grid" aria-label="HOLIC Card Binder Pockets"></section>
+          </div>
+        </section>
+      </div>
     </div>
-
-    <section id="spell-grid" class="spell-grid" aria-label="HOLIC Collectible Spell Deck"></section>
   </main>
 
   <!-- STICKY BOTTOM CAST TRAY WITH SCULPTED RUBY CAST ORB -->

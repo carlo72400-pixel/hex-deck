@@ -1,6 +1,6 @@
-/* HEX DECK v3 Offline-First PWA Service Worker (HOLIC x Hearthstone x Marvel Snap Art Pack) */
+/* HEX DECK v4 Offline-First PWA Service Worker (Crystal-Clear RAW | FX Plate + HOLIC Art Pack) */
 
-const CACHE_NAME = "hex-deck-v3";
+const CACHE_NAME = "hex-deck-v6";
 const ASSETS = [
   "./",
   "./index.html",
@@ -24,15 +24,10 @@ const ASSETS = [
   "./art/frame-rare.webp",
   "./art/frame-mythic.webp",
   "./art/card-back.webp",
-  "./art/art-transitions.webp",
-  "./art/art-vfx.webp",
-  "./art/art-titles.webp",
-  "./art/art-color-audio.webp",
-  "./art/art-photo.webp",
-  "./art/art-camera-3d.webp",
-  "./art/popout-smoke.webp",
   "./art/popout-lilies.webp",
-  "./art/orb-cast.webp"
+  "./art/orb-cast.webp",
+  "./art/plate-base.webp",
+  "./art/plate-subject.webp"
 ];
 
 self.addEventListener("install", (event) => {

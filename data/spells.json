@@ -9,7 +9,10 @@
     "school": "Transitions",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve", "Fusion"],
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
     "stageOrder": 4,
     "conflictGroup": "transition-seam",
     "faceRisk": false,
@@ -23,7 +26,17 @@
       "harder": "6-frame heavy whip smear + brief chromatic edge split on the impact beat"
     },
     "recipe": "Resolve Fusion: DirectionalBlur animated 0 -> 0.045 -> 0 across 5 frames centered on cut point; optional +0.15 gain kiss on cut frame.",
-    "synergies": ["vid-film-burn", "vid-split-panels", "vid-velocity-boomerang"]
+    "synergies": [
+      "vid-film-burn",
+      "vid-split-panels",
+      "vid-velocity-boomerang"
+    ],
+    "intent": "cut",
+    "visualDemo": "Fast horizontal motion smear across the cut seam",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "whip"
+    }
   },
   {
     "id": "vid-paper-rip",
@@ -35,7 +48,11 @@
     "school": "Transitions",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Resolve", "Photoshop", "HyperFrames"],
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "HyperFrames"
+    ],
     "stageOrder": 4,
     "conflictGroup": "transition-seam",
     "faceRisk": false,
@@ -49,7 +66,17 @@
       "harder": "2-stage double rip (crumbled flyer reveal -> next clip) synced to a snare"
     },
     "recipe": "Real scanned paper-tear alpha sequence (zero code-drawn jagged lines) over track V2 as luma matte wipe across 6 frames + crisp paper-rip foley.",
-    "synergies": ["vid-xerox-flash", "vid-cursed-amv", "pho-shrink-wrap"]
+    "synergies": [
+      "vid-xerox-flash",
+      "vid-cursed-amv",
+      "pho-shrink-wrap"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Torn white paper edge sweeps across revealing the next shot",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "paper-rip"
+    }
   },
   {
     "id": "vid-object-wipe",
@@ -61,7 +88,11 @@
     "school": "Transitions",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "Fusion", "CapCut"],
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
     "stageOrder": 3,
     "conflictGroup": "transition-seam",
     "faceRisk": false,
@@ -75,7 +106,17 @@
       "harder": "Double-pass wipe with subtle speed ramp into the reveal"
     },
     "recipe": "video-masking-fx Recipe #2: stack Clip B under Clip A -> Fusion Polygon mask keyframed along wiping edge across 4 to 8 frames + 1 to 2f directional blur.",
-    "synergies": ["vid-whip-blur", "vid-velocity-boomerang", "cam-x6-vortex"]
+    "synergies": [
+      "vid-whip-blur",
+      "vid-velocity-boomerang",
+      "cam-x6-vortex"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Foreground dark pole sweeps across and reveals Scene B behind it",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "object-wipe"
+    }
   },
   {
     "id": "vid-film-burn",
@@ -87,7 +128,10 @@
     "school": "Transitions",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve", "Fusion"],
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
     "stageOrder": 4,
     "conflictGroup": "transition-seam",
     "faceRisk": false,
@@ -101,7 +145,17 @@
       "harder": "55% Screen heavy crimson/orange gate burn with subtle shutter click SFX"
     },
     "recipe": "Real scanned 35mm film burn asset blended in Screen/Add at 25% to 50% over 6 to 10 frames across cut; color-matched to Resolve final pass.",
-    "synergies": ["vid-remjet-halation", "vid-tungsten-2383", "vid-whip-blur"]
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-tungsten-2383",
+      "vid-whip-blur"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Warm orange-red 35mm emulsion light leak flares across the edge",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "film-burn"
+    }
   },
   {
     "id": "vid-shutter-ghost",
@@ -113,7 +167,11 @@
     "school": "VFX & Textures",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "Fusion", "Photoshop"],
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Photoshop"
+    ],
     "stageOrder": 4,
     "conflictGroup": null,
     "faceRisk": true,
@@ -127,7 +185,18 @@
       "harder": "40% opacity multi-tap ghost trail with warm tungsten light streaks"
     },
     "recipe": "Fusion Trails / TimeSpeed step-print (1/8s to 1/15s feel) blended at 25% over clean base plate with face luminance protected.",
-    "synergies": ["vid-remjet-halation", "vid-tungsten-2383", "vid-night-city"]
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-tungsten-2383",
+      "vid-night-city"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: crisp single frame | Right: dreamy trailing step-print ghosts",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "shutter-ghost",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "vid-remjet-halation",
@@ -139,7 +208,10 @@
     "school": "VFX & Textures",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Resolve", "Fusion"],
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
     "stageOrder": 6,
     "conflictGroup": null,
     "faceRisk": false,
@@ -153,7 +225,18 @@
       "harder": "Dreamy memory haze (wide crimson bloom + soft lens vignette, mobile-bright)"
     },
     "recipe": "Resolve Color/Fusion: VP Node Tree -> highlight threshold qualifier -> red-shifted Fusion SoftGlow (Screen 25-35%) + 35mm 500T grain DCTL.",
-    "synergies": ["vid-tungsten-2383", "vid-shutter-ghost", "vid-tarantino-type"]
+    "synergies": [
+      "vid-tungsten-2383",
+      "vid-shutter-ghost",
+      "vid-tarantino-type"
+    ],
+    "intent": "grade",
+    "visualDemo": "Left: clean digital bulbs | Right: red-orange 500T film glow around lights",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "halation",
+      "afterFilter": "contrast(1.08) saturate(1.08)"
+    }
   },
   {
     "id": "vid-crt-phosphor",
@@ -165,7 +248,11 @@
     "school": "VFX & Textures",
     "rarity": "mythic",
     "cost": 2,
-    "apps": ["Resolve", "HyperFrames", "ffmpeg"],
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "ffmpeg"
+    ],
     "stageOrder": 4,
     "conflictGroup": "full-medium-texture",
     "faceRisk": true,
@@ -179,7 +266,18 @@
       "harder": "Curved CRT glass vignette + RF tracking jitter + blooming phosphor whites"
     },
     "recipe": "VAMPPSYCH FX / HyperFrames CRT shader: RGB triad mask + YIQ chroma lag + bottom head-switch noise bar, unified under Resolve final pass.",
-    "synergies": ["vid-yolo-box", "vid-cursed-amv", "vid-club-muffle"]
+    "synergies": [
+      "vid-yolo-box",
+      "vid-cursed-amv",
+      "vid-club-muffle"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: clean digital | Right: RGB tube TV scanlines + bottom static bar",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "crt",
+      "afterFilter": "contrast(1.18) saturate(1.15)"
+    }
   },
   {
     "id": "vid-xerox-flash",
@@ -191,7 +289,11 @@
     "school": "VFX & Textures",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve", "ffmpeg", "Photoshop"],
+    "apps": [
+      "Resolve",
+      "ffmpeg",
+      "Photoshop"
+    ],
     "stageOrder": 4,
     "conflictGroup": null,
     "faceRisk": false,
@@ -205,7 +307,17 @@
       "harder": "2-frame xerox hit + 30% chromatic prism pulse on the beat after"
     },
     "recipe": "2-frame B&W threshold + halftone grain overlay blended 35-55% over cut frame on verified snare transient (respects flash-safety gap).",
-    "synergies": ["vid-paper-rip", "vid-cursed-amv", "vid-bass-stopdown"]
+    "synergies": [
+      "vid-paper-rip",
+      "vid-cursed-amv",
+      "vid-bass-stopdown"
+    ],
+    "intent": "vibe",
+    "visualDemo": "2-frame stark B&W photocopy burst punching on the snare beat",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "xerox"
+    }
   },
   {
     "id": "vid-subject-halo",
@@ -217,7 +329,10 @@
     "school": "VFX & Textures",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "Fusion"],
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -231,7 +346,18 @@
       "harder": "Pulsing beat-reactive crimson aura behind silhouette + subtle background dim"
     },
     "recipe": "video-masking-fx Recipe #6: Resolve Magic Mask / hair_matte.py -> dilate matte -> subtract base -> tint oxblood/amber -> Fusion SoftGlow behind subject.",
-    "synergies": ["vid-silver-gelatin", "vid-text-behind", "3d-chrome-orbit"]
+    "synergies": [
+      "vid-silver-gelatin",
+      "vid-text-behind",
+      "3d-chrome-orbit"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Left: plain cutout | Right: glowing crimson aura hugging the silhouette",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "halo",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "vid-parallax-25d",
@@ -243,7 +369,11 @@
     "school": "VFX & Textures",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Fusion", "Blender 5.2", "Photoshop"],
+    "apps": [
+      "Fusion",
+      "Blender 5.2",
+      "Photoshop"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -257,7 +387,18 @@
       "harder": "Dynamic camera whip between 2.5D planes synced to beat hits"
     },
     "recipe": "Photoshop clean layer split (inpainted BG, zero Adobe AI) -> Fusion 3D ImagePlane3D or Blender planes -> smooth subpixel camera push.",
-    "synergies": ["vid-dabo-freeze", "3d-card-tunnel", "pho-stacked-hero"]
+    "synergies": [
+      "vid-dabo-freeze",
+      "3d-card-tunnel",
+      "pho-stacked-hero"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Foreground subject pulls forward faster than the alley behind",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "parallax",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "vid-text-behind",
@@ -265,11 +406,15 @@
     "name": "TEXT BEHIND SUBJECT",
     "proTerm": "2.5D Headroom Occlusion Typography",
     "teachBack": "Places giant title words behind your head and shoulders so your body physically walks in front of the letters.",
-    "realm": "video",
-    "school": "Text & Titles",
+    "realm": "text",
+    "school": "Text Placement",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "Fusion", "CapCut"],
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -283,7 +428,19 @@
       "harder": "3-frame staggered spoken-cadence line slams behind subject catching halation"
     },
     "recipe": "video-masking-fx Recipe #1 + hair_matte.py (BiRefNet_HR MPS): V1 base -> V2 darkened wall + title -> V3 pixel-exact subject matte.",
-    "synergies": ["vid-tarantino-type", "vid-bass-stopdown", "vid-ransom-type"]
+    "synergies": [
+      "vid-tarantino-type",
+      "vid-bass-stopdown",
+      "vid-ransom-type"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Left: plain shot | Right: giant gold letters tucked behind the person's head",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "text-behind",
+      "useSubjectCutout": true,
+      "label": "VAMP"
+    }
   },
   {
     "id": "vid-tarantino-type",
@@ -291,11 +448,15 @@
     "name": "TARANTINO 35MM TYPE",
     "proTerm": "70s/90s Optical-Print Backlit Title",
     "teachBack": "Warm Kodachrome marigold-yellow or vintage cream movie lettering with heavy drop shadow and baked film grain.",
-    "realm": "video",
-    "school": "Text & Titles",
+    "realm": "text",
+    "school": "Title FX",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Resolve", "Fusion", "Photoshop"],
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Photoshop"
+    ],
     "stageOrder": 4,
     "conflictGroup": "title-style",
     "faceRisk": false,
@@ -309,7 +470,18 @@
       "harder": "Full optical-print title card slam with 3-frame staggered cadence + 500T emulsion weave"
     },
     "recipe": "AFS v4c lock: Tracked theatrical serif/grotesk in Kodachrome Gold (#F6C945) or Vintage Cream (#F2EAD7) + heavy optical shadow + 500T grain + Fusion SoftGlow.",
-    "synergies": ["vid-text-behind", "vid-remjet-halation", "vid-tungsten-2383"]
+    "synergies": [
+      "vid-text-behind",
+      "vid-remjet-halation",
+      "vid-tungsten-2383"
+    ],
+    "intent": "cut",
+    "visualDemo": "Warm Kodachrome marigold movie lettering with heavy optical shadow",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "tarantino",
+      "label": "CHAPTER I"
+    }
   },
   {
     "id": "vid-ransom-type",
@@ -317,11 +489,15 @@
     "name": "PINNED RANSOM TYPE",
     "proTerm": "Point-Tracked Cutout Lettering",
     "teachBack": "Mismatched magazine-cutout letters locked onto a moving person, car, or mic so the words ride with their motion.",
-    "realm": "video",
-    "school": "Text & Titles",
+    "realm": "text",
+    "school": "Text Placement",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["HyperFrames", "CapCut", "Fusion"],
+    "apps": [
+      "HyperFrames",
+      "CapCut",
+      "Fusion"
+    ],
     "stageOrder": 4,
     "conflictGroup": "title-style",
     "faceRisk": true,
@@ -335,7 +511,17 @@
       "harder": "Cascading punchline cutouts with real magazine textures + crisp click SFX"
     },
     "recipe": "pinned-ransom-type skill: HyperFrames tracked overlay or Fusion PlanarTracker -> real cutout letter PNGs anchored clear of face.",
-    "synergies": ["vid-text-behind", "vid-paper-rip", "vid-dabo-freeze"]
+    "synergies": [
+      "vid-text-behind",
+      "vid-paper-rip",
+      "vid-dabo-freeze"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Cutout magazine letters tracked cleanly in open headroom",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "ransom"
+    }
   },
   {
     "id": "vid-yolo-box",
@@ -343,11 +529,14 @@
     "name": "YOLO SURVEILLANCE HUD",
     "proTerm": "ML Object-Detection Bounding Box Overlay",
     "teachBack": "Clinical colored tracking boxes with monospace confidence tags (`PERSON 0.97`) that frame the subject like smart CCTV.",
-    "realm": "video",
-    "school": "Text & Titles",
+    "realm": "text",
+    "school": "Title FX",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["HyperFrames", "Fusion"],
+    "apps": [
+      "HyperFrames",
+      "Fusion"
+    ],
     "stageOrder": 4,
     "conflictGroup": "title-style",
     "faceRisk": true,
@@ -361,7 +550,18 @@
       "harder": "Flickering wrong-label anomaly (`PERSON 0.97` -> `UNKNOWN 0.04`) + reticle lock"
     },
     "recipe": "tutorial-decoder #1c/#3d: HyperFrames HTML/SVG tracked box or Fusion Tracker -> Rectangle border (uniform 1.5px stroke) + mono Text+.",
-    "synergies": ["vid-crt-phosphor", "vid-club-muffle", "vid-night-city"]
+    "synergies": [
+      "vid-crt-phosphor",
+      "vid-club-muffle",
+      "vid-night-city"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Green surveillance bounding box locked onto the subject with confidence tag",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "yolo",
+      "label": "PERSON 0.97"
+    }
   },
   {
     "id": "vid-dabo-freeze",
@@ -373,7 +573,11 @@
     "school": "Pacing & Cuts",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "CapCut", "Photoshop"],
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "Photoshop"
+    ],
     "stageOrder": 2,
     "conflictGroup": null,
     "faceRisk": false,
@@ -387,7 +591,18 @@
       "harder": "Full character-card freeze with themed flyer/trading-card backing plate behind cutout"
     },
     "recipe": "video-masking-fx Recipe #7 + blink_check.py: retime freeze -> Magic Mask/hair_matte cutout -> knock BG to B&W dark -> pop subject +5%.",
-    "synergies": ["vid-club-muffle", "vid-burst-hold", "vid-ransom-type"]
+    "synergies": [
+      "vid-club-muffle",
+      "vid-burst-hold",
+      "vid-ransom-type"
+    ],
+    "intent": "cut",
+    "visualDemo": "Background snaps dark B&W while subject pops forward in full color",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "dabo-freeze",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "vid-burst-hold",
@@ -399,7 +614,10 @@
     "school": "Pacing & Cuts",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve", "edit-expert"],
+    "apps": [
+      "Resolve",
+      "edit-expert"
+    ],
     "stageOrder": 2,
     "conflictGroup": "pacing-spine",
     "faceRisk": false,
@@ -413,7 +631,17 @@
       "harder": "0.7s rapid burst flurry on build-up -> locked 2.0s hero hold on the drop"
     },
     "recipe": "edit-expert + cut_read.py: anchor on vocal/chorus hook -> cycle 4 scales (vocalist CU, drums/guitar, wide crowd, dream B-roll) -> lock 5:4 frame.",
-    "synergies": ["vid-dabo-freeze", "vid-club-muffle", "vid-whip-blur"]
+    "synergies": [
+      "vid-dabo-freeze",
+      "vid-club-muffle",
+      "vid-whip-blur"
+    ],
+    "intent": "cut",
+    "visualDemo": "3 fast beat cuts into 1 locked hero hold across 4 camera scales",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "burst-hold"
+    }
   },
   {
     "id": "vid-split-panels",
@@ -425,7 +653,11 @@
     "school": "Pacing & Cuts",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve", "Fusion", "ffmpeg"],
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "ffmpeg"
+    ],
     "stageOrder": 2,
     "conflictGroup": null,
     "faceRisk": false,
@@ -439,7 +671,17 @@
       "harder": "35mm sprocket-framed split collage with contrasting night grades per panel"
     },
     "recipe": "4K source face-tracked crops -> Resolve Transform/Crop or Fusion Merge with 4px obsidian gutter -> stagger panel entry on 1-2-3 snare hits.",
-    "synergies": ["vid-whip-blur", "vid-film-burn", "vid-cursed-amv"]
+    "synergies": [
+      "vid-whip-blur",
+      "vid-film-burn",
+      "vid-cursed-amv"
+    ],
+    "intent": "cut",
+    "visualDemo": "3 face-centered panels snapping into frame on consecutive beats",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "split-panels"
+    }
   },
   {
     "id": "vid-velocity-boomerang",
@@ -451,7 +693,10 @@
     "school": "Pacing & Cuts",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Resolve", "CapCut"],
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
     "stageOrder": 2,
     "conflictGroup": null,
     "faceRisk": false,
@@ -465,7 +710,17 @@
       "harder": "Beat-synced forward/reverse boomerang snap right on a double snare"
     },
     "recipe": "Resolve Retime Curve + Speed Warp (Optical Flow) -> Bezier ease handle peaking 3f before downbeat, dropping to 40% right on peak pose.",
-    "synergies": ["vid-whip-blur", "cam-x6-vortex", "vid-bass-stopdown"]
+    "synergies": [
+      "vid-whip-blur",
+      "cam-x6-vortex",
+      "vid-bass-stopdown"
+    ],
+    "intent": "cut",
+    "visualDemo": "Fast whip-in slowing smoothly to 40% right on the kick hit",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "velocity"
+    }
   },
   {
     "id": "vid-tungsten-2383",
@@ -477,7 +732,9 @@
     "school": "Color & Looks",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Resolve"],
+    "apps": [
+      "Resolve"
+    ],
     "stageOrder": 6,
     "conflictGroup": "primary-grade",
     "faceRisk": false,
@@ -491,7 +748,18 @@
       "harder": "Paired with VP_AFS_02_YuletideNoir_v2 + deeper shadow toe + Fusion SoftGlow"
     },
     "recipe": "Resolve VP Node Tree v1: CST -> Exposure/WB -> LUT/VP_AFS_2026/VP_AFS_01_Tungsten2383.cube -> Skin Hue Fence (HSV 12-42, sat cap 0.42).",
-    "synergies": ["vid-remjet-halation", "vid-shutter-ghost", "vid-tarantino-type"]
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-shutter-ghost",
+      "vid-tarantino-type"
+    ],
+    "intent": "grade",
+    "visualDemo": "Left: neutral Rec.709 | Right: cool teal shadows + warm tungsten highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(1.12) sepia(0.16) hue-rotate(-10deg)",
+      "tint": "linear-gradient(135deg, rgba(255,168,68,0.16), rgba(20,110,130,0.22))"
+    }
   },
   {
     "id": "vid-cursed-amv",
@@ -503,7 +771,9 @@
     "school": "Color & Looks",
     "rarity": "mythic",
     "cost": 1,
-    "apps": ["Resolve"],
+    "apps": [
+      "Resolve"
+    ],
     "stageOrder": 6,
     "conflictGroup": "primary-grade",
     "faceRisk": false,
@@ -517,7 +787,18 @@
       "harder": "Full 2008 web-rip contrast + 30% bass prism pulse on drops"
     },
     "recipe": "Resolve: LUT/VP_ArtOuting/VP_ArtOuting_2008CursedAMV.cube (or 2008DigicamCyberPop.cube) + skin qualifier protection node.",
-    "synergies": ["vid-paper-rip", "vid-xerox-flash", "3d-card-tunnel"]
+    "synergies": [
+      "vid-paper-rip",
+      "vid-xerox-flash",
+      "3d-card-tunnel"
+    ],
+    "intent": "grade",
+    "visualDemo": "Left: normal color | Right: punchy 2008 cyan/magenta cyber-pop contrast",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.36) saturate(1.62) hue-rotate(12deg)",
+      "tint": "linear-gradient(135deg, rgba(255,40,165,0.2), rgba(0,225,255,0.18))"
+    }
   },
   {
     "id": "vid-silver-gelatin",
@@ -529,7 +810,10 @@
     "school": "Color & Looks",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Resolve", "Photoshop"],
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
     "stageOrder": 6,
     "conflictGroup": "primary-grade",
     "faceRisk": false,
@@ -543,7 +827,18 @@
       "harder": "Selective Color Isolation: entire world monochrome except deep dried-oxblood crimson"
     },
     "recipe": "Resolve: LUT/VP House Looks/VP_Darkroom.cube (or VP_ArtOuting_Darkroom5222_500T.cube) + optional HSL red qualifier isolation (window-protect skin).",
-    "synergies": ["pho-ink-engravings", "cam-rembrandt", "vid-subject-halo"]
+    "synergies": [
+      "pho-ink-engravings",
+      "cam-rembrandt",
+      "vid-subject-halo"
+    ],
+    "intent": "grade",
+    "visualDemo": "Left: full color | Right: crushed 1920s B&W silver-gelatin + Tri-X grain",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(1) contrast(1.55) brightness(0.95)",
+      "overlay": "grain"
+    }
   },
   {
     "id": "vid-night-city",
@@ -555,7 +850,9 @@
     "school": "Color & Looks",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Resolve"],
+    "apps": [
+      "Resolve"
+    ],
     "stageOrder": 6,
     "conflictGroup": "primary-grade",
     "faceRisk": false,
@@ -569,7 +866,18 @@
       "harder": "VP_Editorial_Night.cube + cool cobalt shadow split + subtle highlight sheen"
     },
     "recipe": "Resolve: LUT/VP House Looks/VP_Night_City_v6.cube -> match exposure first -> keep venue stage color authentic.",
-    "synergies": ["vid-shutter-ghost", "vid-yolo-box", "cam-flash-strobe"]
+    "synergies": [
+      "vid-shutter-ghost",
+      "vid-yolo-box",
+      "cam-flash-strobe"
+    ],
+    "intent": "grade",
+    "visualDemo": "Left: lifted gray shadows | Right: deep clean club blacks keeping stage neon",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "brightness(1.12) contrast(0.86)",
+      "afterFilter": "contrast(1.28) saturate(1.18) brightness(0.92)"
+    }
   },
   {
     "id": "vid-club-muffle",
@@ -581,7 +889,11 @@
     "school": "Audio & Sound",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["RoFormer", "Resolve", "ffmpeg"],
+    "apps": [
+      "RoFormer",
+      "Resolve",
+      "ffmpeg"
+    ],
     "stageOrder": 5,
     "conflictGroup": null,
     "faceRisk": false,
@@ -595,7 +907,17 @@
       "harder": "Muffled instrumental-only RoFormer stem -> 1-beat silence -> full vocals + bass explosion"
     },
     "recipe": "RoFormer stem split -> 450Hz lowpass + -6dB under dialogue -> snap filter bypass on downbeat + optional door-push / crowd roar swell.",
-    "synergies": ["vid-dabo-freeze", "vid-burst-hold", "vid-bass-stopdown"]
+    "synergies": [
+      "vid-dabo-freeze",
+      "vid-burst-hold",
+      "vid-bass-stopdown"
+    ],
+    "intent": "vibe",
+    "visualDemo": "High frequencies cut like standing outside the club door -> slams open",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "club-muffle"
+    }
   },
   {
     "id": "vid-bass-stopdown",
@@ -607,7 +929,11 @@
     "school": "Audio & Sound",
     "rarity": "common",
     "cost": 1,
-    "apps": ["RoFormer", "Resolve", "ffmpeg"],
+    "apps": [
+      "RoFormer",
+      "Resolve",
+      "ffmpeg"
+    ],
     "stageOrder": 5,
     "conflictGroup": null,
     "faceRisk": false,
@@ -621,7 +947,17 @@
       "harder": "1-beat tape-stop pitch dip + xerox flash right on the comeback kick"
     },
     "recipe": "RoFormer split (drums/bass/vocals/other) -> automate drums + bass to -inf for 1 beat -> instant 0dB restore on target transient.",
-    "synergies": ["vid-text-behind", "vid-tarantino-type", "vid-xerox-flash"]
+    "synergies": [
+      "vid-text-behind",
+      "vid-tarantino-type",
+      "vid-xerox-flash"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Drums and bass mute for 1 dead beat before detonating back in",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "bass-stop"
+    }
   },
   {
     "id": "vid-stem-duck",
@@ -633,7 +969,10 @@
     "school": "Audio & Sound",
     "rarity": "common",
     "cost": 1,
-    "apps": ["RoFormer", "Resolve"],
+    "apps": [
+      "RoFormer",
+      "Resolve"
+    ],
     "stageOrder": 5,
     "conflictGroup": null,
     "faceRisk": false,
@@ -647,7 +986,17 @@
       "harder": "Dynamic ping-pong: instrumental under speech -> full vocals swell back during pure B-roll beats"
     },
     "recipe": "RoFormer instrumental stem + 1.2kHz-3.2kHz -4dB EQ pocket under dialogue + speech leveled to -16 LUFS, final mix -14 LUFS verified via sound_read.py.",
-    "synergies": ["vid-tarantino-type", "vid-club-muffle", "vid-text-behind"]
+    "synergies": [
+      "vid-tarantino-type",
+      "vid-club-muffle",
+      "vid-text-behind"
+    ],
+    "intent": "fix",
+    "visualDemo": "Song vocals stripped out + mid-range carved so human speech stays crisp",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "stem-duck"
+    }
   },
   {
     "id": "pho-env-whimsy",
@@ -659,7 +1008,9 @@
     "school": "Compositing",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Photoshop"],
+    "apps": [
+      "Photoshop"
+    ],
     "stageOrder": 4,
     "conflictGroup": null,
     "faceRisk": true,
@@ -673,7 +1024,17 @@
       "harder": "35% Screen celestial glow + drifting moths/sparkles with soft face mask guard"
     },
     "recipe": "Photoshop layered PSD: real found bokeh/filigree/celestial assets -> Screen blend at 25% -> soft radial mask keeping eyes/faces crisp.",
-    "synergies": ["pho-stacked-hero", "pho-edge-lightwrap", "vid-remjet-halation"]
+    "synergies": [
+      "pho-stacked-hero",
+      "pho-edge-lightwrap",
+      "vid-remjet-halation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: bare air | Right: soft 25% Screen stardust & bokeh clear of face",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "whimsy"
+    }
   },
   {
     "id": "pho-shrink-wrap",
@@ -685,7 +1046,9 @@
     "school": "Print & Zine",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Photoshop"],
+    "apps": [
+      "Photoshop"
+    ],
     "stageOrder": 4,
     "conflictGroup": "full-medium-texture",
     "faceRisk": true,
@@ -699,7 +1062,17 @@
       "harder": "Crumpled wheatpaste folds + scratched brushed metal border + subtle 1.5px CMYK ink shift"
     },
     "recipe": "Photoshop final texture group: real scanned shrink-wrap / mag-fold / wheatpaste plate in Screen/Multiply -> feather mask off face -> meta_clean gate.",
-    "synergies": ["pho-riso-halftone", "vid-paper-rip", "pho-stacked-hero"]
+    "synergies": [
+      "pho-riso-halftone",
+      "vid-paper-rip",
+      "pho-stacked-hero"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: flat digital | Right: real glossy plastic shrink-wrap sheen over print",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "shrink-wrap"
+    }
   },
   {
     "id": "pho-riso-halftone",
@@ -711,7 +1084,10 @@
     "school": "Print & Zine",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["Photoshop", "graphic-design-expert"],
+    "apps": [
+      "Photoshop",
+      "graphic-design-expert"
+    ],
     "stageOrder": 4,
     "conflictGroup": "primary-grade",
     "faceRisk": false,
@@ -725,7 +1101,18 @@
       "harder": "Heavy coarse 45-LPI screen dots + distressed ink roller edges"
     },
     "recipe": "Photoshop Spot Channels / Bitmap Halftone (45 deg & 75 deg) -> Multiply blend -> offset channel B by (+2px, +1px) on cool neutral stock.",
-    "synergies": ["pho-shrink-wrap", "pho-ink-engravings", "vid-xerox-flash"]
+    "synergies": [
+      "pho-shrink-wrap",
+      "pho-ink-engravings",
+      "vid-xerox-flash"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: smooth photo | Right: 2-ink misregistered risograph halftone dots",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "riso",
+      "afterFilter": "contrast(1.22) saturate(1.2)"
+    }
   },
   {
     "id": "pho-ink-engravings",
@@ -737,7 +1124,10 @@
     "school": "Print & Zine",
     "rarity": "mythic",
     "cost": 2,
-    "apps": ["Photoshop", "thin-air-engine"],
+    "apps": [
+      "Photoshop",
+      "thin-air-engine"
+    ],
     "stageOrder": 4,
     "conflictGroup": null,
     "faceRisk": true,
@@ -751,7 +1141,18 @@
       "harder": "Full gothic woodcut cathedral collage wrapping a silver-gelatin hero portrait"
     },
     "recipe": "Found public-domain woodcuts (zero AI, zero code-drawn shapes) -> Multiply/Screen luminance blend -> anchor to frame edges clear of face.",
-    "synergies": ["vid-silver-gelatin", "cam-rembrandt", "pho-riso-halftone"]
+    "synergies": [
+      "vid-silver-gelatin",
+      "cam-rembrandt",
+      "pho-riso-halftone"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Left: plain edges | Right: antique B&W gothic border framing dead space",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "engravings",
+      "afterFilter": "grayscale(0.85) contrast(1.32)"
+    }
   },
   {
     "id": "pho-stacked-hero",
@@ -763,7 +1164,9 @@
     "school": "Compositing",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Photoshop"],
+    "apps": [
+      "Photoshop"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -777,7 +1180,17 @@
       "harder": "Akihabara mag-spread scale with angled sticker rhythm (big-small-big-small, never uniform)"
     },
     "recipe": "Photoshop layered PSD: blink-checked real cutouts -> big waist-up hero foreground -> secondary tucked behind with cast contact shadow -> zero dead voids.",
-    "synergies": ["pho-edge-lightwrap", "pho-env-whimsy", "pho-shrink-wrap"]
+    "synergies": [
+      "pho-edge-lightwrap",
+      "pho-env-whimsy",
+      "pho-shrink-wrap"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Big waist-up hero + secondary full-body + candid inset killing dead space",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "stacked-hero"
+    }
   },
   {
     "id": "pho-edge-lightwrap",
@@ -789,7 +1202,10 @@
     "school": "Compositing",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Photoshop", "Fusion"],
+    "apps": [
+      "Photoshop",
+      "Fusion"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -803,7 +1219,18 @@
       "harder": "Strong cyan/pink or crimson rim-wrap for cyber-pop / neon stage composites"
     },
     "recipe": "Photoshop / Fusion: duplicate BG -> Gaussian Blur 18px -> clip to subject mask -> invert shrunk alpha so only edges glow -> Screen 25-35%.",
-    "synergies": ["pho-stacked-hero", "pho-env-whimsy", "vid-subject-halo"]
+    "synergies": [
+      "pho-stacked-hero",
+      "pho-env-whimsy",
+      "vid-subject-halo"
+    ],
+    "intent": "fix",
+    "visualDemo": "Left: pasted cutout | Right: cyan/warm background light wrapping shoulders",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "lightwrap",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "cam-rembrandt",
@@ -815,7 +1242,11 @@
     "school": "Lighting",
     "rarity": "rare",
     "cost": 1,
-    "apps": ["FX6", "MFL01", "light-color-expert"],
+    "apps": [
+      "FX6",
+      "MFL01",
+      "light-color-expert"
+    ],
     "stageOrder": 1,
     "conflictGroup": "lighting-key",
     "faceRisk": false,
@@ -829,7 +1260,18 @@
       "harder": "8:1 hard noir chiaroscuro (negative fill on camera side, deep sculptural shadows)"
     },
     "recipe": "Set FX6 softbox / MFL01 at 45 deg far-side of nose, raised 30 deg above eyes -> kill overhead ceiling lights -> check cheek shadow triangle.",
-    "synergies": ["vid-silver-gelatin", "pho-ink-engravings", "cam-60mm-compress"]
+    "synergies": [
+      "vid-silver-gelatin",
+      "pho-ink-engravings",
+      "cam-60mm-compress"
+    ],
+    "intent": "fix",
+    "visualDemo": "45-degree far-side key light sculpting dramatic shadow on the near cheek",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "rembrandt",
+      "afterFilter": "contrast(1.25) brightness(0.94)"
+    }
   },
   {
     "id": "cam-motivated-practical",
@@ -841,7 +1283,11 @@
     "school": "Lighting",
     "rarity": "common",
     "cost": 1,
-    "apps": ["FX6", "MFL01", "Luna Ultra"],
+    "apps": [
+      "FX6",
+      "MFL01",
+      "Luna Ultra"
+    ],
     "stageOrder": 1,
     "conflictGroup": "lighting-key",
     "faceRisk": false,
@@ -855,7 +1301,17 @@
       "harder": "Single glowing CRT/neon sign motivating hard colored rim light across dark room"
     },
     "recipe": "Place practical light in frame -> dial Ulanzi MFL01 to exact Kelvin/hue on same axis -> expose for highlights (protect clipping) -> grade in Resolve.",
-    "synergies": ["vid-tungsten-2383", "vid-remjet-halation", "vid-shutter-ghost"]
+    "synergies": [
+      "vid-tungsten-2383",
+      "vid-remjet-halation",
+      "vid-shutter-ghost"
+    ],
+    "intent": "fix",
+    "visualDemo": "Visible warm bulbs in frame justify the exact direction of key light",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "practical"
+    }
   },
   {
     "id": "cam-flash-strobe",
@@ -867,7 +1323,10 @@
     "school": "Lighting",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Luna Ultra", "MFL01"],
+    "apps": [
+      "Luna Ultra",
+      "MFL01"
+    ],
     "stageOrder": 1,
     "conflictGroup": "lighting-key",
     "faceRisk": false,
@@ -881,7 +1340,18 @@
       "harder": "Hard flash + slow shutter ambient swirl for indie-sleaze motion energy"
     },
     "recipe": "Luna Ultra / MFL01 close to lens axis -> expose subject highlights clean (never clip forehead) -> VP_Sleaze or VP_Night_City_v6 grade.",
-    "synergies": ["vid-night-city", "vid-shutter-ghost", "pho-stacked-hero"]
+    "synergies": [
+      "vid-night-city",
+      "vid-shutter-ghost",
+      "pho-stacked-hero"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hard on-axis flash pops foreground sharp while background drops dark",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "flash",
+      "afterFilter": "contrast(1.32) brightness(1.08)"
+    }
   },
   {
     "id": "cam-60mm-compress",
@@ -893,7 +1363,10 @@
     "school": "Lens & Motion",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Luna Ultra", "FX6"],
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
     "stageOrder": 1,
     "conflictGroup": null,
     "faceRisk": false,
@@ -907,7 +1380,18 @@
       "harder": "105mm tight compression shooting through foreground bokeh objects for cinematic depth"
     },
     "recipe": "Switch to Luna 60mm lens or FX6 24-105 G at 85-105mm -> step back -> add foreground element for depth -> keep chin level/head high.",
-    "synergies": ["cam-rembrandt", "vid-tungsten-2383", "vid-remjet-halation"]
+    "synergies": [
+      "cam-rembrandt",
+      "vid-tungsten-2383",
+      "vid-remjet-halation"
+    ],
+    "intent": "cut",
+    "visualDemo": "60mm+ telephoto zooms tight and melts background into creamy bokeh",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "lens-compress",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "cam-x6-vortex",
@@ -919,7 +1403,10 @@
     "school": "Lens & Motion",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Insta360 X6", "Resolve"],
+    "apps": [
+      "Insta360 X6",
+      "Resolve"
+    ],
     "stageOrder": 1,
     "conflictGroup": null,
     "faceRisk": false,
@@ -933,7 +1420,17 @@
       "harder": "Full speed-ramped vortex spin reversing on the snare hit"
     },
     "recipe": "Insta360 Studio / Resolve Reframe360: lock Direction Lock stabilization -> keyframe FOV + Roll with smooth Bezier -> 1:1 identity check.",
-    "synergies": ["vid-velocity-boomerang", "vid-object-wipe", "vid-cursed-amv"]
+    "synergies": [
+      "vid-velocity-boomerang",
+      "vid-object-wipe",
+      "vid-cursed-amv"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tripod-stabilized 360 roll and FOV dive with zero pole bounce",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "vortex"
+    }
   },
   {
     "id": "3d-ohkubo-cel",
@@ -945,7 +1442,10 @@
     "school": "Shaders & NPR",
     "rarity": "rare",
     "cost": 2,
-    "apps": ["Blender 5.2", "blender-stylized-npr"],
+    "apps": [
+      "Blender 5.2",
+      "blender-stylized-npr"
+    ],
     "stageOrder": 3,
     "conflictGroup": "3d-shader",
     "faceRisk": false,
@@ -959,7 +1459,17 @@
       "harder": "High-contrast Soul Eater silhouette shadow split + angular rim light pop"
     },
     "recipe": "Blender 5.2 EEVEE: Diffuse BSDF -> Shader to RGB -> ColorRamp (CONSTANT interpolation, 2 crisp stops) + Standard view transform.",
-    "synergies": ["3d-inverted-hull", "3d-chrome-orbit", "vid-cursed-amv"]
+    "synergies": [
+      "3d-inverted-hull",
+      "3d-chrome-orbit",
+      "vid-cursed-amv"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Soft 3D gradients snapped into sharp 2-tone Soul Eater anime cel blocks",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "ohkubo-cel"
+    }
   },
   {
     "id": "3d-pen-ink",
@@ -971,7 +1481,10 @@
     "school": "Shaders & NPR",
     "rarity": "mythic",
     "cost": 2,
-    "apps": ["Blender 5.2", "blender-stylized-npr"],
+    "apps": [
+      "Blender 5.2",
+      "blender-stylized-npr"
+    ],
     "stageOrder": 3,
     "conflictGroup": "3d-shader",
     "faceRisk": false,
@@ -985,7 +1498,17 @@
       "harder": "Heavy graphic-novel ink crush with stark bone highlights and bold variable stroke weight"
     },
     "recipe": "Blender 5.2: npr25_ink shader node (procedural angled cross-hatch driven by shadow band) + Grease Pencil Line Art modifier + paper overlay.",
-    "synergies": ["3d-inverted-hull", "pho-ink-engravings", "vid-silver-gelatin"]
+    "synergies": [
+      "3d-inverted-hull",
+      "pho-ink-engravings",
+      "vid-silver-gelatin"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Locked YOU, VAMPED manga ink lines + crimson cross-hatching in shadows",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "pen-ink"
+    }
   },
   {
     "id": "3d-inverted-hull",
@@ -997,7 +1520,10 @@
     "school": "Shaders & NPR",
     "rarity": "common",
     "cost": 1,
-    "apps": ["Blender 5.2", "Roblox Studio"],
+    "apps": [
+      "Blender 5.2",
+      "Roblox Studio"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": false,
@@ -1011,7 +1537,17 @@
       "harder": "Chunky JSRF / PS2 graffiti outline with colored shadow tint"
     },
     "recipe": "Blender Solidify modifier (Flip Normals ON, Material Offset -> pure Emission Black with Backface Culling ON) + vertex weight group for variable line.",
-    "synergies": ["3d-ohkubo-cel", "3d-pen-ink", "3d-chrome-orbit"]
+    "synergies": [
+      "3d-ohkubo-cel",
+      "3d-pen-ink",
+      "3d-chrome-orbit"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Pitch-black inside-out 3D shell drawing crisp comic outlines from every angle",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "inverted-hull"
+    }
   },
   {
     "id": "3d-chrome-orbit",
@@ -1023,7 +1559,11 @@
     "school": "3D Motion",
     "rarity": "mythic",
     "cost": 3,
-    "apps": ["Blender 5.2", "Resolve", "Fusion"],
+    "apps": [
+      "Blender 5.2",
+      "Resolve",
+      "Fusion"
+    ],
     "stageOrder": 3,
     "conflictGroup": null,
     "faceRisk": true,
@@ -1037,7 +1577,18 @@
       "harder": "Multi-ring spiky cyber-sigil chrome orbit passing front-and-back via hair_matte occlusion"
     },
     "recipe": "Blender 5.2 Cycles/EEVEE metallic Principled BSDF (Roughness 0.08, Metallic 1.0, real studio HDRI, RGBA transparent) -> comp behind hair_matte.py.",
-    "synergies": ["3d-ohkubo-cel", "3d-card-tunnel", "vid-cursed-amv"]
+    "synergies": [
+      "3d-ohkubo-cel",
+      "3d-card-tunnel",
+      "vid-cursed-amv"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Reflective liquid-chrome ring orbiting cleanly BEHIND the subject's head",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "chrome-orbit",
+      "useSubjectCutout": true
+    }
   },
   {
     "id": "3d-card-tunnel",
@@ -1049,7 +1600,10 @@
     "school": "3D Motion",
     "rarity": "mythic",
     "cost": 3,
-    "apps": ["Blender 5.2", "thin-air-engine"],
+    "apps": [
+      "Blender 5.2",
+      "thin-air-engine"
+    ],
     "stageOrder": 3,
     "conflictGroup": "full-medium-texture",
     "faceRisk": false,
@@ -1063,6 +1617,1399 @@
       "harder": "Hyper-speed portal dive crashing straight through a hero photo into live video"
     },
     "recipe": "Blender 5.2 Python scene: ring/corridor of alpha-textured real photo planes -> ease-in camera spline synced to track BPM -> Resolve final grade.",
-    "synergies": ["3d-chrome-orbit", "vid-cursed-amv", "vid-parallax-25d"]
+    "synergies": [
+      "3d-chrome-orbit",
+      "vid-cursed-amv",
+      "vid-parallax-25d"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Camera dives through a 3D corridor of real event photos timed to the beat",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "card-tunnel"
+    }
+  },
+  {
+    "id": "vfx-planar-decal",
+    "code": "FUS-01",
+    "name": "PLANAR WALL TRACK",
+    "proTerm": "Fusion PlanarTracker + Perspective Decal",
+    "teachBack": "Pins a logo, poster, or graffiti flat onto a moving wall so it sticks to the brick perspective as the camera moves.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "planar-decal",
+    "stackLayer": "fx-planar",
+    "visualDemo": "Left: plain brick wall | Right: perspective-locked decal sunk into real brick grain",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "planar-decal",
+      "label": "WALL LOCK"
+    },
+    "whenToUse": "Pinning venue names, song titles, or VAMPPSYCH sigils directly onto walls, floors, or stages in moving shots.",
+    "whenToSkip": "Needs clear texture (brick, concrete, wood) for the tracker; smooth blank walls slip.",
+    "intensities": {
+      "subtle": "Subtle weathered paint Multiply blend (45%) letting brick mortar show through",
+      "standard": "Fusion VP_Decal_integrated.setting: PlanarTracker CornerPin + Multiply/Overlay brick texture lock",
+      "harder": "Glowing neon graffiti decal with subtle wall-bounce illumination spill"
+    },
+    "recipe": "fusion-vfx-lab VP_Decal_integrated.setting: PlanarTracker (Perspective) -> CornerPin graphic -> Multiply/Blend If brick luminance -> match grain.",
+    "synergies": [
+      "pho-blend-if",
+      "vid-night-city",
+      "vfx-3d-world-title"
+    ]
+  },
+  {
+    "id": "vfx-clean-vanish",
+    "code": "FUS-02",
+    "name": "CLEAN-PLATE VANISH",
+    "proTerm": "Locked-Tripod Stop-Trick Disappear",
+    "teachBack": "Shoots the empty room on a locked tripod, then cuts or dissolves a person straight into thin air on a beat.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "vfx",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "clean-vanish",
+    "stackLayer": "fx-vanish",
+    "visualDemo": "Left: subject standing in alley | Right: subject vanishes leaving only the empty alley",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "clean-vanish",
+      "useSubjectCutout": true
+    },
+    "whenToUse": "MIMIC horror teasers, teleport music video transitions, and surreal beat-drop vanish hits.",
+    "whenToSkip": "Requires a locked tripod clean plate (3 seconds of the empty room) with manual exposure locked.",
+    "intensities": {
+      "subtle": "Clean 1-frame snap vanish into empty room on a sudden silence beat",
+      "standard": "VP_Vanish_stoptrick.setting: 3-frame silhouette smear dissolve into locked clean plate",
+      "harder": "Ghostly displaced shadow echo lingers 4 frames after the body disappears"
+    },
+    "recipe": "fusion-vfx-lab VP_Vanish_stoptrick.setting + video-masking-fx #4: align clean plate under take -> mask subject -> 3-frame warp/fade out on beat.",
+    "synergies": [
+      "vid-crt-phosphor",
+      "vid-club-muffle",
+      "vid-shutter-ghost"
+    ]
+  },
+  {
+    "id": "vfx-ai-depth-fog",
+    "code": "FUS-03",
+    "name": "AI DEPTH RELIGHT",
+    "proTerm": "Resolve Depth Map Z-Fog & Separation",
+    "teachBack": "Uses Resolve Studio's AI Depth Map to drop moody fog, backlight, or extra blur behind a person without drawing a single mask.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "depth-fog",
+    "stackLayer": "fx-depth-fog",
+    "visualDemo": "Left: flat background depth | Right: glowing atmospheric haze + soft blur behind subject",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "depth-fog",
+      "useSubjectCutout": true
+    },
+    "whenToUse": "Separating subjects cleanly from busy venues, adding atmospheric concert haze, or faking wider-aperture bokeh.",
+    "whenToSkip": "Check depth edges around hair so fog doesn't bleed onto the face; keep haze restrained (20 to 35%).",
+    "intensities": {
+      "subtle": "Subtle background darken (-0.15 lift) so foreground subject pops forward",
+      "standard": "Resolve Depth Map OFX / ai_depth_map.setting: cool atmospheric Z-haze behind subject",
+      "harder": "Heavy gothic cathedral fog + Lens Blur DOF fade into distant background"
+    },
+    "recipe": "fusion-vfx-lab ai_depth_map.setting or Resolve Color Depth Map OFX -> isolate far Z-plane -> add soft blue/crimson haze + subtle Lens Blur.",
+    "synergies": [
+      "vid-tungsten-2383",
+      "vid-dctl-anamorphic",
+      "cam-rembrandt"
+    ]
+  },
+  {
+    "id": "vfx-clone-split",
+    "code": "FUS-04",
+    "name": "LOCKED CLONE SPLIT",
+    "proTerm": "Multi-Take Split-Screen Compositing",
+    "teachBack": "Puts two or three copies of the same person into one room interacting with themselves using a soft feathered seam.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "clone-split",
+    "stackLayer": "fx-clone",
+    "visualDemo": "Left: single person | Right: twin clone composited smoothly into the left side of the alley",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "clone-split",
+      "useSubjectCutout": true
+    },
+    "whenToUse": "Solo comedy skits, artist singing backup to themselves, or surreal dual-personality music video shots.",
+    "whenToSkip": "Shoot on locked tripod with manual WB/ISO/shutter; never let shadows cross the split seam.",
+    "intensities": {
+      "subtle": "Clean 2-take static split with 40px feathered polygon seam",
+      "standard": "2 to 3 clones interacting across room with matched exposure & shared grain pass",
+      "harder": "Dynamic roto crossing pass where clone walks briefly behind foreground self"
+    },
+    "recipe": "video-masking-fx #3: locked tripod takes stacked V1/V2 -> Fusion Polygon soft-feathered split mask -> unify exposure + final Resolve grain.",
+    "synergies": [
+      "vfx-clean-vanish",
+      "vid-lj-cut",
+      "vid-tungsten-2383"
+    ]
+  },
+  {
+    "id": "vfx-object-cleanup",
+    "code": "FUS-05",
+    "name": "WIRE & MIC PAINT-OUT",
+    "proTerm": "Tracked Clone-Patch Rig Removal",
+    "teachBack": "Erases ugly exit signs, mic stands, light stands, or trash cups from a moving video shot using a tracked clean patch.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "object-cleanup",
+    "stackLayer": "fx-cleanup",
+    "visualDemo": "Left: distracting bright neon sign/clutter | Right: cleanly patched dark alley wall",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cleanup"
+    },
+    "whenToUse": "Removing glowing green EXIT signs, boom mics, tripod legs, or distracting background junk in hero shots.",
+    "whenToSkip": "If the distraction crosses in front of a moving face, track a clean frame patch behind a Magic Mask.",
+    "intensities": {
+      "subtle": "Static Fusion Paint clone stamp for locked-off tripod interviews",
+      "standard": "PlanarTracker + clean-frame wall patch matched with local grain",
+      "harder": "Resolve Studio Object Removal OFX + manual Fusion edge feathering"
+    },
+    "recipe": "Fusion: PlanarTracker on clean surrounding wall -> Paint/Clone patch -> match luminance & add subtle FilmGrain over patch so it never looks smeared.",
+    "synergies": [
+      "pho-flyaway-clean",
+      "vfx-planar-decal",
+      "vid-tungsten-2383"
+    ]
+  },
+  {
+    "id": "vfx-3d-world-title",
+    "code": "FUS-06",
+    "name": "3D CAMERA TRACK TYPE",
+    "proTerm": "Fusion CameraTracker3D World-Locked Text",
+    "teachBack": "Solves the real 3D camera path so giant titles float physically in mid-air inside the room and pass behind you as you walk.",
+    "realm": "text",
+    "school": "Text Placement",
+    "intent": "vfx",
+    "rarity": "mythic",
+    "cost": 3,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "world-3d-title",
+    "stackLayer": "fx-3d-title",
+    "visualDemo": "Left: plain moving shot | Right: perspective-angled 3D title locked into alley space",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "world-3d-title",
+      "useSubjectCutout": true,
+      "label": "SAN ANTONIO"
+    },
+    "whenToUse": "Establishing venue walk-ups, hero location intros, and high-budget music video title drops.",
+    "whenToSkip": "Needs real camera translation (walking/panning sideways); pure static shots don't need a 3D solve.",
+    "intensities": {
+      "subtle": "Clean tracked theatrical serif floating cleanly above the street horizon",
+      "standard": "CameraTracker3D solve -> Text3D positioned on ground plane -> occluded behind hair_matte.py",
+      "harder": "Extruded metallic 3D title catching practical scene lights + subtle shadow on ground"
+    },
+    "recipe": "Fusion Studio CameraTracker -> Export 3D Scene -> place Text3D on solved ground plane -> Renderer3D -> composite behind subject matte.",
+    "synergies": [
+      "vid-text-behind",
+      "vid-tarantino-type",
+      "vfx-planar-decal"
+    ]
+  },
+  {
+    "id": "vfx-day-for-night",
+    "code": "FUS-07",
+    "name": "DAY-FOR-NIGHT GRADE",
+    "proTerm": "LMT Moonlit Night Conversion",
+    "teachBack": "Turns bright afternoon footage into a cool blue moonlit night scene by pulling down the sky and lighting up shadows.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "grade",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "day-for-night",
+    "stackLayer": "grade-dfn",
+    "visualDemo": "Left: warm lit frame | Right: deep indigo moonlit night exposure + crushed sky",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(0.68) contrast(1.36) saturate(0.72) hue-rotate(195deg)",
+      "tint": "linear-gradient(180deg, rgba(12,26,64,0.45), rgba(6,10,24,0.28))"
+    },
+    "whenToUse": "When you had to shoot a gothic or horror exterior during late afternoon instead of midnight.",
+    "whenToSkip": "Avoid harsh overhead noon sun; works 10x better on overcast days or late dusk with backlit edges.",
+    "intensities": {
+      "subtle": "Blue-hour twilight pull (-0.8 stops + cool shadow balance)",
+      "standard": "Resolve LMT Day for Night.xml + dark Power Window gradient over bright sky",
+      "harder": "Deep moonlit contrast + warm added glow on practical windows/streetlamps"
+    },
+    "recipe": "Resolve LUT: LMT Day for Night.xml -> pull sky highlights down via Qualifier/Gradient Window -> drop saturation 25% -> keep skin cool-natural.",
+    "synergies": [
+      "vfx-ai-depth-fog",
+      "vid-remjet-halation",
+      "cam-rembrandt"
+    ]
+  },
+  {
+    "id": "pho-wb-skin-fence",
+    "code": "COR-01",
+    "name": "SKIN-SAFE WB SOLVE",
+    "proTerm": "Neutral White Balance + Skin Hue Fence",
+    "teachBack": "Strips ugly green/orange venue color casts off skin so faces look healthy and natural while keeping the room's vibe intact.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "wb-skin-fence",
+    "stackLayer": "fix-wb",
+    "visualDemo": "Left: sickly yellow-green cast on face | Right: clean natural skin tones + balanced room",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "sepia(0.32) hue-rotate(38deg) saturate(1.25)",
+      "afterFilter": "contrast(1.06) saturate(1.02)"
+    },
+    "whenToUse": "First pass on EVERY single club photo, client shoot, and interview before any creative LUT touches the frame.",
+    "whenToSkip": "Never neutralize intentional red/blue stage washes on the walls; only fence and clean the skin tones (HSV 12 to 42 deg).",
+    "intensities": {
+      "subtle": "Gentle Tint/Temp balance nudging skin cleanly onto the Vectorscope skin-tone line",
+      "standard": "Resolve VP Node Tree WB + HSV 12-42 skin hue fence (sat cap 0.38-0.44)",
+      "harder": "Per-photo skin-solved qualifier separating warm skin from cold venue ambient"
+    },
+    "recipe": "Resolve Color: Node 1 Exposure -> Node 2 Temp/Tint to Vectorscope skin line -> Skin Hue Fence (HSV 12 to 42 deg, cap sat 0.42).",
+    "synergies": [
+      "pho-dng-recovery",
+      "pho-dodge-burn",
+      "pho-gel-fix"
+    ]
+  },
+  {
+    "id": "pho-gel-fix",
+    "code": "COR-02",
+    "name": "STAGE GEL RESCUE",
+    "proTerm": "Narrow-Band LED Spill Recovery (VP_GelFix)",
+    "teachBack": "Rescues faces blasted by harsh neon-magenta or blue club LEDs that blow out the red/blue color channels into plastic sludge.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "fix",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "gel-fix",
+    "stackLayer": "fix-gel",
+    "visualDemo": "Left: clipped neon-magenta LED spill cooking face | Right: smooth rolled-off natural detail",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "saturate(2.3) hue-rotate(-38deg) contrast(1.25)",
+      "afterFilter": "contrast(1.08) saturate(1.04)"
+    },
+    "whenToUse": "Live band shots, DJ booths, and packed bars where cheap purple/blue/red LED pars clip digital sensors.",
+    "whenToSkip": "Remember stage light is still the room's vibe: roll off the ugly digital channel clipping without making the concert look like a fluorescent office.",
+    "intensities": {
+      "subtle": "VP_NeonRolloff.dctl soft saturation compression on neon highlights only",
+      "standard": "VP_GelFix.dctl + VP_NeonRolloff.dctl restoring cheek structure under purple/red LEDs",
+      "harder": "Full chromatic channel-mixer rescue + localized skin-hue recovery window"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Color/VP_GelFix.dctl + VP_NeonRolloff.dctl before the creative look node so neon never clips flat.",
+    "synergies": [
+      "pho-wb-skin-fence",
+      "pho-defringe",
+      "vid-night-city"
+    ]
+  },
+  {
+    "id": "pho-dng-recovery",
+    "code": "COR-03",
+    "name": "DNG SHADOW LIFT",
+    "proTerm": "12-Bit RAW Dynamic Range Recovery",
+    "teachBack": "Pulls hidden outfit and face detail out of pitch-black shadows and rescues blown-out stage lights cleanly without turning blacks gray.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "dng-recovery",
+    "stackLayer": "fix-dng",
+    "visualDemo": "Left: crushed dark underexposed frame | Right: rich jacket texture + clean shadow toe",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "brightness(0.42) contrast(1.38)",
+      "afterFilter": "brightness(1.08) contrast(1.08)"
+    },
+    "whenToUse": "Every dark Luna Ultra DNG still and Sony FX6 log clip where faces sit in shadow next to bright bulbs.",
+    "whenToSkip": "Keep the bottom black toe anchored at ~2-4% so dark night shoots stay rich and never turn milky.",
+    "intensities": {
+      "subtle": "Clean highlight roll-off + +15% mid-shadow lift preserving deep blacks",
+      "standard": "Full DNG/I-Log curve recovery: open leather/hair texture + recover bulb filament detail",
+      "harder": "Mobile-bright shadow lift + subtle temporal/spatial denoise for dark club ISO"
+    },
+    "recipe": "Resolve Raw/CST: pull Highlights -0.35 -> lift Shadows/Pivot gently -> anchor Black Point cleanly -> mild chroma noise reduction.",
+    "synergies": [
+      "pho-wb-skin-fence",
+      "pho-dodge-burn",
+      "vid-tungsten-2383"
+    ]
+  },
+  {
+    "id": "pho-freq-sep",
+    "code": "RET-01",
+    "name": "SKIN TEXTURE CLEAN",
+    "proTerm": "Frequency Separation Retouching",
+    "teachBack": "Splits a photo into two layers (Color/Tone vs Pores/Texture) so you can clean blemishes and uneven glare while keeping 100% real skin pores.",
+    "realm": "photo",
+    "school": "Retouching",
+    "intent": "fix",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "freq-sep",
+    "stackLayer": "fix-freqsep",
+    "visualDemo": "Left: harsh oil shine & uneven skin tone | Right: even editorial tone with real skin texture kept",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "contrast(1.22) saturate(1.18)",
+      "afterFilter": "contrast(1.04) brightness(1.04) saturate(0.98)",
+      "overlay": "freq-sep"
+    },
+    "whenToUse": "Close-up hero portraits, album covers, client headshots, and IG cover slides where flash creates harsh forehead shine.",
+    "whenToSkip": "NEVER plastic-blur faces or use Adobe AI smooth filters. Keep natural pores, scars, and real human texture.",
+    "intensities": {
+      "subtle": "Quick spot-heal on temporary blemishes + gentle oil-shine knock on forehead/nose",
+      "standard": "True 2-layer Frequency Separation (Gaussian 4px Low + Linear Light High) smoothing blotches only",
+      "harder": "Editorial magazine portrait finish pairing Frequency Separation + micro Dodge & Burn"
+    },
+    "recipe": "Photoshop: duplicate base x2 -> Low (Gaussian Blur 4px) + High (Apply Image Subtract 128, Scale 2 -> Linear Light) -> heal High, softly even Low.",
+    "synergies": [
+      "pho-dodge-burn",
+      "pho-flyaway-clean",
+      "pho-wb-skin-fence"
+    ]
+  },
+  {
+    "id": "pho-dodge-burn",
+    "code": "RET-02",
+    "name": "DODGE & BURN SCULPT",
+    "proTerm": "50%-Gray Non-Destructive Light Sculpting",
+    "teachBack": "Hand-paints subtle light onto cheekbones, eyes, and leather creases while deepening surrounding shadows so flat photos pop in 3D.",
+    "realm": "photo",
+    "school": "Retouching",
+    "intent": "fix",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "dodge-burn",
+    "stackLayer": "fix-db",
+    "visualDemo": "Left: flat uniform lighting | Right: sculpted 3D cheekbones, catchlights, and deep rim contrast",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "contrast(0.84) brightness(0.96)",
+      "afterFilter": "contrast(1.24) brightness(1.05)",
+      "overlay": "dodge-burn"
+    },
+    "whenToUse": "Turning good event portraits, fashion fits, and album covers into jaw-dropping magazine hero frames.",
+    "whenToSkip": "Keep brush flow tiny (2% to 5% on Soft Light/Overlay) so strokes stay invisible and natural.",
+    "intensities": {
+      "subtle": "Subtle eye catchlight lift + gentle vignette burning down distracting bright edges",
+      "standard": "50%-gray Soft Light layer sculpting face planes, jawline, hair sheen, and jacket highlights",
+      "harder": "Dramatic Caravaggio/fashion editorial sculpt pulling subject straight out of the dark"
+    },
+    "recipe": "Photoshop: New Layer filled 50% Gray (#808080) -> Soft Light blend -> 3% flow soft brush painting white (Dodge) on highlights and black (Burn) on shadows.",
+    "synergies": [
+      "pho-freq-sep",
+      "pho-dng-recovery",
+      "pho-wb-skin-fence"
+    ]
+  },
+  {
+    "id": "pho-blend-if",
+    "code": "CMP-01",
+    "name": "BLEND-IF MERGE",
+    "proTerm": "Luminance-Range Underlying Blend",
+    "teachBack": "Tells Photoshop to let the photo's real shadows or highlights punch straight through a graphic or texture so nothing looks pasted on.",
+    "realm": "photo",
+    "school": "Compositing",
+    "intent": "vfx",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "blend-if",
+    "stackLayer": "fx-blendif",
+    "visualDemo": "Left: flat pasted graphic | Right: real wall shadows & highlights bleeding naturally through",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "blend-if"
+    },
+    "whenToUse": "Welding painted logos onto brick, blending tattoos onto skin, merging fog/light leaks, or sinking textures into carousels.",
+    "whenToSkip": "Always Option-drag (split) the Blend If triangle handles so transitions feather smoothly instead of creating jagged pixel edges.",
+    "intensities": {
+      "subtle": "Split black Underlying handle (0 / 45) so deep shadows poke through cleanly",
+      "standard": "Dual-end Blend If (shadows + specular highlights split) locking graphic into surface depth",
+      "harder": "Combined with Displacement Map so lettering physically bends over folds and brick"
+    },
+    "recipe": "Photoshop Layer Style -> Blend If (Underlying Layer): Option-click and drag shadow/highlight sliders apart for silky surface integration.",
+    "synergies": [
+      "vfx-planar-decal",
+      "pho-shrink-wrap",
+      "pho-edge-lightwrap"
+    ]
+  },
+  {
+    "id": "pho-flyaway-clean",
+    "code": "RET-03",
+    "name": "HAIR & CLUTTER CLEAN",
+    "proTerm": "Precision Spot-Heal & Backlit Silhouette Polish",
+    "teachBack": "Snips distracting backlit flyaway hairs, stray trash cups, exit signs, and messy background clutter so the portrait silhouette reads razor clean.",
+    "realm": "photo",
+    "school": "Retouching",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "flyaway-clean",
+    "stackLayer": "fix-clean",
+    "visualDemo": "Left: distracting background sign & messy edge | Right: clean dark silhouette focus",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cleanup"
+    },
+    "whenToUse": "Backlit club portraits (before isolating cover heroes) and any client delivery photo with venue junk in the corners.",
+    "whenToSkip": "Use traditional Clone Stamp & Healing Brush (NEVER Adobe Generative Fill/AI features per your hard rule).",
+    "intensities": {
+      "subtle": "Quick clone-out of bright background exit signs, trash, or lens dust spots",
+      "standard": "Clean backlit flyaway halo around head + remove distracting bright background clutter",
+      "harder": "Full cover-hero silhouette polish + seamless dark background extension"
+    },
+    "recipe": "Photoshop (zero Adobe AI): dedicated Clean layer -> Clone Stamp (Darken mode for bright backlit flyaways) + Healing Brush for stray clutter.",
+    "synergies": [
+      "pho-freq-sep",
+      "pho-dodge-burn",
+      "pho-stacked-hero"
+    ]
+  },
+  {
+    "id": "pho-defringe",
+    "code": "COR-04",
+    "name": "LENS DE-FRINGE",
+    "proTerm": "Chromatic Aberration & Purple Halo Removal",
+    "teachBack": "Strips ugly accidental purple and green color fringes off high-contrast hairlines, chrome jewelry, and bright bulbs from wide-open lenses.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "defringe",
+    "stackLayer": "fix-defringe",
+    "visualDemo": "Left: ugly purple/green edge fringe around bulbs | Right: crisp clean optical edges",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "defringe"
+    },
+    "whenToUse": "Cleaning wide-open backlit shots, flash portraits, and high-res cutouts before big 1440x1920 IG exports.",
+    "whenToSkip": "Only strip accidental optical lens fringe; don't fight an intentional Bass Prism or RGB Split FX pass.",
+    "intensities": {
+      "subtle": "1-click Optical Chromatic Aberration profile fix on RAW/DNG import",
+      "standard": "Purple/Green Defringe pass (amount 4, hue range targeted) cleaning backlit edges",
+      "harder": "Manual 1px color-mode edge brush on cutout hair seams before darkroom compositing"
+    },
+    "recipe": "Camera Raw / Resolve Lens Correction -> Remove Chromatic Aberration + Defringe Purple/Green slider on backlit highlights.",
+    "synergies": [
+      "pho-gel-fix",
+      "pho-wb-skin-fence",
+      "pho-dng-recovery"
+    ]
+  },
+  {
+    "id": "vid-lj-cut",
+    "code": "EDT-01",
+    "name": "L-CUT / J-CUT FLOW",
+    "proTerm": "Audio-Leading Dialogue & Room Bridge",
+    "teachBack": "Starts the next clip's voice or room sound 1.5 seconds early (J-Cut) or lets the current audio trail over new B-roll (L-Cut) so edits glide invisibly.",
+    "realm": "video",
+    "school": "Pacing & Cuts",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "edit-expert"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "lj-cut",
+    "stackLayer": "cut-lj",
+    "visualDemo": "Audio track leads picture cut by 1.5s so human voices flow seamlessly over moving B-roll",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "lj-cut"
+    },
+    "whenToUse": "Every interview, story-first recap, vlog, and documentary montage (cut to visual B-roll every 1.5 to 2.5s while the speaker keeps talking).",
+    "whenToSkip": "Skip on hard rhythmic beat-drop cuts where picture and snare MUST slam on the exact same frame.",
+    "intensities": {
+      "subtle": "0.5s micro audio overlap smoothing jarring room-tone jumps",
+      "standard": "1.5s to 2.5s cinematic J/L-cutaways weaving literal B-roll over continuous dialogue",
+      "harder": "Rapid ping-pong voice-spine intercutting multiple speakers and rooms seamlessly"
+    },
+    "recipe": "Resolve Edit: unlink audio/video -> slip audio edge 1.5s across picture cut + add 4-frame smooth crossfade on dialogue tails.",
+    "synergies": [
+      "vid-cold-hook",
+      "vid-stem-duck",
+      "vid-tarantino-type"
+    ]
+  },
+  {
+    "id": "vid-cold-hook",
+    "code": "EDT-02",
+    "name": "3-SECOND COLD HOOK",
+    "proTerm": "Zero-Fluff Cold Open Trim",
+    "teachBack": "Slices away every second of slow intro throat-clearing so your funniest line, highest stakes, or hardest visual hits before 3.5 seconds.",
+    "realm": "video",
+    "school": "Pacing & Cuts",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "edit-expert"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cold-hook",
+    "stackLayer": "cut-hook",
+    "visualDemo": "Dead intro trimmed away: high-stakes hook hits dead-on at 0:00 -> 0:03",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "cold-hook"
+    },
+    "whenToUse": "Every IG Reel, TikTok, vlog, and launch film where viewers swipe away if the first 3 seconds drag.",
+    "whenToSkip": "Never cut mid-word on Gio's own opener sentence; tighten pauses cleanly while letting the full thought land.",
+    "intensities": {
+      "subtle": "Trim dead air before first spoken word or action peak",
+      "standard": "Dead-on hook line at 0:00 + stakes/payoff tease by 0:03.5 (AFS Story-First lock)",
+      "harder": "0.8s flash-forward climax teaser -> snap straight into Frame 1 story opener"
+    },
+    "recipe": "edit-expert: cut on first consonant/peak motion -> kill slow host filler -> verify hook lands < 3.5s via cut_read.py.",
+    "synergies": [
+      "vid-lj-cut",
+      "vid-tarantino-type",
+      "vid-dabo-freeze"
+    ]
+  },
+  {
+    "id": "vid-match-action",
+    "code": "EDT-03",
+    "name": "MATCH CUT ON ACTION",
+    "proTerm": "Kinetic Motion & Shape Continuity Cut",
+    "teachBack": "Cuts right in the middle of a turn, jump, hand swing, or matching shape so two totally different rooms snap together like one continuous move.",
+    "realm": "video",
+    "school": "Pacing & Cuts",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "edit-expert"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "match-action",
+    "stackLayer": "cut-match",
+    "visualDemo": "Mid-motion kinetic match links Scene A straight into Scene B with zero jarring seam",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "match-action"
+    },
+    "whenToUse": "Music video outfit swaps, jumping from backstage to main stage, or moving between two venues smoothly.",
+    "whenToSkip": "Cut 2 frames BEFORE peak motion lands, never after the movement stops.",
+    "intensities": {
+      "subtle": "Clean motion-direction match (pan left -> pan left across two rooms)",
+      "standard": "Mid-action body/camera match cut (spin, door push, mic raise) locked to downbeat",
+      "harder": "Rapid 4-shot graphic shape match sequence (eye -> lens -> spotlight -> moon)"
+    },
+    "recipe": "Resolve Edit: align matching velocity/silhouette frame on both clips -> cut 2 frames before apex of motion -> optional 2f optical blur kiss.",
+    "synergies": [
+      "vid-whip-blur",
+      "vid-velocity-boomerang",
+      "vid-beat-switch"
+    ]
+  },
+  {
+    "id": "vid-beat-switch",
+    "code": "EDT-04",
+    "name": "3-ACT BEAT SWITCH",
+    "proTerm": "Dual-Track Energy & World Pivot",
+    "teachBack": "Drops Track A into a brief tension pause or riser, then slams into Track B while flipping the entire pace and color energy into Act 2.",
+    "realm": "video",
+    "school": "Pacing & Cuts",
+    "intent": "cut",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "beat-switch",
+    "stackLayer": "cut-beatswitch",
+    "visualDemo": "Act I slow atmospheric build -> 1-beat pivot -> Act II explosive beat drop",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "beat-switch"
+    },
+    "whenToUse": "Longer 45s to 90s flagship event films, artist showcases, and unified launch movies (like 2hollis -> Zelgin).",
+    "whenToSkip": "Don't force a beat switch into a short 15-second clip; give Act 1 at least 15-20s to earn the flip.",
+    "intensities": {
+      "subtle": "Clean atmospheric bridge fade into second track over wide venue transition",
+      "standard": "1-beat RoFormer tail-out + riser -> full Act 2 tempo & visual world escalation",
+      "harder": "3-act structure (Intro Story -> Build Switch -> Final Climax Drop)"
+    },
+    "recipe": "RoFormer stem tail on Track A -> 1-beat riser/SFX bridge -> Track B drops directly on chorus hook while ASL speeds up cleanly.",
+    "synergies": [
+      "vid-bass-stopdown",
+      "vid-burst-hold",
+      "vid-dctl-zoompunch"
+    ]
+  },
+  {
+    "id": "vid-dctl-starglow",
+    "code": "DCL-01",
+    "name": "STARGLOW CROSSES",
+    "proTerm": "4-Point Optical Starburst Filter (VP_StarGlow)",
+    "teachBack": "Turns bright club spotlights, chrome jewelry, and Edison bulbs into crisp 4-point cinema star glints like a real glass star filter.",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "starglow",
+    "stackLayer": "dctl-starglow",
+    "visualDemo": "Left: plain round Edison bulbs | Right: razor-crisp 4-point optical star glints on highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "starglow"
+    },
+    "whenToUse": "Nightlife drops, jewelry/chrome close-ups, Y2K gyaru/cyber-pop edits, and glamorous stage lighting.",
+    "whenToSkip": "Threshold high so ONLY true specular highlights sparkle; never let stars bloom across skin.",
+    "intensities": {
+      "subtle": "Tight delicate 4-point glints on highest specular points only (20% mix)",
+      "standard": "VP_StarGlow.dctl tuned to practical bulbs & chrome reflections with warm tint",
+      "harder": "Dreamy 2000s music-video starbursts kissing every stage light on beat peaks"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/BlurLight/VP_StarGlow.dctl -> dial threshold to top 5% luminance -> blend 25-40% in final node tree.",
+    "synergies": [
+      "vid-dctl-prism",
+      "vid-cursed-amv",
+      "vid-dctl-zoompunch"
+    ]
+  },
+  {
+    "id": "vid-dctl-prism",
+    "code": "DCL-02",
+    "name": "BASS PRISM PULSE",
+    "proTerm": "Edge Chromatic Dispersion Kick (VP_Prism)",
+    "teachBack": "Splits cyan and red glass-prism edges around the outer frame for 3 frames on heavy 808 kicks while keeping the center face crisp.",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "prism-pulse",
+    "stackLayer": "dctl-prism",
+    "visualDemo": "Left: clean optics | Right: outer-edge RGB glass prism split pulsing on the 808 hit",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "prism"
+    },
+    "whenToUse": "Underground rap bass drops, hyperpop choruses, and high-energy concert cuts.",
+    "whenToSkip": "Keep strength 25-35% on the outer edges only; never double-vision someone's face.",
+    "intensities": {
+      "subtle": "18% edge-only prism refraction kissing outer corners",
+      "standard": "VP_Prism.dctl 30% bass-reactive pulse keyed to kick hits with center face protected",
+      "harder": "Heavy optical crystal refraction on transition peaks + radial edge smear"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/BlurLight/VP_Prism.dctl + Power Window protecting center face -> keyframe 0 -> 30% -> 0 on 808 beats.",
+    "synergies": [
+      "vid-dctl-starglow",
+      "vid-dctl-zoompunch",
+      "vid-xerox-flash"
+    ]
+  },
+  {
+    "id": "vid-dctl-pixelsort",
+    "code": "DCL-03",
+    "name": "PIXEL-SORT MELT",
+    "proTerm": "Luminance-Sorted Glitch Streaks (VP_PixelSort)",
+    "teachBack": "Grabs bright pixels and stretches them into razor-sharp digital data streaks across the frame on glitch hits.",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "vibe",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "pixelsort",
+    "stackLayer": "dctl-pixelsort",
+    "visualDemo": "Left: normal highlights | Right: bright neon & bulbs smeared into sharp digital data streaks",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "pixelsort"
+    },
+    "whenToUse": "Cyber-goth drops, Drain/hyperpop MVs, datamosh transitions, and cursed digital hooks.",
+    "whenToSkip": "Blend 30-50% or mask around faces so eyes stay legible; never look like gooey symbiote melt.",
+    "intensities": {
+      "subtle": "Tight high-threshold streaks pulling off bright stage bulbs only",
+      "standard": "VP_PixelSort.dctl 40% blended burst across 6-frame glitch transitions",
+      "harder": "Full vertical pixel-sort cascade synced to electronic snare rolls"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Glitch/VP_PixelSort.dctl -> tune luminance threshold -> mask off face -> keyframe burst on beat.",
+    "synergies": [
+      "vid-crt-phosphor",
+      "vid-cursed-amv",
+      "vid-dctl-cassette"
+    ]
+  },
+  {
+    "id": "vid-dctl-anamorphic",
+    "code": "DCL-04",
+    "name": "ANAMORPHIC STREAK",
+    "proTerm": "Horizontal Cinema Lens Flare (VP_AnamorphicFlare)",
+    "teachBack": "Stretches bright practical bulbs and car headlights into sleek horizontal blue or amber cinema lens streaks like a $40K anamorphic lens.",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "grade",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "anamorphic",
+    "stackLayer": "dctl-anamorphic",
+    "visualDemo": "Left: round practical bulbs | Right: sleek horizontal cyan/amber widescreen cinema flares",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "anamorphic"
+    },
+    "whenToUse": "Night street shots, live stage spotlights, sleek Opium cinema MVs, and narrative film trailers.",
+    "whenToSkip": "Keep streaks subtle (20-35% Screen) and match flare color to the scene's lights (never cheesy J.J. Abrams overload).",
+    "intensities": {
+      "subtle": "Whisper-thin warm amber streak grazing practical Edison bulbs",
+      "standard": "VP_AnamorphicFlare.dctl sleek horizontal cyan/gold streak at 30% Screen",
+      "harder": "Bold widescreen stage headlight flare paired with 2.39:1 framing"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Film/VP_AnamorphicFlare.dctl -> threshold high so only real bulbs flare -> tint cyan or tungsten amber.",
+    "synergies": [
+      "vfx-ai-depth-fog",
+      "vid-tungsten-2383",
+      "vid-remjet-halation"
+    ]
+  },
+  {
+    "id": "vid-dctl-cassette",
+    "code": "DCL-05",
+    "name": "FAULT CASSETTE TAPE",
+    "proTerm": "Analog Tape Dropout & Tracking Warp (VP_FaultCassette)",
+    "teachBack": "Adds authentic Hi8/VHS tape dropout lines, slight horizontal sync wobble, and analog chroma bleed like a worn-out 2001 camcorder tape.",
+    "realm": "video",
+    "school": "VFX & Textures",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "full-medium-texture",
+    "faceRisk": true,
+    "previewType": "cassette",
+    "stackLayer": "dctl-cassette",
+    "visualDemo": "Left: clean modern digital | Right: worn Hi8 tape tracking tear + analog chroma bleed",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cassette",
+      "afterFilter": "contrast(1.14) saturate(0.92) sepia(0.08)"
+    },
+    "whenToUse": "502 found-footage house look, backyard punk reels, camcorder memory flashes, and horrorcore drops.",
+    "whenToSkip": "Zero camera shake; keep dropout bands brief and authentic rather than constant unreadable static.",
+    "intensities": {
+      "subtle": "Soft Hi8 chroma blur + occasional single white dropout fleck",
+      "standard": "VP_FaultCassette.dctl tracking band roll + muted VHS color roll-off",
+      "harder": "Heavy FFWD/REW tracking tear across scene switches + tape click SFX"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Glitch/VP_FaultCassette.dctl -> combine with VP_ArtOuting_RawVHS_StreetTape.cube for full physical medium.",
+    "synergies": [
+      "vid-film-burn",
+      "vid-club-muffle",
+      "vid-dctl-pixelsort"
+    ]
+  },
+  {
+    "id": "vid-dctl-thermal",
+    "code": "DCL-06",
+    "name": "THERMAL HEAT VISION",
+    "proTerm": "False-Color Infrared Heat Map (VP_Thermal)",
+    "teachBack": "Maps the brightest warm subjects into glowing yellow/red/violet predator-style heat vision for stylized rap and cyber-goth beats.",
+    "realm": "video",
+    "school": "Color & Looks",
+    "intent": "grade",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "thermal",
+    "stackLayer": "dctl-thermal",
+    "visualDemo": "Left: normal alley | Right: electric infrared purple/crimson/gold heat-vision map",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.65) saturate(2.6) hue-rotate(245deg) invert(0.08)",
+      "tint": "linear-gradient(135deg, rgba(255,215,40,0.28), rgba(224,20,90,0.34), rgba(55,15,165,0.42))"
+    },
+    "whenToUse": "2-to-4 second high-impact rap MV chorus hits, rave/club B-roll bursts, and album cover visuals.",
+    "whenToSkip": "Use as a punchy accent beat (2 to 4 seconds) or blended 35-55%, never across an entire 2-minute narrative interview.",
+    "intensities": {
+      "subtle": "35% blended thermal tint over dark club crowd B-roll",
+      "standard": "VP_Thermal.dctl full infrared palette flash on chorus climax shots",
+      "harder": "Thermal map + YOLO surveillance targeting box HUD"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Color/VP_Thermal.dctl -> tune heat threshold so faces glow warm gold/crimson against deep indigo shadows.",
+    "synergies": [
+      "vid-yolo-box",
+      "vid-dctl-pixelsort",
+      "vid-dctl-zoompunch"
+    ]
+  },
+  {
+    "id": "vid-dctl-lumaburn",
+    "code": "TRN-05",
+    "name": "LUMA BURN WIPE",
+    "proTerm": "Highlight-Threshold Dissolve (VP_T_LumaBurn)",
+    "teachBack": "Instead of a boring flat fade, the brightest lights of the next shot burn through first while the shadows melt in smoothly behind them.",
+    "realm": "video",
+    "school": "Transitions",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "transition-seam",
+    "faceRisk": false,
+    "previewType": "luma-burn",
+    "stackLayer": "dctl-lumaburn",
+    "visualDemo": "Bright lights bloom and burn cleanly into the next shot before shadows follow",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "luma-burn"
+    },
+    "whenToUse": "Dreamy transitions between night scenes, slow bridges, emotional recaps, and memory sequences.",
+    "whenToSkip": "Keep duration tight (8 to 14 frames) so it feels electric and cinematic, not like a slow PowerPoint fade.",
+    "intensities": {
+      "subtle": "8-frame soft highlight-first luma dissolve between matched dark scenes",
+      "standard": "VP_T_LumaBurn.dctl 12-frame glowing luminance burn across cut seam",
+      "harder": "Luma burn paired with subtle warm Remjet bloom kiss"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Transitions/VP_T_LumaBurn.dctl animated across 10-12 frames straddling cut point.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-tungsten-2383",
+      "vid-shutter-ghost"
+    ]
+  },
+  {
+    "id": "vid-dctl-zoompunch",
+    "code": "TRN-06",
+    "name": "ZOOM PUNCH SNAP",
+    "proTerm": "Beat-Locked Optical Push Cut (VP_T_ZoomPunch)",
+    "teachBack": "Snaps smoothly forward into the cut on a heavy kick drum with crisp radial edge blur so two shots slam together seamlessly.",
+    "realm": "video",
+    "school": "Transitions",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "transition-seam",
+    "faceRisk": false,
+    "previewType": "zoom-punch",
+    "stackLayer": "dctl-zoompunch",
+    "visualDemo": "Smooth optical push-in accelerates into the cut frame with radial edge blur on the kick",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "zoom-punch"
+    },
+    "whenToUse": "Hype rap drops, club dance transitions, and connecting wide crowd shots into tight performer close-ups.",
+    "whenToSkip": "One clean exponential push curve ONLY (never ugly stepped zoom stairs or camera shake).",
+    "intensities": {
+      "subtle": "10% quick micro-punch across 4 frames on downbeat",
+      "standard": "VP_T_ZoomPunch.dctl 6-frame smooth optical push + outer radial blur",
+      "harder": "Zoom punch slamming directly into a 30% Bass Prism kick"
+    },
+    "recipe": "Resolve LUT/VAMPPSYCH FX/Transitions/VP_T_ZoomPunch.dctl -> ease-in exponential curve peaking dead-on the cut frame.",
+    "synergies": [
+      "vid-dctl-prism",
+      "vid-dctl-starglow",
+      "vid-beat-switch"
+    ]
+  },
+  {
+    "id": "txt-theatrical-serif",
+    "code": "TYP-01",
+    "name": "THEATRICAL SERIF",
+    "proTerm": "Wide-Tracked Didot / Baskerville Cinema Type",
+    "teachBack": "Real A24 and theatrical movie poster lettering (Didot, Bodoni, Baskerville) spaced wide and crisp instead of cheap decorative fonts.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "serif-cinema",
+    "stackLayer": "txt-serif",
+    "visualDemo": "Crisp wide-tracked Didot/Baskerville theatrical title floating clean in open headroom",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "serif-cinema",
+      "label": "VAMPPSYCH"
+    },
+    "whenToUse": "Opening titles, chapter cards, Hair-Zine editorial reels, and prestige film-scene drops.",
+    "whenToSkip": "NEVER swap for goofy medieval blackletter or unreadable skinny script fonts.",
+    "intensities": {
+      "subtle": "Bone-white tracked Baskerville lowercase/caps at +180 tracking in open headroom",
+      "standard": "High-contrast Didot Bold theatrical title + subtle optical shadow + fine 500T grain",
+      "harder": "Full theatrical credit lockup with thin gold hairline rule and staggered fade-in"
+    },
+    "recipe": "Resolve Text+ / Photoshop: Didot or Baskerville Bold, +160 to +240 tracking, bone-white (#F4ECE0), crisp 2px soft shadow, zero stroke.",
+    "synergies": [
+      "vid-text-behind",
+      "vid-tungsten-2383",
+      "vid-cold-hook"
+    ]
+  },
+  {
+    "id": "txt-film-grotesk",
+    "code": "TYP-02",
+    "name": "FILM GROTESK STRIP",
+    "proTerm": "Helvetica Neue / Futura Frosted Lower-Third",
+    "teachBack": "Clean indie-cinema Swiss sans-serif paired with a sleek dark frosted glass strip and monospace timecodes for interviews and zines.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "intent": "cut",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "film-grotesk",
+    "stackLayer": "txt-grotesk",
+    "visualDemo": "Sleek Helvetica Neue + DepartureMono frosted cinema lower-third strip",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "film-grotesk",
+      "label": "01 // SAN ANTONIO"
+    },
+    "whenToUse": "Interviews, Hair-Zine / DYE FOR THE SCENE documentary reels, location stamps, and artist ID lower-thirds.",
+    "whenToSkip": "Keep lower-thirds low in the bottom safe zone and never cover faces or subtitles.",
+    "intensities": {
+      "subtle": "Minimal Helvetica Neue + JetBrains Mono corner location & timecode stamp",
+      "standard": "DFTS v3 Hair-Zine lock: Didot header + Helvetica Neue frosted glass strip + DepartureMono index",
+      "harder": "Animated slide-in broadcast dossier card with clean hairline divider"
+    },
+    "recipe": "HyperFrames / Resolve Fusion: translucent dark blur bar (backdrop blur 12px) + Helvetica Neue Medium + tabular mono index tag.",
+    "synergies": [
+      "vid-lj-cut",
+      "vid-stem-duck",
+      "vid-cold-hook"
+    ]
+  },
+  {
+    "id": "txt-liquid-chrome",
+    "code": "TYP-03",
+    "name": "3D LIQUID CHROME TYPE",
+    "proTerm": "Metalheart / Pen & Pixel Beveled 3D Chrome",
+    "teachBack": "Thick sculpted 3D reflective chrome letters rendered with real sky/neon reflections like 2000s Three 6 Mafia covers and PS2 ads.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "intent": "vibe",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender 5.2",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "chrome-type",
+    "stackLayer": "txt-chrome",
+    "visualDemo": "Left: plain shot | Right: beveled reflective 3D liquid-chrome wordmark catching real neon light",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "chrome-type",
+      "label": "METAL"
+    },
+    "whenToUse": "Album covers, Pen & Pixel promo art, Y2K Akihabara carousels, and cyber-goth MV titles.",
+    "whenToSkip": "Metal MUST reflect a real HDRI environment (bright sky + dark horizon band) so it never looks like dull flat gray cardboard.",
+    "intensities": {
+      "subtle": "Clean beveled silver-chrome serif wordmark with crisp rim glints",
+      "standard": "Blender 5.2 extruded beveled 3D chrome + studio HDRI + VP_StarGlow specular crosses",
+      "harder": "Melted Metalheart liquid-chrome thorns wrapping around a Pen & Pixel lightning cover"
+    },
+    "recipe": "Blender 5.2: Text -> Extrude + Bevel -> Principled BSDF Metallic 1.0 Roughness 0.06 + contrast HDRI -> RGBA transparent PNG -> comp + StarGlow.",
+    "synergies": [
+      "vid-dctl-starglow",
+      "3d-chrome-orbit",
+      "vid-cursed-amv"
+    ]
+  },
+  {
+    "id": "txt-curved-warp",
+    "code": "TYP-04",
+    "name": "BENT & ARCHED TYPE",
+    "proTerm": "Arc, Fisheye & Halo Path Text Warp",
+    "teachBack": "Bends your words smoothly into a cathedral arch, fisheye lens curve, or halo ring wrapping around a head or subject.",
+    "realm": "text",
+    "school": "Text Bends",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "curved-warp",
+    "stackLayer": "txt-warp",
+    "visualDemo": "Left: plain headroom | Right: golden curved text arcing cleanly like a halo around the subject",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "curved-warp",
+      "useSubjectCutout": true,
+      "label": "NIGHT SHIFT \u00b7 VAMPPSYCH"
+    },
+    "whenToUse": "Wrapping titles around heads like halos, matching wide 20mm/fisheye distortion, or framing carousel covers.",
+    "whenToSkip": "Keep letter spacing wide enough on tight curves so letters never collide or become unreadable on phones.",
+    "intensities": {
+      "subtle": "Gentle 12-degree cathedral arch framing the top of a portrait",
+      "standard": "SVG / Fusion Path-bent halo text arching smoothly around the subject's head",
+      "harder": "Spinning 3D circular text ring orbiting behind the subject in Fusion/Blender"
+    },
+    "recipe": "Photoshop Type-on-Path / Fusion Text+ Path Layout or Bender3D -> match curve radius to lens/head silhouette -> add subtle optical glow.",
+    "synergies": [
+      "vid-text-behind",
+      "3d-chrome-orbit",
+      "vid-subject-halo"
+    ]
+  },
+  {
+    "id": "txt-env-morph",
+    "code": "TYP-05",
+    "name": "ENVIRONMENT MORPH TYPE",
+    "proTerm": "Displacement-Mapped Surface & Cloth Text",
+    "teachBack": "Bends letters physically into the bumps of a brick wall, ripples of a puddle, or folds of a jacket so the text becomes part of the real world.",
+    "realm": "text",
+    "school": "Text Bends",
+    "intent": "vfx",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Photoshop",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "env-morph",
+    "stackLayer": "txt-envmorph",
+    "visualDemo": "Left: flat text | Right: letters physically warped into brick wall mortar & shadows",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "env-morph",
+      "label": "VAMP"
+    },
+    "whenToUse": "Making titles feel painted onto wet pavement, crumpled into a jacket back, or rippling across club water reflections.",
+    "whenToSkip": "Blur your luminance displacement map slightly (2px) first so letters curve organically instead of shattering into jagged noise.",
+    "intensities": {
+      "subtle": "Subtle 6px brick-mortar displacement + Blend If shadow breakthrough",
+      "standard": "Fusion Displace node / Photoshop Displacement Map (12px) + Multiply/Overlay surface lock",
+      "harder": "Animated liquid water-ripple displacement morphing letters live across a moving reflection"
+    },
+    "recipe": "Photoshop Filter -> Distort -> Displace (using desaturated 2px-blurred copy of brick/water plate) + Blend If Underlying shadows; or Fusion Displace + PlanarTracker.",
+    "synergies": [
+      "vfx-planar-decal",
+      "pho-blend-if",
+      "vid-night-city"
+    ]
+  },
+  {
+    "id": "txt-kinetic-lyric",
+    "code": "TYP-06",
+    "name": "KINETIC LYRIC SLAM",
+    "proTerm": "Staggered Cadence Beat-Synced Word Pops",
+    "teachBack": "Slams one punchline word or verified lyric at a time onto open screen space right on the exact vocal hit instead of ugly boring auto-captions.",
+    "realm": "text",
+    "school": "Title FX",
+    "intent": "cut",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "HyperFrames",
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "kinetic-lyric",
+    "stackLayer": "txt-kinetic",
+    "visualDemo": "Punchy staggered words slam in 3-frame cadence in open headroom (zero ugly subtitle bars)",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "kinetic-lyric",
+      "label": "NO PAUSE"
+    },
+    "whenToUse": "Hook punchlines, verified rap bars, and high-energy interview zingers.",
+    "whenToSkip": "NEVER run full-transcript generic white subtitle bars, NEVER cover faces, and ONLY pop lyrics when two transcripts agree or Gio confirms.",
+    "intensities": {
+      "subtle": "Single emphasized punchline word fading cleanly in open headroom",
+      "standard": "3-frame staggered spoken-cadence line slams with crisp asymmetric speed-graph ease",
+      "harder": "Beat-synced scale pop + subtle 2-frame Xerox kiss on the loudest rhyme"
+    },
+    "recipe": "Verify exact lyric timing -> HyperFrames / Resolve Text+ -> 3-frame staggered pop with expo-out easing -> anchor strictly in open headroom.",
+    "synergies": [
+      "vid-bass-stopdown",
+      "vid-tarantino-type",
+      "vid-text-behind"
+    ]
+  },
+  {
+    "id": "txt-double-exp-video",
+    "code": "TYP-07",
+    "name": "VIDEO-FILLED TITLE",
+    "proTerm": "Double-Exposure Track-Matte Footage Lockup",
+    "teachBack": "Cuts giant bold letters like a cookie cutter so moving club lights and footage play live inside the shapes of the letters.",
+    "realm": "text",
+    "school": "Title FX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Premiere"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "video-text",
+    "stackLayer": "txt-videomatte",
+    "visualDemo": "Left: plain shot | Right: giant bold title mask with bright moving neon footage glowing inside the letters",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "video-text",
+      "label": "0TP"
+    },
+    "whenToUse": "Brand launch lockups (like your Alamo Film Society logo lockup), opener bumpers, and music video closers.",
+    "whenToSkip": "Requires bold chunky display letters or thick logos; skinny thin fonts don't show enough footage inside.",
+    "intensities": {
+      "subtle": "Clean bold wordmark filled with slow-mo neon light leaks over pitch-black",
+      "standard": "AFS Double-Exposure Lockup: real org logo/bold title as Alpha Track Matte filled with live party/crowd footage",
+      "harder": "Zooming straight THROUGH one letter's cutout window into full-screen live video"
+    },
+    "recipe": "Resolve Edit/Fusion: V2 Bold Title/Logo (Composite Mode: Alpha) + V3 Moving Footage (Composite Mode: Foreground) -> subtle Fusion SoftGlow edge.",
+    "synergies": [
+      "vid-dctl-lumaburn",
+      "vid-remjet-halation",
+      "vid-cold-hook"
+    ]
+  },
+  {
+    "id": "txt-smoke-dissolve",
+    "code": "TYP-08",
+    "name": "OPTICAL BLUR DISSOLVE",
+    "proTerm": "Focus-Pull & Incense Mist Text Reveal",
+    "teachBack": "Letters drift sharply into focus out of soft darkroom bokeh and dissolve back into hazy smoke instead of basic fade-ins.",
+    "realm": "text",
+    "school": "Title FX",
+    "intent": "vibe",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "smoke-dissolve",
+    "stackLayer": "txt-smoke",
+    "visualDemo": "Left: sharp static title | Right: dreamy optical rack-focus bloom melting letters into haze",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "smoke-dissolve",
+      "label": "MEMORY"
+    },
+    "whenToUse": "Dreamy memory sequences, slow bridges, gothic trailers, and atmospheric closing credits.",
+    "whenToSkip": "Give it 18 to 24 frames to breathe; too fast reads like a glitch instead of an optical focus pull.",
+    "intensities": {
+      "subtle": "Gentle 14-frame Gaussian/Lens Blur rack-focus in and out on serif credits",
+      "standard": "Fusion FastNoise mist-matte dissolve + directional bokeh bloom + 500T grain",
+      "harder": "Letters literally drift apart into billowing darkroom smoke particles"
+    },
+    "recipe": "Resolve Fusion: Text+ -> Defocus (animated 14 -> 0 -> 14) + FastNoise animated matte erode + SoftGlow bloom.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-shutter-ghost",
+      "txt-theatrical-serif"
+    ]
   }
 ]
