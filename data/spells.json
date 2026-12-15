@@ -3177,7 +3177,7 @@
     "code": "R21-05",
     "name": "COMPOUND FX WRAP",
     "realm": "video",
-    "school": "Fusion & VFX",
+    "school": "Fusion VFX",
     "intent": "vfx",
     "rarity": "rare",
     "cost": 1,
@@ -3199,8 +3199,8 @@
     },
     "synergies": [
       "r21-krokodove-mograph",
-      "remjet-halation",
-      "crt-phosphor"
+      "vid-remjet-halation",
+      "vid-crt-phosphor"
     ],
     "faceRisk": false,
     "previewType": "krokodove",
@@ -3208,7 +3208,9 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.12) saturate(1.08)",
       "overlay": "krokodove"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-compound-fx-pack"
   },
   {
     "id": "r21-export-contact-sheet",
@@ -3245,7 +3247,9 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.1) brightness(1.04)",
       "overlay": "split-panels"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-export-contact-sheet"
   },
   {
     "id": "r21-roi-face-audit",
@@ -3284,7 +3288,9 @@
       "beforeFilter": "brightness(0.88) contrast(0.92)",
       "afterFilter": "contrast(1.14) saturate(1.06)",
       "overlay": "freq-sep"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-roi-face-audit"
   },
   {
     "id": "r21-native-photo-album",
@@ -3314,7 +3320,7 @@
     "synergies": [
       "r21-roi-face-audit",
       "r21-gen6-colorslice",
-      "silver-gelatin"
+      "vid-silver-gelatin"
     ],
     "faceRisk": false,
     "previewType": "gen6-colorslice",
@@ -3323,7 +3329,9 @@
       "beforeFilter": "saturate(0.72) contrast(0.88)",
       "afterFilter": "contrast(1.2) saturate(1.16) brightness(1.04)",
       "overlay": "gen6-colorslice"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-native-photo-album"
   },
   {
     "id": "r21-ai-intellisearch",
@@ -3360,7 +3368,9 @@
       "afterFilter": "contrast(1.12)",
       "overlay": "yolo",
       "label": "MATCH 0.99"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-ai-intellisearch"
   },
   {
     "id": "r21-ai-cinefocus",
@@ -3387,8 +3397,8 @@
       "harder": "Keyframed foreground-to-background dream rack focus."
     },
     "synergies": [
-      "silver-gelatin",
-      "remjet-halation",
+      "vid-silver-gelatin",
+      "vid-remjet-halation",
       "r21-gen6-colorslice"
     ],
     "faceRisk": true,
@@ -3398,7 +3408,9 @@
       "afterFilter": "contrast(1.12)",
       "overlay": "depth-fog",
       "useSubjectCutout": true
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-ai-cinefocus"
   },
   {
     "id": "r21-ai-blemish-clean",
@@ -3435,7 +3447,9 @@
       "beforeFilter": "contrast(1.22) saturate(1.18)",
       "afterFilter": "contrast(1.06) saturate(1.0) brightness(1.03)",
       "overlay": "ultranr"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-ai-blemish-clean"
   },
   {
     "id": "r21-ripple-silence",
@@ -3471,7 +3485,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.06)",
       "overlay": "cold-hook"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-ripple-silence"
   },
   {
     "id": "r21-lufs-normalize",
@@ -3499,8 +3515,8 @@
     },
     "synergies": [
       "r21-ripple-silence",
-      "club-door-muffle",
-      "roformer-stem-duck"
+      "vid-club-muffle",
+      "vid-stem-duck"
     ],
     "faceRisk": false,
     "previewType": "stem-duck",
@@ -3508,7 +3524,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.06)",
       "overlay": "stem-duck"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-lufs-normalize"
   },
   {
     "id": "r21-dctl-validate",
@@ -3536,8 +3554,8 @@
     },
     "synergies": [
       "r21-gen6-colorslice",
-      "remjet-halation",
-      "crt-phosphor"
+      "vid-remjet-halation",
+      "vid-crt-phosphor"
     ],
     "faceRisk": false,
     "previewType": "prism",
@@ -3545,7 +3563,9 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.16) saturate(1.14)",
       "overlay": "prism"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-r21-dctl-validate"
   },
   {
     "id": "sty-match-cut",
@@ -3583,7 +3603,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.14) saturate(1.06)",
       "overlay": "match-action"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-match-cut"
   },
   {
     "id": "sty-disney-channel",
@@ -3623,7 +3645,9 @@
       "afterFilter": "saturate(1.24) brightness(1.08) contrast(1.1)",
       "overlay": "dabo-freeze",
       "useSubjectCutout": true
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-disney-channel"
   },
   {
     "id": "sty-mtv2-trl",
@@ -3652,7 +3676,7 @@
       "harder": "Full TRL / Jackass mixed-media collage blitz with triptych splits."
     },
     "synergies": [
-      "paper-rip-wipe",
+      "vid-paper-rip",
       "xerox-snare-hit",
       "film-burn-transition"
     ],
@@ -3662,7 +3686,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.22) saturate(0.92)",
       "overlay": "paper-rip"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-mtv2-trl"
   },
   {
     "id": "sty-edgar-wright",
@@ -3700,7 +3726,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.18) saturate(1.12)",
       "overlay": "burst-hold"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-edgar-wright"
   },
   {
     "id": "sty-adult-swim",
@@ -3729,8 +3757,8 @@
     },
     "synergies": [
       "film-grotesk-hud",
-      "crt-phosphor",
-      "club-door-muffle"
+      "vid-crt-phosphor",
+      "vid-club-muffle"
     ],
     "faceRisk": false,
     "previewType": "film-grotesk",
@@ -3739,7 +3767,9 @@
       "afterFilter": "grayscale(0.82) contrast(1.28) brightness(0.88)",
       "overlay": "film-grotesk",
       "label": "[vamppsych] · 3:14 AM"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-adult-swim"
   },
   {
     "id": "sty-dabo-vlog",
@@ -3769,7 +3799,7 @@
     },
     "synergies": [
       "dabo-freeze",
-      "roformer-stem-duck",
+      "vid-stem-duck",
       "r21-ripple-silence"
     ],
     "faceRisk": false,
@@ -3779,7 +3809,9 @@
       "afterFilter": "contrast(1.16)",
       "overlay": "dabo-freeze",
       "useSubjectCutout": true
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-dabo-vlog"
   },
   {
     "id": "sty-evanescence-mv",
@@ -3807,7 +3839,7 @@
       "harder": "Double-time final chorus intercuts with optical whip blurs & 35mm burns."
     },
     "synergies": [
-      "remjet-halation",
+      "vid-remjet-halation",
       "500t-memory-grain",
       "burst-and-hold"
     ],
@@ -3817,7 +3849,9 @@
       "mode": "motion",
       "afterFilter": "contrast(1.24) saturate(0.85) hue-rotate(-8deg)",
       "overlay": "beat-switch"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-evanescence-mv"
   },
   {
     "id": "sty-opium-sleek",
@@ -3844,9 +3878,9 @@
       "harder": "Heavy contrast + bass-stopdown blackout hits + chrome rim glow."
     },
     "synergies": [
-      "silver-gelatin",
-      "bass-stopdown",
-      "remjet-halation"
+      "vid-silver-gelatin",
+      "vid-bass-stopdown",
+      "vid-remjet-halation"
     ],
     "faceRisk": false,
     "previewType": "halation",
@@ -3854,7 +3888,9 @@
       "mode": "wipe",
       "afterFilter": "grayscale(0.75) contrast(1.42) brightness(0.88)",
       "overlay": "halation"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-opium-sleek"
   },
   {
     "id": "sty-wkw-stepprint",
@@ -3883,7 +3919,7 @@
     },
     "synergies": [
       "shutter-drag-ghost",
-      "remjet-halation",
+      "vid-remjet-halation",
       "500t-memory-grain"
     ],
     "faceRisk": true,
@@ -3894,7 +3930,9 @@
       "tint": "rgba(18, 128, 96, 0.16)",
       "overlay": "shutter-ghost",
       "useSubjectCutout": true
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-wkw-stepprint"
   },
   {
     "id": "sty-tarantino-chapter",
@@ -3933,7 +3971,9 @@
       "afterFilter": "contrast(1.18) sepia(0.14) saturate(1.18)",
       "overlay": "tarantino",
       "label": "CHAPTER I"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-tarantino-chapter"
   },
   {
     "id": "sty-2008-amv-chaos",
@@ -3963,7 +4003,7 @@
     },
     "synergies": [
       "prism-pulse",
-      "crt-phosphor",
+      "vid-crt-phosphor",
       "3d-card-tunnel"
     ],
     "faceRisk": true,
@@ -3972,7 +4012,9 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.26) saturate(1.38)",
       "overlay": "prism"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-2008-amv-chaos"
   },
   {
     "id": "sty-a24-slowburn",
@@ -4010,7 +4052,9 @@
       "afterFilter": "contrast(1.16) saturate(0.82) brightness(0.92)",
       "overlay": "serif-cinema",
       "label": "A24 · ACT I"
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-a24-slowburn"
   },
   {
     "id": "sty-anime-op",
@@ -4039,7 +4083,7 @@
       "harder": "Full 90s TV-size anime opening with 2.5D parallax & match-cut transitions."
     },
     "synergies": [
-      "text-behind-subject",
+      "vid-text-behind",
       "sty-match-cut",
       "kinetic-lyric-slam"
     ],
@@ -4051,7 +4095,9 @@
       "overlay": "text-behind",
       "label": "OPENING",
       "useSubjectCutout": true
-    }
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-anime-op"
   },
   {
     "id": "sty-found-footage",
@@ -4079,9 +4125,9 @@
       "harder": "Deep CRT/VHS dub pass with head-switching bar + monochrome night vision."
     },
     "synergies": [
-      "crt-phosphor",
+      "vid-crt-phosphor",
       "cassette-tracking",
-      "club-door-muffle"
+      "vid-club-muffle"
     ],
     "faceRisk": false,
     "previewType": "cassette",
@@ -4089,6 +4135,1550 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.18) saturate(0.86) sepia(0.12)",
       "overlay": "cassette"
+    },
+    "conflictGroup": null,
+    "stackLayer": "fx-sty-found-footage"
+  },
+  {
+    "id": "vid-optical-morph",
+    "code": "TRN-07",
+    "name": "OPTICAL FLOW MORPH CUT",
+    "proTerm": "Resolve Smooth Cut / Optical Flow Seam Morph",
+    "teachBack": "Warps 4 to 8 frames across a jump cut using motion vectors so a talking-head or static pose edit becomes invisible.",
+    "realm": "video",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Premiere"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "transition-seam",
+    "faceRisk": true,
+    "previewType": "match-action",
+    "stackLayer": "fx-morph-cut",
+    "whenToUse": "Hiding dead-air jump cuts in sit-down interviews or seamlessly bridging two similar tripod poses.",
+    "whenToSkip": "Skip when the background moves fast or hands cross the face, which causes rubbery warping.",
+    "intensities": {
+      "subtle": "4-frame Smooth Cut with Speed Warp optical flow on a tiny pause trim.",
+      "standard": "6-frame Resolve Smooth Cut transition centered on a clean tripod interview cut.",
+      "harder": "8-frame Fusion OpticalFlow + Dissolve morph between two matched wardrobe or posture takes."
+    },
+    "recipe": "Resolve Edit Page: drop Smooth Cut (6 frames) on the cut point; set Retime Process to Optical Flow + Enhanced Better; verify face stays artifact-free.",
+    "synergies": [
+      "vid-lj-cut",
+      "r21-ripple-silence",
+      "vid-match-action"
+    ],
+    "intent": "fix",
+    "visualDemo": "Invisible optical-flow seam bridging a jump cut cleanly",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "match-action",
+      "label": "MORPH CUT"
+    }
+  },
+  {
+    "id": "vfx-rig-wire-clean",
+    "code": "FUS-08",
+    "name": "CLEAN PLATE RIG REMOVAL",
+    "proTerm": "Fusion Planar Clean-Plate + Paint Rig Erase",
+    "teachBack": "Tracks a spotless empty frame over stands, booms, or cables so crew gear disappears completely from moving shots.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cleanup",
+    "stackLayer": "fx-rig-clean",
+    "whenToUse": "Erasing light stands, boom shadows, tripod legs, or exit signs in narrative scenes and studio tours.",
+    "whenToSkip": "Skip if a clean plate frame is unavailable and heavy foliage crosses the rig every frame.",
+    "intensities": {
+      "subtle": "Single-frame Clone Paint patch tracked with a 1-point Tracker on a small cable.",
+      "standard": "Fusion PlanarTracker -> Steady transform -> Clean Plate mask -> Invert Steady + matched film grain.",
+      "harder": "Multi-frame time-offset clean plate + feathered roto around foreground talent passing in front of the rig."
+    },
+    "recipe": "Resolve Fusion: track surface with PlanarTracker (Hybrid Point/Area), export Corner Pin or Steady, paint clean plate on reference frame, re-apply motion, add 1% matched grain.",
+    "synergies": [
+      "vfx-object-cleanup",
+      "vfx-clean-vanish",
+      "r21-ultranr-clean"
+    ],
+    "intent": "fix",
+    "visualDemo": "Tracked clean-plate patch erasing cables and stands seamlessly",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cleanup"
+    }
+  },
+  {
+    "id": "vid-subtractive-shadow",
+    "code": "COL-05",
+    "name": "SUBTRACTIVE SHADOW DENSITY",
+    "proTerm": "DWG Subtractive Shadow Weight & Toe Lock",
+    "teachBack": "Deepens dark colors while pulling out milky gray haze so night footage feels rich and dense like 35mm print film.",
+    "realm": "video",
+    "school": "Color & Looks",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "gen6-colorslice",
+    "stackLayer": "grade-subtractive",
+    "whenToUse": "Giving washed-out club, night-street, or Luna I-Log footage weighty film blacks without crushing shadow detail.",
+    "whenToSkip": "Never crush faces or lose black-jacket separation into a flat digital black hole.",
+    "intensities": {
+      "subtle": "Soft toe drop (-0.015 lift) + 8% Gen 6 ColorSlice density on deep blues and reds.",
+      "standard": "DWG subtractive shadow curve + ColorSlice Deep Density + gentle 2383-style shadow roll-off.",
+      "harder": "Heavy moody shadow density + Hue vs Lum pull on overly bright neon backgrounds while fencing skin clean."
+    },
+    "recipe": "Resolve Color (DWG/DI): Node 07 -> ColorSlice Density +0.18 on Red/Blue/Cyan, Sat-vs-Lum curve tapering lowest 5% blacks to clean neutral, soft shadow toe (p0.1 >= 0.02).",
+    "synergies": [
+      "vid-tungsten-2383",
+      "r21-gen6-colorslice",
+      "r21-ultranr-clean"
+    ],
+    "intent": "grade",
+    "visualDemo": "Rich subtractive film blacks replacing washed digital shadows",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.24) saturate(1.14) brightness(0.92)",
+      "overlay": "gen6-colorslice",
+      "label": "SUBTRACTIVE TOE"
+    }
+  },
+  {
+    "id": "sty-spike-jonze-skate",
+    "code": "STY-15",
+    "name": "SPIKE JONZE SKATE FLOW",
+    "proTerm": "Wide Fisheye Low-Track Skate Flow",
+    "teachBack": "Low-slung wide-angle follow shots that stay right on the action with long kinetic runs and raw diegetic sound.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "fisheye-vignette",
+    "stackLayer": "sty-jonze",
+    "whenToUse": "Streetwear walks, parking-garage runs, skate/punk nights, and energetic crew entrances.",
+    "whenToSkip": "Never add fake handheld camera shake in post; let real smooth movement carry the energy.",
+    "intensities": {
+      "subtle": "Subtle wide barrel-edge feel + longer 2.5s kinetic follow takes before cutting.",
+      "standard": "Low wide follow-cam pacing (2s-3.5s holds) + crisp snare-synced cuts + grounded diegetic footsteps.",
+      "harder": "Full VX1000/wide fisheye framing + rapid movement-matched cuts into peak tricks or jumps."
+    },
+    "recipe": "Resolve Edit: lead with low wide shots (Luna 20mm or X6 stabilized reframe), keep real rolling movement uninterrupted for 2-3s, cut strictly on physical landings, add clean lens distortion/vignette.",
+    "synergies": [
+      "sty-2000s-skate-vhs",
+      "vid-whip-blur",
+      "vid-match-action"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Low wide fisheye follow-cam flow with kinetic landing cuts",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.12)",
+      "overlay": "fisheye-vignette",
+      "label": "JONZE WIDE FLOW"
+    }
+  },
+  {
+    "id": "sty-hype-williams-90s",
+    "code": "STY-16",
+    "name": "HYPE WILLIAMS 90S GLOW",
+    "proTerm": "90s Wide-Angle Anamorphic Hip-Hop Glow",
+    "teachBack": "Heroic wide-angle close-ups, glossy radial highlights, 2.39 letterbox swagger, and hypnotic slow-mo performance holds.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "wide-glow",
+    "stackLayer": "sty-hype90s",
+    "whenToUse": "Flex-heavy rap performances, shiny jewelry/fit showcases, and dramatic low-angle artist anthems.",
+    "whenToSkip": "Skip on raw lo-fi punk footage where glossy luxury lighting breaks the grit.",
+    "intensities": {
+      "subtle": "Gentle wide highlight bloom + 80% slow-mo hero poses on chorus bars.",
+      "standard": "2.39 cinema framing + radiant optical glow + low wide-angle performance push-ins locked to 808 drops.",
+      "harder": "Full late-90s gloss: chrome specular blooms, reflective tunnel corridors, and slow-mo 48fps swagger."
+    },
+    "recipe": "Resolve Edit + Color: frame low and wide, render 80% Speed Warp chorus holds, add Fusion SoftGlow (Threshold 0.72, Gain 0.28) + Anamorphic streak on practical bulbs.",
+    "synergies": [
+      "vid-dctl-anamorphic",
+      "vid-dctl-starglow",
+      "vid-night-city"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Glossy 90s wide-angle hero glow with hypnotic slow-mo swagger",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(1.24) brightness(1.06)",
+      "overlay": "wide-glow",
+      "label": "90S WIDE GLOW"
+    }
+  },
+  {
+    "id": "sty-cole-bennett-whip",
+    "code": "STY-17",
+    "name": "LYRICAL LEMONADE WHIP",
+    "proTerm": "Kinetic Whip-Cut + Mixed-Media Rap MV",
+    "teachBack": "High-velocity whip transitions, beat-locked speed ramps, and crisp masked prop pops driven straight by the vocal cadence.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "AE"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "whip",
+    "stackLayer": "sty-lyrical",
+    "whenToUse": "Underground rap performance reels, studio flexes, and high-energy artist hooks.",
+    "whenToSkip": "Never clutter every single bar with goofy cartoons; save hero VFX bursts for the hook and ad-libs.",
+    "intensities": {
+      "subtle": "Clean 5-frame whip cuts on hook barlines with tight vocal sync.",
+      "standard": "Whip-pan transitions + beat-synced velocity ramps + 1 restrained masked prop/clone beat per chorus.",
+      "harder": "Max-energy mixed-media chorus: speed-ramped match cuts, masked object wipes, and chrome/glow ad-lib pops."
+    },
+    "recipe": "Resolve Edit: lock 60% crisp lip-sync / 40% kinetic B-roll, cut on snares with 5-frame DirectionalBlur whip bridges, drop Speed Warp ramps on ad-libs.",
+    "synergies": [
+      "vid-whip-blur",
+      "vid-velocity-boomerang",
+      "vid-object-wipe"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Beat-driven whip cuts and kinetic rap performance ramps",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "whip"
+    }
+  },
+  {
+    "id": "sty-fincher-precision",
+    "code": "STY-18",
+    "name": "FINCHER PRECISION CUT",
+    "proTerm": "Clinical Motivated Motion-Locked Editing",
+    "teachBack": "Every single cut is motivated by exact subject movement, locked camera tracking, and ice-cold rhythmic restraint.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "match-action",
+    "stackLayer": "sty-fincher",
+    "whenToUse": "Sleek dark narratives, moody interviews, studio craft docs, and prestige brand films.",
+    "whenToSkip": "Skip for chaotic mosh-pit party recaps where messy energy is the point.",
+    "intensities": {
+      "subtle": "Frame-accurate action cuts with zero dead frames at clip heads and tails.",
+      "standard": "Motion-locked cuts + subtle locked-center camera drift + clinical cool tungsten/cyan contrast.",
+      "harder": "Full Fincher discipline: zero wasted frames, 1-frame audio pre-laps, and razor-sharp match-on-action bridges."
+    },
+    "recipe": "Resolve Edit: trim every edit point dead-on the peak velocity of a head turn or hand gesture, stabilize camera drift to surgical smoothness, pair with cool shadow separation.",
+    "synergies": [
+      "vid-match-action",
+      "vid-lj-cut",
+      "vid-subtractive-shadow"
+    ],
+    "intent": "cut",
+    "visualDemo": "Surgical motion-locked cuts with zero wasted frames",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(0.86) hue-rotate(-8deg)",
+      "overlay": "match-action",
+      "label": "FINCHER LOCK"
+    }
+  },
+  {
+    "id": "sty-gaspar-noe-strobe",
+    "code": "STY-19",
+    "name": "GASPAR NOE CLUB PULSE",
+    "proTerm": "Hypnotic Neon Corridor & Rhythmic Cut Pulse",
+    "teachBack": "Long hypnotic glides down dark neon rooms punctuated by stark crimson typography and bass-synced beat pulses.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "strobe-beat",
+    "stackLayer": "sty-noe",
+    "whenToUse": "Late-night club intros, underground rave teasers, and psychedelic tension builds.",
+    "whenToSkip": "Respect flash safety: NEVER exceed 3 flashes per second and never blast full-screen pure white strobe.",
+    "intensities": {
+      "subtle": "Slow uninterrupted hallway push-in with deep crimson/emerald practical wash.",
+      "standard": "Long gliding corridor takes + rhythmic dark-to-crimson exposure pulses under 2 Hz + stark title card.",
+      "harder": "Full nocturnal trance: continuous overhead glide, deep red remjet halation, and heavy sub-bass muffle drop."
+    },
+    "recipe": "Resolve Edit + Color: hold uninterrupted wide movement for 4-6s, pulse Exposure +0.35 on half-note bass kicks (strictly <= 2 Hz safe rate), grade deep crimson shadows.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-club-muffle",
+      "vid-night-city"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hypnotic neon glide with safe bass-synced crimson pulse",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.25) saturate(1.28) hue-rotate(-14deg)",
+      "overlay": "strobe-beat",
+      "label": "SAFE CLUB PULSE"
+    }
+  },
+  {
+    "id": "sty-tarantino-trunk",
+    "code": "STY-20",
+    "name": "TARANTINO TRUNK / POV",
+    "proTerm": "Low Trunk-Shot Reveal & Stylized POV Cut",
+    "teachBack": "Opens a scene from an unexpected low object POV looking up at tough subjects before snapping into bold 35mm chapter flow.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-angle-low",
+    "stackLayer": "sty-trunk",
+    "whenToUse": "Crew walk-ups, gear-unloading intros, car-trunk opens, and bold character introductions.",
+    "whenToSkip": "Skip if the framing makes talent look awkward from below; keep heads tilted confident and tough.",
+    "intensities": {
+      "subtle": "Single low-angle doorway or bag-open reveal leading into normal eye-level coverage.",
+      "standard": "Classic low POV reveal looking up at crew + 1.5s hold + sharp sound-bridge cut into scene action.",
+      "harder": "Full grindhouse sequence: trunk/bag POV opener + Kodachrome marigold title stamp + punchy needle-drop cut."
+    },
+    "recipe": "Resolve Edit: place Luna Ultra low inside trunk/bag/floor looking up, cut right as the lid clears light onto faces, slam needle-drop audio on the reveal beat.",
+    "synergies": [
+      "vid-tarantino-type",
+      "sty-tarantino-chapter",
+      "vid-tungsten-2383"
+    ],
+    "intent": "cut",
+    "visualDemo": "Unexpected low-angle POV reveal snapping into cinema action",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) sepia(0.14) saturate(1.18)",
+      "overlay": "cam-angle-low",
+      "label": "TRUNK POV"
+    }
+  },
+  {
+    "id": "sty-wes-anderson-whip",
+    "code": "STY-21",
+    "name": "WES ANDERSON SYMMETRY",
+    "proTerm": "Dead-Center Planimetric Whip-Pan Grammar",
+    "teachBack": "Locks subjects dead-center in flat symmetrical frames and snaps sideways between beats with clean whip-pans.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "symmetry-guides",
+    "stackLayer": "sty-wes",
+    "whenToUse": "Comedy shorts, prop showcases, wardrobe lookbooks, and stylized venue room tours.",
+    "whenToSkip": "Skip on chaotic live concert crowds where dead-center symmetry feels stiff.",
+    "intensities": {
+      "subtle": "Dead-center framing with clean 90-degree flat walls behind the subject.",
+      "standard": "Symmetrical center-locked shots linked by 5-frame horizontal whip-pan cuts and clean Futura-style labels.",
+      "harder": "Full storybook diorama rhythm: dead-center portraits, overhead flat-lay prop inserts, and snappy whip chains."
+    },
+    "recipe": "Resolve Edit: enable center crosshair guides, align eyes/subject strictly to X=50%, link consecutive rooms with 5-frame horizontal DirectionalBlur whip cuts.",
+    "synergies": [
+      "vid-whip-blur",
+      "txt-film-grotesk",
+      "sty-edgar-wright"
+    ],
+    "intent": "cut",
+    "visualDemo": "Dead-center planimetric framing snapped by sideways whip cuts",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "symmetry-guides",
+      "label": "CENTER WHIP"
+    }
+  },
+  {
+    "id": "sty-guy-ritchie-snap",
+    "code": "STY-22",
+    "name": "GUY RITCHIE SNAP MONTAGE",
+    "proTerm": "Hyper-Rhythmic 4-Beat Setup & Speed-Ramp Montage",
+    "teachBack": "Cuts prep actions, gear grabs, and arrival beats into a blistering sound-effect-driven sequence with freeze-card intros.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "burst-hold",
+    "stackLayer": "sty-ritchie",
+    "whenToUse": "Event prep montages, behind-the-scenes setups, heist-style RELIQUARY promos, and crew intros.",
+    "whenToSkip": "Skip during heartfelt emotional speeches where hyper-fast cutting kills sincerity.",
+    "intensities": {
+      "subtle": "3-beat quick-cut prep sequence (0.4s each) landing on a clean wide hero shot.",
+      "standard": "Rapid sound-synced action bursts (zipper, flash click, door slam) + brief speed-ramp pause on hero entrance.",
+      "harder": "Full Snatch/Lock-Stock cadence: 5-shot micro-montage, snappy SFX hits, and crisp character intro freeze."
+    },
+    "recipe": "Resolve Edit: stack 0.3s-0.5s close-up action inserts synced to sharp foley clicks, ramp from 300% into 40% slow-mo as the hero steps into frame.",
+    "synergies": [
+      "vid-dabo-freeze",
+      "vid-velocity-boomerang",
+      "vid-burst-hold"
+    ],
+    "intent": "cut",
+    "visualDemo": "Rapid foley-driven micro-cuts slamming into a hero freeze",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "burst-hold"
+    }
+  },
+  {
+    "id": "sty-safdie-tight",
+    "code": "STY-23",
+    "name": "SAFDIE CLAUSTROPHOBIC CUT",
+    "proTerm": "Telephoto Tight-Frame High-Anxiety Cadence",
+    "teachBack": "Stays tightly compressed on long lenses with overlapping voices and relentless forward momentum that traps you inside the night.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "lens-compress",
+    "stackLayer": "sty-safdie",
+    "whenToUse": "High-stakes backstage rushes, tense narrative scenes, and chaotic midnight city runs.",
+    "whenToSkip": "Never add fake shake; let tight 60mm-105mm framing and overlapping audio create the pressure.",
+    "intensities": {
+      "subtle": "Tight 60mm+ close-ups with zero breathing room between spoken lines.",
+      "standard": "Compressed telephoto framing + overlapping L/J dialogue + pulsing analog synth score bed.",
+      "harder": "Relentless Good Time / Uncut Gems pacing: tight close-ups, quick reactive cutaways, and hot sodium/neon night color."
+    },
+    "recipe": "Resolve Edit: favor 60mm Luna / 85-105mm FX6 tight shots, overlap dialogue tails by 6-12 frames (J-cuts), keep synth drone riding under speech.",
+    "synergies": [
+      "cam-60mm-compress",
+      "vid-lj-cut",
+      "vid-night-city"
+    ],
+    "intent": "cut",
+    "visualDemo": "Compressed telephoto tight framing with overlapping voice pressure",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.22) saturate(1.18)",
+      "overlay": "lens-compress",
+      "label": "SAFDIE TIGHT"
+    }
+  },
+  {
+    "id": "sty-yorgos-deadpan",
+    "code": "STY-24",
+    "name": "YORGOS DEADPAN HOLD",
+    "proTerm": "Static Wide Deadpan Comedy Hold",
+    "teachBack": "Holds an unblinking wide frame 1.5 seconds past the punchline so awkward silence and dry delivery do all the comedy work.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "frame-thirds",
+    "stackLayer": "sty-yorgos",
+    "whenToUse": "Dry comedy sketches, deadpan interview answers, and surreal ROOMS / indie vignettes.",
+    "whenToSkip": "Skip in hyper-fast club reels where holding 3 seconds kills the track's bounce.",
+    "intensities": {
+      "subtle": "Hold 1 extra second after a funny deadpan line before cutting.",
+      "standard": "Locked wide symmetrical tripod shot + hard music drop to room tone + 2-second deadpan hold.",
+      "harder": "Full deadpan comedy grammar: clinical wide staging, flat natural room tone, and abrupt hard cut to black or next gag."
+    },
+    "recipe": "Resolve Edit: cut the music bed cleanly right before the dry punchline, hold the wide tripod take 1.5s-2.5s in real room tone, then hard-cut straight into the next beat.",
+    "synergies": [
+      "sty-a24-slowburn",
+      "vid-bass-stopdown",
+      "vid-cold-hook"
+    ],
+    "intent": "cut",
+    "visualDemo": "Unblinking locked wide frame letting dry comedy breathe",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.08) saturate(0.92)",
+      "overlay": "frame-thirds",
+      "label": "DEADPAN HOLD"
+    }
+  },
+  {
+    "id": "sty-early-yt-essay",
+    "code": "STY-25",
+    "name": "EARLY YT JUMP-CUT ESSAY",
+    "proTerm": "Tight Punch-In Video Essay Cadence",
+    "teachBack": "Snaps cleanly between breath-trimmed thoughts with subtle 8% scale punch-ins and crisp receipt inserts every 2 to 3 seconds.",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cold-hook",
+    "stackLayer": "sty-ytessay",
+    "whenToUse": "VAMPPSYCH gothic video essays, PHOTO MODE camera talks, and fast opinion breakdowns.",
+    "whenToSkip": "Never use raw 1x zoompan on still receipts; scale smoothly or cut crisp static receipts for 0.8s+.",
+    "intensities": {
+      "subtle": "Breath-trimmed talking head with clean B-roll cutaways every 3 seconds.",
+      "standard": "Tightly rippled talking spine + 108% punch-in on emphasis points + visual receipts and archival clips.",
+      "harder": "High-density YouTube essay flow: sub-2s visual refresh, RoFormer instrumental bed, and styled punchline callouts."
+    },
+    "recipe": "Resolve Edit: ripple dead air (r21-ripple-silence), alternate 100% and 108% crops on major beat shifts, drop literal B-roll/receipts every 2-3s so nothing goes static.",
+    "synergies": [
+      "r21-ripple-silence",
+      "vid-lj-cut",
+      "vid-stem-duck"
+    ],
+    "intent": "cut",
+    "visualDemo": "Tightly trimmed essay flow with punch-ins and visual receipts",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "cold-hook"
+    }
+  },
+  {
+    "id": "sty-tiktok-retention",
+    "code": "STY-26",
+    "name": "1.2S RETENTION HOOK",
+    "proTerm": "Short-Form 1.2s Visual Reset Cadence",
+    "teachBack": "Opens dead-on the loudest visual or verbal hook in under 1.2 seconds and refreshes the shot scale before attention can drop.",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cold-hook",
+    "stackLayer": "sty-retention",
+    "whenToUse": "9:16 TikTok/Reels openers, event recaps, and fast street interviews fighting a 1-second scroll.",
+    "whenToSkip": "Skip for slow prestige cinema trailers where mystery and patience are the hook.",
+    "intensities": {
+      "subtle": "Trim opening dead space so action/voice starts on frame 1.",
+      "standard": "Zero-filler frame-1 hook + 1.2s visual change + fast scale alternation (wide -> tight -> action).",
+      "harder": "Aggressive 3-beat hook stack in first 3.5 seconds: teaser climax clip -> sharp audio drop -> story spine."
+    },
+    "recipe": "Resolve Edit: cut all throat-clearing and walk-in frames, open on peak motion or the sharpest spoken line, change shot size or angle by 0:01.2.",
+    "synergies": [
+      "vid-cold-hook",
+      "vid-burst-hold",
+      "r21-lufs-normalize"
+    ],
+    "intent": "cut",
+    "visualDemo": "Zero-filler frame-1 hook refreshing every 1.2 seconds",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "cold-hook"
+    }
+  },
+  {
+    "id": "sty-toonami-promo",
+    "code": "STY-27",
+    "name": "TOONAMI PROMO BUMP",
+    "proTerm": "Late-Night 2000s Anime Action Promo Cadence",
+    "teachBack": "Pairs deep narrator/VO cadence with rhythmic drum-and-bass cuts, sharp anime action loops, and clean metallic HUD bumpers.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "demo-disc",
+    "stackLayer": "sty-toonami",
+    "whenToUse": "RELIQUARY episode teasers, anime-coded event promos, and midnight drop trailers.",
+    "whenToSkip": "Keep HUD framing sleek and metallic; never slap messy neon clipart over faces.",
+    "intensities": {
+      "subtle": "Clean 1.0s action montage over a crisp breakbeat with a metallic end bumper.",
+      "standard": "Toonami drum-and-bass pacing + snappy anime/concert action cuts + sleek midnight chrome bumper.",
+      "harder": "Full TOM-era broadcast promo: vocal-chop intro, tight percussion cuts, CRT phosphor edge, and iconic sign-off card."
+    },
+    "recipe": "Resolve Edit: cut peak-action frames on every snare/hi-hat accent over liquid DnB or underground instrumental, finish on a clean dark-lacquer metallic end card.",
+    "synergies": [
+      "sty-adult-swim",
+      "vid-crt-phosphor",
+      "vid-burst-hold"
+    ],
+    "intent": "vibe",
+    "visualDemo": "2000s midnight anime promo rhythm with metallic broadcast HUD",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.22) saturate(1.16)",
+      "overlay": "demo-disc",
+      "label": "TOONAMI PROMO"
+    }
+  },
+  {
+    "id": "sty-2000s-skate-vhs",
+    "code": "STY-28",
+    "name": "2000S SKATE VHS PART",
+    "proTerm": "VX1000 MiniDV / Hi8 Skate Part Grammar",
+    "teachBack": "4:3 pillarbox framing, crisp raw street audio, bail-to-make build-ups, and nostalgic late-90s/2000s skate tape texture.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "vhs-osd",
+    "stackLayer": "sty-skatevhs",
+    "whenToUse": "Punk shows, street nights, raw friend hangouts, and nostalgic 2000s music videos.",
+    "whenToSkip": "Never overuse ugly fake glitch bars every second; let authentic 4:3 framing and raw audio lead.",
+    "intensities": {
+      "subtle": "Clean 4:3 crop + light cassette chroma softness with authentic raw street sound.",
+      "standard": "4:3 VX1000 framing + 2-clip fail-to-land rhythm + understated VHS OSD timestamp on opener.",
+      "harder": "Full Baker/Zero tape aesthetic: 4:3 frame, light VHS chroma bleed, subtle bottom head-switch line, and raw crowd roar."
+    },
+    "recipe": "Resolve Edit + Color: crop/frame 4:3 (or 5:4), preserve raw transient street audio under track, add subtle VP_Cassette or CRT scanline at 25%, place clean mono timestamp on opener.",
+    "synergies": [
+      "vid-dctl-cassette",
+      "sty-spike-jonze-skate",
+      "vid-crt-phosphor"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic 4:3 VX1000 tape texture with raw street audio",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.14) saturate(1.12)",
+      "overlay": "vhs-osd",
+      "label": "VX1000 SP"
+    }
+  },
+  {
+    "id": "sty-90s-mtv-raps",
+    "code": "STY-29",
+    "name": "90S MTV YO! RAPS",
+    "proTerm": "90s Rap City / Yo! MTV Raps Street Cypher",
+    "teachBack": "Fish-eye crew huddles, candid backstage cyphers, bright direct camera energy, and bold retro lower-third name tags.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "fisheye-vignette",
+    "stackLayer": "sty-yoraps",
+    "whenToUse": "Underground rap freestyles, parking-lot crew linkups, and raw backstage interview drops.",
+    "whenToSkip": "Skip on polished minimalist fashion films.",
+    "intensities": {
+      "subtle": "Candid crew huddle framing + clean 90s broadcast lower-third artist name.",
+      "standard": "Wide close-up crew energy + tight punch-in cuts on ad-libs + bold retro lower-third tag.",
+      "harder": "Full 90s hip-hop TV special: warm tape color, crew reaction cutaways, and vinyl-scratch audio transitions."
+    },
+    "recipe": "Resolve Edit: shoot wide at arm's length with crew surrounding the artist, cut cleanly between performer and hypemen reactions on bar endings, add clean 90s broadcast lower-third.",
+    "synergies": [
+      "sty-mtv2-trl",
+      "txt-film-grotesk",
+      "cam-flash-strobe"
+    ],
+    "intent": "vibe",
+    "visualDemo": "90s wide crew cypher framing with crisp broadcast name tags",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.14) sepia(0.1) saturate(1.18)",
+      "overlay": "fisheye-vignette",
+      "label": "90S RAP CYPHER"
+    }
+  },
+  {
+    "id": "sty-jp-telop-punch",
+    "code": "STY-30",
+    "name": "JP VARIETY TELOP PUNCH",
+    "proTerm": "Japanese TV / Streamer Punchline Telop Pop",
+    "teachBack": "Drops bold outlined color-coded punchline words in open headspace strictly on comedic peaks while keeping faces 100% clear.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "telop-punch",
+    "stackLayer": "sty-telop",
+    "whenToUse": "Funny street interviews, friend vlogs, comedy skits, and absurd backstage banter.",
+    "whenToSkip": "Never subtitle every single word or block a face; reserve telop pops for the 2 or 3 funniest lines only.",
+    "intensities": {
+      "subtle": "Single crisp outlined punchline word in lower margin on the biggest laugh.",
+      "standard": "Color-coded bold punchline telops placed cleanly in open headspace/margins with subtle pop SFX.",
+      "harder": "Full Japanese variety energy: stylized punchline callout + brief freeze emphasis + comedic reaction cutaway."
+    },
+    "recipe": "Resolve / CapCut: place bold outlined punchline text strictly in open corner/headspace (zero face overlap), pop on 0.6s-0.85s hold with crisp sound sting.",
+    "synergies": [
+      "sty-dabo-vlog",
+      "txt-kinetic-lyric",
+      "vid-dabo-freeze"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Bold outlined punchline callout popping cleanly in open margin",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "telop-punch",
+      "label": "PUNCHLINE!"
+    }
+  },
+  {
+    "id": "sty-shinkai-skybeat",
+    "code": "STY-31",
+    "name": "SHINKAI SKY-BEAT CUT",
+    "proTerm": "Lyrical Anime Environmental Pillow-Shot Rhythm",
+    "teachBack": "Intercuts intimate character beats with luminous 1-second sky, neon-reflection, and train/street pillow shots that make the night feel huge.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "halation",
+    "stackLayer": "sty-shinkai",
+    "whenToUse": "Emotional night recaps, sunset/twilight city montages, and heartfelt story bridges.",
+    "whenToSkip": "Skip when the venue has zero atmospheric establishing details or the track demands pure mosh chaos.",
+    "intensities": {
+      "subtle": "Insert 1 luminous environmental pillow shot (lights, sky, glass reflection) between scene shifts.",
+      "standard": "Character beat -> 1.2s glowing environmental pillow shot -> emotional payoff synced to chord swells.",
+      "harder": "Full cinematic anime atmosphere: sparkling bokeh, soft remjet/bloom highlights, and breath-like cut pauses on musical swells."
+    },
+    "recipe": "Resolve Edit + Color: collect 1-2s static environmental beauty shots (neon puddles, clouds, silhouettes), cut them onto chord swells with subtle SoftGlow highlight bloom.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-dctl-starglow",
+      "vid-tungsten-2383"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Luminous environmental pillow shots breathing between story beats",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.1) saturate(1.22) brightness(1.04)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "sty-eva-hard-flash",
+    "code": "STY-32",
+    "name": "EVANGELION HARD TITLE",
+    "proTerm": "Gainax Stark High-Contrast Intertitle Cut",
+    "teachBack": "Cuts abruptly from loud motion to stark pitch-black serif title frames (or crisp bottom bands) for 0.6 to 1.2 seconds of maximum drama.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "hard-title-card",
+    "stackLayer": "sty-eva",
+    "whenToUse": "Gothic anime promos, RELIQUARY trailers, dramatic music-video act breaks, and art drops.",
+    "whenToSkip": "Never use goofy decorative fonts; stick strictly to bold condensed serif or heavy Mincho-style typography.",
+    "intensities": {
+      "subtle": "Single 0.8s pitch-black white-serif chapter card between Act 1 and Act 2.",
+      "standard": "Rhythmic Gainax hard-cut title cards paired with 1-beat audio stopdowns for razor tension.",
+      "harder": "Full Anno montage: rapid symbolic B-roll flashes punctuated by stark monochrome title slams."
+    },
+    "recipe": "Resolve Edit: drop 18-30 frame pure-black title cards using bold condensed serif (white on #000, tight leading), align to 1-beat bass stopdowns.",
+    "synergies": [
+      "vid-bass-stopdown",
+      "txt-theatrical-serif",
+      "vid-silver-gelatin"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Stark high-contrast Gainax serif title slamming between cuts",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.28) grayscale(0.25)",
+      "overlay": "hard-title-card",
+      "label": "ACT 01 : VAMP"
+    }
+  },
+  {
+    "id": "sty-csm-cold-open",
+    "code": "STY-33",
+    "name": "CHAINSAW MAN COLD OPEN",
+    "proTerm": "Cinema-Anime Quiet-to-Chaos Cold Open",
+    "teachBack": "Starts with gritty, grounded 35mm realism and casual deadpan dialogue before smashing straight into a stylized high-energy OP drop.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "beat-switch",
+    "stackLayer": "sty-csm",
+    "whenToUse": "Flagship @vamppsych drops, RELIQUARY episodes, and night-out films with a big tonal twist.",
+    "whenToSkip": "Keep the quiet cold open under 8 seconds for social reels so viewers hit the drop fast.",
+    "intensities": {
+      "subtle": "3-second candid real-sound opener cutting straight into the graded beat drop.",
+      "standard": "Grounded 35mm quiet dialogue cold open -> 1-beat silence -> explosive stylized music-video title drop.",
+      "harder": "Full Fujimoto cinema-anime arc: understated real-life opening, deadpan punchline, sudden wide-aspect OP burst."
+    },
+    "recipe": "Resolve Edit: open with raw un-glossed real human audio and natural 35mm grade for 4-7s, drop audio completely for 4 frames, then slam into full stylized montage + track hook.",
+    "synergies": [
+      "vid-beat-switch",
+      "vid-cold-hook",
+      "sty-anime-op"
+    ],
+    "intent": "cut",
+    "visualDemo": "Grounded 35mm quiet opener slamming into stylized OP chaos",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "beat-switch"
+    }
+  },
+  {
+    "id": "sty-boiler-room-cam",
+    "code": "STY-34",
+    "name": "BOILER ROOM MULTI-CAM",
+    "proTerm": "360 DJ Booth + Crowd-Surrounded Multi-Cam Cut",
+    "teachBack": "Alternates cleanly between tight deck/hand shots, behind-the-DJ crowd seas, and sweaty face-level dancefloor reactions.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "multicam-quad",
+    "stackLayer": "sty-boiler",
+    "whenToUse": "DJ sets, underground club nights, 502 Bar / Living Room decks, and warehouse raves.",
+    "whenToSkip": "Always check crowd faces are unobstructed and lit cleanly; keep stage lighting authentic.",
+    "intensities": {
+      "subtle": "Clean 2-angle swap between DJ hands and crowd bounce every 4 bars.",
+      "standard": "4-angle Boiler Room cycle (behind-DJ wide, tight mixer hands, side profile, crowd reaction) locked to 4-bar phrases.",
+      "harder": "Full synced multicam club set with live crowd audio woven into direct board/RoFormer master audio."
+    },
+    "recipe": "Resolve Edit: sync angles in Multicam Clip or stacked V1-V4 tracks, cut on bar-1 kick hits rotating across all 4 angles so no shot lingers past 2 bars.",
+    "synergies": [
+      "vid-split-panels",
+      "vid-club-muffle",
+      "vid-night-city"
+    ],
+    "intent": "cut",
+    "visualDemo": "4-angle DJ booth and surrounded crowd multicam rotation",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "multicam-quad"
+    }
+  },
+  {
+    "id": "sty-rolling-loud-after",
+    "code": "STY-35",
+    "name": "FESTIVAL AFTERMOVIE",
+    "proTerm": "High-Impact Festival Recap & Crowd Drop Arc",
+    "teachBack": "Builds from moody golden-hour arrival and venue signs into a relentless chorus-locked mosh pit and crowd-hands climax.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "velocity",
+    "stackLayer": "sty-festival",
+    "whenToUse": "Large party drops, festival recaps, multi-band showcases, and 0FF THE PRINT flagship recaps.",
+    "whenToSkip": "Balance every performer and crowd pocket instead of repeating one person five times.",
+    "intensities": {
+      "subtle": "3-act recap: arrival wide -> backstage energy -> chorus crowd payoff.",
+      "standard": "Escalating festival cadence: slow establishing push-ins -> snare-synced riser cuts -> Speed Warp mosh-pit climax.",
+      "harder": "Full Rolling Loud / Lyrical aftermovie: riser sound design, 1-beat bass stopdown before drop, and multi-artist balanced climax."
+    },
+    "recipe": "Resolve Edit: map 3 acts to song intro/buildup/drop, accelerate ASL from 2.2s down to 0.7s on the drop, use Speed Warp 40% on peak jump/mosh frames.",
+    "synergies": [
+      "vid-velocity-boomerang",
+      "vid-bass-stopdown",
+      "vid-burst-hold"
+    ],
+    "intent": "vibe",
+    "visualDemo": "3-act festival escalation exploding into slow-mo crowd climax",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "velocity"
+    }
+  },
+  {
+    "id": "sty-encore-slowmo",
+    "code": "STY-36",
+    "name": "CONCERT ENCORE WASH",
+    "proTerm": "40% Speed Warp Emotional Encore & Crowd Glow",
+    "teachBack": "Stretches peak stage and crowd euphoria to silky 40% slow motion bathed in backlit haze and continuous musical swell.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "halation",
+    "stackLayer": "sty-encore",
+    "whenToUse": "Closing 10 seconds of a concert recap, emotional chorus bridges, and triumphant outro beats.",
+    "whenToSkip": "Never slow down blurry or shaky footage; only Speed Warp crisp high-shutter shots.",
+    "intensities": {
+      "subtle": "60% smooth slow-mo outro over the final 4 bars with gentle fade.",
+      "standard": "40% Resolve Speed Warp Better slow-mo + backlit haze glow + continuous music reverb tail.",
+      "harder": "Full dreamy encore wash: 35% Speed Warp + warm remjet halation + soft vignette landing on a tough final hero still."
+    },
+    "recipe": "Resolve Edit: set clip Retime to 40% with Optical Flow + Speed Warp Better, let real backlit stage lights bloom cleanly, ride song reverb tail to black.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-tungsten-2383",
+      "vid-shutter-ghost"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Silky 40% Speed Warp slow-mo drenched in backlit stage haze",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.12) brightness(1.06) saturate(1.16)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "sty-true-crime-board",
+    "code": "STY-37",
+    "name": "EVIDENCE BOARD DOC",
+    "proTerm": "Investigative Evidence-Pin & Receipt Reveal",
+    "teachBack": "Connects real clippings, timestamps, maps, and stills across a dark board with crisp callouts for high-intrigue storytelling.",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "evidence-board",
+    "stackLayer": "sty-evidence",
+    "whenToUse": "Investigative video essays, scene-history timelines, lore breakdowns, and mystery cold opens.",
+    "whenToSkip": "Use real artifacts/screenshots only; never slap cheesy fake stock police tape everywhere.",
+    "intensities": {
+      "subtle": "Clean highlighted screenshot receipt with subtle slow 2.5D push-in.",
+      "standard": "Dark matte evidence layout + red pin-thread highlight + crisp mono timestamp label.",
+      "harder": "Full 3D camera glide across pinned photos, flyers, and headlines in Fusion/Blender 3D space."
+    },
+    "recipe": "Resolve Fusion / HyperFrames: stage real high-res flyers/receipts on a dark 3D plane, animate smooth camera glide (zero jitter), highlight key quote with crisp crimson underline.",
+    "synergies": [
+      "vid-parallax-25d",
+      "vid-yolo-box",
+      "txt-film-grotesk"
+    ],
+    "intent": "cut",
+    "visualDemo": "Dark investigative board linking real receipts and timestamps",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(0.84)",
+      "overlay": "evidence-board",
+      "label": "CASE 0TP"
+    }
+  },
+  {
+    "id": "sty-runway-strobe",
+    "code": "STY-38",
+    "name": "FASHION RUNWAY STROBE",
+    "proTerm": "High-Fashion Editorial Flash & Pose Rhythm",
+    "teachBack": "Locks crisp full-body fit reveals to a cold runway bassline with rhythmic photo-burst pauses and stark editorial framing.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "xerox",
+    "stackLayer": "sty-runway",
+    "whenToUse": "Outfit showcases, Cam's hairstyling drops, club-fit reels, and brand lookbooks.",
+    "whenToSkip": "Keep flashes well below 3 Hz and never blow out outfit texture or skin.",
+    "intensities": {
+      "subtle": "Clean 1.0s fit cuts alternating full-body, waist-up, and shoe/accessory detail inserts.",
+      "standard": "Editorial runway walk cuts + crisp shutter-click freeze accents + clean silver/obsidian grade.",
+      "harder": "Full Paris-after-midnight editorial: sharp full-height staging, monochrome/color contrast bursts, and cold high-fashion typography."
+    },
+    "recipe": "Resolve Edit: alternate wide full-height walk shots with tight fabric/hair/accessory inserts on every 2nd beat, pair with crisp shutter SFX and restrained monochrome/color contrast.",
+    "synergies": [
+      "vid-silver-gelatin",
+      "vid-xerox-flash",
+      "txt-theatrical-serif"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Sharp full-body editorial fit cuts with runway flash pauses",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "xerox"
+    }
+  },
+  {
+    "id": "sty-streetwear-lookbook",
+    "code": "STY-39",
+    "name": "STREETWEAR LOOKBOOK",
+    "proTerm": "Crisp Fit-Check Detail-to-Full-Body Cut",
+    "teachBack": "Sequences macro texture inserts (stitching, chrome hardware, sneakers) directly into confident full-height hero poses.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "split-panels",
+    "stackLayer": "sty-lookbook",
+    "whenToUse": "Brand content clients ($125/hr), Thrift/vintage drops, stylist showcases, and fit reels.",
+    "whenToSkip": "Always check full head-to-boot framing and clean hair/wrinkles before locking selects.",
+    "intensities": {
+      "subtle": "3-shot lookbook triad: macro detail -> medium attitude -> full-height hero.",
+      "standard": "Detail-to-hero rhythm + occasional 2-panel split showing front/back garment details simultaneously.",
+      "harder": "Full commercial brand lookbook: crisp 24fps cadence, match-cut outfit swaps, and clean Swiss spec labels."
+    },
+    "recipe": "Resolve Edit: lead each look with a 0.6s macro fabric/hardware insert, snap straight to full-height pose on the snare, crop 2-panel splits centered on garment silhouettes.",
+    "synergies": [
+      "vid-split-panels",
+      "vid-match-action",
+      "txt-film-grotesk"
+    ],
+    "intent": "cut",
+    "visualDemo": "Macro texture inserts snapping into full-height fit poses",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "split-panels"
+    }
+  },
+  {
+    "id": "sty-ps1-demo-disc",
+    "code": "STY-40",
+    "name": "PS1 / DREAMCAST DEMO",
+    "proTerm": "Late-90s Console Demo Disc Sizzle Reel",
+    "teachBack": "Blends 60fps Y2K console menu bumpers, crisp cyber-blue telemetry HUD strips, and high-energy electronic sizzle cuts.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Blender"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "demo-disc",
+    "stackLayer": "sty-ps1demo",
+    "whenToUse": "GAME LAB trailers, YORUNE promos, Y2K cyber-pop edits, and interactive site teasers.",
+    "whenToSkip": "Skip on grounded acoustic or organic 35mm documentary work.",
+    "intensities": {
+      "subtle": "Clean PlayStation-era bottom ticker strip + snappy 1s electronic showcase cuts.",
+      "standard": "Y2K console menu transition cards + cyber-blue HUD borders + crisp 60fps game/real-footage intercuts.",
+      "harder": "Full 1999 PlayStation Underground reel: built 3D spinning disc/menu bumpers, dithered retro overlays, and jungle/breakbeat sync."
+    },
+    "recipe": "Resolve + HyperFrames: pair crisp 1-second showcase clips with built Y2K console menu bumpers (JetBrains Mono / Eurostile-style HUD), add subtle CRT scanlines at 20%.",
+    "synergies": [
+      "vid-crt-phosphor",
+      "3d-card-tunnel",
+      "vid-dctl-prism"
+    ],
+    "intent": "vibe",
+    "visualDemo": "1999 console demo disc sizzle reel with Y2K HUD bumpers",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.22)",
+      "overlay": "demo-disc",
+      "label": "PS1 DEMO 60HZ"
+    }
+  },
+  {
+    "id": "sty-vhs-tape-glitch",
+    "code": "STY-41",
+    "name": "VHS TAPE TRACKING CUT",
+    "proTerm": "Analog VHS Tracking Seam & Head-Switch Cut",
+    "teachBack": "Bridges scene jumps with a brief 3-to-5 frame analog tracking roll and RF static hiss instead of clean digital fades.",
+    "realm": "style",
+    "school": "TV & Nostalgia",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "transition-seam",
+    "faceRisk": false,
+    "previewType": "cassette",
+    "stackLayer": "sty-vhstrack",
+    "whenToUse": "Found-footage horror, archival concert memories, Hi8 vlogs, and nostalgic tape compilations.",
+    "whenToSkip": "Keep tracking hits brief (3-5 frames) on cut seams only so footage stays cleanly watchable.",
+    "intensities": {
+      "subtle": "3-frame subtle horizontal tracking roll + tiny tape-click SFX on a scene change.",
+      "standard": "5-frame analog VHS tracking seam + chroma shift + authentic cassette transport audio click.",
+      "harder": "Full tape-swap jump: brief blue/snow VCR frame + 4-frame tracking lock-in into next location."
+    },
+    "recipe": "Resolve Edit + Fusion: apply VP_FaultCassette or Analog Damage strictly for 4 frames across the cut seam, layer a real 0.15s VCR tape-click SFX.",
+    "synergies": [
+      "vid-dctl-cassette",
+      "sty-found-footage",
+      "vid-crt-phosphor"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Brief 4-frame analog VHS tracking roll bridging scene cuts",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "cassette"
+    }
+  },
+  {
+    "id": "sty-doc-walk-talk",
+    "code": "STY-42",
+    "name": "DOC L-CUT WALK & TALK",
+    "proTerm": "Documentary Steadicam Walk-and-Talk Spine",
+    "teachBack": "Keeps a subject moving through real spaces while their voice carries smoothly across visual B-roll cutaways every 2 seconds.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "lj-cut",
+    "stackLayer": "sty-walktalk",
+    "whenToUse": "Event host intros, venue walkthroughs, client brand stories, and artist mini-docs.",
+    "whenToSkip": "Never leave a walking speaker on screen for 15 straight seconds without cutting to what they are talking about.",
+    "intensities": {
+      "subtle": "Clean moving walk-and-talk with 1 literal B-roll cutaway per sentence.",
+      "standard": "Continuous voice spine via L/J cuts + literal B-roll every 2-3s + RoFormer carved music bed.",
+      "harder": "Full prestige doc opener: seamless walk across two rooms bridged by J-cut sound + crisp location lower-third."
+    },
+    "recipe": "Resolve Edit: lay continuous dialogue spine first, overlap incoming audio by 10 frames (J-cut), cover every noun with literal relevant B-roll (colleagues=crew, venue=rooms).",
+    "synergies": [
+      "vid-lj-cut",
+      "vid-stem-duck",
+      "txt-film-grotesk"
+    ],
+    "intent": "cut",
+    "visualDemo": "Continuous moving voice spine bridged by literal B-roll cutaways",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "lj-cut"
+    }
+  },
+  {
+    "id": "sty-mv-4scale-grid",
+    "code": "STY-43",
+    "name": "MV 4-SCALE SHOT CYCLE",
+    "proTerm": "4-Scale Performance Cycling (CU / Inst / Crowd / Dream)",
+    "teachBack": "Cycles deliberately across four distinct shot scales (tight vocal, hands/instrument, wide crowd sea, dream B-roll) so every cut pops.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "multicam-quad",
+    "stackLayer": "sty-4scale",
+    "whenToUse": "Live band music videos, solo artist performance cuts, and high-replay 5:4 concert edits.",
+    "whenToSkip": "Never cut back-to-back between two identical medium shots of the same performer.",
+    "intensities": {
+      "subtle": "Strict wide-to-tight alternation across every cut point.",
+      "standard": "4-scale rotation (vocal CU -> instrument/hands -> crowd wide -> story B-roll) at ~1.2s ASL on 5:4 canvas.",
+      "harder": "Full Evanescence / cinema MV discipline: 62% onset-locked cuts cycling all 4 scales + intentional grade contrast."
+    },
+    "recipe": "Resolve Edit: tag clips into 4 color bins (Vocal CU, Hands/Gear, Crowd Wide, Party Story), never place two same-bin clips adjacent, cut 60%+ on snare/vocal onsets.",
+    "synergies": [
+      "sty-evanescence-mv",
+      "vid-burst-hold",
+      "vid-match-action"
+    ],
+    "intent": "cut",
+    "visualDemo": "Deliberate 4-scale rotation preventing flat repetitive cuts",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "multicam-quad"
+    }
+  },
+  {
+    "id": "sty-split-phone-duel",
+    "code": "STY-44",
+    "name": "SPLIT-SCREEN DUEL",
+    "proTerm": "50/50 Parallel Action & Phone-Call Split Screen",
+    "teachBack": "Places two linked subjects or simultaneous moments side by side in razor-sharp 50/50 framing so their eyes and timing talk to each other.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "split-duel",
+    "stackLayer": "sty-duel",
+    "whenToUse": "Two-person calls, simultaneous backstage vs stage builds, before/after transformations, and couple/duo portraits.",
+    "whenToSkip": "Always crop each half directly from full 4K centered on the subject's face and gestures, never a lazy center-crop.",
+    "intensities": {
+      "subtle": "Clean 2-second 50/50 side-by-side comparison linking two subjects.",
+      "standard": "Crisp hairline-divided 50/50 split with matching eyelines and synced beat reactions.",
+      "harder": "Dynamic staggered entry split (left frame lands on beat 1, right frame slams in on beat 2, merges full-screen on beat 4)."
+    },
+    "recipe": "Resolve Edit: stack V1 + V2, crop Left/Right 50% with custom Position X centering each face cleanly from 4K source, drop 4px pitch-black divider seam.",
+    "synergies": [
+      "vid-split-panels",
+      "vid-lj-cut",
+      "vid-match-action"
+    ],
+    "intent": "cut",
+    "visualDemo": "50/50 parallel action framing with synced face-centered crops",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "split-duel"
+    }
+  },
+  {
+    "id": "sty-kuleshov-react",
+    "code": "STY-45",
+    "name": "KULESHOV REACTION CUT",
+    "proTerm": "Classic Kuleshov Shot -> Reaction Meaning Cut",
+    "teachBack": "Cuts from an action or wild prop straight to a deadpan or hype human reaction so the viewer's brain writes the joke or emotion.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cold-hook",
+    "stackLayer": "sty-kuleshov",
+    "whenToUse": "Comedy shorts, crowd-reaction payoffs, interview gags, and dramatic reveals.",
+    "whenToSkip": "Don't hold the reaction shot too early; cut straight on the micro-expression shift (eyebrow raise or smirk).",
+    "intensities": {
+      "subtle": "Insert one clean 0.8s crowd reaction shot right after a stage highlight.",
+      "standard": "Action setup -> crisp 0.9s deadpan or hype reaction close-up -> return to payoff.",
+      "harder": "3-beat comedic Kuleshov chain (subject stare -> absurd detail -> tighter push-in stare)."
+    },
+    "recipe": "Resolve Edit: pair any strong action/line with an unobstructed face reaction clip (0.7s-1.2s), trim in-point 2 frames before the eye/brow movement starts.",
+    "synergies": [
+      "sty-yorgos-deadpan",
+      "vid-lj-cut",
+      "sty-dabo-vlog"
+    ],
+    "intent": "cut",
+    "visualDemo": "Setup-to-reaction juxtaposition creating instant story meaning",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "cold-hook"
+    }
+  },
+  {
+    "id": "sty-invisible-bridge",
+    "code": "STY-46",
+    "name": "INVISIBLE ACTION BRIDGE",
+    "proTerm": "Frame-Exact Motion-Continuity Match Bridge",
+    "teachBack": "Cuts mid-swing, mid-turn, or mid-step across two totally different rooms so the audience feels one impossible continuous shot.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "match-action",
+    "stackLayer": "sty-invisible",
+    "whenToUse": "Venue-to-venue portals, outfit swaps, daytime-to-nighttime transitions, and sleek brand spots.",
+    "whenToSkip": "Never cut at the start or end of a movement; always cut 30-50% through peak velocity.",
+    "intensities": {
+      "subtle": "Match a single head turn or door push between two adjacent shots.",
+      "standard": "Velocity-matched mid-action cut linking two locations with zero transition plugins needed.",
+      "harder": "3-location continuous action chain (step in street -> step in club -> step on stage) synced to downbeats."
+    },
+    "recipe": "Resolve Edit: align frame velocity and screen direction across outgoing and incoming clips, overlap by 2 frames to taste, let motion continuity hide the cut completely.",
+    "synergies": [
+      "vid-match-action",
+      "sty-fincher-precision",
+      "vid-object-wipe"
+    ],
+    "intent": "cut",
+    "visualDemo": "Mid-motion continuity cut bridging two worlds seamlessly",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "match-action",
+      "label": "ACTION BRIDGE"
+    }
+  },
+  {
+    "id": "sty-percussion-flash",
+    "code": "STY-47",
+    "name": "PERCUSSION FLASH-FRAME",
+    "proTerm": "2-Frame Rhythmic Snare Cut-In Flash",
+    "teachBack": "Drops a single 2-frame high-contrast B-roll still or negative-density flash right on a heavy snare hit for crisp tactile punch.",
+    "realm": "style",
+    "school": "Music Video Eras",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "xerox",
+    "stackLayer": "sty-percflash",
+    "whenToUse": "Underground rap drops, punk snare accents, and high-voltage chorus transitions.",
+    "whenToSkip": "Strictly 1 to 2 frames max and spaced well apart (never strobing >3 Hz, never fake cartoon impact frames).",
+    "intensities": {
+      "subtle": "Single 2-frame high-contrast detail flash on the main chorus drop.",
+      "standard": "2-frame crisp snare flash-frame using a real graded shot or Xerox texture at 35% blend.",
+      "harder": "Rhythmic 2-frame snare punctuation across a 4-bar buildup landing on a clean wide hero hold."
+    },
+    "recipe": "Resolve Edit: mark exact snare peaks on audio waveform, insert 2-frame real detail/Xerox cut-in (never >2 per second), ensure face stays clean on surrounding frames.",
+    "synergies": [
+      "vid-xerox-flash",
+      "vid-film-burn",
+      "vid-bass-stopdown"
+    ],
+    "intent": "vfx",
+    "visualDemo": "2-frame snare-locked tactile flash punctuation (flash-safe)",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "xerox"
+    }
+  },
+  {
+    "id": "sty-prelap-sound",
+    "code": "STY-48",
+    "name": "PRE-LAP SOUND BRIDGE",
+    "proTerm": "Audio-First Pre-Lap Tension Build",
+    "teachBack": "Brings the next scene's crowd roar, siren, or voice in 1 to 2 seconds BEFORE the picture cuts so transitions feel like cinema.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "lj-cut",
+    "stackLayer": "sty-prelap",
+    "whenToUse": "Moving from quiet prep into loud club energy, interview-to-music drops, and narrative act turns.",
+    "whenToSkip": "Never slam raw un-faded audio at 0dB; ramp the incoming pre-lap cleanly over 0.6s-1.5s.",
+    "intensities": {
+      "subtle": "0.8-second incoming room-tone pre-lap before a scene change.",
+      "standard": "1.5-second J-cut sound bridge (riser, crowd swell, or next speaker's first phrase) pulling picture forward.",
+      "harder": "Full cinema sound bridge: muffled club-door bass builds under quiet intro, then opens full-spectrum right on the visual cut."
+    },
+    "recipe": "Resolve Edit / Fairlight: unlink audio on incoming clip, pull audio head 24-48 frames left under outgoing video, apply smooth exponential fade-in + optional LPF sweep.",
+    "synergies": [
+      "vid-lj-cut",
+      "vid-club-muffle",
+      "vid-beat-switch"
+    ],
+    "intent": "cut",
+    "visualDemo": "Incoming sound pulling the next scene in 1.5 seconds early",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "lj-cut"
+    }
+  },
+  {
+    "id": "sty-cold-rewind",
+    "code": "STY-49",
+    "name": "COLD-OPEN TEASER REWIND",
+    "proTerm": "Climax Flash-Forward -> Tape Rewind Opener",
+    "teachBack": "Flashes 2 seconds of the craziest moment from later in the video, zips cleanly backward with a tape-rewind sting, and starts Act 1.",
+    "realm": "style",
+    "school": "Internet & YouTube",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "rewind-hud",
+    "stackLayer": "sty-rewind",
+    "whenToUse": "Story-driven event vlogs, comedy sketches, and heist-style RELIQUARY promos.",
+    "whenToSkip": "Keep the rewind burst tight (0.4s-0.6s); long fake rewinds kill momentum.",
+    "intensities": {
+      "subtle": "1.5s peak moment cold teaser -> clean 0.4s reverse speed burst -> story start.",
+      "standard": "Climax teaser -> 600% reversed tape-zip with rewind SFX + crisp `REW` stamp -> Act 1 opener.",
+      "harder": "Full cinematic cold-open rewind: climax freeze -> rapid reverse highlights -> crisp 1-beat drop into opening line."
+    },
+    "recipe": "Resolve Edit: copy 1.5s peak clip to 0:00, follow with 12-frame 600% reversed clip + tape-rewind SFX, then hard-cut cleanly to the real intro.",
+    "synergies": [
+      "vid-cold-hook",
+      "vid-dctl-cassette",
+      "sty-dabo-vlog"
+    ],
+    "intent": "cut",
+    "visualDemo": "Peak-moment cold teaser zipping back into Act 1",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "rewind-hud",
+      "label": "TEASER REW"
+    }
+  },
+  {
+    "id": "sty-post-credits",
+    "code": "STY-50",
+    "name": "POST-CREDITS STINGER",
+    "proTerm": "End-Card Beat -> Surprise Blooper / Lore Tag",
+    "teachBack": "Closes cleanly on a minimalist end card, pauses 0.8 seconds in silence, then drops a killer 3-second funny tag or sequel tease.",
+    "realm": "style",
+    "school": "Cinema Grammar",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 2,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "stinger-tag",
+    "stackLayer": "sty-stinger",
+    "whenToUse": "Narrative shorts, host-led vlogs with funny bloopers, and serialized RELIQUARY episodes.",
+    "whenToSkip": "Skip if the main edit needs a serious solemn ending or if the blooper isn't genuinely funny.",
+    "intensities": {
+      "subtle": "Clean 1-second end slate followed by a 2-second candid laugh.",
+      "standard": "Minimal end title -> 0.7s silence beat -> 3-second comedic mic-hot blooper or next-drop tease.",
+      "harder": "Full Marvel/cinema stinger: clean credit fade -> abrupt candid room-tone moment -> hard cut to black on the punchline."
+    },
+    "recipe": "Resolve Edit: fade music out cleanly on end slate, leave 18 frames of pure black silence, slam in 2.5s-4s real candid audio moment, hard-cut to black dead-on the laugh.",
+    "synergies": [
+      "sty-yorgos-deadpan",
+      "vid-bass-stopdown",
+      "sty-tarantino-chapter"
+    ],
+    "intent": "cut",
+    "visualDemo": "Minimal end slate followed by a killer surprise stinger tag",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "stinger-tag",
+      "label": "STINGER TAG"
     }
   }
 ]
