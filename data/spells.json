@@ -5680,5 +5680,2782 @@
       "overlay": "stinger-tag",
       "label": "STINGER TAG"
     }
+  },
+  {
+    "id": "txt-blackletter-crest",
+    "code": "TYP-09",
+    "name": "BLACKLETTER GOTHIC CREST",
+    "proTerm": "Cathedral Crest Lockup (Headroom Reserve)",
+    "teachBack": "Pairs sharp gothic crest lettering with a thin silver rule strictly in print covers and gothic crests without ruining movie readability.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Illustrator",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-blackletter",
+    "stackLayer": "txt-blackletter",
+    "whenToUse": "Gothic flyer headers, RELIQUARY chapter seals, album covers, and 0TP zine crests.",
+    "whenToSkip": "Never use illegible decorative medieval fonts for fast movie subtitles or main cinema title cards.",
+    "intensities": {
+      "subtle": "Small cathedral monogram crest anchored cleanly in upper headroom with hairline border.",
+      "standard": "Crisp gothic crest lockup + subtle silver bevel + tracked sans subtitle underneath.",
+      "harder": "Full cathedral reliquary header framed by antique woodcut filigree rules on a dark print cover."
+    },
+    "recipe": "Photoshop / Illustrator: set single hero word in crisp Blackletter or sharp Didot crest, add 1px silver rule below + tracked Helvetica Neue subline, keep 100% clear of faces.",
+    "synergies": [
+      "pho-ink-engravings",
+      "vid-silver-gelatin",
+      "txt-theatrical-serif"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Gothic cathedral crest lockup framed cleanly in headroom",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-blackletter",
+      "label": "SANCTUARY"
+    }
+  },
+  {
+    "id": "txt-y2k-tribal-mark",
+    "code": "TYP-10",
+    "name": "Y2K ACID TRIBAL MARK",
+    "proTerm": "2000s Cyber-Chrome Tribal Wordmark",
+    "teachBack": "Wraps stretched cyber-Y2K lettering inside sharp star/tribal vectors for rave flyers, hyperpop drops, and 2008 internet edits.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Illustrator",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-y2k-tribal",
+    "stackLayer": "txt-y2ktribal",
+    "whenToUse": "Hyperpop/cyber-goth drops, YORUNE promos, rave posters, and Y2K merch tags.",
+    "whenToSkip": "Skip on grounded 35mm indie cinema or prestige client deliverables.",
+    "intensities": {
+      "subtle": "Compact cyber-star flanking emblem tucked into a clean top-margin corner.",
+      "standard": "Stretched Y2K chrome wordmark flanked by crisp four-point stars with cool cyan outer glow.",
+      "harder": "Full liquid-chrome tribal emblem + subtle halftone backdrop strictly above subject headroom."
+    },
+    "recipe": "Illustrator / Photoshop: extend display lettering horizontally 120%, flank with sharp vector tribal arcs, apply metallic bevel + cool cyan outer glow at 35% Screen.",
+    "synergies": [
+      "txt-liquid-chrome",
+      "vid-cursed-amv",
+      "vid-dctl-prism"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Stretched Y2K cyber wordmark with sharp flanking stars",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-y2k-tribal",
+      "label": "CYBER 0TP"
+    }
+  },
+  {
+    "id": "txt-vhs-timestamp",
+    "code": "TYP-11",
+    "name": "VHS TIMESTAMP OSD",
+    "proTerm": "Camcorder On-Screen Display (REC / Date / SP)",
+    "teachBack": "Stamps authentic 90s/2000s camcorder date, timecode, and PLAY/SP readouts into the corner so footage feels pulled from a real tape.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "vhs-osd",
+    "stackLayer": "txt-vhsosd",
+    "whenToUse": "Hi8/MiniDV event vlogs, found-footage horror, archival concert clips, and backstage intros.",
+    "whenToSkip": "Keep strictly in outer safe margins with crisp mono pixel type; never clutter the middle of the frame.",
+    "intensities": {
+      "subtle": "Tiny bottom-left `DEC 14 2026` mono date readout at 70% opacity.",
+      "standard": "Authentic VCR `PLAY ►` top-left + date/timecode bottom-right in crisp VCR OSD Mono with 1px shadow.",
+      "harder": "Full camcorder viewfinder HUD with tape speed `SP`, battery icon, and subtle phosphor edge bleed."
+    },
+    "recipe": "Resolve Fusion / HyperFrames: place VCR OSD Mono / DepartureMono at 5% outer margin, add 1px black drop shadow + 0.4px horizontal blur to match tape softness.",
+    "synergies": [
+      "vid-dctl-cassette",
+      "vid-crt-phosphor",
+      "sty-2000s-skate-vhs"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic camcorder PLAY and date readout pinned to margins",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "vhs-osd",
+      "label": "DEC 14 2026  SP"
+    }
+  },
+  {
+    "id": "txt-crt-phosphor-sub",
+    "code": "TYP-12",
+    "name": "CRT PHOSPHOR SUBTITLE",
+    "proTerm": "Analog Broadcast Phosphor-Glow Subtitle",
+    "teachBack": "Gives bottom-margin dialogue or lyric lines a subtle warm tube-TV phosphor glow and tiny RGB edge fringe instead of sterile white Arial.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-crt-sub",
+    "stackLayer": "txt-crtsub",
+    "whenToUse": "Late-night anime edits, VHS video essays, nostalgic clips, and CRT-themed drops.",
+    "whenToSkip": "Never subtitle every single filler word in vlogs; use for key translated/stylized lines only.",
+    "intensities": {
+      "subtle": "Clean warm cream bottom subtitle with soft 2px glow and crisp dark outline.",
+      "standard": "Warm phosphor yellow/cream subtitle with subtle 1px magenta/cyan tube fringe in lower safe area.",
+      "harder": "Full broadcast anime fansub look: bold condensed subtitle + tiny scanline texture + warm halation bleed."
+    },
+    "recipe": "Resolve Fusion Text+: warm cream (#FFF5C8), 1.5px black outline, PrismBlur (0.002) or Red/Blue +/-1px channel shift + SoftGlow at 0.15.",
+    "synergies": [
+      "vid-crt-phosphor",
+      "sty-anime-op",
+      "sty-toonami-promo"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Warm tube-TV subtitle with subtle RGB phosphor fringe",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-crt-sub",
+      "label": "no turning back tonight."
+    }
+  },
+  {
+    "id": "txt-anamorphic-credits",
+    "code": "TYP-13",
+    "name": "ANAMORPHIC CINEMA CREDITS",
+    "proTerm": "Wide-Tracked 2.39 Theatrical Credit Lockup",
+    "teachBack": "Stacks whisper-thin small-caps roles above ultra-wide-tracked theatrical serif names like a real A24 or 35mm movie opening.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-anamorphic-credits",
+    "stackLayer": "txt-anacredits",
+    "whenToUse": "Short film openings, prestige recap reels, client brand films, and closing credits.",
+    "whenToSkip": "Never pack 6 lines on top of a busy crowd; give wide credits clean dark negative space or bottom margin.",
+    "intensities": {
+      "subtle": "Single understated `DIRECTED BY GIANNI ORTIZ` bottom-margin credit in tracked Baskerville.",
+      "standard": "Two-tier theatrical lockup (small-caps role + wide-tracked Cinzel/Didot name) fading cleanly over dark negative space.",
+      "harder": "Full 35mm optical-print credit sequence with subtle gate weave and soft remjet highlight glow."
+    },
+    "recipe": "Resolve Title / HyperFrames: line 1 Helvetica Neue 10pt +340 tracking, line 2 Didot/Baskerville 24pt +280 tracking, soft 0.4s opacity dissolve, 1% film grain match.",
+    "synergies": [
+      "txt-theatrical-serif",
+      "vid-tungsten-2383",
+      "vid-dctl-anamorphic"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Wide-tracked two-tier cinema credit lockup in clean negative space",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-anamorphic-credits",
+      "label": "GIANNI ORTIZ"
+    }
+  },
+  {
+    "id": "txt-beatpop-lyrics",
+    "code": "TYP-14",
+    "name": "KINETIC BEAT-POP LYRICS",
+    "proTerm": "Verified-Lyric 1-to-3 Word Onset Pop",
+    "teachBack": "Pops ONLY verified, high-impact 1-to-3 word hook phrases dead on snare/vocal onsets in open space around the artist.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "kinetic-lyric",
+    "stackLayer": "txt-beatpop",
+    "whenToUse": "Rap hook reels, underground lyric promos, and high-energy performance teasers.",
+    "whenToSkip": "NEVER guess lyrics (two transcripts must agree or Gio confirms) and NEVER place words over the artist's face.",
+    "intensities": {
+      "subtle": "Single hook word popping cleanly in upper-left negative space on the bar-1 snare.",
+      "standard": "2-to-3 word verified hook cadence popping word-by-word on exact vocal onsets in clean headroom.",
+      "harder": "Full stylized lyric burst alternating bold serif and clean grotesk across safe side margins."
+    },
+    "recipe": "Resolve / HyperFrames: verify exact lyric spelling first, keyframe 1-frame snap opacity + 108%->100% scale settle (3 frames) on vocal onset, mask strictly away from face.",
+    "synergies": [
+      "txt-kinetic-lyric",
+      "vid-bass-stopdown",
+      "sty-cole-bennett-whip"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Verified 1-to-3 word lyric pops snapping on exact vocal hits",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "kinetic-lyric"
+    }
+  },
+  {
+    "id": "txt-curtain-reveal",
+    "code": "TYP-15",
+    "name": "SPLIT-LETTER CURTAIN REVEAL",
+    "proTerm": "Masked Baseline Curtain Typography Reveal",
+    "teachBack": "Slides clean movie titles smoothly out from behind an invisible horizontal hairline mask so letters materialize with surgical polish.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "AE",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-curtain-reveal",
+    "stackLayer": "txt-curtain",
+    "whenToUse": "Modern title intros, portfolio/brand reels, lower-thirds, and sleek Opium/editorial cuts.",
+    "whenToSkip": "Keep eases crisp (cubic-bezier expo out); slow linear slides look amateur.",
+    "intensities": {
+      "subtle": "Clean 10-frame upward reveal of a single line from an invisible mask edge.",
+      "standard": "Split-mask reveal where top line rises and subtitle drops cleanly from a 1px gold/silver hairline.",
+      "harder": "Staggered per-word curtain reveal synced to a 3-note intro melody with subtle motion blur."
+    },
+    "recipe": "Resolve Fusion / HyperFrames: place Text+ inside a crisp Rectangle mask, animate Y-position with Expo-Out easing over 12 frames with Motion Blur enabled.",
+    "synergies": [
+      "txt-theatrical-serif",
+      "txt-film-grotesk",
+      "sty-opium-sleek"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Letters sliding smoothly out from a razor-thin masked hairline",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-curtain-reveal",
+      "label": "CURTAIN"
+    }
+  },
+  {
+    "id": "txt-terminal-cursor",
+    "code": "TYP-16",
+    "name": "TYPE-ON TERMINAL CURSOR",
+    "proTerm": "Monospace CLI Typewriter & Blinking Block Cursor",
+    "teachBack": "Types crisp monospace location, date, or chapter metadata letter-by-letter with a sharp blinking block cursor and quiet key ticks.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-terminal",
+    "stackLayer": "txt-terminal",
+    "whenToUse": "Tech/studio breakdowns, ALTAR/WarRoom demos, cyber-goth promos, and investigative timestamps.",
+    "whenToSkip": "Keep strings short (under 24 characters) so the type-on finishes in under 1.2 seconds.",
+    "intensities": {
+      "subtle": "Clean monospace date stamp typing on in bottom-left margin over 0.8s.",
+      "standard": "Dark translucent CLI pill with JetBrains Mono type-on, blinking `_` cursor, and soft tactile key clicks.",
+      "harder": "Dual-line system readout (`> LOC: SAN ANTONIO` / `> CAM: FX6`) with subtle emerald terminal glow."
+    },
+    "recipe": "Resolve Fusion Text+: animate Write On 0->1 over 18 frames using stepped expression or HyperFrames monospace span, pair with subtle mechanical click SFX at -18 dB.",
+    "synergies": [
+      "vid-yolo-box",
+      "sty-true-crime-board",
+      "sty-ps1-demo-disc"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Monospace terminal readout typing on with blinking cursor",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-terminal",
+      "label": "LOC_SAN_ANTONIO"
+    }
+  },
+  {
+    "id": "txt-floor-decal",
+    "code": "TYP-17",
+    "name": "PERSPECTIVE FLOOR DECAL",
+    "proTerm": "Planar-Tracked Asphalt / Floor Painted Title",
+    "teachBack": "Locks title typography flat onto concrete, dancefloors, or streets in real 3D perspective so subjects walk right over the letters.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "AE"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-floor-decal",
+    "stackLayer": "txt-floor",
+    "whenToUse": "Parking-lot music video openers, skate entrances, club hallway glides, and street lookbooks.",
+    "whenToSkip": "Requires visible floor texture/lines to track; skip on pitch-black featureless floors.",
+    "intensities": {
+      "subtle": "Flat painted stencil line locked onto sidewalk pavement at 75% Multiply/Overlay.",
+      "standard": "Fusion PlanarTracker floor solve + distressed stencil type + subject roto walking cleanly over the letters.",
+      "harder": "Full wet-asphalt reflection pass: tracked floor lettering reflecting neon highlights in puddles."
+    },
+    "recipe": "Resolve Fusion: PlanarTracker on floor -> Corner Pin -> apply text with Overlay/Hard Light + subtle Displace from pavement luma -> Magic Mask shoes/legs above text.",
+    "synergies": [
+      "vfx-planar-decal",
+      "txt-env-morph",
+      "pho-blend-if"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Typography painted flat into floor perspective beneath moving feet",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-floor-decal",
+      "label": "STREET LEVEL"
+    }
+  },
+  {
+    "id": "txt-cylinder-wrap",
+    "code": "TYP-18",
+    "name": "CYLINDER / COLUMN WRAP",
+    "proTerm": "Curved 3D Cylindrical Surface Text Wrap",
+    "teachBack": "Bends typography smoothly around a curved pillar, speaker stack, bottle, or architectural column with matching light falloff.",
+    "realm": "text",
+    "school": "Text Bends",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Fusion",
+      "Blender",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-cylinder-wrap",
+    "stackLayer": "txt-cylinder",
+    "whenToUse": "Venue pillar signage, phantom brand packaging shots, music video props, and poster layouts.",
+    "whenToSkip": "Never paste flat straight text onto a round object; always match cylinder curvature and side shading.",
+    "intensities": {
+      "subtle": "Subtle Photoshop Warp (Arc/Cylinder) with side-edge shadow gradient for stills.",
+      "standard": "Fusion Bender3D / Shape3D cylinder wrap with matching key-light specular falloff and grain.",
+      "harder": "Animated 360-degree rotating typography ribbon wrapping continuously around a 3D column or subject waist."
+    },
+    "recipe": "Resolve Fusion: feed Text+ onto Shape3D (Cylinder, open ends), match focal length on Camera3D, multiply directional shadow ramp on curved edges.",
+    "synergies": [
+      "txt-curved-warp",
+      "vfx-3d-world-title",
+      "r21-usd-hydra-3d"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Curved lettering wrapping naturally around a 3D column surface",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-cylinder-wrap",
+      "label": "WRAPPED"
+    }
+  },
+  {
+    "id": "txt-glass-refract",
+    "code": "TYP-19",
+    "name": "GLASS REFRACTION TYPE",
+    "proTerm": "Frosted Refractive Glass Overlay Lettering",
+    "teachBack": "Turns bold letters into clear beveled glass lenses that softly blur and refract the moving footage directly behind them.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Fusion",
+      "AE",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-glass-refract",
+    "stackLayer": "txt-glass",
+    "whenToUse": "Luxury fashion reels, Frutiger-Evil / Y2K web aesthetics, clean title cards, and dreamy bridges.",
+    "whenToSkip": "Skip over ultra-dark pitch-black scenes where glass refraction has no highlights to bend.",
+    "intensities": {
+      "subtle": "Frosted translucent glass bar with subtle 1px specular rim and soft background blur.",
+      "standard": "Beveled glass typography using footage displacement map + crisp white rim highlight + subtle chromatic edge.",
+      "harder": "Full liquid-crystal refractive title distorting neon bokeh behind moving letters."
+    },
+    "recipe": "Resolve Fusion: use Text+ alpha as matte for Displace (Refraction Strength 0.015) + Blur (2.5) on background plate, composite thin white Specular Bevel edge at Screen 45%.",
+    "synergies": [
+      "vid-dctl-prism",
+      "txt-liquid-chrome",
+      "vid-night-city"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Translucent glass lettering bending and frosting the footage behind",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-glass-refract",
+      "label": "REFRACT"
+    }
+  },
+  {
+    "id": "txt-liquid-mercury",
+    "code": "TYP-20",
+    "name": "LIQUID MERCURY DRIP",
+    "proTerm": "Chrome Viscous Metallic Lettering (True Metal)",
+    "teachBack": "Sculpts real reflective liquid-metal lettering with crisp dark specular reflections and chrome highlights that read like mercury, never plastic.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Photoshop",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "chrome-type",
+    "stackLayer": "txt-mercury",
+    "whenToUse": "Y2K/cyber-goth cover art, hyperpop music video openers, and underground artist logos.",
+    "whenToSkip": "Keep it true high-contrast reflective metal (never slimy goo or cardboard gray).",
+    "intensities": {
+      "subtle": "Crisp silver-chrome beveled wordmark with subtle vertical specular stretch.",
+      "standard": "Blender/Photoshop metallic reflection map + sharp black-to-white chrome curves + tiny star-glint kisses.",
+      "harder": "Full 3D Blender metaball/sculpted chrome text lit with studio HDRI strips and crisp dark core reflections."
+    },
+    "recipe": "Blender 5.3 / Photoshop: Metallic 1.0, Roughness 0.05, studio strip-light HDRI reflections (or Photoshop steep S-curve Satin + Bevel with high-contrast reflection gradient).",
+    "synergies": [
+      "txt-liquid-chrome",
+      "vid-dctl-starglow",
+      "3d-chrome-orbit"
+    ],
+    "intent": "vfx",
+    "visualDemo": "High-contrast reflective liquid mercury chrome typography",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "chrome-type",
+      "label": "MERCURY"
+    }
+  },
+  {
+    "id": "txt-embossed-foil",
+    "code": "TYP-21",
+    "name": "EMBOSSED FOIL STAMP",
+    "proTerm": "Hot-Stamped Gold / Silver Foil Press Title",
+    "teachBack": "Presses crisp metallic gold or tarnished silver foil typography into dark cardstock or footage with realistic micro-bevel shadows.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-foil-emboss",
+    "stackLayer": "txt-foil",
+    "whenToUse": "0FF THE PRINT print cards, gothic event invitations, album covers, and luxury prestige slates.",
+    "whenToSkip": "Keep foil sheen realistic with dark-to-gold gradient stops; avoid flat yellow text.",
+    "intensities": {
+      "subtle": "Subtle tarnished silver deboss in lower corner of a dark editorial cover.",
+      "standard": "Hot-stamped ember-gold metallic foil headline with 1px inner shadow and subtle paper grain texture.",
+      "harder": "Full foil-stamped hardcover title with directional specular sweep across the letters."
+    },
+    "recipe": "Photoshop: set serif title, apply angled multi-stop metallic gold/silver gradient + 1px Bevel & Emboss (Chisel Hard) + subtle 2% noise overlay.",
+    "synergies": [
+      "txt-theatrical-serif",
+      "pho-shrink-wrap",
+      "pho-ink-engravings"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hot-stamped gold foil lettering pressed with crisp bevel depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-foil-emboss",
+      "label": "RELIQUARY"
+    }
+  },
+  {
+    "id": "txt-riso-headline",
+    "code": "TYP-22",
+    "name": "RISOGRAPH HEADLINE",
+    "proTerm": "2-Ink Misregistered Risograph Print Title",
+    "teachBack": "Offsets plum-magenta and verdigris/cyan ink plates by 2 pixels with organic halftone grain for authentic underground print zine energy.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "HyperFrames",
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-riso-headline",
+    "stackLayer": "txt-riso",
+    "whenToUse": "0TP story infographics, local show flyers, zine carousels, and punk/indie promo graphics.",
+    "whenToSkip": "Keep the offset tight (1.5 to 3px) so the headline still reads instantaneously on a phone.",
+    "intensities": {
+      "subtle": "1.5px plum/cyan ink edge shift on a crisp white editorial headline.",
+      "standard": "2-plate complementary Riso misregistration (0TP Plum + Verdigris) with subtle Multiply overprint grain.",
+      "harder": "Full riso broadside headline + matching halftone texture plate on cool ash cardstock."
+    },
+    "recipe": "Photoshop / HyperFrames: duplicate headline layer into Plum (#E03163) and Verdigris (#44E8A6) plates, nudge +/-2px, set Multiply/Screen with 4% fine paper grain.",
+    "synergies": [
+      "pho-riso-halftone",
+      "pho-cmyk-screenprint",
+      "txt-zine-tape"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Two-ink misregistered Risograph headline with crisp print bite",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-riso-headline",
+      "label": "0FF PRINT"
+    }
+  },
+  {
+    "id": "txt-zine-tape",
+    "code": "TYP-23",
+    "name": "ZINE CUTOUT TAPE STRIPS",
+    "proTerm": "Physical Label-Maker & Masking-Tape Strips",
+    "teachBack": "Anchors hand-cut paper or masking-tape label strips cleanly to frame edges so titles feel physically glued onto a print zine.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-zine-tape",
+    "stackLayer": "txt-zinetape",
+    "whenToUse": "Hair-zine carousels, DIY punk flyers, analog photo dumps, and tactile collage reels.",
+    "whenToSkip": "Anchor strips purposefully near frame edges; never float tiny random stickers mid-air near faces.",
+    "intensities": {
+      "subtle": "Single tilted matte paper label strip anchored in lower-left corner.",
+      "standard": "Tactile masking-tape / label-maker strip with crisp mono ink and subtle cast drop shadow.",
+      "harder": "Layered two-strip zine tab (date + location) with real scanned paper fiber texture."
+    },
+    "recipe": "Photoshop / HyperFrames: composite real scanned paper/tape strip at 2-4 deg angle along safe edge, set mono type in Multiply 90%, add tight 3px contact shadow.",
+    "synergies": [
+      "vid-paper-rip",
+      "pho-torn-collage",
+      "vid-ransom-type"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tactile masking-tape label strip anchored to frame margin",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-zine-tape",
+      "label": "ISSUE 04"
+    }
+  },
+  {
+    "id": "txt-mask-passby",
+    "code": "TYP-24",
+    "name": "MASK-WIPE PASS-BY REVEAL",
+    "proTerm": "Foreground Object / Person Pass-By Text Reveal",
+    "teachBack": "Reveals or erases a title line seamlessly along the trailing edge of a person, car, or pillar passing across the lens.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-mask-wipe",
+    "stackLayer": "txt-passby",
+    "whenToUse": "Walk-by street intros, crowd pans, venue entrances, and invisible chapter reveals.",
+    "whenToSkip": "Always feather the wipe mask 4 to 8px to match the passing object's natural motion blur.",
+    "intensities": {
+      "subtle": "Simple straight-edge wipe synced to a pillar or doorway crossing frame.",
+      "standard": "Custom roto/polygon mask following a passing subject's back edge to reveal headroom title cleanly.",
+      "harder": "Double pass-by: first passerby reveals the title, second passerby wipes it cleanly away."
+    },
+    "recipe": "Resolve Fusion: animate Polygon mask attached to Text+ following the trailing edge of foreground pass-by across 12-18 frames, Soft Edge 0.008 to match motion blur.",
+    "synergies": [
+      "vid-object-wipe",
+      "vid-text-behind",
+      "sty-invisible-bridge"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Title emerging seamlessly behind a foreground subject passing by",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-mask-wipe",
+      "label": "PASS-BY"
+    }
+  },
+  {
+    "id": "txt-behind-crowd",
+    "code": "TYP-25",
+    "name": "BEHIND-CROWD PARALLAX",
+    "proTerm": "2.5D Headroom Title Sandwiched Behind Crowd",
+    "teachBack": "Places huge bold titles in the upper venue airspace BEHIND raised hands and silhouettes so typography lives inside the room.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "text-behind",
+    "stackLayer": "txt-behindcrowd",
+    "whenToUse": "Concert recap openers, warehouse club intros, and band music-video titles.",
+    "whenToSkip": "Keep letters high in open headroom so 100% of the word reads above heads and hats.",
+    "intensities": {
+      "subtle": "Clean headroom title subtly occluded by foreground silhouettes/hands at bottom edge.",
+      "standard": "Magic Mask / Depth Map foreground crowd cutout + backlit title catching subtle stage haze/halation.",
+      "harder": "Full 2.5D multi-plane title: huge venue-scale letters drifting slowly behind foreground crowd and stage smoke."
+    },
+    "recipe": "Resolve Color/Fusion: V1 plate -> V2 Title in upper headroom (add 15% stage haze glow) -> V3 Magic Mask foreground crowd/hands with clean 1px edge feather.",
+    "synergies": [
+      "vid-text-behind",
+      "vid-parallax-25d",
+      "vid-remjet-halation"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Venue-scale headroom title tucked behind foreground silhouettes",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "text-behind",
+      "label": "LIVE",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "txt-depth-fog-type",
+    "code": "TYP-26",
+    "name": "DEPTH-MAP FOG-FADED TYPE",
+    "proTerm": "Atmospheric Z-Depth Haze-Attenuated Typography",
+    "teachBack": "Blends background typography into real room mist or Z-depth haze so distant letters soften naturally into the air.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-fog-fade",
+    "stackLayer": "txt-fogtype",
+    "whenToUse": "Foggy night reels, moody A24 openers, haunted gothic scenes, and misty stage shots.",
+    "whenToSkip": "Keep enough contrast on the nearest letters so the word stays effortlessly readable on mobile.",
+    "intensities": {
+      "subtle": "Subtle 15% atmospheric blue/amber tint wash over distant behind-subject text.",
+      "standard": "Resolve Depth Map driving text blur + low-contrast haze lift so typography sits deep in the room.",
+      "harder": "Full atmospheric Z-stack: foreground subject crisp, midground fog rolling OVER partially faded background title."
+    },
+    "recipe": "Resolve Fusion: generate ResolveFX Depth Map on plate, use Depth luma to drive gentle Blur (1.2px) and Lift (+0.08 fog tint) on behind-subject Text+.",
+    "synergies": [
+      "vfx-ai-depth-fog",
+      "vid-text-behind",
+      "vid-tungsten-2383"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Background title softly melting into real room depth haze",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-fog-fade",
+      "label": "MIST",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "txt-prop-callout",
+    "code": "TYP-27",
+    "name": "TRACKED PROP CALLOUT",
+    "proTerm": "Motion-Tracked Leader-Line Gear / Prop Tag",
+    "teachBack": "Pins a thin hairline pointer and crisp monospace tag to a moving camera, sneaker, prop, or guitar without ever touching faces.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "AE"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-prop-callout",
+    "stackLayer": "txt-callout",
+    "whenToUse": "PHOTO MODE gear breakdowns, streetwear detail checks, behind-the-scenes rigs, and car/bike reels.",
+    "whenToSkip": "Always anchor the dot cleanly onto the prop/shoe/gear, never near a person's eyes or mouth.",
+    "intensities": {
+      "subtle": "Static clean pointer line + crisp 2-word gear label on a paused detail beat.",
+      "standard": "Fusion PointTracker pinned to moving prop + crisp 45-degree elbow leader line + mono label.",
+      "harder": "Animated draw-on leader line + live spec telemetry (e.g. `FX6 // 24-105 G`) tracking smoothly across the shot."
+    },
+    "recipe": "Resolve Fusion: track prop with Tracker (1-point), attach elbow polyline + JetBrains Mono Text+ to Tracked Center, animate line Write-On over 8 frames.",
+    "synergies": [
+      "vid-yolo-box",
+      "txt-terminal-cursor",
+      "sty-streetwear-lookbook"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Tracked hairline leader-line pinning specs to a moving prop",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-prop-callout",
+      "label": "FX6 // 24-105G"
+    }
+  },
+  {
+    "id": "txt-char-intro-card",
+    "code": "TYP-28",
+    "name": "CHARACTER INTRO FREEZE",
+    "proTerm": "Side-Margin Character Nameplate on Freeze Beat",
+    "teachBack": "Pauses a tough hero pose for 0.8 seconds and slams a sleek left-margin nameplate while keeping the subject's face 100% clear.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-char-card",
+    "stackLayer": "txt-charcard",
+    "whenToUse": "Band member intros, crew spotlights, RELIQUARY cast teasers, and comedy sketches.",
+    "whenToSkip": "Verify the frozen frame has eyes open and a tough/real expression (never mid-blink or mid-word).",
+    "intensities": {
+      "subtle": "0.7s brief hold with clean bottom-left name + role strip.",
+      "standard": "Dabo/Ritchie freeze beat (desaturated room + color hero) + razor-sharp left-edge crimson bar nameplate.",
+      "harder": "Full cinema cast card: hero cutout pop + tracked serif name + mono role tag + subtle film grain."
+    },
+    "recipe": "Resolve Edit: Freeze Frame 20 frames on peak unobstructed pose, keep nameplate strictly in open lower-left margin (Cinzel name + JetBrains Mono role).",
+    "synergies": [
+      "vid-dabo-freeze",
+      "sty-guy-ritchie-snap",
+      "txt-film-grotesk"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Clean side-margin character nameplate on a sharp hero freeze",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-char-card",
+      "label": "KIBANE"
+    }
+  },
+  {
+    "id": "txt-chapter-numeral",
+    "code": "TYP-29",
+    "name": "CHAPTER NUMERAL DIVIDER",
+    "proTerm": "Minimalist Roman Numeral Act / Scene Marker",
+    "teachBack": "Marks structural turns with crisp understated Roman numerals (`I.`, `II.`, `IV.`) tucked cleanly into the upper corner or black card.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-chapter-num",
+    "stackLayer": "txt-chapter",
+    "whenToUse": "Multi-act recaps, gothic video essays, 5-part series (Issues 01-05), and narrative short films.",
+    "whenToSkip": "Skip if the video is a single 15-second continuous hook with no distinct acts.",
+    "intensities": {
+      "subtle": "Subtle `II.` corner serif numeral lingering for 1.8 seconds on scene entry.",
+      "standard": "Tracked `CHAPTER IV` + thin gold underline in top-left safe margin matching cinema typography.",
+      "harder": "Full 1-second dark chapter intertitle with Roman numeral + 3-word chapter title + room-tone silence."
+    },
+    "recipe": "Resolve Title: set Cinzel or Baskerville uppercase with +240 tracking in top-left safe area, 1px hairline rule underneath, 6-frame soft fade in/out.",
+    "synergies": [
+      "txt-theatrical-serif",
+      "sty-tarantino-chapter",
+      "sty-a24-slowburn"
+    ],
+    "intent": "cut",
+    "visualDemo": "Understated Roman numeral chapter marker framing story acts",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-chapter-num",
+      "label": "CHAPTER IV"
+    }
+  },
+  {
+    "id": "txt-swiss-lowerthird",
+    "code": "TYP-30",
+    "name": "BRUTALIST SWISS LOWER-3RD",
+    "proTerm": "High-Contrast Swiss Editorial Grid Lower-Third",
+    "teachBack": "Drops a sharp bone-white or obsidian Swiss-grid bar with heavy Helvetica grotesk and red accent metadata like a museum catalog.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-swiss-grid",
+    "stackLayer": "txt-swiss",
+    "whenToUse": "Design breakdowns, museum/gallery recaps, client interviews, and 0TP editorial drops.",
+    "whenToSkip": "Keep lower-third compact (under 10% frame height) so it never swallows the bottom of the shot.",
+    "intensities": {
+      "subtle": "Thin matte-black Swiss rule + clean left-aligned name and right-aligned role.",
+      "standard": "Stark bone-white/obsidian Swiss bar with Helvetica Bold name on left and crimson mono coordinates on right.",
+      "harder": "Animated wipe-in Swiss catalog lower-third with crisp tabular timecode counter."
+    },
+    "recipe": "Resolve / HyperFrames: Helvetica Neue Bold (all caps) left + JetBrains Mono crimson metadata right inside tight 6px-padded bar at 6% bottom margin.",
+    "synergies": [
+      "txt-film-grotesk",
+      "sty-streetwear-lookbook",
+      "sty-doc-walk-talk"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Razor-sharp Swiss editorial grid lower-third with crimson metadata",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-swiss-grid",
+      "label": "SAN ANTONIO"
+    }
+  },
+  {
+    "id": "txt-grunge-photocopy",
+    "code": "TYP-31",
+    "name": "PHOTOCOPY DISTRESSED TYPE",
+    "proTerm": "3rd-Generation Xerox Threshold Distressed Title",
+    "teachBack": "Runs bold typography through crisp high-contrast ink bleed and paper-speckle texture so letters feel pulled straight off a 90s punk flyer.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-stamp-ink",
+    "stackLayer": "txt-photocopy",
+    "whenToUse": "Punk/emo band edits, underground show flyers, DIY carousels, and raw rehearsal reels.",
+    "whenToSkip": "Keep letters thick enough to survive threshold crunch without breaking into unreadable dust.",
+    "intensities": {
+      "subtle": "Subtle rough ink-edge micro-displacement on clean heavy grotesk type.",
+      "standard": "Photocopy toner threshold pass (2px blur -> steep Levels crunch + fine toner speckle) in crisp B&W.",
+      "harder": "Full 3rd-gen Xerox title card with dark photocopy border grain and 2-frame snare cut-in."
+    },
+    "recipe": "Photoshop / Fusion: heavy sans title -> Gaussian Blur 1.2px -> Threshold/Levels crunch -> mask subtle real photocopy dust texture across letters.",
+    "synergies": [
+      "pho-xerox-toner",
+      "vid-xerox-flash",
+      "sty-mtv2-trl"
+    ],
+    "intent": "vibe",
+    "visualDemo": "High-contrast toner-crushed typography pulled from a punk flyer",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-stamp-ink",
+      "label": "XEROX 97"
+    }
+  },
+  {
+    "id": "txt-neon-flicker",
+    "code": "TYP-32",
+    "name": "NEON TUBE SIGN FLICKER",
+    "proTerm": "Glass Neon Tube Wordmark & Gentle Warm Buzz",
+    "teachBack": "Builds authentic multi-layered glass-tube neon glow (hot white core + saturated outer spill) with gentle naturalistic ballast flicker.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Fusion",
+      "AE",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-neon-sign",
+    "stackLayer": "txt-neon",
+    "whenToUse": "Night-street promos, 502 Bar / venue intros, cyber-goth openers, and THE STREET web headers.",
+    "whenToSkip": "Never strobe rapidly; keep ballast dip subtle (1 quick naturalistic dip on power-up, then steady glow).",
+    "intensities": {
+      "subtle": "Steady hot-core neon headline tucked in upper night sky with soft magenta/cyan spill.",
+      "standard": "Dual-pass neon glow (white-hot 2px core + tight vivid glow + wide soft spill) with 1 power-on flicker.",
+      "harder": "Full mounted storefront neon sign tracked onto a night brick wall with real ambient wall spill."
+    },
+    "recipe": "Resolve Fusion: Text+ white core -> Glow1 (size 4, vivid magenta/cyan) -> Glow2 (size 28, Gain 0.35), optional 2-frame power-on opacity dip + subtle neon hum SFX.",
+    "synergies": [
+      "vid-night-city",
+      "vfx-planar-decal",
+      "vid-remjet-halation"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Hot-core glass neon tube lettering casting moody night spill",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-neon-sign",
+      "label": "OPEN LATE"
+    }
+  },
+  {
+    "id": "txt-halftone-dot",
+    "code": "TYP-33",
+    "name": "HALFTONE DOT-SCREEN TYPE",
+    "proTerm": "Comic / Manga Ben-Day Halftone Filled Lettering",
+    "teachBack": "Fills oversized headline characters with crisp geometric halftone dots so titles pop with comic-zine and pop-print punch.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Illustrator",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-halftone-dot",
+    "stackLayer": "txt-halftone",
+    "whenToUse": "RELIQUARY manhwa covers, graphic zine posters, comic chapter headers, and print cards.",
+    "whenToSkip": "Keep dots crisp at 45-degree screen angle and never apply on tiny body copy below 24pt.",
+    "intensities": {
+      "subtle": "Subtle halftone gradient fade across the bottom half of bold display letters.",
+      "standard": "Crisp two-tone Ben-Day dot screen clipped inside heavy headline lettering with clean dark outline.",
+      "harder": "Full vintage Japanese comic masthead: halftone fill + sharp offset shadow + riso ink grain."
+    },
+    "recipe": "Photoshop: set heavy display type -> clip a 45-deg Color Halftone (radius 4-6px) layer inside -> add 2px pitch-black outer stroke.",
+    "synergies": [
+      "pho-halftone-duotone",
+      "pho-riso-halftone",
+      "3d-ohkubo-cel"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Oversized display lettering filled with crisp comic halftone dots",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-halftone-dot",
+      "label": "ISSUE 01"
+    }
+  },
+  {
+    "id": "txt-stagger-strobe",
+    "code": "TYP-34",
+    "name": "STAGGERED CADENCE SLAM",
+    "proTerm": "3-Frame Spoken-Cadence Staggered Line Slam",
+    "teachBack": "Lands multi-line titles word-by-word or line-by-line 3 frames apart synced to spoken cadence so the viewer's eyes read effortlessly.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames",
+      "AE"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "kinetic-lyric",
+    "stackLayer": "txt-stagger",
+    "whenToUse": "Story-first reel hooks (AFS v4c lock), punchy manifesto opens, and trailer taglines.",
+    "whenToSkip": "Never flash rapidly or bounce text crazily; crisp 3-frame staggered landings feel commanding.",
+    "intensities": {
+      "subtle": "Two-line title where line 2 lands cleanly 4 frames after line 1.",
+      "standard": "3-frame staggered spoken-cadence line slams in headroom with subtle backlit wall-darken behind text.",
+      "harder": "Full Kodachrome 35mm cadence slam: 3-line staggered stack catching warm Fusion halation on impact."
+    },
+    "recipe": "Resolve Edit/Fusion: split headline across 2-3 stacked Text+ clips offset by 3 frames on exact spoken syllables, darken background plate 18% softly behind text.",
+    "synergies": [
+      "vid-tarantino-type",
+      "txt-beatpop-lyrics",
+      "vid-cold-hook"
+    ],
+    "intent": "cut",
+    "visualDemo": "3-frame staggered cadence slams locking text to spoken rhythm",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "kinetic-lyric"
+    }
+  },
+  {
+    "id": "txt-katakana-sidebar",
+    "code": "TYP-35",
+    "name": "VERTICAL KATAKANA BAR",
+    "proTerm": "Japanese Vertical Editorial Spine Typography",
+    "teachBack": "Runs crisp vertical katakana or numeric issue metadata down the far left or right edge like a Tokyo magazine spine or anime eyecatch.",
+    "realm": "text",
+    "school": "Text Placement",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-katakana-bar",
+    "stackLayer": "txt-katakana",
+    "whenToUse": "Tokyo/gyaru/jirai visual drops, anime OPs, 0TP editorial carousels, and RELIQUARY slides.",
+    "whenToSkip": "Always double-check real Japanese katakana spelling (never random gibberish characters) and keep strictly on the outer 6% rail.",
+    "intensities": {
+      "subtle": "Subtle vertical issue code (`0TP // 04`) running along left frame edge.",
+      "standard": "Crisp vertical katakana + numeral rail (`ヴァンプ // 01`) anchored cleanly to the left margin.",
+      "harder": "Full Japanese magazine poster spine: vertical katakana title rail + micro barcode/issue stamp."
+    },
+    "recipe": "Photoshop / HyperFrames: `writing-mode: vertical-rl` on outer 5% safe edge, crisp Noto Sans JP Bold or mono numerals, 1px dark shadow for contrast.",
+    "synergies": [
+      "sty-anime-op",
+      "sty-jp-telop-punch",
+      "txt-swiss-lowerthird"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Vertical Tokyo magazine katakana spine locked to outer rail",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-katakana-bar",
+      "label": "ヴァンプ 01"
+    }
+  },
+  {
+    "id": "txt-halo-crown",
+    "code": "TYP-36",
+    "name": "ARCHING HALO CROWN TEXT",
+    "proTerm": "Subject-Crowning Semicircular Halo Typography",
+    "teachBack": "Curves tracked serif lettering in a clean regal halo arc directly above the subject's head, tucked seamlessly behind hair or foreground edges.",
+    "realm": "text",
+    "school": "Text Bends",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Illustrator",
+      "HyperFrames",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "curved-warp",
+    "stackLayer": "txt-halocrown",
+    "whenToUse": "Hero portrait covers, gothic saint/RELIQUARY posters, trading cards, and dramatic artist intros.",
+    "whenToSkip": "Give generous breathing room above bangs/hats so the arc frames the head like a halo instead of colliding with it.",
+    "intensities": {
+      "subtle": "Thin tracked semicircle arc floating delicately above the subject in headroom.",
+      "standard": "Regal Cinzel gold-foil crown arc framing the subject's silhouette with subtle warm glow.",
+      "harder": "Full saint-relic halo: curved serif crown + thin concentric gold ring layered behind subject cutout."
+    },
+    "recipe": "Illustrator / SVG / Fusion: bind Cinzel uppercase to circular Path above head (radius matched to shoulders), place behind subject cutout layer if overlapping hair.",
+    "synergies": [
+      "txt-curved-warp",
+      "vid-subject-halo",
+      "vid-text-behind"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tracked serif crown curving like a halo cleanly above subject",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "curved-warp",
+      "label": "SANCTUARY · VAMP"
+    }
+  },
+  {
+    "id": "txt-ribbon-bezier",
+    "code": "TYP-37",
+    "name": "RIBBON WAVE BEZIER TYPE",
+    "proTerm": "Flowing S-Curve Bezier Path Typography",
+    "teachBack": "Flows lettering along a smooth custom S-curve Bezier ribbon across open air for dreamy, kinetic, or psychedelic poster motion.",
+    "realm": "text",
+    "school": "Text Bends",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Illustrator",
+      "Photoshop",
+      "HyperFrames",
+      "AE"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-ribbon-wave",
+    "stackLayer": "txt-ribbon",
+    "whenToUse": "Whimsical/psychedelic flyers, dreamy carousel transitions, and flowing lyric trails.",
+    "whenToSkip": "Keep wave amplitude gentle so letters never pinch or crash into each other on tight bends.",
+    "intensities": {
+      "subtle": "Gentle single-arch wave flowing cleanly across top headroom.",
+      "standard": "Smooth SVG/Bezier S-curve path text drifting gracefully across empty headroom air.",
+      "harder": "Animated flowing marquee ribbon moving continuously along a 3D Bezier spline."
+    },
+    "recipe": "Illustrator / HyperFrames SVG `<textPath>`: draw gentle 3-point cubic Bezier across top margin, animate `startOffset` smoothly (zero jitter).",
+    "synergies": [
+      "txt-curved-warp",
+      "pho-env-whimsy",
+      "txt-halo-crown"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Smooth Bezier ribbon text flowing gracefully across headroom",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-ribbon-wave",
+      "label": "DREAM FLOW · VAMP"
+    }
+  },
+  {
+    "id": "txt-slice-glitch",
+    "code": "TYP-38",
+    "name": "SLICED HORIZONTAL TYPE",
+    "proTerm": "Clean Razor-Sliced Horizontal Offset Headline",
+    "teachBack": "Splits a crisp headline horizontally along one razor-thin seam and nudges the lower half 4px sideways for sleek cyber tension.",
+    "realm": "text",
+    "school": "Text Bends",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-slice-glitch",
+    "stackLayer": "txt-slice",
+    "whenToUse": "Cyber-goth flyers, Opium/electronic drops, glitch transitions, and album titles.",
+    "whenToSkip": "Stick to 1 or 2 surgical slices (never shred letters into illegible soup).",
+    "intensities": {
+      "subtle": "Single hairline 3px horizontal offset slice across center of headline.",
+      "standard": "Clean 2-slice offset with subtle cyan/crimson chromatic accent on the shifted lower band.",
+      "harder": "Animated snare-triggered razor slice that snaps cleanly back into alignment after 6 frames."
+    },
+    "recipe": "Photoshop / Fusion: duplicate Text+, clip top 50% / bottom 50% with crisp Rectangle masks, offset bottom X by +4px and tint subtle cool cyan.",
+    "synergies": [
+      "vid-dctl-pixelsort",
+      "vid-dctl-prism",
+      "sty-opium-sleek"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Razor-clean horizontal split offsetting upper and lower lettering",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-slice-glitch",
+      "label": "SLICED"
+    }
+  },
+  {
+    "id": "txt-stamp-ink",
+    "code": "TYP-39",
+    "name": "STAMP-INK BADGE TITLE",
+    "proTerm": "Distressed Rubber-Stamp Border Badge",
+    "teachBack": "Slams a crisp tilted rectangular ink-stamp seal (`ARCHIVED`, `0FF THE PRINT`, `LIVE`) into the corner with subtle wet-ink texture.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-stamp-ink",
+    "stackLayer": "txt-stamp",
+    "whenToUse": "Carousel covers, documentary case tags, streetwear lookbooks, and archive reel corners.",
+    "whenToSkip": "Keep stamp small and anchored in a clean corner so it feels authentic, never oversized clipart.",
+    "intensities": {
+      "subtle": "Tiny tilted crimson mono seal in bottom-right corner at 80% opacity.",
+      "standard": "2px boxed rubber-stamp seal rotated -7 deg with subtle paper-breakout ink texture.",
+      "harder": "Animated 3-frame press-in stamp slam paired with a crisp physical ink-pad thud SFX."
+    },
+    "recipe": "Photoshop / Fusion: uppercase mono inside 2px rounded border, rotate -7 deg, mask subtle distressed grain texture at 25%, place in outer corner.",
+    "synergies": [
+      "txt-grunge-photocopy",
+      "sty-true-crime-board",
+      "pho-contact-sprocket"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Distressed crimson rubber-stamp seal anchored in frame corner",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-stamp-ink",
+      "label": "0TP ARCHIVE"
+    }
+  },
+  {
+    "id": "txt-diff-invert",
+    "code": "TYP-40",
+    "name": "DIFFERENCE-BLEND TITLE",
+    "proTerm": "Luminance-Inverting Difference-Mode Headline",
+    "teachBack": "Sets crisp pure-white type to Difference blend mode so every letter automatically inverts whatever bright or dark footage moves behind it.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-diff-invert",
+    "stackLayer": "txt-diff",
+    "whenToUse": "High-fashion editorial reels, minimalist black-and-white art cuts, and brutalist web posters.",
+    "whenToSkip": "Skip over noisy busy rainbow backgrounds where inverted colors turn muddy green/purple.",
+    "intensities": {
+      "subtle": "Clean small tracked corner wordmark in Difference blend over high-contrast footage.",
+      "standard": "Bold stark white headline set to Difference blend mode over monochrome or clean architectural motion.",
+      "harder": "Full editorial kinetic pass: sweeping Swiss typography inverting smoothly across B&W silver-gelatin footage."
+    },
+    "recipe": "Resolve Edit / Photoshop / CSS: pure white (#FFFFFF) bold display type, Composite/Blend Mode = Difference, best over high-contrast B&W or clean tonal plates.",
+    "synergies": [
+      "vid-silver-gelatin",
+      "sty-runway-strobe",
+      "txt-swiss-lowerthird"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Stark headline automatically inverting light and dark behind it",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-diff-invert",
+      "label": "INVERT"
+    }
+  },
+  {
+    "id": "txt-film-countdown",
+    "code": "TYP-41",
+    "name": "FILM-LEADER COUNTDOWN",
+    "proTerm": "35mm Academy Leader Reticle & Corner Numeral",
+    "teachBack": "Frames an authentic 35mm optical leader crosshair and sharp numeral (`3 · 2 · 1`) for cinema openers and archival reel bumpers.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-countdown",
+    "stackLayer": "txt-countdown",
+    "whenToUse": "35mm cinema teasers, Full Sail / film-society bumpers, and archival montage transitions.",
+    "whenToSkip": "Skip on fast social drops where Gio wants zero countdown drag before frame-1 action.",
+    "intensities": {
+      "subtle": "Tiny 35mm optical crosshair reticle tucked subtly in the top-left corner.",
+      "standard": "Crisp academy leader circle + quadrant crosshair + mono countdown numeral with 1-frame sync beep.",
+      "harder": "Full authentic 3-2-1 35mm leader splice cutting straight into a warm film-burn opener."
+    },
+    "recipe": "Resolve Fusion / HyperFrames: SVG thin crosshair circle + mono numeral, add 4% film grain + 1-frame 1kHz 2-pop beep (only when a deliberate cinema intro is wanted).",
+    "synergies": [
+      "vid-film-burn",
+      "pho-contact-sprocket",
+      "vid-tungsten-2383"
+    ],
+    "intent": "vibe",
+    "visualDemo": "35mm academy leader crosshair reticle and crisp numeral",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-countdown"
+    }
+  },
+  {
+    "id": "txt-polaroid-marker",
+    "code": "TYP-42",
+    "name": "POLAROID MARKER NOTE",
+    "proTerm": "Handwritten Sharpie Margin Caption",
+    "teachBack": "Places an intimate handwritten-style date or memory caption neatly inside the bottom white margin of a Polaroid or print frame.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-polaroid-scribble",
+    "stackLayer": "txt-polaroidnote",
+    "whenToUse": "Polaroid photo carousels, nostalgic friend dumps, behind-the-scenes scrapbooks, and tour diaries.",
+    "whenToSkip": "Always place strictly inside the paper border margin, never scribbled across a photo's face.",
+    "intensities": {
+      "subtle": "Minimal italicized date and city (`dec 14 · sa`) centered cleanly on bottom margin.",
+      "standard": "Intimate marker-pen note set inside a real Polaroid bottom border with slight ink-bleed softness.",
+      "harder": "Real scanned Gio Sharpie handwriting scanned at 600dpi and Multiply-blended onto print margins."
+    },
+    "recipe": "Photoshop: scan real Sharpie writing (or set warm organic script/italic), Multiply 88% inside Polaroid bottom chin with 0.3px ink softness.",
+    "synergies": [
+      "pho-polaroid-lift",
+      "txt-zine-tape",
+      "pho-portra-skin"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Intimate handwritten memory note tucked on a Polaroid chin",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-polaroid-scribble",
+      "label": "dec 14 · late night"
+    }
+  },
+  {
+    "id": "txt-metal-sigil",
+    "code": "TYP-43",
+    "name": "METAL BAND SIGIL LOCKUP",
+    "proTerm": "Symmetrical Gothic Chrome Crest / Sigil Wordmark",
+    "teachBack": "Frames a sharp symmetrical gothic band or brand sigil in tarnished silver chrome cleanly in upper negative space.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Illustrator",
+      "Photoshop",
+      "Blender"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "title-style",
+    "faceRisk": false,
+    "previewType": "type-metal-sigil",
+    "stackLayer": "txt-sigil",
+    "whenToUse": "VAMPPSYCH / Opium / metal band intros, merch drops, album covers, and dark tour posters.",
+    "whenToSkip": "Keep linework razor-crisp and readable at mobile thumbnail size; metal must look like real silver, never flat gray.",
+    "intensities": {
+      "subtle": "Compact symmetrical silver sigil anchored centered in top headroom.",
+      "standard": "Sharp mirrored gothic wordmark flanked by needle-point chrome sigils with subtle dark drop shadow.",
+      "harder": "Full 3D Blender forged silver-iron sigil rotating slowly in moody rim light."
+    },
+    "recipe": "Illustrator / Blender: mirror symmetrical vector crest, extrude subtle bevel with real metallic silver shader (or high-contrast chrome gradient), anchor in upper headroom.",
+    "synergies": [
+      "txt-blackletter-crest",
+      "txt-liquid-mercury",
+      "vid-silver-gelatin"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Symmetrical forged silver gothic sigil locked in headroom",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-metal-sigil",
+      "label": "VAMPPSYCH"
+    }
+  },
+  {
+    "id": "txt-karaoke-bounce",
+    "code": "TYP-44",
+    "name": "KARAOKE HIGHLIGHT LINE",
+    "proTerm": "Active-Word Highlighted Lyric / Quote Bar",
+    "teachBack": "Highlights each spoken or sung word cleanly in gold as it lands inside a sleek single-line bottom caption without ugly generic boxes.",
+    "realm": "text",
+    "school": "Title FX",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-karaoke-bounce",
+    "stackLayer": "txt-karaoke",
+    "whenToUse": "Short interview punchlines, verified chorus hooks, and sing-along tour promos.",
+    "whenToSkip": "Verify every lyric word first and keep strictly 1 short line in bottom safe area (never generic white subtitle bars).",
+    "intensities": {
+      "subtle": "Clean 1-line translucent lyric strip where the active word shifts from silver to bone white.",
+      "standard": "Word-by-word ember-gold active highlight synced to exact vocal syllables in crisp display serif/grotesk.",
+      "harder": "Full animated sing-along chorus bar with subtle warm phosphor glow on accented snare words."
+    },
+    "recipe": "Resolve / HyperFrames: lock verified word timestamps via Whisper/transcript, highlight active span in #F7D27A while inactive words hold 65% opacity in lower margin.",
+    "synergies": [
+      "txt-beatpop-lyrics",
+      "txt-crt-phosphor-sub",
+      "r21-lufs-normalize"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Word-by-word ember-gold highlight synced cleanly to vocals",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-karaoke-bounce"
+    }
+  },
+  {
+    "id": "txt-quiet-endslate",
+    "code": "TYP-45",
+    "name": "MINIMALIST QUIET END-SLATE",
+    "proTerm": "Pure-Black Wide-Tracked Editorial Sign-Off",
+    "teachBack": "Ends a film with absolute confidence: pure pitch-black hold, tiny wide-tracked handle or `FIN.`, and clean audio reverb decay.",
+    "realm": "text",
+    "school": "Fonts & Type",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "type-quiet-slate",
+    "stackLayer": "txt-endslate",
+    "whenToUse": "Every flagship @vamppsych reel, 0FF THE PRINT story film, and festival short closing.",
+    "whenToSkip": "Never cram 5 social icons, subscribe arrows, or hire-me pitches onto an artist end-slate.",
+    "intensities": {
+      "subtle": "1.2s pitch-black hold with understated `@VAMPPSYCH` in tiny tracked mono.",
+      "standard": "Clean 2.0s obsidian end-slate with wide-tracked Cinzel/Baskerville title + subtle film grain + reverb tail.",
+      "harder": "Full theatrical curtain close: slow 0.8s dip to black -> minimalist center wordmark -> optional post-credits stinger."
+    },
+    "recipe": "Resolve Edit: 48-frame pure black generator, 14pt Cinzel uppercase +420 tracking at 85% bone white (#EDE8DF), match subtle 1% grain, let track reverb decay naturally.",
+    "synergies": [
+      "sty-post-credits",
+      "txt-anamorphic-credits",
+      "sty-a24-slowburn"
+    ],
+    "intent": "cut",
+    "visualDemo": "Confident wide-tracked obsidian sign-off slate with zero clutter",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "type-quiet-slate",
+      "label": "0FF THE PRINT"
+    }
+  },
+  {
+    "id": "pho-freq-sep-pro",
+    "code": "RET-04",
+    "name": "2-BAND FREQ SEPARATION",
+    "proTerm": "16-Bit High/Low Frequency Separation (Pore-Safe)",
+    "teachBack": "Splits fine skin pores onto a Linear Light High layer and color blotches onto a Gaussian Low layer so redness clears while pores stay 100% real.",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "freq-sep",
+    "stackLayer": "pho-freqsep2",
+    "whenToUse": "Close-up editorial portraits, flash-lit club faces with blotchy color cast, and Cam's beauty/hair drops.",
+    "whenToSkip": "Never over-blur the Low layer into plastic mannequin skin; preserve natural facial bone structure.",
+    "intensities": {
+      "subtle": "Light 3px Low-layer Mixer Brush pass strictly on under-eye discoloration.",
+      "standard": "16-bit 2-band split (Low: Gaussian 6px, High: Apply Image Subtract Scale 2 Offset 128) cleaning redness while keeping every pore crisp.",
+      "harder": "Full magazine beauty pass: 2-band frequency separation + manual stray-hair cleanup + micro Dodge & Burn."
+    },
+    "recipe": "Photoshop (16-bit): Duplicate twice -> Low (Gaussian Blur 5-7px) -> High (Apply Image Low, Invert/Add Scale 2, Linear Light) -> gently even Low tone with soft brush.",
+    "synergies": [
+      "pho-freq-sep",
+      "pho-micro-sculpt",
+      "pho-sweat-shine-tame"
+    ],
+    "intent": "fix",
+    "visualDemo": "Blotchy skin tones smoothed while keeping 100% real pores sharp",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.06) saturate(1.05)",
+      "overlay": "freq-sep"
+    }
+  },
+  {
+    "id": "pho-micro-sculpt",
+    "code": "RET-05",
+    "name": "MICRO DODGE & BURN SCULPT",
+    "proTerm": "50% Gray Curves Non-Destructive Micro-Sculpt",
+    "teachBack": "Uses twin Dodge (+0.3 EV) and Burn (-0.3 EV) Curves layers at 3% flow to subtly carve cheekbones, jawline, and fabric folds.",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "dodge-burn",
+    "stackLayer": "pho-microdb",
+    "whenToUse": "Hero portraits, flash-flattened club stills, and editorial cover shots needing 3D depth.",
+    "whenToSkip": "Always check at 25% zoom-out so sculpted highlights never look muddy or over-contoured.",
+    "intensities": {
+      "subtle": "Subtle 2% flow pass brightening catchlights and deepening outer jaw shadow.",
+      "standard": "Dual Curves Dodge/Burn layers with inverted masks brushed at 3% flow sculpting cheekbone, nose bridge, and fit texture.",
+      "harder": "Full editorial contour: micro blemish balance + macro lighting shape guiding eyes straight to the face."
+    },
+    "recipe": "Photoshop: create Curves +0.35 (Dodge) and Curves -0.35 (Burn) with black masks, brush gently with white soft round at 3% Flow / 0% Hardness, add B&W visual check layer on top.",
+    "synergies": [
+      "pho-dodge-burn",
+      "pho-freq-sep-pro",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "fix",
+    "visualDemo": "Subtle Curves Dodge & Burn carving realistic 3D portrait depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16)",
+      "overlay": "dodge-burn"
+    }
+  },
+  {
+    "id": "pho-split-toning",
+    "code": "COR-05",
+    "name": "SPLIT-TONE SHADOW / HIGH",
+    "proTerm": "Complementary Shadow-to-Highlight Color Split",
+    "teachBack": "Pushes cool steel-cyan or deep plum into shadows while keeping skin and warm highlights luminous for instant film-editorial polish.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "Lightroom"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "gen6-colorslice",
+    "stackLayer": "pho-splittone",
+    "whenToUse": "Giving flat raw party photos or overcast street shots a cohesive signature color palette.",
+    "whenToSkip": "Protect midtone skin hue (HSV 12-42 deg) so shadow teal never turns faces gray-green.",
+    "intensities": {
+      "subtle": "Gentle +6 cool blue in deep shadows, +4 warm cream in top speculars.",
+      "standard": "Balanced complementary split-tone (deep indigo/plum shadows + warm bone highlights) with clean skin pivot.",
+      "harder": "Bold graphic split-tone (emerald/cyan shadows + warm amber highlights) matched across a full carousel drop."
+    },
+    "recipe": "Resolve / Camera Raw: Color Grading wheels -> Shadows cool (#244058 @ 12%), Highlights warm (#FFE2B5 @ 10%), Balance shifted toward shadows to keep skin clean.",
+    "synergies": [
+      "pho-wb-skin-fence",
+      "vid-tungsten-2383",
+      "pho-cinestill-800t"
+    ],
+    "intent": "grade",
+    "visualDemo": "Cool shadow depth balanced against luminous warm highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.14) saturate(1.15) hue-rotate(-6deg)",
+      "tint": "linear-gradient(180deg, rgba(255,214,148,0.16), rgba(36,78,136,0.22))"
+    }
+  },
+  {
+    "id": "pho-orton-glow",
+    "code": "CMP-02",
+    "name": "ORTON ETHEREAL DREAM",
+    "proTerm": "Classic Orton Gaussian-Screen Highlight Bloom",
+    "teachBack": "Duplicates the photo, blurs highlights softly, and blends at 20% Screen so bright lights and hair rims glow like a dream while eyes stay sharp.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "halation",
+    "stackLayer": "pho-orton",
+    "whenToUse": "Dreamy editorial portraits, whimsical night shoots, sunset/golden-hour sets, and soft-pink looks.",
+    "whenToSkip": "Always paint a soft black mask over eyes, lips, and eyelashes so the face stays razor sharp.",
+    "intensities": {
+      "subtle": "12% Screen blurred-highlight bloom for a delicate Black Pro-Mist feel.",
+      "standard": "22% Screen Orton layer (Gaussian Blur 18px + Levels clipping darks out) with eyes masked crisp.",
+      "harder": "Full ethereal dream haze at 35% Screen paired with delicate air-whimsy sparkles."
+    },
+    "recipe": "Photoshop: Stamp Visible -> Levels (clip shadows to 110 so only brights glow) -> Gaussian Blur 18px -> Screen 22% -> mask eyes/mouth cleanly at 0%.",
+    "synergies": [
+      "pho-env-whimsy",
+      "vid-remjet-halation",
+      "pho-fuji-400h"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Dreamy glowing highlights while keeping eyes and lashes razor sharp",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(1.08) contrast(1.08) saturate(1.12)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "pho-cross-process",
+    "code": "COR-06",
+    "name": "CROSS-PROCESS E6-TO-C41",
+    "proTerm": "Analog Slide-in-Negative Cross-Process Curve",
+    "teachBack": "Bends individual R/G/B tone curves for punchy cyan-green shadows, warm golden-magenta highlights, and wild 90s/2000s magazine contrast.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "gen6-colorslice",
+    "stackLayer": "pho-xpro",
+    "whenToUse": "2000s indie sleaze drops, psychedelic punk sets, fashion zines, and Y2K carousels.",
+    "whenToSkip": "Keep curve bends restrained (~25-35%) on skin-heavy portraits so people never turn sickly neon green.",
+    "intensities": {
+      "subtle": "Subtle 20% cross-process curve giving faint teal shadows and creamy yellow highlights.",
+      "standard": "Classic E6-in-C41 RGB S-curve (Blue shadow lift + Green mid bump + Red highlight snap) fenced clean on skin.",
+      "harder": "Full 1998 indie-magazine cross-process: bold contrast, mint shadows, and hot sunlit highlights."
+    },
+    "recipe": "Resolve / Photoshop Curves: Red gentle S-curve, Green slight midtone lift, Blue lifted shadows + dropped highlights, blend layer 35-45% with skin hue protection.",
+    "synergies": [
+      "pho-fuji-400h",
+      "pho-riso-halftone",
+      "vid-cursed-amv"
+    ],
+    "intent": "grade",
+    "visualDemo": "Punchy 90s cross-processed cyan shadows and warm magazine highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.24) saturate(1.26) hue-rotate(14deg)",
+      "tint": "linear-gradient(135deg, rgba(68,232,166,0.16), rgba(255,196,90,0.18))"
+    }
+  },
+  {
+    "id": "pho-aerochrome-ir",
+    "code": "COR-07",
+    "name": "AEROCHROME INFRARED RED",
+    "proTerm": "Kodak Aerochrome Crimson-Foliage IR Shift",
+    "teachBack": "Transforms green foliage and background tones into surreal blood-crimson and oxblood while keeping dark architecture and skin controlled.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": true,
+    "previewType": "gen6-colorslice",
+    "stackLayer": "pho-aerochrome",
+    "whenToUse": "Outdoor gothic shoots, cemetery/park portraits, supernatural RELIQUARY art, and surreal music promos.",
+    "whenToSkip": "Fence skin hues strictly via Hue-vs-Hue mask so trees turn crimson while human skin stays completely natural.",
+    "intensities": {
+      "subtle": "Subtle autumn-oxblood shift on outdoor greens while keeping skin untouched.",
+      "standard": "Classic Kodak Aerochrome channel swap / Hue-vs-Hue foliage-to-crimson shift with skin qualifier protection.",
+      "harder": "Full surreal blood-forest Aerochrome: deep oxblood trees, cobalt-black sky, and crisp bone-white highlights."
+    },
+    "recipe": "Resolve / Photoshop: Hue-vs-Hue shifting Yellow-Green/Green (65-155 deg) toward deep Crimson (350 deg), darken Blue sky luminance, isolate skin via HSL mask.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-silver-gelatin",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "grade",
+    "visualDemo": "Surreal crimson foliage shift with skin fenced cleanly natural",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.2) saturate(1.32) hue-rotate(-36deg)",
+      "tint": "radial-gradient(circle at 50% 45%, rgba(207,35,69,0.28), transparent 72%)"
+    }
+  },
+  {
+    "id": "pho-bleach-bypass",
+    "code": "COR-08",
+    "name": "BLEACH BYPASS SILVER",
+    "proTerm": "Skip-Bleach High-Contrast Desaturated Silver",
+    "teachBack": "Retains silver-halide density on top of muted color for gritty, metallic, high-contrast thriller stills with zero cheesy sepia.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "grain",
+    "stackLayer": "pho-bleach",
+    "whenToUse": "Gritty street portraits, backstage punk/metal nights, urban night walks, and dark cinema stills.",
+    "whenToSkip": "Watch highlight roll-off carefully so white shirts and forehead speculars don't clip hard.",
+    "intensities": {
+      "subtle": "25% Overlay desaturated B&W layer adding crisp silver grit while keeping 75% color.",
+      "standard": "Classic Bleach Bypass (45% Overlay B&W silver layer + soft highlight shoulder + fine Tri-X grain).",
+      "harder": "Full Fincher/Se7en skip-bleach: metallic steel shadows, muted bone skin, and razor texture bite."
+    },
+    "recipe": "Photoshop / Resolve: duplicate plate -> desaturate -> Overlay/Soft Light 40% -> pull global Saturation -28% -> soft Curves highlight shoulder + fine grain.",
+    "synergies": [
+      "vid-silver-gelatin",
+      "sty-fincher-precision",
+      "pho-micro-sculpt"
+    ],
+    "intent": "grade",
+    "visualDemo": "Gritty metallic silver contrast over muted desaturated color",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.36) saturate(0.42) brightness(0.95)",
+      "overlay": "grain"
+    }
+  },
+  {
+    "id": "pho-portra-skin",
+    "code": "COR-09",
+    "name": "KODAK PORTRA SKIN CURVE",
+    "proTerm": "Portra 400 Natural Warm Skin & Pastel Roll-Off",
+    "teachBack": "Delivers forgiving golden-peach skin tones, creamy open shadows, and soft highlight roll-off that makes every client look effortlessly expensive.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "Lightroom"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "grain",
+    "stackLayer": "pho-portra",
+    "whenToUse": "Client portraits, daytime/golden-hour shoots, natural twin delivery, and warm intimate party sets.",
+    "whenToSkip": "Don't push yellow too hard in tungsten rooms; balance white balance first so Portra reads creamy, not orange.",
+    "intensities": {
+      "subtle": "Subtle Portra warmth (+3 temp, gentle lifted toe, soft highlight shoulder).",
+      "standard": "Authentic Portra 400 curve: golden-peach skin lock (HSV 18-32), open neutral-warm shadows, fine organic grain.",
+      "harder": "Pushed Portra 800 night look: rich amber practicals, velvety shadow lift, and crisp grain texture."
+    },
+    "recipe": "Resolve / Lightroom: apply VP_Portra400 cube (or soft S-curve with lifted black point +0.02, Orange Hue +3 / Lum +8, soft highlight shoulder, 15% fine grain).",
+    "synergies": [
+      "pho-wb-skin-fence",
+      "pho-dng-recovery",
+      "pho-polaroid-lift"
+    ],
+    "intent": "grade",
+    "visualDemo": "Creamy golden-peach skin tones with forgiving analog roll-off",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.06) saturate(1.12) sepia(0.12) brightness(1.05)",
+      "overlay": "grain"
+    }
+  },
+  {
+    "id": "pho-cinestill-800t",
+    "code": "COR-10",
+    "name": "CINESTILL 800T TUNGSTEN",
+    "proTerm": "800T Cool Tungsten Balance + Red Halation",
+    "teachBack": "Cools ambient night shadows to crisp cinema blue-teal while practical streetlamps and neon signs bloom with signature red 800T halation.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "halation",
+    "stackLayer": "pho-800t",
+    "whenToUse": "Night-street portraits, gas-station/diner shoots, concert crowds, and neon-lit party drops.",
+    "whenToSkip": "Protect skin from turning overly cold cyan; keep faces anchored under warm practicals or balanced flash.",
+    "intensities": {
+      "subtle": "Subtle 3800K tungsten shadow cool-down + delicate red edge glow on brightest bulbs.",
+      "standard": "True Cinestill 800T look: crisp blue-teal night ambient + authentic red-orange remjet halation on bright highlights.",
+      "harder": "Pushed 1600T midnight glow: deep emerald-blue shadows, vivid red halation rings, and tactile 800-speed grain."
+    },
+    "recipe": "Resolve Color: shift WB cool toward 3800K-4200K, fence skin hue warm, add Fusion SoftGlow Red/Orange strictly on >0.85 luma peaks + fine 35mm grain.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-night-city",
+      "pho-split-toning"
+    ],
+    "intent": "grade",
+    "visualDemo": "Cool tungsten midnight shadows with signature red bulb halation",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(1.18) hue-rotate(-10deg)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "pho-fuji-400h",
+    "code": "COR-11",
+    "name": "FUJI PRO 400H MINT",
+    "proTerm": "Fuji 400H Cool Mint-Cyan Highlight Roll-Off",
+    "teachBack": "Gives daylight and flash portraits airy porcelain skin with signature cool mint-cyan pastel highlights and clean shadows.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "Lightroom"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "grain",
+    "stackLayer": "pho-400h",
+    "whenToUse": "Daytime fashion lookbooks, soft-pink/whimsy portraits, clean editorial sets, and Japanese street snaps.",
+    "whenToSkip": "Skip in dark red-lit dive bars where cool mint fights club warmth.",
+    "intensities": {
+      "subtle": "Light airy exposure lift (+0.2 EV) with subtle cool-mint shadow tint.",
+      "standard": "Signature Fuji 400H pastel curve: porcelain luminous skin, airy cyan-mint skies/highlights, low-stress contrast.",
+      "harder": "Overexposed +1 stop Fuji 400H Tokyo magazine look: glowing white backdrop, cool mint greens, crisp blush lips."
+    },
+    "recipe": "Resolve / Camera Raw: lift Exposure +0.25, shift Greens slightly toward Aqua (+12 Hue, -10 Sat), soft cyan tint in upper highlights, clean neutral-peach skin.",
+    "synergies": [
+      "pho-orton-glow",
+      "pho-portra-skin",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "grade",
+    "visualDemo": "Airy porcelain skin with cool Japanese-magazine mint highlights",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(1.09) contrast(1.04) saturate(1.06) hue-rotate(8deg)",
+      "tint": "linear-gradient(180deg, rgba(164,242,224,0.14), transparent 70%)"
+    }
+  },
+  {
+    "id": "pho-direct-flash-falloff",
+    "code": "CMP-03",
+    "name": "DIRECT FLASH FALLOFF",
+    "proTerm": "Hard On-Camera Flash Inverse-Square Falloff",
+    "teachBack": "Sculpts dramatic club-flash pop: crisp bright foreground subject snapping clean off a rapidly darkening midnight room behind them.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "flash",
+    "stackLayer": "pho-flashfall",
+    "whenToUse": "Club party selects, indie-sleaze editorial snaps, and flat ambient shots needing nightlife punch.",
+    "whenToSkip": "Never blow forehead highlights to pure 255 white; keep skin texture and highlights smooth.",
+    "intensities": {
+      "subtle": "Gentle radial background drop (-0.4 EV) around the subject for subtle flash separation.",
+      "standard": "Inverse-square flash falloff: crisp +0.35 subject pop + rapid -1.1 EV room drop-off + tight edge shadow.",
+      "harder": "Full Terry/Cobrasnake midnight flash punch: stark foreground clarity, pitch-black background falloff, crisp specular highlights."
+    },
+    "recipe": "Resolve / Photoshop: radial mask around subject (+0.3 EV clarity + smooth highlight roll-off), invert mask (-1.0 EV background exposure + cool night cast).",
+    "synergies": [
+      "cam-flash-strobe",
+      "pho-sweat-shine-tame",
+      "pho-vignette-tunnel"
+    ],
+    "intent": "grade",
+    "visualDemo": "Crisp bright flash subject snapping off a dark midnight room",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.26) brightness(1.06)",
+      "overlay": "flash"
+    }
+  },
+  {
+    "id": "pho-ring-flash-catch",
+    "code": "RET-06",
+    "name": "RING-FLASH CATCHLIGHT",
+    "proTerm": "Shadowless Beauty Ring-Flash Pop & Eye Catchlight",
+    "teachBack": "Evens harsh under-eye shadows with clean axial brightness and adds crisp specular eye-sparkle for bold fashion and beauty portraits.",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-ring-catch",
+    "stackLayer": "pho-ringflash",
+    "whenToUse": "Beauty/hairstyling close-ups for Cam, Y2K fashion covers, and sharp direct-gaze editorial portraits.",
+    "whenToSkip": "Keep eye catchlights subtle and realistic; never paint bright fake sci-fi rings in the eyes.",
+    "intensities": {
+      "subtle": "Soft shadow lift under eyes + tiny crisp natural iris brightening.",
+      "standard": "Axial shadowless beauty brightness + clean specular eye pop + crisp outer halo falloff behind subject.",
+      "harder": "Full 2000s high-fashion ring-flash editorial: flat luminous skin, razor micro-contrast, and dramatic surrounding wrap shadow."
+    },
+    "recipe": "Photoshop / Resolve: lift facial mid-shadows cleanly, radial Iris Enhance (+0.25 EV, +15 clarity strictly inside iris), add subtle outer silhouette shadow wrap.",
+    "synergies": [
+      "pho-freq-sep-pro",
+      "pho-micro-sculpt",
+      "pho-direct-flash-falloff"
+    ],
+    "intent": "fix",
+    "visualDemo": "Even shadowless axial beauty light with razor-crisp eye pop",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(1.08) contrast(1.12)",
+      "overlay": "photo-ring-catch",
+      "label": "RING CATCH"
+    }
+  },
+  {
+    "id": "pho-rear-curtain-drag",
+    "code": "CMP-04",
+    "name": "REAR-CURTAIN FLASH DRAG",
+    "proTerm": "Slow-Shutter Neon Trail + Sharp Flash Freeze",
+    "teachBack": "Combines a razor-sharp frozen subject face with trailing 25% blurred ambient light streaks behind movement for electric nightlife stills.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "shutter-ghost",
+    "stackLayer": "pho-reardrag",
+    "whenToUse": "Party dancefloor selects, club portraits, DJ action stills, and live concert hero frames.",
+    "whenToSkip": "Keep optical drag restrained around 25% strength and ALWAYS keep the primary face 100% sharp and unobstructed.",
+    "intensities": {
+      "subtle": "15% directional motion trail strictly behind bright background neon lights.",
+      "standard": "25% restrained rear-curtain drag trail layered behind a pixel-sharp masked subject cutout.",
+      "harder": "Full Wong Kar-wai nightlife burst: dual-tint chromatic light trails streaking behind crisp flash-frozen hero."
+    },
+    "recipe": "Photoshop: mask subject cleanly -> duplicate background -> Path/Motion Blur 28px -> Screen/Lighten at 25-30% -> keep sharp foreground subject layer cleanly on top.",
+    "synergies": [
+      "vid-shutter-ghost",
+      "cam-flash-strobe",
+      "pho-edge-lightwrap"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Sharp flash-frozen subject with 25% trailing ambient light drag",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "shutter-ghost",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "pho-double-exp-ghost",
+    "code": "CMP-05",
+    "name": "DOUBLE EXP BLEND-IF GHOST",
+    "proTerm": "Crowd-Ception & Silhouette Double Exposure",
+    "teachBack": "Fuses a secondary crowd, cathedral, or neon texture directly inside dark shadows and silhouettes using Blend-If while protecting the hero face.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "blend-if",
+    "stackLayer": "pho-doubleexp",
+    "whenToUse": "WHIMSI-FEST / party carousel covers ('crowd-ception'), gothic album art, and surreal editorial spreads.",
+    "whenToSkip": "Mask the hero's face and eyes 100% clean so secondary texture only lives inside hair, jacket, and dark background shadows.",
+    "intensities": {
+      "subtle": "18% Screen ghosted crowd/light layer tucked strictly into dark jacket shadows.",
+      "standard": "Blend-If / Screen double exposure filling dark silhouettes with real party crowd or architecture while keeping face crisp.",
+      "harder": "Full surreal analog film-rewind double exposure unifying two real shoot frames seamlessly."
+    },
+    "recipe": "Photoshop: place second real shoot photo above hero -> Screen/Lighten 35% -> Blend-If split sliders (Alt-drag) so it appears only in darks/mids -> soft black mask over hero face.",
+    "synergies": [
+      "pho-blend-if",
+      "pho-stacked-hero",
+      "pho-env-whimsy"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Second real shoot frame glowing inside dark silhouettes (face clean)",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.12)",
+      "overlay": "blend-if"
+    }
+  },
+  {
+    "id": "pho-xerox-toner",
+    "code": "PHO-07",
+    "name": "XEROX TONER CRUSH",
+    "proTerm": "Photocopy High-Contrast Toner & Paper Fiber",
+    "teachBack": "Crushes a photo into stark photocopy blacks, gritty half-tone midtones, and authentic warm-gray copier paper texture.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "full-medium-texture",
+    "faceRisk": false,
+    "previewType": "engravings",
+    "stackLayer": "pho-xeroxtoner",
+    "whenToUse": "DIY punk flyers, underground zine inserts, merch screenprint prep, and raw tour posters.",
+    "whenToSkip": "Never crush faces into unidentifiable black blobs; tune Curves/Levels per portrait so eyes and cheekbones read strong.",
+    "intensities": {
+      "subtle": "Subtle monochrome contrast crunch + 15% real copier paper grain overlay.",
+      "standard": "Authentic Xerox copier look: B&W Gradient Map + steep midtone crunch + real scanned toner speckle at 30%.",
+      "harder": "Full 4th-generation bootleg flyer crush: stark bitmap grain, edge roller marks, and raw distressed paper border."
+    },
+    "recipe": "Photoshop: Black & White adjustment -> Levels/Curves steep contrast -> Filter Gallery Grain/Reticle subtle -> blend real scanned Xerox paper texture (Multiply 35%).",
+    "synergies": [
+      "txt-grunge-photocopy",
+      "pho-riso-halftone",
+      "vid-silver-gelatin"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Gritty black-and-white photocopy toner texture with crisp facial read",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(1) contrast(1.55) brightness(1.02)",
+      "overlay": "grain"
+    }
+  },
+  {
+    "id": "pho-cmyk-screenprint",
+    "code": "PHO-08",
+    "name": "4-COLOR CMYK SCREENPRINT",
+    "proTerm": "Offset CMYK Plate Registration & Halftone",
+    "teachBack": "Separates Cyan, Magenta, Yellow, and Key plates with subtle 1.5px press misregistration so digital art looks genuinely silkscreened.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-cmyk-plate",
+    "stackLayer": "pho-cmyk",
+    "whenToUse": "Merch graphics, gig posters, 0TP zine covers, and tactile street-art carousels.",
+    "whenToSkip": "Keep plate shift tiny (1 to 2px) on portraits so faces stay sharp and appealing, not blurry double-vision.",
+    "intensities": {
+      "subtle": "1px subtle Cyan/Magenta registration offset on outer background elements only.",
+      "standard": "4-channel CMYK screenprint shift (1.5px micro-misregister) + subtle ink-on-paper matte tooth.",
+      "harder": "Full vintage screenprint poster: halftone dot plates, visible edge crop marks, and tactile off-white paper stock."
+    },
+    "recipe": "Photoshop: convert copy to CMYK or split RGB channels -> nudge Cyan -1.5px X and Magenta +1.5px Y -> Multiply over subtle matte paper scan -> protect eyes on mask.",
+    "synergies": [
+      "pho-riso-halftone",
+      "txt-riso-headline",
+      "pho-halftone-duotone"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic 4-color press misregistration with subtle ink tooth",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.18)",
+      "overlay": "photo-cmyk-plate",
+      "label": "CMYK PRESS"
+    }
+  },
+  {
+    "id": "pho-halftone-duotone",
+    "code": "PHO-09",
+    "name": "HALFTONE DUOTONE POSTER",
+    "proTerm": "2-Ink Complementary Halftone Poster Pass",
+    "teachBack": "Maps shadows and highlights to two bold complementary inks (like Obsidian + Crimson or Plum + Verdigris) with crisp halftone dots.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "photo-halftone-duotone",
+    "stackLayer": "pho-duotone",
+    "whenToUse": "0TP story infographics, club night flyers, zine divider slides, and bold monochrome covers.",
+    "whenToSkip": "Avoid ugly yellow-tinted paper; use crisp cool ash or pitch-black ink pairings.",
+    "intensities": {
+      "subtle": "Clean 2-ink Gradient Map (Obsidian -> Bone Silver) with very fine 10% halftone tooth.",
+      "standard": "Bold complementary Duotone Gradient Map + 45-degree halftone screen blended at 35% Overlay.",
+      "harder": "Full underground punk poster duotone: stark oxblood/plum ink on cool ash with bold halftone shadow dots."
+    },
+    "recipe": "Photoshop: Gradient Map (Dark Ink -> Accent Mid -> Cool Highlight) -> add 45-deg halftone pattern layer at Soft Light 30% + real paper tooth.",
+    "synergies": [
+      "pho-riso-halftone",
+      "txt-halftone-dot",
+      "pho-ink-engravings"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Bold two-ink complementary duotone with crisp halftone dot screen",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(1) contrast(1.28) sepia(0.35) hue-rotate(-55deg) saturate(2.1)",
+      "overlay": "photo-halftone-duotone"
+    }
+  },
+  {
+    "id": "pho-chrome-layer",
+    "code": "CMP-06",
+    "name": "LIQUID CHROME OBJECT LAYER",
+    "proTerm": "High-Contrast Specular Metal Surface Pass",
+    "teachBack": "Turns graphic frames, logos, or isolated accessories into mirror-sharp liquid chrome with deep black reflection valleys and star glints.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop",
+      "Blender"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "chrome-type",
+    "stackLayer": "pho-chromeobj",
+    "whenToUse": "Y2K cyber-goth flyers, trading card borders, metallic accessories, and cover lockups.",
+    "whenToSkip": "Metal must have deep near-black reflection contrast against pure white speculars so it never looks like flat gray plastic.",
+    "intensities": {
+      "subtle": "Subtle silver metallic sheen on frame borders and hardware highlights.",
+      "standard": "Photoshop multi-peak Curves chrome mapping + sharp Bevel & Emboss contour + tiny specular glint kisses.",
+      "harder": "Full Y2K mirror-chrome emblem composited with color-matched environment reflection tint."
+    },
+    "recipe": "Photoshop: desaturate target layer -> apply W-shaped solarize Curves for dark/bright chrome bands -> Bevel & Emboss (Chisel Hard, Ring Double contour) -> crisp star glint.",
+    "synergies": [
+      "txt-liquid-chrome",
+      "vid-dctl-starglow",
+      "pho-mylar-wrap"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Mirror-sharp chrome reflection pass making objects read like real metal",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.32) saturate(0.75)",
+      "overlay": "chrome-type",
+      "label": "CHROME"
+    }
+  },
+  {
+    "id": "pho-mylar-wrap",
+    "code": "PHO-10",
+    "name": "MYLAR / PLASTIC WRAP",
+    "proTerm": "Real Holographic Mylar & Shrink-Wrap Sheen",
+    "teachBack": "Layers real photographed plastic-bag folds and prismatic mylar glare over poster edges while keeping the subject's face masked 100% clear.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": "full-medium-texture",
+    "faceRisk": true,
+    "previewType": "photo-mylar-wrap",
+    "stackLayer": "pho-mylar",
+    "whenToUse": "Editorial poster drops, vinyl/CD cover mockups, trading cards, and tactile zine carousels.",
+    "whenToSkip": "Always mask smoothly around the subject's face so creases never cut across eyes or skin.",
+    "intensities": {
+      "subtle": "15% Screen subtle diagonal glossy sleeve sheen strictly on outer corners.",
+      "standard": "Real photographed mylar/shrink-wrap texture at 28% Screen with clean feathered face mask.",
+      "harder": "Full iridescent holographic foil-bag wrap catching cyan/magenta specular ridges across poster borders."
+    },
+    "recipe": "Photoshop: place real scanned/photographed plastic-wrap texture on black -> Screen 25-35% -> Levels crush blacks to pure 0 -> paint soft black mask over face.",
+    "synergies": [
+      "pho-shrink-wrap",
+      "pho-chrome-layer",
+      "pho-contact-sprocket"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Glossy iridescent plastic wrap folds masked cleanly off the face",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-mylar-wrap"
+    }
+  },
+  {
+    "id": "pho-scanner-drag",
+    "code": "PHO-11",
+    "name": "SCANNER-BED DRAG SMEAR",
+    "proTerm": "Flatbed Optical Scanner Motion Distortion",
+    "teachBack": "Creates organic horizontal flatbed-scanner drag streaks and tiny RGB bar splits along print edges for authentic analog zine texture.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "photo-scanner-smear",
+    "stackLayer": "pho-scanner",
+    "whenToUse": "Experimental album covers, punk/hyperpop zines, typography posters, and carousel transitions.",
+    "whenToSkip": "Keep the primary face intact; apply drag streaks to typography, clothing edges, or background margins.",
+    "intensities": {
+      "subtle": "Subtle 12px horizontal stretch strictly on background lights and outer typography.",
+      "standard": "Flatbed scanner drag smear across side edges and outfit trails with faint RGB scan-bar separation.",
+      "harder": "Full surreal stretched scan-bed poster merging sharp portrait center with liquid horizontal smears."
+    },
+    "recipe": "Photoshop: duplicate layer -> Wave / Motion Smear / Liquify drag horizontally along selected strips -> add tiny 1px RGB horizontal shift -> mask face crisp.",
+    "synergies": [
+      "vid-dctl-pixelsort",
+      "pho-xerox-toner",
+      "pho-torn-collage"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Flatbed optical scanner drag streaks pulling edges into motion",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-scanner-smear"
+    }
+  },
+  {
+    "id": "pho-contact-sprocket",
+    "code": "PHO-12",
+    "name": "CONTACT SHEET SPROCKETS",
+    "proTerm": "Authentic 35mm Film Border & Frame Numbers",
+    "teachBack": "Frames hero selects inside a real darkroom 35mm negative strip with crisp sprocket holes and Kodak/Ilford edge frame markings.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "HyperFrames"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-sprocket",
+    "stackLayer": "pho-sprocket",
+    "whenToUse": "Photo dump carousels, BTS film recaps, darkroom B&W drops, and gallery contact proofs.",
+    "whenToSkip": "Use crisp high-res real sprocket border scans, never blurry stretched low-res clipart.",
+    "intensities": {
+      "subtle": "Subtle dark 35mm rebate edge frame with tiny amber frame number (`24A`).",
+      "standard": "Full 35mm sprocket-hole film border + authentic edge numbers framing a crisp graded select.",
+      "harder": "Multi-frame darkroom contact strip showing 3 consecutive poses with wax-pencil select circle."
+    },
+    "recipe": "Photoshop: composite real high-res 35mm film rebate scan (Lighten/Screen for edge numbers, Multiply for black rebate) keeping 1440x1920 IG 3:4 proportions intact.",
+    "synergies": [
+      "pho-portra-skin",
+      "vid-silver-gelatin",
+      "txt-film-countdown"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic 35mm negative sprocket borders and darkroom markings",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-sprocket",
+      "label": "35MM · 24A"
+    }
+  },
+  {
+    "id": "pho-polaroid-lift",
+    "code": "PHO-13",
+    "name": "POLAROID EMULSION BORDER",
+    "proTerm": "Instant Film White Border & Soft Edge Lift",
+    "teachBack": "Mounts an intimate still inside a realistic textured Polaroid border with subtle off-white paper tone and gentle cast shadow.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-polaroid",
+    "stackLayer": "pho-polaroid",
+    "whenToUse": "Scrapbook carousels, candid friend drops, backstage portraits, and multi-photo collage layouts.",
+    "whenToSkip": "Avoid stark digital #FFFFFF rectangles; use subtly warm textured matte paper with real inner lip shadow.",
+    "intensities": {
+      "subtle": "Clean matte instant-film border framing a candid still.",
+      "standard": "Authentic Polaroid frame (subtle inner bevel shadow + off-white cardstock tooth) ready for handwritten note.",
+      "harder": "Organic emulsion-lift peeled corners mounted over dark velvet or scanned wood tabletop."
+    },
+    "recipe": "Photoshop: build 1:1 photo window inside textured #EFE7DA matte cardstock frame (wider bottom chin), add 1px inner photo lip shadow + soft outer contact shadow.",
+    "synergies": [
+      "txt-polaroid-marker",
+      "pho-portra-skin",
+      "pho-torn-collage"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tactile Polaroid instant-film frame with realistic cardstock tooth",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-polaroid",
+      "label": "SX-70"
+    }
+  },
+  {
+    "id": "pho-torn-collage",
+    "code": "PHO-14",
+    "name": "TORN MAGAZINE COLLAGE",
+    "proTerm": "Ripped Paper Edge Mask & Layered Editorial Seam",
+    "teachBack": "Separates two photos or carousel slides with an authentic white-fiber torn magazine edge so seamless carousels feel hand-assembled.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-torn-collage",
+    "stackLayer": "pho-torn",
+    "whenToUse": "Seamless IG 3:4 carousels, zine spreads, mixed-media hero stacks, and concert flyers.",
+    "whenToSkip": "Keep paper-rip masks organic and varied (never repeat the exact same rip stencil twice in one carousel).",
+    "intensities": {
+      "subtle": "Subtle rough-deckled paper edge framing an inset candid shot.",
+      "standard": "Authentic ripped-paper white fiber edge + subtle 4px drop shadow bridging two seamless carousel slides.",
+      "harder": "Full layered magazine spread combining 3 real shoot stills with torn edges and masking-tape anchors."
+    },
+    "recipe": "Photoshop: mask layer using real scanned torn-paper alpha, duplicate mask shifted 2px with matte white paper fill for visible torn fiber edge + tight Multiply drop shadow.",
+    "synergies": [
+      "vid-paper-rip",
+      "pho-carousel-panorama",
+      "txt-zine-tape"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hand-torn white-fiber magazine edge bridging layered stills",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-torn-collage"
+    }
+  },
+  {
+    "id": "pho-edge-fringe-pull",
+    "code": "CMP-07",
+    "name": "CHROMATIC EDGE FRINGE",
+    "proTerm": "Restrained Vintage Lens RGB Corner Split",
+    "teachBack": "Pulls Red and Blue channels gently apart strictly toward the outer 20% corners so stills gain vintage glass character while center faces stay razor crisp.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop",
+      "Resolve"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "prism",
+    "stackLayer": "pho-chfringe",
+    "whenToUse": "Nightlife flash stills, Y2K digicam looks, dreamy concert frames, and cyber-goth portraits.",
+    "whenToSkip": "Never split channels across the center face; always use a radial mask so eyes stay 100% tack-sharp.",
+    "intensities": {
+      "subtle": "Tiny 1.5px vintage lens color fringe strictly at outer frame edges.",
+      "standard": "2.5px radial Red/Cyan lens aberration masked 0% on the center subject for authentic vintage glass feel.",
+      "harder": "Bold 4px psychedelic prism edge pull paired with star-glow practicals on outer lights."
+    },
+    "recipe": "Photoshop / Resolve: Lens Correction / PrismBlur with radial Vignette protection keeping center 60% zero-aberration and outer corners gently split.",
+    "synergies": [
+      "vid-dctl-prism",
+      "pho-vignette-tunnel",
+      "pho-cinestill-800t"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Vintage optical RGB edge fringe keeping center subject tack-sharp",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "prism"
+    }
+  },
+  {
+    "id": "pho-vignette-tunnel",
+    "code": "COR-12",
+    "name": "VIGNETTE FOCUS TUNNEL",
+    "proTerm": "Soft Optical Off-Center Subject Vignette",
+    "teachBack": "Gently darkens distracting bright corners and peripheral crowd clutter around the subject's position so the eye locks straight onto their face.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "Lightroom"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-vignette-tunnel",
+    "stackLayer": "pho-vigtunnel",
+    "whenToUse": "Busy club rooms, bright exit signs in corners, and wide portraits needing stronger focal pull.",
+    "whenToSkip": "Keep mobile vignettes restrained and feathered (never harsh black oval portholes that choke the room).",
+    "intensities": {
+      "subtle": "Gentle -0.35 EV feathered corner drop centered directly on the subject.",
+      "standard": "Off-center optical vignette (-0.7 EV soft feather) subtly taming bright edges while keeping room readable on phones.",
+      "harder": "Dramatic spotlight focus tunnel (-1.1 EV perimeter) for theatrical gothic hero stills."
+    },
+    "recipe": "Resolve / Photoshop: oval Power Window / Radial Gradient centered on subject (not frame center), 65% feather, invert and lower Gamma/Exposure cleanly.",
+    "synergies": [
+      "pho-direct-flash-falloff",
+      "pho-dehaze-smoke",
+      "vid-tungsten-2383"
+    ],
+    "intent": "grade",
+    "visualDemo": "Soft off-center optical vignette guiding eyes straight to hero",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-vignette-tunnel"
+    }
+  },
+  {
+    "id": "pho-dehaze-smoke",
+    "code": "COR-13",
+    "name": "DEHAZE CROWD SMOKE",
+    "proTerm": "Targeted Club-Fog & Backlight Haze Contrast Rescue",
+    "teachBack": "Cuts through thick venue fog-machine wash and lens flare haze to bring back crisp black contrast and clean facial definition.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Photoshop",
+      "Lightroom"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "gen6-colorslice",
+    "stackLayer": "pho-dehaze",
+    "whenToUse": "Smoky concert halls, backlit stage fog washing out performers, and hazy flash shots.",
+    "whenToSkip": "Don't crank global Dehaze past +35 (it turns shadows crunchy neon blue); feather it subtly and protect stage atmosphere.",
+    "intensities": {
+      "subtle": "Gentle +12 Dehaze + soft black-point anchor restoring face contrast while keeping stage beams.",
+      "standard": "Targeted +22 Dehaze + Clarity +10 on performer mask so the singer cuts cleanly through thick fog.",
+      "harder": "Heavy rescue pass combining Dehaze + Subtractive Shadow Density + Chroma NR on thick backlit smoke."
+    },
+    "recipe": "Resolve / Camera Raw: local radial mask over washed performer -> Dehaze +18 to +28, pull Shadow Toe cleanly, check saturation so reds don't spike.",
+    "synergies": [
+      "pho-dng-recovery",
+      "vid-subtractive-shadow",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "fix",
+    "visualDemo": "Restoring crisp facial contrast through thick venue stage smoke",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "contrast(0.76) brightness(1.14) saturate(0.8)",
+      "afterFilter": "contrast(1.18) saturate(1.1)"
+    }
+  },
+  {
+    "id": "pho-sweat-shine-tame",
+    "code": "RET-07",
+    "name": "SPECULAR SWEAT / OIL TAME",
+    "proTerm": "Hotspot Highlight Tame (Darken-Mode Skin Tone)",
+    "teachBack": "Tones down distracting white flash hotspots on foreheads, noses, and cheekbones using sampled skin tone in Darken mode so skin looks natural, not greasy.",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "freq-sep",
+    "stackLayer": "pho-sweat",
+    "whenToUse": "Direct-flash club portraits, sweaty live-band stage close-ups, and humid outdoor summer shoots.",
+    "whenToSkip": "Never erase 100% of specular highlight or faces look flat and dead; dial opacity to 35-55% so natural glow remains.",
+    "intensities": {
+      "subtle": "Soft 30% Darken-mode brush pass toning down a single hot nose/forehead reflection.",
+      "standard": "Sampled adjacent skin tone brushed in Darken mode (40% opacity) + tiny Low-freq texture restore on hotspots.",
+      "harder": "Full club-flash rescue: specular shine tame + gentle highlight recovery + pore-safe frequency blend."
+    },
+    "recipe": "Photoshop: new layer set to Darken -> Eyedropper clean matte skin next to hotspot -> soft brush 15% flow gently taps down glaring white shine -> dial layer opacity to 40-55%.",
+    "synergies": [
+      "pho-freq-sep-pro",
+      "pho-direct-flash-falloff",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "fix",
+    "visualDemo": "Taming harsh flash hotspots while keeping natural skin glow",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "brightness(1.16) contrast(1.14)",
+      "afterFilter": "brightness(1.0) contrast(1.08)",
+      "overlay": "freq-sep"
+    }
+  },
+  {
+    "id": "pho-eyeglass-glare",
+    "code": "RET-08",
+    "name": "EYEGLASS GLARE REMOVAL",
+    "proTerm": "Manual Lens-Reflection Cleanup (Zero AI)",
+    "teachBack": "Reduces harsh green/white flash reflections inside eyeglasses using manual Blend/Clone/Hue passes so both eyes stay clear and expressive.",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "photo-glare-fix",
+    "stackLayer": "pho-glare",
+    "whenToUse": "Flash portraits of people wearing glasses where green anti-reflective glare hides their eyes.",
+    "whenToSkip": "NEVER use Adobe Generative Fill/AI to invent fake eyes; only use real pixels from the subject's own eye or adjacent burst frame.",
+    "intensities": {
+      "subtle": "Desaturate & darken green anti-reflective tint inside lens perimeter cleanly.",
+      "standard": "Targeted lens mask neutralizing green/cyan cast + pulling specular glare down + subtle iris clarity restore.",
+      "harder": "Clean twin-frame eye swap from an adjacent glare-free burst shot (100% real pixels, zero AI)."
+    },
+    "recipe": "Photoshop: Pen/Lasso strictly inside eyeglass rim -> Hue/Sat neutralize green cast -> Darken-mode brush & manual Clone Stamp from clean eye edge (zero Adobe AI).",
+    "synergies": [
+      "pho-ring-flash-catch",
+      "pho-sweat-shine-tame",
+      "pho-freq-sep-pro"
+    ],
+    "intent": "fix",
+    "visualDemo": "Cleaning green flash glare off eyeglasses using 100% real pixels",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-glare-fix",
+      "label": "LENS CLEAR"
+    }
+  },
+  {
+    "id": "pho-clutter-patch",
+    "code": "RET-09",
+    "name": "MANUAL CLUTTER PATCH",
+    "proTerm": "Zero-AI Patch Tool & Clone Stamp Distraction Clean",
+    "teachBack": "Removes exit signs, trash cans, stray cords, and photobombers cleanly using classic manual Photoshop Patch and Clone Stamp (zero Adobe AI).",
+    "realm": "photo",
+    "school": "Retouching",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cleanup",
+    "stackLayer": "pho-patch",
+    "whenToUse": "Every client hero still and cover shot with an ugly red exit sign, cup, or cord ruining the background.",
+    "whenToSkip": "STRICT RULE: never click Adobe Generative Fill or AI Remove; use manual Content-Aware-free Patch Tool and Clone Stamp only.",
+    "intensities": {
+      "subtle": "Quick Spot/Clone tap removing a bright wall outlet or drink cup.",
+      "standard": "Manual Patch Tool (Normal, Diffusion 4) + Clone Stamp (Aligned) with matched grain erasing background clutter.",
+      "harder": "Full manual architectural wall rebuild using Perspective Clone Stamp + matched lighting gradient."
+    },
+    "recipe": "Photoshop: new blank layer -> Clone Stamp (Current & Below, 85% Hardness) and classic Patch Tool sourcing real adjacent wall/floor texture -> zero Adobe AI features.",
+    "synergies": [
+      "pho-flyaway-clean",
+      "vfx-object-cleanup",
+      "pho-vignette-tunnel"
+    ],
+    "intent": "fix",
+    "visualDemo": "Manual Clone & Patch cleanup removing clutter with zero Adobe AI",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cleanup"
+    }
+  },
+  {
+    "id": "pho-carousel-panorama",
+    "code": "PHO-15",
+    "name": "SEAMLESS 3:4 CAROUSEL",
+    "proTerm": "Multi-Slide 1440x1920 Seamless IG Panorama Split",
+    "teachBack": "Builds an ultra-wide multi-slide canvas (Nx1440 x 1920) where hero poses, props, and torn textures bridge seamlessly across swipe seams.",
+    "realm": "photo",
+    "school": "Print & Zine",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-carousel-split",
+    "stackLayer": "pho-carousel",
+    "whenToUse": "Every @vamppsych and 0FF THE PRINT Instagram drop (locked 1440x1920 3:4 seamless format).",
+    "whenToSkip": "Never slice a human face down the middle of a swipe seam; keep faces centered inside individual 1440px panels and bridge with arms, props, or graphics.",
+    "intensities": {
+      "subtle": "2-slide seamless wide hero panorama (2880x1920 sliced to two 1440x1920 JPGs).",
+      "standard": "5-to-8 slide continuous 1440x1920 carousel with purposeful bridging elements and fresh style every drop.",
+      "harder": "Full 10-slide seamless zine experience with varied hero scales, bridging cutouts, and crisp final cover crop."
+    },
+    "recipe": "Photoshop: create canvas (N*1440) x 1920px, drop vertical Guides every 1440px, bridge seams with props/cutouts (never faces), Slice From Guides -> Export 1440x1920 sRGB JPG.",
+    "synergies": [
+      "pho-stacked-hero",
+      "pho-torn-collage",
+      "pho-edge-lightwrap"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Continuous 1440x1920 multi-slide panorama built for seamless swipes",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-carousel-split"
+    }
+  },
+  {
+    "id": "pho-contact-shadow",
+    "code": "CMP-08",
+    "name": "CONTACT SHADOW GROUND",
+    "proTerm": "Dual-Layer Ambient Occlusion + Directional Ground Shadow",
+    "teachBack": "Anchors composited cutouts, props, or 3D assets to the floor with a tight pitch-dark contact crease plus a soft directional cast shadow.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-contact-shadow",
+    "stackLayer": "pho-contactsh",
+    "whenToUse": "Multi-person composites, asset-into-photo edits, sneaker/prop cutouts, and 3-pose hero stacks.",
+    "whenToSkip": "Never drop one blurry gray oval under boots; real shadows need a razor-tight dark occlusion rim right where sole meets floor.",
+    "intensities": {
+      "subtle": "Tight 4px dark ambient-occlusion line directly under shoes/prop base.",
+      "standard": "2-pass Multiply shadow: tight dark occlusion crease at contact point + soft elongated directional shadow matching room key.",
+      "harder": "Full grounded composite pass: contact occlusion + directional cast shadow + subtle floor bounce tint on shoe rims."
+    },
+    "recipe": "Photoshop: Layer 1 (Multiply, soft dark brush 3-5px directly under sole/base) + Layer 2 (Multiply, wider blurred shadow matching key-light angle, opacity 35-50%).",
+    "synergies": [
+      "pho-stacked-hero",
+      "pho-edge-lightwrap",
+      "pho-relight-rim"
+    ],
+    "intent": "fix",
+    "visualDemo": "Two-pass contact occlusion grounding cutouts realistically to floor",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-contact-shadow",
+      "label": "GROUND LOCK"
+    }
+  },
+  {
+    "id": "pho-relight-rim",
+    "code": "CMP-09",
+    "name": "COLOR-MATCHED RELIGHT RIM",
+    "proTerm": "Directional Environment Rim-Light & Spill Paint",
+    "teachBack": "Paints directional neon, tungsten, or sunlight rim highlights onto a keyed subject's shoulders and hair so they melt 100% into a new scene.",
+    "realm": "photo",
+    "school": "Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-relight-rim",
+    "stackLayer": "pho-relightrim",
+    "whenToUse": "Keyed-out subjects dropped into new backgrounds, asset-into-photo composites, and dramatic club covers.",
+    "whenToSkip": "Match the exact hue and direction of the background's real light source; never draw thick glowing cartoon outlines.",
+    "intensities": {
+      "subtle": "Subtle 15% Screen warm/cool rim kiss strictly along shoulder edge facing background light.",
+      "standard": "Clipped Curves exposure match + directional Screen/Linear Dodge rim-light spill along hair and jacket edge.",
+      "harder": "Full multi-source relight: shadow-side cool fill + bright key-side neon rim + subtle foreground lens flare wrap."
+    },
+    "recipe": "Photoshop: clip Curves layer to subject matching background ambient -> new clipped layer (Screen / Linear Dodge) -> sample background light hue -> paint feathered 2-6px rim strictly on lit edges.",
+    "synergies": [
+      "pho-edge-lightwrap",
+      "pho-contact-shadow",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Directional environment rim-light fusing keyed subjects into the room",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-relight-rim",
+      "useSubjectCutout": true
+    }
   }
 ]
