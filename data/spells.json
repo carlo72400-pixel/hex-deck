@@ -2833,7 +2833,7 @@
       "mode": "wipe",
       "overlay": "curved-warp",
       "useSubjectCutout": true,
-      "label": "NIGHT SHIFT · VAMPPSYCH"
+      "label": "NIGHT SHIFT \u00b7 VAMPPSYCH"
     },
     "whenToUse": "Wrapping titles around heads like halos, matching wide 20mm/fisheye distortion, or framing carousel covers.",
     "whenToSkip": "Keep letter spacing wide enough on tight curves so letters never collide or become unreadable on phones.",
@@ -3766,7 +3766,7 @@
       "mode": "wipe",
       "afterFilter": "grayscale(0.82) contrast(1.28) brightness(0.88)",
       "overlay": "film-grotesk",
-      "label": "[vamppsych] · 3:14 AM"
+      "label": "[vamppsych] \u00b7 3:14 AM"
     },
     "conflictGroup": null,
     "stackLayer": "fx-sty-adult-swim"
@@ -4040,7 +4040,7 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.16) saturate(0.82) brightness(0.92)",
       "overlay": "serif-cinema",
-      "label": "A24 · ACT I"
+      "label": "A24 \u00b7 ACT I"
     },
     "conflictGroup": null,
     "stackLayer": "fx-sty-a24-slowburn"
@@ -5774,7 +5774,7 @@
     "whenToSkip": "Keep strictly in outer safe margins with crisp mono pixel type; never clutter the middle of the frame.",
     "intensities": {
       "subtle": "Tiny bottom-left `DEC 14 2026` mono date readout at 70% opacity.",
-      "standard": "Authentic VCR `PLAY ►` top-left + date/timecode bottom-right in crisp VCR OSD Mono with 1px shadow.",
+      "standard": "Authentic VCR `PLAY \u25ba` top-left + date/timecode bottom-right in crisp VCR OSD Mono with 1px shadow.",
       "harder": "Full camcorder viewfinder HUD with tape speed `SP`, battery icon, and subtle phosphor edge bleed."
     },
     "recipe": "Resolve Fusion / HyperFrames: place VCR OSD Mono / DepartureMono at 5% outer margin, add 1px black drop shadow + 0.4px horizontal blur to match tape softness.",
@@ -6755,7 +6755,7 @@
     "whenToSkip": "Always double-check real Japanese katakana spelling (never random gibberish characters) and keep strictly on the outer 6% rail.",
     "intensities": {
       "subtle": "Subtle vertical issue code (`0TP // 04`) running along left frame edge.",
-      "standard": "Crisp vertical katakana + numeral rail (`ヴァンプ // 01`) anchored cleanly to the left margin.",
+      "standard": "Crisp vertical katakana + numeral rail (`\u30f4\u30a1\u30f3\u30d7 // 01`) anchored cleanly to the left margin.",
       "harder": "Full Japanese magazine poster spine: vertical katakana title rail + micro barcode/issue stamp."
     },
     "recipe": "Photoshop / HyperFrames: `writing-mode: vertical-rl` on outer 5% safe edge, crisp Noto Sans JP Bold or mono numerals, 1px dark shadow for contrast.",
@@ -6769,7 +6769,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "type-katakana-bar",
-      "label": "ヴァンプ 01"
+      "label": "\u30f4\u30a1\u30f3\u30d7 01"
     }
   },
   {
@@ -6811,7 +6811,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "curved-warp",
-      "label": "SANCTUARY · VAMP"
+      "label": "SANCTUARY \u00b7 VAMP"
     }
   },
   {
@@ -6853,7 +6853,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "type-ribbon-wave",
-      "label": "DREAM FLOW · VAMP"
+      "label": "DREAM FLOW \u00b7 VAMP"
     }
   },
   {
@@ -6984,7 +6984,7 @@
     "code": "TYP-41",
     "name": "FILM-LEADER COUNTDOWN",
     "proTerm": "35mm Academy Leader Reticle & Corner Numeral",
-    "teachBack": "Frames an authentic 35mm optical leader crosshair and sharp numeral (`3 · 2 · 1`) for cinema openers and archival reel bumpers.",
+    "teachBack": "Frames an authentic 35mm optical leader crosshair and sharp numeral (`3 \u00b7 2 \u00b7 1`) for cinema openers and archival reel bumpers.",
     "realm": "text",
     "school": "Title FX",
     "rarity": "common",
@@ -7041,7 +7041,7 @@
     "whenToUse": "Polaroid photo carousels, nostalgic friend dumps, behind-the-scenes scrapbooks, and tour diaries.",
     "whenToSkip": "Always place strictly inside the paper border margin, never scribbled across a photo's face.",
     "intensities": {
-      "subtle": "Minimal italicized date and city (`dec 14 · sa`) centered cleanly on bottom margin.",
+      "subtle": "Minimal italicized date and city (`dec 14 \u00b7 sa`) centered cleanly on bottom margin.",
       "standard": "Intimate marker-pen note set inside a real Polaroid bottom border with slight ink-bleed softness.",
       "harder": "Real scanned Gio Sharpie handwriting scanned at 600dpi and Multiply-blended onto print margins."
     },
@@ -7056,7 +7056,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "type-polaroid-scribble",
-      "label": "dec 14 · late night"
+      "label": "dec 14 \u00b7 late night"
     }
   },
   {
@@ -8012,7 +8012,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "photo-sprocket",
-      "label": "35MM · 24A"
+      "label": "35MM \u00b7 24A"
     }
   },
   {
@@ -8685,7 +8685,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "cam-dutch",
-      "label": "15° CANT"
+      "label": "15\u00b0 CANT"
     }
   },
   {
@@ -8845,7 +8845,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "cam-orbit",
-      "label": "180° ORBIT"
+      "label": "180\u00b0 ORBIT"
     }
   },
   {
@@ -9285,7 +9285,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "cam-shutter-bar",
-      "label": "180° · 1/48S"
+      "label": "180\u00b0 \u00b7 1/48S"
     }
   },
   {
@@ -9326,7 +9326,7 @@
       "mode": "wipe",
       "afterFilter": "contrast(1.14)",
       "overlay": "cam-shutter-bar",
-      "label": "90° · CRISP"
+      "label": "90\u00b0 \u00b7 CRISP"
     }
   },
   {
@@ -11944,7 +11944,7 @@
     "previewSpec": {
       "mode": "wipe",
       "overlay": "td-turntable",
-      "label": "360° LOOP"
+      "label": "360\u00b0 LOOP"
     }
   },
   {
@@ -12747,9 +12747,9 @@
     "whenToUse": "WHIMSI-FEST, creepy-cute drops, jirai/gyaru edits, and @vamppsych carousels (Gio 12/6 lock).",
     "whenToSkip": "Skip on serious documentary posts, client invoices, or corporate/employer pages.",
     "intensities": {
-      "subtle": "Single sparkle tail (`✧˖°.` or `⋆.˚ ☾⭒.˚`) next to a 5-word line",
-      "standard": "Wing/star frame (`˚₊‧꒰ა ☆ ໒꒱ ‧₊˚`) + clean lowercase line + `⋆˙⟡♡`",
-      "harder": "Full two-line cute-goth Unicode shrine (`‧₊˚🖇️✩ ₊˚🎧⊹♡` + moon/bat wings)"
+      "subtle": "Single sparkle tail (`\u2727\u02d6\u00b0.` or `\u22c6.\u02da \u263e\u2b52.\u02da`) next to a 5-word line",
+      "standard": "Wing/star frame (`\u02da\u208a\u2027\ua4b0\u10d0 \u2606 \u0ed2\ua4b1 \u2027\u208a\u02da`) + clean lowercase line + `\u22c6\u02d9\u27e1\u2661`",
+      "harder": "Full two-line cute-goth Unicode shrine (`\u2027\u208a\u02da\ud83d\udd87\ufe0f\u2729 \u208a\u02da\ud83c\udfa7\u22b9\u2661` + moon/bat wings)"
     },
     "recipe": "Keep the actual words <= 10 words, lowercase, zero corporate hype, zero semicolons. Frame the top/bottom or flanks with authentic emojicombos.com/cute Unicode combos matching the night's palette.",
     "synergies": [
@@ -12766,7 +12766,7 @@
       "beforeTag": "PLAIN CAPTION",
       "beforeText": "Had such a fun night taking photos at Whimsi-Fest!",
       "afterTag": "CUTE GOTH COMBOS",
-      "afterText": "˚₊‧꒰ა ☆ ໒꒱ ‧₊˚\nwhimsi-fest till 2am ‧₊˚🖇️✩ ₊˚🎧⊹♡",
+      "afterText": "\u02da\u208a\u2027\ua4b0\u10d0 \u2606 \u0ed2\ua4b1 \u2027\u208a\u02da\nwhimsi-fest till 2am \u2027\u208a\u02da\ud83d\udd87\ufe0f\u2729 \u208a\u02da\ud83c\udfa7\u22b9\u2661",
       "afterStyle": "cute-goth"
     }
   },
@@ -12812,7 +12812,7 @@
       "beforeTag": "OVER-EXPLAINED",
       "beforeText": "Swipe through to see all the crazy moments we captured from this unforgettable night!",
       "afterTag": "DEADPAN 1-LINER",
-      "afterText": "nobody went home on time 🥀",
+      "afterText": "nobody went home on time \ud83e\udd40",
       "afterStyle": "minimal"
     }
   },
@@ -12839,9 +12839,9 @@
     "whenToUse": "Akihabara mag carousels, digicam cyber-pop cuts, jirai/gyaru fits, and YORUNE drops.",
     "whenToSkip": "Skip on gritty punk/metal nights or formal film-society posts.",
     "intensities": {
-      "subtle": "One clean kaomoji sign-off (`( ˘͈ ᵕ ˘͈♡)` or `(¬_¬\")`)",
+      "subtle": "One clean kaomoji sign-off (`( \u02d8\u0348 \u1d55 \u02d8\u0348\u2661)` or `(\u00ac_\u00ac\")`)",
       "standard": "Ribbon/bow kaomoji header + short lowercase line + star divider",
-      "harder": "Full Heisei blog micro-box (`☆.｡.:*` + jirai ribbons + tiny katakana mood tag)"
+      "harder": "Full Heisei blog micro-box (`\u2606.\uff61.:*` + jirai ribbons + tiny katakana mood tag)"
     },
     "recipe": "Pair 1 authentic Japanese kaomoji with a crisp 4-to-8 word line. Keep spacing airy so it reads clean on an S25 Ultra screen without wrapping awkwardly.",
     "synergies": [
@@ -12858,7 +12858,7 @@
       "beforeTag": "GENERIC Y2K",
       "beforeText": "Serving Y2K Tokyo vibes in this new photoshoot!!",
       "afterTag": "JIRAI KAOMOJI",
-      "afterText": "☆.｡.:* digicam flash only ( ˶ˆᗜˆ˵ ) 🎀\nissue 04 out now",
+      "afterText": "\u2606.\uff61.:* digicam flash only ( \u02f6\u02c6\u15dc\u02c6\u02f5 ) \ud83c\udf80\nissue 04 out now",
       "afterStyle": "cute-goth"
     }
   },
@@ -12904,7 +12904,7 @@
       "beforeTag": "EXPLAINING THE SONG",
       "beforeText": "Listening to this amazing underground song on repeat all week!!",
       "afterTag": "LYRIC FRAGMENT",
-      "afterText": "lights off in the back room ⋆.˚ ☾⭒.˚",
+      "afterText": "lights off in the back room \u22c6.\u02da \u263e\u2b52.\u02da",
       "afterStyle": "opium"
     }
   },
@@ -13043,7 +13043,7 @@
       "beforeTag": "WORDY RECAP",
       "beforeText": "What an incredible evening celebrating local film in San Antonio on December 13th!",
       "afterTag": "ARCHIVE STAMP",
-      "afterText": "alamo film society\n12.13.26 · san antonio",
+      "afterText": "alamo film society\n12.13.26 \u00b7 san antonio",
       "afterStyle": "minimal"
     }
   },
@@ -13089,7 +13089,7 @@
       "beforeTag": "INSPIRATIONAL QUOTE",
       "beforeText": "Never give up on your dreams even when the nights get dark! Keep grinding!",
       "afterTag": "2AM CONFESSIONAL",
-      "afterText": "edited till the sun came up again. worth it i think ☾",
+      "afterText": "edited till the sun came up again. worth it i think \u263e",
       "afterStyle": "minimal"
     }
   },
@@ -13135,7 +13135,7 @@
       "beforeTag": "HASHTAG SPAM",
       "beforeText": "Shoutout to everyone! #filmmaker #sanantonio #nightlife #photography #viral #fyp",
       "afterTag": "CLEAN CREDIT TAG",
-      "afterText": "502 bar · 11.28\nw/ @502bar @0fftheprint",
+      "afterText": "502 bar \u00b7 11.28\nw/ @502bar @0fftheprint",
       "afterStyle": "minimal"
     }
   },
@@ -13166,7 +13166,7 @@
       "standard": "3 sharp words with double meaning (syllepsis)",
       "harder": "3 words + one tiny date stamp (`friday.`) underneath"
     },
-    "recipe": "Write 10 three-word options. Cut every cliché ('coming soon', 'stay tuned'). Keep the one that makes a picture form in your head.",
+    "recipe": "Write 10 three-word options. Cut every clich\u00e9 ('coming soon', 'stay tuned'). Keep the one that makes a picture form in your head.",
     "synergies": [
       "wrd-cartify-opium",
       "wrd-cute-goth-combos",
@@ -13225,7 +13225,7 @@
       "plate": "wall",
       "overlay": "words-diff",
       "beforeTag": "BRAND MEME",
-      "beforeText": "POV: When the weekend vibes hit different am I right guys?! 😂🔥",
+      "beforeText": "POV: When the weekend vibes hit different am I right guys?! \ud83d\ude02\ud83d\udd25",
       "afterTag": "BRAINROT GAG",
       "afterText": "locked in on 12fps and a monster zero",
       "afterStyle": "comedy"
@@ -13345,7 +13345,7 @@
     "previewType": "words-diff",
     "stackLayer": "words-caption",
     "whenToUse": "Personal @vamppsych captions, ROOMS comedy lines, or playful BTS drops where it fits naturally.",
-    "whenToSkip": "Never force it or turn it into a tourist cliché. Use only when it lands cleanly.",
+    "whenToSkip": "Never force it or turn it into a tourist clich\u00e9. Use only when it lands cleanly.",
     "intensities": {
       "subtle": "One casual Tagalog tag (`grabe`, `tara`, `sige`) tucked inside an English line",
       "standard": "Dry code-switch punchline that reads natural to both crowds",
@@ -13758,7 +13758,7 @@
     "previewType": "words-diff",
     "stackLayer": "words-dm",
     "whenToUse": "FilmFreeway submissions, press kits, 0fftheprint.com/portfolio doors, and employer bios.",
-    "whenToSkip": "Skip Spotify stats or generic student clichés (Gio 12/1 lesson).",
+    "whenToSkip": "Skip Spotify stats or generic student clich\u00e9s (Gio 12/1 lesson).",
     "intensities": {
       "subtle": "2-sentence micro-bio (40 words) for festival programs",
       "standard": "3-sentence EPK bio (75 words): base, craft/credits, visual register",
@@ -14333,7 +14333,7 @@
       "beforeTag": "STOCK LOOP",
       "beforeCue": "Generic royalty-free trap beat (flat 120 BPM)",
       "afterTag": "OPIUM RAGE",
-      "afterCue": "Ken Carson / Carti 808 saw-drop · RoFormer stem",
+      "afterCue": "Ken Carson / Carti 808 saw-drop \u00b7 RoFormer stem",
       "bpm": "152 BPM",
       "waveStyle": "opium",
       "eqBars": [
@@ -14394,7 +14394,7 @@
       "beforeTag": "FLAT BED",
       "beforeCue": "Slow generic lo-fi hip-hop instrumental",
       "afterTag": "2HOLLIS FLEX",
-      "afterCue": "2hollis electro-rap pulse · synth tension -> slam",
+      "afterCue": "2hollis electro-rap pulse \u00b7 synth tension -> slam",
       "bpm": "138 BPM",
       "waveStyle": "cyber",
       "eqBars": [
@@ -14638,7 +14638,7 @@
       "beforeTag": "GENERIC SEARCH",
       "beforeCue": "Top TikTok viral audio everyone already overused",
       "afterTag": "VAMP WORLD",
-      "afterCue": "Fresh Vamp World crate cut · Primary A vs Alt B",
+      "afterCue": "Fresh Vamp World crate cut \u00b7 Primary A vs Alt B",
       "bpm": "140 BPM",
       "waveStyle": "opium",
       "eqBars": [
@@ -14699,7 +14699,7 @@
       "beforeTag": "SOFT STRINGS",
       "beforeCue": "Sleepy acoustic elevator bed",
       "afterTag": "0WAY RADIO",
-      "afterCue": "0way Radio night-drive stem · bass warm, voice clear",
+      "afterCue": "0way Radio night-drive stem \u00b7 bass warm, voice clear",
       "bpm": "132 BPM",
       "waveStyle": "opium",
       "eqBars": [
@@ -14940,7 +14940,7 @@
       "beforeTag": "OVER-POLISHED",
       "beforeCue": "Sterile commercial jingle mix",
       "afterTag": "VAULT LEAK",
-      "afterCue": "Gritty underground demo cut · studio immediacy",
+      "afterCue": "Gritty underground demo cut \u00b7 studio immediacy",
       "bpm": "142 BPM",
       "waveStyle": "goth",
       "eqBars": [
@@ -15040,7 +15040,7 @@
     "previewType": "music-wave",
     "stackLayer": "music-sound",
     "whenToUse": "Three 6 Mafia / Pen & Pixel promos, haunted night reels, and raw street-horror edits.",
-    "whenToSkip": "Skip trendy TikTok 'drift phonk' clichés; stick to authentic 90s Memphis tape grit.",
+    "whenToSkip": "Skip trendy TikTok 'drift phonk' clich\u00e9s; stick to authentic 90s Memphis tape grit.",
     "intensities": {
       "subtle": "Warm cassette hiss bed + deep sub loop from a real 90s Memphis cut",
       "standard": "Dark Three 6 / Tommy Wright III tape loop locked to gritty flash cuts",
@@ -15121,7 +15121,7 @@
       "beforeTag": "BAD PICKS",
       "beforeCue": "Cheesy stock beat / AI-generated loop / banned artists",
       "afterTag": "TASTE LOCKED",
-      "afterCue": "100% real vetted underground tracks · zero stock/AI",
+      "afterCue": "100% real vetted underground tracks \u00b7 zero stock/AI",
       "bpm": "VERIFIED",
       "waveStyle": "mix",
       "eqBars": [
@@ -15364,7 +15364,7 @@
       "beforeTag": "SLOW BEAT",
       "beforeCue": "Plodding 90 BPM beat killing cut momentum",
       "afterTag": "BREAKCORE",
-      "afterCue": "Machine Girl sliced Amen-break · 175 BPM rush",
+      "afterCue": "Machine Girl sliced Amen-break \u00b7 175 BPM rush",
       "bpm": "175 BPM",
       "waveStyle": "cyber",
       "eqBars": [
@@ -15606,7 +15606,7 @@
       "beforeTag": "CHILL LOFI",
       "beforeCue": "Sleepy bedroom lo-fi beat",
       "afterTag": "BLOGHAUS STOMP",
-      "afterCue": "Gritty indie-sleaze electro stomp · flash synced",
+      "afterCue": "Gritty indie-sleaze electro stomp \u00b7 flash synced",
       "bpm": "126 BPM",
       "waveStyle": "cyber",
       "eqBars": [
@@ -15907,7 +15907,7 @@
       "beforeTag": "OBVIOUS HIT",
       "beforeCue": "Overplayed #1 TikTok viral audio everyone skips",
       "afterTag": "DEEP CUT DIG",
-      "afterCue": "Niche underground ID · Bassvictim / Glixen / daine",
+      "afterCue": "Niche underground ID \u00b7 Bassvictim / Glixen / daine",
       "bpm": "RARE ID",
       "waveStyle": "mix",
       "eqBars": [
@@ -15968,7 +15968,7 @@
       "beforeTag": "VOCAL CLASH",
       "beforeCue": "Rapper vocals fighting directly over speaker's voice",
       "afterTag": "ROFORMER INST",
-      "afterCue": "100% clean instrumental stem · voices crystal clear",
+      "afterCue": "100% clean instrumental stem \u00b7 voices crystal clear",
       "bpm": "STEM SPLIT",
       "waveStyle": "mix",
       "eqBars": [
@@ -16029,7 +16029,7 @@
       "beforeTag": "FLAT 0.10 DIP",
       "beforeCue": "Whole song drops to awkward dead silence on speech",
       "afterTag": "CARVED DUCK",
-      "afterCue": "Bass/drums stay lit · 1-3kHz pocket carved for voice",
+      "afterCue": "Bass/drums stay lit \u00b7 1-3kHz pocket carved for voice",
       "bpm": "EQ POCKET",
       "waveStyle": "mix",
       "eqBars": [
@@ -16329,7 +16329,7 @@
       "beforeTag": "DRIFTING CUTS",
       "beforeCue": "Random cut lengths missing every drum hit",
       "afterTag": "ONSET GRID",
-      "afterCue": "62%+ transient-locked cuts · 1-frame perceptual lead",
+      "afterCue": "62%+ transient-locked cuts \u00b7 1-frame perceptual lead",
       "bpm": "GRID LOCK",
       "waveStyle": "mix",
       "eqBars": [
@@ -16390,7 +16390,7 @@
       "beforeTag": "NAIVE STRETCH",
       "beforeCue": "Tinny robotic artifacts from cheap speed slider",
       "afterTag": "RUBBERBAND",
-      "afterCue": "-2.5 st / 84% tempo · warm syrup weight preserved",
+      "afterCue": "-2.5 st / 84% tempo \u00b7 warm syrup weight preserved",
       "bpm": "-2.5 ST",
       "waveStyle": "goth",
       "eqBars": [
@@ -16571,7 +16571,7 @@
       "beforeTag": "CLIPPING MIX",
       "beforeCue": "Red-lining +2 dB peaks crushed by Instagram limiter",
       "afterTag": "-14 LUFS LOCK",
-      "afterCue": "-14.0 LUFS integrated · -1.0 dBTP true-peak clean",
+      "afterCue": "-14.0 LUFS integrated \u00b7 -1.0 dBTP true-peak clean",
       "bpm": "-14 LUFS",
       "waveStyle": "mix",
       "eqBars": [
@@ -16872,7 +16872,7 @@
       "beforeTag": "CHEESY WHOOSH",
       "beforeCue": "Overused generic trailer plastic swoop SFX",
       "afterTag": "METAL CLINK",
-      "afterCue": "Dry cold steel & chain resonance · cuts through bass",
+      "afterCue": "Dry cold steel & chain resonance \u00b7 cuts through bass",
       "bpm": "STEEL SFX",
       "waveStyle": "sfx",
       "eqBars": [
@@ -18298,6 +18298,1359 @@
       "mode": "wipe",
       "overlay": "type-melting-liquify",
       "afterFilter": "contrast(1.16)"
+    }
+  },
+  {
+    "id": "msk-text-behind",
+    "code": "MSK-01",
+    "name": "TEXT BEHIND SUBJECT",
+    "proTerm": "Alpha Sandwich / Magic Mask Occlusion",
+    "teachBack": "Put bold title letters behind your head while you walk right in front of them.",
+    "realm": "mask",
+    "school": "Occlusion",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut",
+      "MatteEngine"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-occlusion",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-text-behind",
+    "whenToUse": "Hero intros, chorus titles, and talking-head openers with clean headroom.",
+    "whenToSkip": "Avoid thin fuzzy hair directly crossing thin serif letters without 5-8px feather.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "V1 footage -> V2 Text -> V3 Magic Mask / hair_matte.py cutout on top. Fusion: Merge_Subject_Cutout_Top over Merge_Text_Over_BG.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Put bold title letters behind your head while you walk right in front of them.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-object-wipe",
+    "code": "MSK-02",
+    "name": "OBJECT-WIPE PORTAL",
+    "proTerm": "Tracked Edge Polygon Wipe",
+    "teachBack": "Camera pans past a pole, doorway, or person and reveals a whole new world behind it.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-object-wipe",
+    "whenToUse": "Seamless music-video location teleports and oner stitches.",
+    "whenToSkip": "Needs matched camera pan speed on set; static shots won't sell the wipe.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Stack B under A -> Fusion PolylineMask tracing pole edge across 4-8 frames + 1-2px DirectionalBlur on seam.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Camera pans past a pole, doorway, or person and reveals a whole new world behind it.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-clone-lockoff",
+    "code": "MSK-03",
+    "name": "CLONE YOURSELF LOCK-OFF",
+    "proTerm": "Split-Frame Locked-Tripod Composite",
+    "teachBack": "Put two or five copies of the artist in one room arguing or performing together.",
+    "realm": "mask",
+    "school": "Clones",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Premiere"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-clones",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-clone-lockoff",
+    "whenToUse": "Solo studio shoots, rap verses, and comedy skits on a locked tripod.",
+    "whenToSkip": "Never shoot with auto-exposure or auto-WB; shadows crossing the seam give it away.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Locked tripod manual exposure -> stack Take B over Take A -> feathered Polygon/Power Window down empty space.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Put two or five copies of the artist in one room arguing or performing together.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-cleanplate-vanish",
+    "code": "MSK-04",
+    "name": "CLEAN-PLATE VANISH",
+    "proTerm": "Stop-Trick Teleport / Background Replacement",
+    "teachBack": "Snap your fingers or blink on the beat and vanish leaving the empty room behind.",
+    "realm": "mask",
+    "school": "Clones",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-clones",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-cleanplate-vanish",
+    "whenToUse": "Horror MIMIC disappears, comedy cuts, and Cole Bennett beat drops.",
+    "whenToSkip": "Always grab 3 seconds of empty room on set (clean plate) before moving the tripod.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Cut to locked-tripod empty room on the beat; optional 1-frame displaced silhouette before vanish.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Snap your fingers or blink on the beat and vanish leaving the empty room behind.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-blood-color-pop",
+    "code": "MSK-05",
+    "name": "BLOOD-RED SELECTIVE POP",
+    "proTerm": "HSL Qualifier Isolation Grade",
+    "teachBack": "Crush the whole world to stark silver-black except one crimson prop, jacket, or rosary.",
+    "realm": "mask",
+    "school": "Color Masks",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-color-masks",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-blood-color-pop",
+    "whenToUse": "Gothic emphasis shots, signature props, and dramatic music-video bridges.",
+    "whenToSkip": "Fence skin tones with a soft Power Window so faces don't leak red.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Resolve Color: Qualifier pick red -> Invert -> Saturation 0 -> protect face with soft Power Window.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Crush the whole world to stark silver-black except one crimson prop, jacket, or rosary.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-neon-aura-outline",
+    "code": "MSK-06",
+    "name": "SUBJECT GLOW AURA",
+    "proTerm": "Dilated Alpha Ring + SoftGlow",
+    "teachBack": "Wrap a glowing electric halo or crimson rim cleanly around the artist's silhouette.",
+    "realm": "mask",
+    "school": "Cole Bennett",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-cole-bennett",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-neon-aura-outline",
+    "whenToUse": "Chorus peaks, angelic/holy-teetering beats, and Lyrical Lemonade hype moments.",
+    "whenToSkip": "Tint it amber, crimson, or electric cyan (pure white glow reads cheap).",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Magic Mask / matte cutout -> ErodeDilate +0.008 -> subtract original alpha -> SoftGlow (Alpha unticked) Screen 60%.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Wrap a glowing electric halo or crimson rim cleanly around the artist's silhouette.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-freeze-char-card",
+    "code": "MSK-07",
+    "name": "FREEZE-FRAME CHARACTER CARD",
+    "proTerm": "Retime Hold + Cutout Float + Plate Insert",
+    "teachBack": "Freeze mid-action, pop the subject forward 5% off a darkened world, and slam a name card behind.",
+    "realm": "mask",
+    "school": "Mixed Media",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-mixed-media",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-freeze-char-card",
+    "whenToUse": "Artist entrances, band member intros, and gaming/event reel hooks.",
+    "whenToSkip": "Always run blink_check on the frozen frame first so eyes are wide open.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Freeze frame -> Magic Mask cutout -> scale cutout 105% + drop shadow -> darken background + slide card between.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Freeze mid-action, pop the subject forward 5% off a darkened world, and slam a name card behind.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-bg-world-swap",
+    "code": "MSK-08",
+    "name": "WORLD SWAP (NO GREEN SCREEN)",
+    "proTerm": "AI Subject Matte + Relight Match",
+    "teachBack": "Pull the artist cleanly out of a plain room and drop them into a 3D Blender or Unreal set.",
+    "realm": "mask",
+    "school": "World Swap",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "MatteEngine"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-world-swap",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-bg-world-swap",
+    "whenToUse": "Surreal Cole Bennett music videos and VPLab 3D cathedral performances.",
+    "whenToSkip": "Off-limits on No-AI client shoots; match key light warmth & direction first.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Run hair_matte.py / Resolve Magic Mask -> composite over 3D plate -> add Krokodove Light Wrap + unified LUT + grain.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Pull the artist cleanly out of a plain room and drop them into a 3D Blender or Unreal set.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-speed-zone",
+    "code": "MSK-09",
+    "name": "MASKED SPEED RAMP ZONE",
+    "proTerm": "Dual-Time Cutout Isolation",
+    "teachBack": "Keep the artist moving normal speed while the crowd or sky whips past at 600% blur.",
+    "realm": "mask",
+    "school": "Time FX",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-time-fx",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-speed-zone",
+    "whenToUse": "Club/concert hero shots and dreamy street walks.",
+    "whenToSkip": "Needs a locked tripod or tracked subject matte so edges stay locked.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Duplicate clip -> speed-ramp V1 background -> V2 normal speed with Magic Mask person isolation.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Keep the artist moving normal speed while the crowd or sky whips past at 600% blur.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-screen-cornerpin",
+    "code": "MSK-10",
+    "name": "TV / PHONE SCREEN INSERT",
+    "proTerm": "Planar Tracker + Corner Pin + Glare Keep",
+    "teachBack": "Replace any CRT TV, phone, or billboard in the shot with your own video or graphics.",
+    "realm": "mask",
+    "school": "Tracking",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-tracking",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-screen-cornerpin",
+    "whenToUse": "VAMP TV loops, lyric displays on CRT monitors, and UI takeovers.",
+    "whenToSkip": "Keep 15% of the original screen reflection on top (Screen blend) or it looks pasted on.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Fusion Planar Tracker -> Corner Pin insert at 92% opacity -> slight Defocus -> original glare back on top.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Replace any CRT TV, phone, or billboard in the shot with your own video or graphics.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-vignette-relight",
+    "code": "MSK-11",
+    "name": "POWER WINDOW RELIGHT",
+    "proTerm": "Tracked Pool-of-Light Shaping",
+    "teachBack": "Carve dramatic pools of candlelight or spotlight after the shoot by darkening everything outside the mask.",
+    "realm": "mask",
+    "school": "Color Masks",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-color-masks",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-vignette-relight",
+    "whenToUse": "Rescuing flat fluorescent rooms or carving moody pools around a face.",
+    "whenToSkip": "Feather 30%+ so the window edge stays completely invisible.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Resolve Color: Circle Power Window over subject -> track -> invert outside -> Gain/Gamma down 1-2 stops, cool tint.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Carve dramatic pools of candlelight or spotlight after the shoot by darkening everything outside the mask.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-ghost-echo-trail",
+    "code": "MSK-12",
+    "name": "DUPLICATE GHOST ECHO TRAIL",
+    "proTerm": "Frame-Delayed Alpha Stack",
+    "teachBack": "Leave 2 to 4 crimson or violet glowing afterimages trailing behind every hand wave and jump.",
+    "realm": "mask",
+    "school": "Cole Bennett",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-cole-bennett",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-ghost-echo-trail",
+    "whenToUse": "Rage rap hooks, dance drops, and MIMIC horror wrongness beats.",
+    "whenToSkip": "Cap at 3 copies and 25-45% Screen opacity so faces never turn muddy.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Fusion: 2-3 TimeSpeed branches (Delay 2, 4, 6 frames) -> ColorCorrector tint -> Merge Screen 42%/28%.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Leave 2 to 4 crimson or violet glowing afterimages trailing behind every hand wave and jump.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-invisible-oner",
+    "code": "MSK-13",
+    "name": "INVISIBLE STITCHED ONER",
+    "proTerm": "Whip-Blur / Occluder Match Cut",
+    "teachBack": "Glue two separate takes into one impossible continuous shot through a passing back or whip pan.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-invisible-oner",
+    "whenToUse": "Music videos and narrative walkthroughs shot solo across two rooms.",
+    "whenToSkip": "Shoot Take A moving INTO the dark seam and Take B moving OUT at the same speed.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Align motion velocity -> hide 3-frame Polygon wipe inside the passing foreground shadow/blur.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Glue two separate takes into one impossible continuous shot through a passing back or whip pan.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-hidden-split",
+    "code": "MSK-14",
+    "name": "ARCHITECTURAL HIDDEN SPLIT",
+    "proTerm": "Doorframe / Pillar Dual-World Seam",
+    "teachBack": "Split two different rooms or times of day seamlessly along a real doorframe instead of a cheesy center line.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-hidden-split",
+    "whenToUse": "Before/after transformations, phone-call scenes, and contrasting locations.",
+    "whenToSkip": "Match eye-line height on both sides of the doorway.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Stack Clip B on V2 -> Polygon mask aligned to vertical pillar/doorframe -> 6px feather.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Split two different rooms or times of day seamlessly along a real doorframe instead of a cheesy center line.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-cross-window-grade",
+    "code": "MSK-15",
+    "name": "SHAPE-WINDOW INVERT GRADE",
+    "proTerm": "Geometric Portal Color Flip",
+    "teachBack": "Keep the whole frame dark and cold except inside a sharp upright cross or keyhole showing warm color.",
+    "realm": "mask",
+    "school": "Color Masks",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-color-masks",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-cross-window-grade",
+    "whenToUse": "VAMPPSYCH gothic hero beats and theatrical title cards.",
+    "whenToSkip": "Reserve for 1-2 earned beats per edit.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Fusion Polygon cross mask feeding ColorCorrector / Resolve Color node qualifier.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Keep the whole frame dark and cold except inside a sharp upright cross or keyhole showing warm color.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-vox-curve-cut",
+    "code": "MSK-16",
+    "name": "VOX CURVE WHIP-MATCH CUT",
+    "proTerm": "Shared Ease-Spike Zoom + 12fps Step",
+    "teachBack": "Whip-zoom hard into a photo or room and swap seamlessly into an illustrated/collage version at peak speed.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Premiere"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-vox-curve-cut",
+    "whenToUse": "Video essays, archival-to-collage snaps, and real-to-illustrated transitions.",
+    "whenToSkip": "Pre-align subject position & scale in both shots BEFORE animating zoom.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Adjustment Clip across cut -> steep bell-curve Zoom keyframes peaking on cut -> Fusion TimeStretcher floor(time/2)*2.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Whip-zoom hard into a photo or room and swap seamlessly into an illustrated/collage version at peak speed.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-norm-texture-blend",
+    "code": "MSK-17",
+    "name": "NORMALIZED TEXTURE WELD",
+    "proTerm": "50% Mean-Gray SoftLight / Multiply",
+    "teachBack": "Weld scanned paper, concrete, or grain onto video without fogging blacks or shifting skin exposure.",
+    "realm": "mask",
+    "school": "Textures",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-textures",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-norm-texture-blend",
+    "whenToUse": "Every editorial collage, zine reel, and physical-scan title card.",
+    "whenToSkip": "Always apply AFTER color transform (display-referred), never on raw log.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "White BG -> Multiply. Black BG -> Screen. SoftLight/Overlay -> desaturate + shift Offset until mean histogram hits 50%.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Weld scanned paper, concrete, or grain onto video without fogging blacks or shifting skin exposure.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-floating-scroll",
+    "code": "MSK-18",
+    "name": "HOLOGRAM PLAYLIST SCROLL",
+    "proTerm": "Lighten Blend + Convex Warp + Hand Sync",
+    "teachBack": "Swipe the air with your hand and make a floating see-through Spotify setlist scroll beside your fingers.",
+    "realm": "mask",
+    "school": "Mixed Media",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "CapCut",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-mixed-media",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-floating-scroll",
+    "whenToUse": "Show recaps, tracklist reveals, and Thrift rack intros.",
+    "whenToSkip": "Park over a darker background area so Lighten blend doesn't wash out.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Screen-record dark Spotify scroll -> Lighten blend -> Lens Distortion barrel bulge -> feathered box mask -> speed-ramp to hand.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Swipe the air with your hand and make a floating see-through Spotify setlist scroll beside your fingers.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-pinwheel-split",
+    "code": "MSK-19",
+    "name": "45\u00b0 BEAT PINWHEEL MASK",
+    "proTerm": "Rotating Linear Split Wipe",
+    "teachBack": "Slice the frame with a straight line that snaps 45 degrees on every snare hit to wipe in the next shot.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-pinwheel-split",
+    "whenToUse": "High-energy fit montages and rhythmic beat-drop recaps.",
+    "whenToSkip": "Reset X=0 pivot before rotating so the seam spins dead-center.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Fusion Rectangle mask (2x frame) angled +45 deg per beat (hold -> 2-frame linear snap) with 4px dark/gold edge.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Slice the frame with a straight line that snaps 45 degrees on every snare hit to wipe in the next shot.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-tile-grid-3x3",
+    "code": "MSK-20",
+    "name": "3\u00d73 BEAT TILE GRID REVEAL",
+    "proTerm": "Multi-Window Synced Crop Matrix",
+    "teachBack": "Break the frame into 9 razor-thin tiles swapping crowd/hands/stage angles on the beat, then unite into 1 wide.",
+    "realm": "mask",
+    "school": "Mixed Media",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-mixed-media",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-tile-grid-3x3",
+    "whenToUse": "Show recaps and concert drops with lots of killer B-roll angles.",
+    "whenToSkip": "Every tile on the final beat MUST be a crop of the exact same wide shot at matched scale.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Resolve FX Video Collage (Create Tiles 3x3, hairline gap) or HyperFrames 9-cell CSS grid beat-swapped.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Break the frame into 9 razor-thin tiles swapping crowd/hands/stage angles on the beat, then unite into 1 wide.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-flash-box-neg",
+    "code": "MSK-21",
+    "name": "FLASH-BOX NEGATIVE CUT",
+    "proTerm": "1-Frame Difference / White-Curve Windows",
+    "teachBack": "Strobe rectangular pieces of the incoming shot in negative-flash bursts across 5 frames into the cut.",
+    "realm": "mask",
+    "school": "Transitions",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "CapCut"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-transitions",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-flash-box-neg",
+    "whenToUse": "Aggressive underground rap drops and hype transitions.",
+    "whenToSkip": "Never blow out faces (keep boxes on background/lights/props) and stay under 1 flash per 1/3s.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "1-frame white Solid on Difference blend + cropped Magic Mask background pieces flashing in 2 frames apart.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Strobe rectangular pieces of the incoming shot in negative-flash bursts across 5 frames into the cut.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-depth-laser-scan",
+    "code": "MSK-22",
+    "name": "DEPTH-MAP LASER SCAN",
+    "proTerm": "Z-Depth Slice Sweep (Resolve Studio)",
+    "teachBack": "Sweep a glowing crimson or cyan 3D scanner beam through a room from far wall to foreground subject.",
+    "realm": "mask",
+    "school": "Resolve AI",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-resolve-ai",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-depth-laser-scan",
+    "whenToUse": "MIMIC horror reveals, sci-fi music-video intros, and crowd sweeps.",
+    "whenToSkip": "Render-in-Place after keyframing so M3 Air plays back smoothly.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Color page Depth Map -> Isolate Specific Depth -> tight Tolerance -> keyframe Target Depth far->near -> Composite Add + Gain tint.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Sweep a glowing crimson or cyan 3D scanner beam through a room from far wall to foreground subject.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-floating-3d-cutout",
+    "code": "MSK-23",
+    "name": "COLE BENNETT 3D FLOATING PROP",
+    "proTerm": "Roto Cutout + ImagePlane3D Orbit",
+    "teachBack": "Cut out a car, mic, chain, or artist and float/spin them in real 3D space over a surreal background.",
+    "realm": "mask",
+    "school": "Cole Bennett",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion",
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-cole-bennett",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-floating-3d-cutout",
+    "whenToUse": "Surreal Lyrical Lemonade chorus set-pieces and album visualizers.",
+    "whenToSkip": "Add subtle directional light-wrap + contact shadow so it feels grounded in the scene.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Cutout PNG / Magic Mask -> Fusion ImagePlane3D -> Camera3D push + Transform3D float -> SoftGlow + grain.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Cut out a car, mic, chain, or artist and float/spin them in real 3D space over a surreal background.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-sky-portal-swap",
+    "code": "MSK-24",
+    "name": "BLOOD-SKY LUMA REPLACE",
+    "proTerm": "Luma Key Sky Matte + Atmospheric Blend",
+    "teachBack": "Key out a plain bright sky in 2 clicks and replace it with storm clouds, twilight crimson, or 3D moon.",
+    "realm": "mask",
+    "school": "World Swap",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-world-swap",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-sky-portal-swap",
+    "whenToUse": "Daytime street music videos that need instant gothic twilight mood.",
+    "whenToSkip": "Add 1px blur on new sky to match camera lens softness and tint horizon mist.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Resolve Color Luma Qualifier on sky -> Alpha output -> new sky plate underneath -> subtle horizon gradient.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Key out a plain bright sky in 2 clicks and replace it with storm clouds, twilight crimson, or 3D moon.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-sliding-grade-wipe",
+    "code": "MSK-25",
+    "name": "SLIDING BEFORE/AFTER WIPE",
+    "proTerm": "Eased Split-Screen Grade Reveal",
+    "teachBack": "Glide a clean line across the moving video revealing your graded creative look over the raw log shot.",
+    "realm": "mask",
+    "school": "Color Masks",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "HyperFrames"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-color-masks",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-sliding-grade-wipe",
+    "whenToUse": "Colorist flex reels, BTS posts, and showing Natural vs Creative night looks.",
+    "whenToSkip": "Ease smoothly to 2/3 across then snap the final 1/3 on a beat.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Graded copy on V2 -> Inspector Cropping -> keyframe Crop Right (0 -> 66% eased -> 100% snap).",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Glide a clean line across the moving video revealing your graded creative look over the raw log shot.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "msk-paper-hand-grab",
+    "code": "MSK-26",
+    "name": "CRUMPLED FLYER HAND GRAB",
+    "proTerm": "Stop-Motion Cutout + Foreground Fingers",
+    "teachBack": "Reach into thin air and snatch a crumpled flyer that unfolds itself in 10fps stop-motion right in your fingers.",
+    "realm": "mask",
+    "school": "Mixed Media",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "CapCut",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "mask-mixed-media",
+    "faceRisk": false,
+    "previewType": "mask-split",
+    "stackLayer": "fx-msk-paper-hand-grab",
+    "whenToUse": "Show announcements, ticket drops, and physical-media openings.",
+    "whenToSkip": "Duplicate just the foreground fingers on top so the flyer tucks realistically inside your hand.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Shoot reach -> photograph 5 unfold stages -> cutout PNGs 0.1s each -> mask fingers on top layer + paper crumple SFX.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Reach into thin air and snatch a crumpled flyer that unfolds itself in 10fps stop-motion right in your fingers.",
+    "previewSpec": {
+      "mode": "mask",
+      "overlay": "split"
+    }
+  },
+  {
+    "id": "txt-chrismoran-collage",
+    "code": "TYP-59",
+    "name": "MAGAZINE PAPER COLLAGE SWOOP",
+    "proTerm": "Physical Scan + 83% Ease-Out Fusion Rig",
+    "teachBack": "Torn vintage newsprint + white/black inverted knockout headline swooping in on an 83% ease-out curve in Fusion.",
+    "realm": "text",
+    "school": "Cole & Editorial",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Type Lab",
+      "Resolve",
+      "Fusion",
+      "Photoshop"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "text-cole-&-editorial",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-txt-chrismoran-collage",
+    "whenToUse": "Editorial openers, music-video title cards, and 0FF THE PRINT zine animations.",
+    "whenToSkip": "Keep paper texture normalized after color transform; never use glossy vector stickers.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Type & FX Lab Mode 4 -> Forge Fusion .setting (Transform BezierSpline 83% ease-out + TimeStretcher 12fps).",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Torn vintage newsprint + white/black inverted knockout headline swooping in on an 83% ease-out curve in Fusion.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "vid-cole-scribble-12fps",
+    "code": "VFX-59",
+    "name": "12FPS NEON SCRIBBLE AURA",
+    "proTerm": "Stepped-On-Twos Hand-Drawn Overlay",
+    "teachBack": "Jittery glowing hand-drawn lightning, halos, and energy lines dancing around the artist at 12fps.",
+    "realm": "video",
+    "school": "Cole Bennett",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Type Lab",
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "video-cole-bennett",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-vid-cole-scribble-12fps",
+    "whenToUse": "High-energy rap choruses, hook drops, and animated highlight accents.",
+    "whenToSkip": "Keep 20-60% Screen blend and never cover the artist's eyes unless intentional glowing-eye beat.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Type & FX Lab Mode 3 (6 onion-skin frames) -> Render 12fps ProRes 4444 alpha MOV + Fusion SoftGlow.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Jittery glowing hand-drawn lightning, halos, and energy lines dancing around the artist at 12fps.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "txt-cole-ransom-slam",
+    "code": "TYP-60",
+    "name": "RANSOM CUTOUT BEAT SLAM",
+    "proTerm": "Staggered Mixed-Font Cutout Lyrics",
+    "teachBack": "Slam single punchline words as angled torn-magazine ransom letters synchronized directly to snare hits.",
+    "realm": "text",
+    "school": "Cole & Editorial",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Type Lab",
+      "HyperFrames",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "text-cole-&-editorial",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-txt-cole-ransom-slam",
+    "whenToUse": "Rap ad-libs, music-video hooks, and punchy intro titles.",
+    "whenToSkip": "Never transcribe full boring sentences; punchline words only.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Type & FX Lab -> Ransom Beat Slam preset -> transparent PNG / HyperFrames beat trigger.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Slam single punchline words as angled torn-magazine ransom letters synchronized directly to snare hits.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "txt-vhs-error-director",
+    "code": "TYP-61",
+    "name": "VHS ERROR DIRECTOR STAMP",
+    "proTerm": "Retro CRT System Alert Overlay",
+    "teachBack": "Drop a nostalgic late-90s computer error window crediting DIRECTED BY VAMPPSYCH with subtle scanlines.",
+    "realm": "text",
+    "school": "Cole & Editorial",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Type Lab",
+      "Resolve",
+      "HyperFrames"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "text-cole-&-editorial",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-txt-vhs-error-director",
+    "whenToUse": "Music video intros, Y2K/digicam recaps, and internet-angel edits.",
+    "whenToSkip": "Keep corner-anchored or brief 1.5s full-screen hit so it never crowds faces.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Type & FX Lab -> VHS Error Box preset -> export alpha PNG -> Screen/Normal 90% in Resolve.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Drop a nostalgic late-90s computer error window crediting DIRECTED BY VAMPPSYCH with subtle scanlines.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "vid-pixel-stretch-tear",
+    "code": "VFX-60",
+    "name": "BEAT PIXEL-STRETCH TEAR",
+    "proTerm": "Transient-Triggered Horizontal Smear",
+    "teachBack": "Rip horizontal bands of the frame sideways with a subtle cyan/crimson chromatic kiss on a hard bass hit.",
+    "realm": "video",
+    "school": "Cole Bennett",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Type Lab",
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "video-cole-bennett",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-vid-pixel-stretch-tear",
+    "whenToUse": "2-to-4 frame transition hits right before a chorus drop.",
+    "whenToSkip": "Keep to 3 frames max (no camera shake, no messy datamosh mud).",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Type & FX Lab -> Glitch Stretch or Fusion Displace + ChannelBooleans RGB shift across 3 frames.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Rip horizontal bands of the frame sideways with a subtle cyan/crimson chromatic kiss on a hard bass hit.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "vid-match-throw-cut",
+    "code": "VFX-61",
+    "name": "MATCH-THROW MOMENTUM CUT",
+    "proTerm": "Action-Matched Foreground Whip Cut",
+    "teachBack": "Artist throws an object toward camera and it lands seamlessly flying away in a completely different location.",
+    "realm": "video",
+    "school": "Cole Bennett",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "Camera"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "video-cole-bennett",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-vid-match-throw-cut",
+    "whenToUse": "Lyrical Lemonade style cross-location music-video transitions.",
+    "whenToSkip": "Plan both throws on set using 3D Stage & Storyboard so screen direction matches.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Cut 2 frames before object fills lens into outgoing clip's momentum + whoosh/thud SFX.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Artist throws an object toward camera and it lands seamlessly flying away in a completely different location.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-silence-pre-impact",
+    "code": "SND-51",
+    "name": "DEAD-SILENCE PRE-DROP POCKET",
+    "proTerm": "2-to-6 Frame Audio Vacuum Before Hit",
+    "teachBack": "Drop every track to dead silence for 4 frames right before a massive hit or punchline so the drop feels 3x louder.",
+    "realm": "music",
+    "school": "Mix Craft",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Resolve",
+      "Fairlight"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-mix-craft",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-silence-pre-impact",
+    "whenToUse": "Before chorus bass drops, horror scares, and deadpan comedy punchlines.",
+    "whenToSkip": "Cut cleanly on zero-crossing (2ms fade) so speakers never pop.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Mute/automate all tracks -inf dB for 0.15s before transient -> slam full impact + mid crack on beat 1.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Drop every track to dead silence for 4 frames right before a massive hit or punchline so the drop feels 3x louder.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-phone-sub-layer",
+    "code": "SND-52",
+    "name": "PHONE-PROOF SUB + MID CRACK",
+    "proTerm": "Dual-Band Transient Stacking (9:16 Safe)",
+    "teachBack": "Pair every deep 50Hz sub boom with a crisp 800Hz-3kHz transient crack so iPhone speakers actually feel the punch.",
+    "realm": "music",
+    "school": "Mix Craft",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-mix-craft",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-phone-sub-layer",
+    "whenToUse": "Every 9:16 TikTok/Reels edit using bass hits or impacts.",
+    "whenToSkip": "Always audition with Sound Lab's iPhone Speaker Test (300Hz HPF) toggle.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Layer VAMPPSYCH sub impact (-3 dBTP safe) + crisp leather/metal/shutter mid transient aligned to the exact millisecond.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Pair every deep 50Hz sub boom with a crisp 800Hz-3kHz transient crack so iPhone speakers actually feel the punch.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-tonal-key-riser",
+    "code": "SND-53",
+    "name": "KEY-MATCHED TONAL RISER",
+    "proTerm": "Pitch-Shifted Riser + Reverb Tail Bridge",
+    "teachBack": "Tune your library riser to the exact musical key of the incoming song and lay a reverb tail across the cut.",
+    "realm": "music",
+    "school": "Transitions",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-transitions",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-tonal-key-riser",
+    "whenToUse": "Seamless beat switches and 2-song music video transitions.",
+    "whenToSkip": "Out-of-key risers sound worse than a plain whoosh; check BPM/Key Analyzer first.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Detect incoming song key in Sound Lab -> pitch-shift library riser in semitones -> wash 1.2s reverb tail over seam.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Tune your library riser to the exact musical key of the incoming song and lay a reverb tail across the cut.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-roformer-club-muffle",
+    "code": "SND-54",
+    "name": "ROFORMER CLUB-DOOR MUFFLE",
+    "proTerm": "Stem-Carved Low-Pass Dialogue Pocket",
+    "teachBack": "Keep the underground rap bass & drums pumping muffled behind a club door while dialogue cuts crystal-clear on top.",
+    "realm": "music",
+    "school": "Dialogue & Stems",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-dialogue-&-stems",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-roformer-club-muffle",
+    "whenToUse": "Interview vlogs, party intros, and voice-over hooks over rap tracks.",
+    "whenToSkip": "Never duck the entire song to awkward 0.10 silence; carve vocals/highs instead.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Split stems with RoFormer -> mute vocal stem during speech -> LPF instrumental 450Hz-800Hz -> snap open to 20kHz on drop.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Keep the underground rap bass & drums pumping muffled behind a club door while dialogue cuts crystal-clear on top.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-earshot-foley-forge",
+    "code": "SND-55",
+    "name": "EARSHOT CODE-FOLEY SYNTH",
+    "proTerm": "Zero-AI Procedural Foley Generator",
+    "teachBack": "Type any physical sound (shutter click, heavy switch, chain rattle) and synthesize a crisp royalty-free WAV locally in code.",
+    "realm": "music",
+    "school": "Foley",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Earshot"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-foley",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-earshot-foley-forge",
+    "whenToUse": "Found-asset edits, UI blips, camera clicks, and zero-AI client cuts.",
+    "whenToSkip": "Always listen to the JSON match before dropping onto timeline.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Sound Lab -> Earshot Forge -> type concrete object + surface -> audition -> spot straight to timeline.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Type any physical sound (shutter click, heavy switch, chain rattle) and synthesize a crisp royalty-free WAV locally in code.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
+    }
+  },
+  {
+    "id": "snd-5layer-world-glue",
+    "code": "SND-56",
+    "name": "5-LAYER DIEGETIC WORLD GLUE",
+    "proTerm": "Murch/Burtt Room Tone + Foley Architecture",
+    "teachBack": "Build real room tone first, then footsteps/cloth foley, then hard FX, then dialogue, and score DEAD LAST.",
+    "realm": "music",
+    "school": "Film Sound",
+    "rarity": "epic",
+    "cost": 2,
+    "apps": [
+      "Sound Lab",
+      "Resolve",
+      "Fairlight"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "music-film-sound",
+    "faceRisk": false,
+    "previewType": "vfx-card",
+    "stackLayer": "fx-snd-5layer-world-glue",
+    "whenToUse": "Narrative shorts, MIMIC horror, and Full Sail cinema cuts.",
+    "whenToSkip": "Remember Gio's Song Bed Gate: skip extra SFX under songs on party/photo edits unless asked.",
+    "intensities": {
+      "subtle": "Clean light pass (25%)",
+      "standard": "Balanced studio pass (50%)",
+      "harder": "Max music-video punch (75%)"
+    },
+    "recipe": "Sound Lab 5-Layer Spotting Sheet -> anchor room tone continuous under all cuts -> keep score 12-20 dB under dialogue.",
+    "synergies": [],
+    "intent": "fx",
+    "visualDemo": "Build real room tone first, then footsteps/cloth foley, then hard FX, then dialogue, and score DEAD LAST.",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "glow"
     }
   }
 ]

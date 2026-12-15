@@ -49,3 +49,8 @@
 ## 2026-12-15: HEX DECK v8.0 Trending & Text Manipulation Expansion (424 Spells + 130 Rituals)
 - Added 24 trending spells across `text` (+8: Melting Drip Liquify + Gradient Map, Gothic Orbital Logo, Relic Cross, Receding Floor Type, Acid Gradient Outline, Kinetic Word Slam Mask, ASCII Matrix Title, Painterly Wing Backing), `photo` (+8: ASCII Art Overlay, Mono Halftone Dot, Bayer Dither Print, Amber Motion Smear, Organic Mesh Gradient, Twilight Pixel Art, Thermal Gradient Map, Liquify Chrome Drip), and `video` (+8: Live ASCII Video Pass, Ordered Dither Cut, Halftone Dot Transition, Directional Light Smear, Mesh Gradient Wash, Pixel Quantize Drop, PiP Photo Zoom-Out, Melting Gradient Title) plus 10 new Secret Fusion Rituals (total 130).
 - Added 16 new SVG/CSS visual overlays in `js/preview-engine.js`, `🔥 TRENDING` intent filter chip in `index.html` / `js/app.js`, 2 new Vibe Packs (`🔥 TRENDING 2026 FX`, `🩸 MELTED GOTHIC TYPE`), and bumped `sw.js` cache to `hex-deck-v17`. Validated with `scripts/validate_vault.py` (0 errors) and live CDP inside WarRoom OS Split View (424 total, 24 trending cards visible).
+
+
+## 2026-12-15: HEX DECK v9 (Dedicated MASKING & ROTO Tab + Cole Bennett & Expert Sound Spells)
+- Added dedicated `🎭 MASKING & ROTO` binder divider tab (`data-realm="mask"`, `index.html`, `js/app.js`, `css/cards.css`, `css/layout.css`) with 26 plain-English masking & roto spells from `video-masking-fx` + Cole Bennett workflows.
+- Added 6 new Cole Bennett / `@chrismoran__` Type & VFX spells and 6 Expert Sound Design spells (total 462 spells) plus 6 new cross-lane Mythic Rituals (total 136 rituals) synced seamlessly to WarRoom OS v4's Universal Floating Bottom ALTAR Dock.

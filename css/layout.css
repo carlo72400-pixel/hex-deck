@@ -188,6 +188,7 @@
 /* Color-Coded Translucent Plastic School Dividers! */
 .binder-tab.tab-all    { background: linear-gradient(180deg, rgba(168, 128, 48, 0.72), rgba(74, 52, 18, 0.92)); border-color: rgba(247, 210, 122, 0.55); }
 .binder-tab.tab-video  { background: linear-gradient(180deg, rgba(132, 62, 224, 0.74), rgba(56, 24, 108, 0.92)); border-color: rgba(186, 134, 255, 0.55); }
+.binder-tab.tab-mask   { background: linear-gradient(180deg, rgba(226, 38, 92, 0.80), rgba(102, 14, 42, 0.94)); border-color: rgba(255, 132, 168, 0.65); }
 .binder-tab.tab-style  { background: linear-gradient(180deg, rgba(214, 48, 146, 0.78), rgba(96, 18, 66, 0.94)); border-color: rgba(255, 136, 206, 0.62); }
 .binder-tab.tab-text   { background: linear-gradient(180deg, rgba(214, 136, 28, 0.78), rgba(98, 56, 12, 0.94)); border-color: rgba(255, 206, 114, 0.62); }
 .binder-tab.tab-photo  { background: linear-gradient(180deg, rgba(196, 36, 72, 0.76), rgba(88, 16, 34, 0.94)); border-color: rgba(255, 126, 156, 0.55); }

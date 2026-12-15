@@ -2406,5 +2406,119 @@
       "Step 2 (Reveal): Mask each word to snap up in 3 frames right on drum hits.",
       "Step 3 (Motion): Sweep warm directional light smears behind the text."
     ]
+  },
+  {
+    "id": "rit-cole-bennett-godmode",
+    "code": "MYTH-CB1",
+    "name": "LYRICAL PSYCHOSIS",
+    "subtitle": "Cole Bennett Mixed-Media Music Video Stack",
+    "ingredients": [
+      "msk-neon-aura-outline",
+      "vid-cole-scribble-12fps",
+      "snd-silence-pre-impact"
+    ],
+    "rarity": "mythic",
+    "vibe": "Electric hand-drawn 12fps neon scribbles orbiting a glowing masked artist, preceded by a 4-frame dead-silence vacuum before the bass hits.",
+    "whenToUse": "Peak rap music-video chorus drops and surreal artist performance hooks.",
+    "executionPlan": [
+      "Step 1 (Mask): Isolate artist via Resolve Magic Mask or local hair_matte.py and add subtle tinted Aura Outline.",
+      "Step 2 (Type & FX): Draw 6 onion-skin neon frames in Type Lab Mode 3 (12fps) -> render ProRes 4444 alpha + Fusion SoftGlow.",
+      "Step 3 (Sound): Carve a 4-frame pre-drop silence pocket in Sound Lab -> slam phone-proof sub + mid transient on beat 1."
+    ]
+  },
+  {
+    "id": "rit-chrismoran-fusion-zine",
+    "code": "MYTH-CM1",
+    "name": "TORN PRESS SWOOP",
+    "subtitle": "Editorial Physical-Scan Collage in Resolve Fusion",
+    "ingredients": [
+      "txt-chrismoran-collage",
+      "msk-norm-texture-blend",
+      "snd-earshot-foley-forge"
+    ],
+    "rarity": "mythic",
+    "vibe": "Yellowed archive paper, angled vintage newsprint clippings, bold condensed knockout strips swooping in at 83% ease-out with crisp paper-rip foley.",
+    "whenToUse": "0FF THE PRINT intros, video essay chapter cards, and tactile editorial title sequences.",
+    "executionPlan": [
+      "Step 1 (Type Lab): Compose headline/subline/arrow in Mode 4 Paper Collage -> Forge Resolve 21 Fusion .setting.",
+      "Step 2 (Texture): Weld normalized 50% gray paper grain on Soft Light AFTER color transform.",
+      "Step 3 (Sound): Forge crisp paper-rip & shutter click in Sound Lab Earshot -> spot to the 83% ease-out deceleration peak."
+    ]
+  },
+  {
+    "id": "rit-portal-walkthrough",
+    "code": "MYTH-MK1",
+    "name": "DOORWAY DIMENSION RIP",
+    "subtitle": "Invisible Object-Wipe + Key-Matched Riser",
+    "ingredients": [
+      "msk-object-wipe",
+      "vid-pixel-stretch-tear",
+      "snd-tonal-key-riser"
+    ],
+    "rarity": "mythic",
+    "vibe": "Walk past a pillar and tear smoothly into a second location on a key-matched tonal riser with a 2-frame chromatic kiss.",
+    "whenToUse": "High-energy location transitions in music videos and club recaps.",
+    "executionPlan": [
+      "Step 1 (Mask): Trace pillar edge across 5 frames in Fusion PolylineMask + 1.5px DirectionalBlur.",
+      "Step 2 (FX): Add 2-frame horizontal pixel-stretch kiss strictly at the seam.",
+      "Step 3 (Sound): Pitch-shift Sound Lab riser to incoming track key + reverb tail across the seam."
+    ]
+  },
+  {
+    "id": "rit-holic-world-swap",
+    "code": "MYTH-MK2",
+    "name": "CATHEDRAL TELEPORT",
+    "subtitle": "Real Artist into 3D VPLab Stage with Ghost Trails",
+    "ingredients": [
+      "msk-bg-world-swap",
+      "msk-ghost-echo-trail",
+      "snd-phone-sub-layer"
+    ],
+    "rarity": "mythic",
+    "vibe": "Pull the real filmed artist out of a plain room and drop them into a 3D gothic cathedral with crimson afterimages and phone-proof bass hits.",
+    "whenToUse": "Personal @vamppsych drops and music videos (never No-AI client shoots).",
+    "executionPlan": [
+      "Step 1 (3D Stage): Block camera angle & lighting in 3D Stage -> match lens focal length to real shoot.",
+      "Step 2 (Mask): Cut artist via hair_matte.py / Magic Mask -> composite over 3D plate + 2-copy crimson ghost trail.",
+      "Step 3 (Sound): Layer phone-proof sub + mid crack on teleport beat in Sound Lab."
+    ]
+  },
+  {
+    "id": "rit-mimic-scanner",
+    "code": "MYTH-MK3",
+    "name": "MIMIC DEPTH SCAN",
+    "subtitle": "Resolve Z-Depth Laser + Clean-Plate Vanish + Horror Atmos",
+    "ingredients": [
+      "msk-depth-laser-scan",
+      "msk-cleanplate-vanish",
+      "snd-5layer-world-glue"
+    ],
+    "rarity": "mythic",
+    "vibe": "A blood-red 3D laser beam sweeps across the room; as it passes the figure, they vanish into the locked clean plate over eerie room tone.",
+    "whenToUse": "MIMIC horror shorts, Halloween drops, and suspense reveals.",
+    "executionPlan": [
+      "Step 1 (Mask): Sweep Resolve Depth Map crimson slice from far wall to foreground.",
+      "Step 2 (Vanish): Swap to locked-tripod clean plate on the exact frame the laser crosses the silhouette.",
+      "Step 3 (Sound): Continuous 30s room tone + high-passed whisper + sharp sub-drop sting."
+    ]
+  },
+  {
+    "id": "rit-club-story-intro",
+    "code": "MYTH-SD1",
+    "name": "BEHIND THE VELVET DOOR",
+    "subtitle": "Text-Behind-Subject + RoFormer Club Muffle Open",
+    "ingredients": [
+      "msk-text-behind",
+      "txt-vhs-error-director",
+      "snd-roformer-club-muffle"
+    ],
+    "rarity": "mythic",
+    "vibe": "Bold title rises behind Gio's shoulders while muffled rap bass pumps cleanly under his voice, then snaps full-spectrum on the cut.",
+    "whenToUse": "Personal @vamppsych event stories, venue intros, and vlogs.",
+    "executionPlan": [
+      "Step 1 (Mask): Sandwich headroom title behind Gio via Magic Mask / hair_matte.py.",
+      "Step 2 (Type): Tuck subtle VHS Director Stamp cleanly in lower corner clear of faces.",
+      "Step 3 (Sound): RoFormer stem-carve instrumental (LPF 600Hz under voice) -> open to full spectrum on beat drop."
+    ]
   }
 ]
