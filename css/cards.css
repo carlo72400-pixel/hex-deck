@@ -256,7 +256,7 @@
 }
 
 .card-btn {
-  min-height: 36px;
+  min-height: 42px;
   border-radius: var(--r-sm);
   font-family: var(--font-mono);
   font-size: 0.68rem;

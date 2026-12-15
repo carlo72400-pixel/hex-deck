@@ -58,7 +58,9 @@ const HexApp = (() => {
 
     if (window.HexCast) {
       HexCast.init(spellMap, updateAllUI);
-      HexCast.pingWarRoom().then(updateWarRoomHUD);
+      if (window.location.port === "8970") {
+        HexCast.pingWarRoom().then(updateWarRoomHUD);
+      }
     }
 
     bindStaticControls();

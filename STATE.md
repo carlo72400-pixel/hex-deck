@@ -1,20 +1,20 @@
 # HEX DECK: Live State (`STATE.md`)
 
 - **Last Updated:** 2026-12-14
-- **Current Phase:** Slice 1 (PS2 Occult TCG shell, 4-Realm spell vault, live previews, Web Audio SFX)
+- **Current Phase:** v1 Shipped & Verified (Slices 1, 2, 3 complete + self-play verified on Desktop 1440x900 & S25 Ultra 412x915)
 
 ## Module Ledger
 | Module | Owned Files | Status | Last Verified Proof |
 | --- | --- | --- | --- |
-| project-brain | `SPEC.md`, `STATE.md`, `DECISIONS.md`, `.gitignore` | working | Initialized via `project_brain.py init` |
-| spell-vault | `data/spells.json`, `data/rituals.json` | wip | pending Slice 1 |
-| theme-css | `css/tokens.css`, `css/layout.css`, `css/cards.css`, `css/previews.css` | wip | pending Slice 1 |
-| sfx-audio | `js/sfx.js` | wip | pending Slice 1 |
-| preview-engine | `js/preview-engine.js` | wip | pending Slice 1 |
-| app-shell | `index.html`, `js/app.js` | wip | pending Slice 1 |
-| fusion-engine | `js/fusion-engine.js` | pending | pending Slice 2 |
-| cast-bridge | `js/cast-bridge.js` | pending | pending Slice 3 |
-| pwa-deploy | `manifest.json`, `sw.js`, `icons/*` | pending | pending Slice 3 |
+| project-brain | `SPEC.md`, `STATE.md`, `DECISIONS.md`, `.gitignore` | working | Initialized via `project_brain.py`, drift checks pass |
+| spell-vault | `data/spells.json`, `data/rituals.json` | working | 41 real spells + 14 secret rituals validated (referential integrity + live render) |
+| theme-css | `css/tokens.css`, `css/layout.css`, `css/cards.css`, `css/previews.css` | working | Visual check on 1440x900 & 412x915 (0 overflow, crisp PS2 Occult TCG contrast) |
+| sfx-audio | `js/sfx.js` | working | `node --check`, `window.HexSFX` bound, mute toggle verified |
+| preview-engine | `js/preview-engine.js` | working | Live multi-card Fusion Mat stacking verified |
+| app-shell | `index.html`, `js/app.js` | working | 0 console errors, 0 failed network requests across 32 loads |
+| fusion-engine | `js/fusion-engine.js` | working | Verified `MYTH-01 MIDNIGHT MEMORY`, Compendium `1/14`, Conflict Guard (`TUNGSTEN 2383 + 2008 CURSED AMV`) |
+| cast-bridge | `js/cast-bridge.js` | working | Verified Cast Tray, `[HEX DECK // SPELL CAST]` block, Save Deck `DECKS (1)`, Favs `FAVS 1`, WarRoom OS push |
+| pwa-deploy | `manifest.json`, `sw.js`, `icons/*` | working | Relative-path PWA manifest, `sw.js` v2, 192px & 512px custom icons |
 
 ## DO NOT BREAK (Invariants)
 1. Zero browser console errors and zero failed network requests on both desktop (1440x900) and S25 Ultra portrait (412x915).
@@ -26,4 +26,4 @@
 7. Works offline via `sw.js` and installs cleanly via `manifest.json` on GitHub Pages (relative paths only, zero root-absolute `/...` asset breaks).
 
 ## Next Slice
-- **Slice 1:** Build `data/spells.json`, `data/rituals.json`, `css/*`, `js/sfx.js`, `js/preview-engine.js`, `index.html`, and base `js/app.js`.
+- **Done for v1.** Future spells auto-forge into `data/spells.json` via `tutorial-decoder` or approved shoot tricks and deploy via `git push`.

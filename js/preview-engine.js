@@ -1,6 +1,6 @@
 /* HEX DECK: Live Interactive Visual Preview & Multi-Card Fusion Effect Stacker */
 
-const HexPreview = (() => {
+window.HexPreview = (() => {
   const SUBJECT_SVG = `
     <svg viewBox="0 0 120 140" fill="none" aria-hidden="true">
       <defs>

@@ -4,7 +4,7 @@
  * - Enforces Gio's hard rules via automatic Conflict Guard + Face Guard
  */
 
-const HexFusion = (() => {
+window.HexFusion = (() => {
   const STAGE_LABELS = {
     1: "Shoot / Capture",
     2: "Picture Cut & Pacing",

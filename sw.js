@@ -1,6 +1,6 @@
 /* HEX DECK Offline-First PWA Service Worker (relative paths for GitHub Pages subpath safety) */
 
-const CACHE_NAME = "hex-deck-v1";
+const CACHE_NAME = "hex-deck-v2";
 const ASSETS = [
   "./",
   "./index.html",

@@ -1,6 +1,6 @@
 /* HEX DECK: Web Audio PS2 Occult RPG Sound Synthesizer (Sound On by default + 1-tap Mute) */
 
-const HexSFX = (() => {
+window.HexSFX = (() => {
   const MUTE_KEY = "hexdeck_muted";
   let ctx = null;
   let muted = false;

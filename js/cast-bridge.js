@@ -1,6 +1,6 @@
 /* HEX DECK: Dual Cast Bridge, Saved Decks, Favorites, Bans & WarRoom OS LAN Sync */
 
-const HexCast = (() => {
+window.HexCast = (() => {
   const STORE_KEY = "hexdeck_state_v1";
   const WR_URL_KEY = "hexdeck_warroom_url";
   let spellMap = new Map();
