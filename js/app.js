@@ -32,6 +32,8 @@ const HexApp = (() => {
     grade: "GRADE"
   };
 
+  const IS_EMBEDDED = (window.self !== window.top) || window.location.search.includes("embedded=1");
+
   const $ = (id) => document.getElementById(id);
 
   function showToast(msg) {
@@ -108,8 +110,22 @@ const HexApp = (() => {
     }
   }
 
+  async function stampOnWarRoomBoard() {
+    if (window.HexCast) {
+      await HexCast.syncPocketAltar(currentFusionResult, fusionSlots);
+    }
+    if (IS_EMBEDDED && window.parent) {
+      window.parent.postMessage({ type: "hexdeck_stamp_on_board" }, "*");
+    } else {
+      showToast("Synced to WarRoom OS! Press X (SPELL) on your board to stamp.");
+    }
+  }
+
   /* === DATA INIT === */
   async function init() {
+    if (IS_EMBEDDED) {
+      document.body.classList.add("is-embedded-warroom");
+    }
     syncFixedOffsets();
     window.addEventListener("resize", syncFixedOffsets);
     initScrollAndViewportPerf();
@@ -765,7 +781,10 @@ const HexApp = (() => {
         <div class="outcome-badge-row"><span class="outcome-badge">1 OF 2 SLOTTED</span></div>
         <h3 class="outcome-title">${escapeHTML(s.name)} + ???</h3>
         <p class="outcome-vibe">Slam 1 or 2 more cards onto the pedestals to flip the outcome card. Try pairing with: ${(s.synergies || []).map((id) => spellMap.get(id)?.name).filter(Boolean).join(", ")}.</p>
+        ${IS_EMBEDDED ? `<div class="outcome-actions" style="margin-top:8px;"><button id="btn-stamp-single" class="btn-rpg primary" type="button">🎯 STAMP THIS CARD ON BOARD</button></div>` : ""}
       `;
+      const sBtn = $("btn-stamp-single");
+      if (sBtn) sBtn.addEventListener("click", stampOnWarRoomBoard);
       scheduleLiveAutoSync();
       return;
     }
@@ -847,12 +866,18 @@ const HexApp = (() => {
         ${result.executionPlan.map((step) => `<li>${escapeHTML(step)}</li>`).join("")}
       </ol>
       <div class="outcome-actions">
-        <button id="btn-cast-fusion" class="btn-rpg primary" type="button">+ ADD TO CAST</button>
+        ${IS_EMBEDDED ? `<button id="btn-stamp-board" class="btn-rpg primary" type="button">🎯 STAMP ON BOARD</button>` : ""}
+        <button id="btn-cast-fusion" class="btn-rpg ${IS_EMBEDDED ? "" : "primary"}" type="button">+ ADD TO CAST</button>
         <button id="btn-cast-resolve21" class="btn-rpg mythic" type="button">⚡ CAST RESOLVE 21.2</button>
         <button id="btn-sync-pocket" class="btn-rpg" type="button">✦ SYNC POCKET ALTAR</button>
         <button id="btn-save-fusion-deck" class="btn-rpg" type="button">SAVE DECK</button>
       </div>
     `;
+
+    const stampBoardBtn = $("btn-stamp-board");
+    if (stampBoardBtn) {
+      stampBoardBtn.addEventListener("click", stampOnWarRoomBoard);
+    }
 
     const swapHintBtn = $("btn-swap-hint");
     if (swapHintBtn) {
