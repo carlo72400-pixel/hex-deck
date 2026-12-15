@@ -3593,7 +3593,7 @@
       "harder": "Satoshi Kon chain: continuous match-cut sequence across locations."
     },
     "synergies": [
-      "optical-whip",
+      "vid-whip-blur",
       "sty-edgar-wright",
       "sty-anime-op"
     ],
@@ -3635,8 +3635,8 @@
     },
     "synergies": [
       "sty-dabo-vlog",
-      "dabo-freeze",
-      "optical-whip"
+      "vid-dabo-freeze",
+      "vid-whip-blur"
     ],
     "faceRisk": false,
     "previewType": "dabo-freeze",
@@ -3677,8 +3677,8 @@
     },
     "synergies": [
       "vid-paper-rip",
-      "xerox-snare-hit",
-      "film-burn-transition"
+      "vid-xerox-flash",
+      "vid-film-burn"
     ],
     "faceRisk": false,
     "previewType": "paper-rip",
@@ -3717,8 +3717,8 @@
     },
     "synergies": [
       "sty-match-cut",
-      "zoom-punch",
-      "velocity-beat-ramp"
+      "vid-dctl-zoompunch",
+      "vid-velocity-boomerang"
     ],
     "faceRisk": false,
     "previewType": "burst-hold",
@@ -3756,7 +3756,7 @@
       "harder": "Full 15-second 3AM [vamppsych] broadcast bumper with CRT hum."
     },
     "synergies": [
-      "film-grotesk-hud",
+      "txt-film-grotesk",
       "vid-crt-phosphor",
       "vid-club-muffle"
     ],
@@ -3798,7 +3798,7 @@
       "harder": "Maximum chaos: rapid internet meme flashes + beat-drop dancefloor mashup."
     },
     "synergies": [
-      "dabo-freeze",
+      "vid-dabo-freeze",
       "vid-stem-duck",
       "r21-ripple-silence"
     ],
@@ -3839,9 +3839,7 @@
       "harder": "Double-time final chorus intercuts with optical whip blurs & 35mm burns."
     },
     "synergies": [
-      "vid-remjet-halation",
-      "500t-memory-grain",
-      "burst-and-hold"
+      "vid-remjet-halation"
     ],
     "faceRisk": false,
     "previewType": "beat-switch",
@@ -3918,9 +3916,7 @@
       "harder": "6fps heavy Fallen Angels wide-angle neon blur wash."
     },
     "synergies": [
-      "shutter-drag-ghost",
-      "vid-remjet-halation",
-      "500t-memory-grain"
+      "vid-remjet-halation"
     ],
     "faceRisk": true,
     "previewType": "shutter-ghost",
@@ -3959,11 +3955,7 @@
       "standard": "Full 3-act narrative structure + character freeze tags + 35mm grain.",
       "harder": "Non-linear cold-open climax -> rewind whip -> Chapter I backstory."
     },
-    "synergies": [
-      "tarantino-optical-type",
-      "500t-memory-grain",
-      "lj-dialogue-cut"
-    ],
+    "synergies": [],
     "faceRisk": false,
     "previewType": "tarantino",
     "previewSpec": {
@@ -4002,7 +3994,6 @@
       "harder": "Max Internet Angel overload: 3D card tunnel + rapid flash cuts (flash-safe!)."
     },
     "synergies": [
-      "prism-pulse",
       "vid-crt-phosphor",
       "3d-card-tunnel"
     ],
@@ -4041,8 +4032,6 @@
       "harder": "Complete A24 trailer rhythm: ticking dread -> breath -> smash cut black."
     },
     "synergies": [
-      "serif-cinema-title",
-      "lj-dialogue-cut",
       "r21-ai-cinefocus"
     ],
     "faceRisk": false,
@@ -4084,8 +4073,7 @@
     },
     "synergies": [
       "vid-text-behind",
-      "sty-match-cut",
-      "kinetic-lyric-slam"
+      "sty-match-cut"
     ],
     "faceRisk": false,
     "previewType": "text-behind",
@@ -4126,7 +4114,6 @@
     },
     "synergies": [
       "vid-crt-phosphor",
-      "cassette-tracking",
       "vid-club-muffle"
     ],
     "faceRisk": false,
@@ -8456,6 +8443,3542 @@
       "mode": "wipe",
       "overlay": "photo-relight-rim",
       "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "cam-push-in",
+    "code": "CAM-06",
+    "name": "PUSH-IN INTENSITY",
+    "proTerm": "Controlled Slow Dolly / Subpixel 4K Push-In",
+    "teachBack": "Glides smoothly toward the subject as stakes rise, pulling the audience right into their eyes with zero camera shake.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-move-push",
+    "stackLayer": "cam-pushin",
+    "whenToUse": "Emotional interview peaks, dramatic artist intros, and breathing life into tripod/4K takes.",
+    "whenToSkip": "Never use raw jerky 1x zoompan or jagged digital scale steps; use smooth subpixel easing or physical forward glide.",
+    "intensities": {
+      "subtle": "4% slow subpixel 4K push-in over 3 seconds on a locked FX6 interview shot.",
+      "standard": "Smooth physical forward walk/dolly on Luna 20mm or FX6 fluid tripod -> 24-70mm slow creep into hero eyes.",
+      "harder": "Dramatic 15% tension push-in synchronized to a rising bass swell landing on a tight close-up."
+    },
+    "recipe": "FX6 / Luna Ultra: smooth heel-toe forward glide or Resolve Smooth-eased 4K zoom (1.00 -> 1.10 with Optical Flow/Lanczos, zero integer jitter).",
+    "synergies": [
+      "vid-parallax-25d",
+      "cam-60mm-compress",
+      "sty-fincher-precision"
+    ],
+    "intent": "cut",
+    "visualDemo": "Smooth forward glide pulling viewers straight into the subject",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-move-push",
+      "label": "PUSH IN"
+    }
+  },
+  {
+    "id": "cam-pull-reveal",
+    "code": "CAM-07",
+    "name": "PULL-BACK ROOM REVEAL",
+    "proTerm": "Reverse Reveal Opening Context & Crowd Scale",
+    "teachBack": "Starts tight on a detail or face and glides smoothly backward to unveil the entire venue, packed crowd, or gothic room.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6",
+      "X6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-move-pull",
+    "stackLayer": "cam-pullback",
+    "whenToUse": "Venue reveal openers, dramatic outfit reveals, and ending a scene by showing how huge the crowd is.",
+    "whenToSkip": "Watch behind your heels in tight venues; clear your path first so the move stays silk-smooth.",
+    "intensities": {
+      "subtle": "Gentle backward step from tight portrait into medium two-shot.",
+      "standard": "Tight detail/face opener gliding steadily backward on Luna 20mm to reveal the full stage and crowd sea.",
+      "harder": "Full continuous doorway pull-back transitioning from dark hallway into blazing club floor."
+    },
+    "recipe": "Luna Ultra 20mm (FlowState on) or FX6: begin 18 inches from hero detail, glide smoothly straight back 6-8 feet into wide room reveal.",
+    "synergies": [
+      "cam-wide-establish",
+      "cam-frame-in-frame",
+      "sty-rolling-loud-after"
+    ],
+    "intent": "cut",
+    "visualDemo": "Tight opener pulling backward to reveal the whole room",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-move-pull",
+      "label": "PULL REVEAL"
+    }
+  },
+  {
+    "id": "cam-dolly-zoom",
+    "code": "CAM-08",
+    "name": "DOLLY ZOOM VERTIGO",
+    "proTerm": "Simultaneous Counter-Zoom & Dolly Perspective Warp",
+    "teachBack": "Moves backward while zooming in (FX6 24-105 G) so the subject stays the same size while the background warps violently closer.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "FX6",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-dolly-zoom",
+    "stackLayer": "cam-vertigo",
+    "whenToUse": "Psychological realization moments, gothic horror turns, and jaw-dropping music-video bridge drops.",
+    "whenToSkip": "Keep the move dead-level and steady; sloppy diagonal wobble ruins the optical vertigo illusion.",
+    "intensities": {
+      "subtle": "Subtle 24mm->45mm counter-step creating faint eerie background compression.",
+      "standard": "FX6 24-105 G servo zoom-in while gliding smoothly backward (subject head size locked, walls rush forward).",
+      "harder": "Full Vertigo punch enhanced in Resolve with subtle 4K scale lock stabilizing subject eyes dead-center."
+    },
+    "recipe": "FX6 24-105 G: start wide (28mm) close to subject, pull back smoothly while zooming smoothly to 85mm keeping eyes constant size; stabilize eye-lock in Resolve.",
+    "synergies": [
+      "cam-60mm-compress",
+      "sty-gaspar-noe-strobe",
+      "vid-bass-stopdown"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Background rushing inward while subject size stays optically locked",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-dolly-zoom",
+      "label": "VERTIGO ZOOM"
+    }
+  },
+  {
+    "id": "cam-low-hero",
+    "code": "CAM-09",
+    "name": "LOW-ANGLE HERO POWER",
+    "proTerm": "Waist/Knee-Level Upward Heroic Framing",
+    "teachBack": "Drops the lens below chest height tilted slightly up so performers and crew tower like giants with crowd at bottom and act on top.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-angle-low",
+    "stackLayer": "cam-lowhero",
+    "whenToUse": "Live band/rapper stage sets, tough fit portraits, crew walk-ups, and hero covers.",
+    "whenToSkip": "Never shoot straight up nostrils; keep subject's chin level or slightly tilted forward looking tough.",
+    "intensities": {
+      "subtle": "Subtle chest-height tilt giving quiet authority to a seated interview or portrait.",
+      "standard": "Waist-high Luna 20mm framing placing crowd hands along bottom edge and performer towering full-height above.",
+      "harder": "Dramatic knee-level wide hero shot under venue rafters and stage lights for maximum mythic stature."
+    },
+    "recipe": "Luna Ultra 20mm or FX6 24mm: drop lens to waist/hip level, keep subject full-height above bottom crowd line, ask subject to keep chin strong and eyes locked.",
+    "synergies": [
+      "sty-hype-williams-90s",
+      "sty-tarantino-trunk",
+      "cam-wide-establish"
+    ],
+    "intent": "cut",
+    "visualDemo": "Low upward angle turning performers into towering full-height icons",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-angle-low",
+      "label": "LOW HERO"
+    }
+  },
+  {
+    "id": "cam-high-godseye",
+    "code": "CAM-10",
+    "name": "HIGH-ANGLE GOD'S EYE",
+    "proTerm": "Elevated Overhead / Balcony Surveillance Angle",
+    "teachBack": "Shoots straight down from a balcony, stairwell, or extended X6 pole to turn mosh pits, outfits, and table props into graphic geometry.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "X6",
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-angle-high",
+    "stackLayer": "cam-godseye",
+    "whenToUse": "Mosh-pit chaos, spiral stair architecture, flat-lay gear/prop inserts, and isolated character beats.",
+    "whenToSkip": "Remember: NEVER fly the DJI Air 3S on paid gigs (no Part 107); use balconies, X6 invisible pole, or elevated tripod instead.",
+    "intensities": {
+      "subtle": "Elevated 45-degree shoulder-high angle showing crowd density around an artist.",
+      "standard": "Strict overhead 90-degree flat-lay or balcony lookdown capturing geometric crowd patterns or prop spreads.",
+      "harder": "Sweeping X6 extended-pole top-down shot stabilized dead-flat over a spinning mosh pit."
+    },
+    "recipe": "Insta360 X6 on invisible pole or balcony FX6: hold dead-level overhead, always tripod-stabilize X6 reframe in Studio/Resolve and 1:1 verify subject identity.",
+    "synergies": [
+      "cam-x6-crane-arc",
+      "cam-x6-vortex",
+      "sty-boiler-room-cam"
+    ],
+    "intent": "cut",
+    "visualDemo": "Graphic overhead angle turning crowds and scenes into bold geometry",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-angle-high",
+      "label": "GOD'S EYE"
+    }
+  },
+  {
+    "id": "cam-dutch-cant",
+    "code": "CAM-11",
+    "name": "DUTCH CANT TENSION",
+    "proTerm": "Intentional 12 to 20-Degree Rolled Horizon",
+    "teachBack": "Tilts the camera deliberately off-level to inject immediate psychological unease, villain swagger, or punk chaos into a static frame.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-dutch",
+    "stackLayer": "cam-dutch",
+    "whenToUse": "Horror/thriller narrative turns, punk/opium villain poses, and disorienting club bridges.",
+    "whenToSkip": "A tiny 3-degree tilt just looks like a sloppy mistake; either lock horizon dead-level (0 deg) or commit cleanly to 12-20 degrees.",
+    "intensities": {
+      "subtle": "Subtle 10-degree cant during a tense confrontation beat.",
+      "standard": "Committed 15-degree Dutch roll on Luna 20mm anchored to a diagonal architectural line.",
+      "harder": "Dramatic 22-degree horror cant paired with under-lighting or deep chiaroscuro shadow."
+    },
+    "recipe": "FX6 / Luna Ultra: lock intentional 12-20 deg roll on tripod head or steady grip (zero wobble), align doorframe or subject gaze along the strong diagonal.",
+    "synergies": [
+      "cam-underlight-horror",
+      "cam-chiaroscuro",
+      "sty-gaspar-noe-strobe"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Deliberate 15-degree horizon tilt injecting instant tension",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-dutch",
+      "label": "15° CANT"
+    }
+  },
+  {
+    "id": "cam-ots-anchor",
+    "code": "CAM-12",
+    "name": "OVER-THE-SHOULDER ANCHOR",
+    "proTerm": "Classic OTS Foreground-Shoulder Conversational Frame",
+    "teachBack": "Places a soft foreground shoulder/head edge on one third of the frame to anchor spatial geography and intimate conversation depth.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-ots",
+    "stackLayer": "cam-ots",
+    "whenToUse": "Two-person interviews, narrative dialogue scenes, backstage artist-to-host banter, and DJ-to-crowd perspective.",
+    "whenToSkip": "Never let the foreground shoulder block the speaking subject's eyes or chew up more than 25% of frame width.",
+    "intensities": {
+      "subtle": "Clean soft-focus shoulder sliver framing an interviewee in a busy venue.",
+      "standard": "Classic FX6 50-85mm f/4 OTS framing placing listener soft on left edge and speaker tack-sharp on right third.",
+      "harder": "Tight dramatic OTS from behind a performer's shoulder looking out over a roaring backlit crowd."
+    },
+    "recipe": "FX6 24-105 G at 70mm f/4: position 2 feet behind shoulder A, keep shoulder occupying <=20% outer edge, lock tack-sharp eye focus on subject B.",
+    "synergies": [
+      "cam-shallow-f28",
+      "cam-rack-focus",
+      "sty-doc-walk-talk"
+    ],
+    "intent": "cut",
+    "visualDemo": "Soft foreground shoulder anchoring intimate conversational depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-ots",
+      "label": "OTS FRAME"
+    }
+  },
+  {
+    "id": "cam-frame-in-frame",
+    "code": "CAM-13",
+    "name": "FRAME-WITHIN-A-FRAME",
+    "proTerm": "Architectural Doorway / Arch / Crowd Natural Border",
+    "teachBack": "Shoots through an open doorway, gothic arch, mirror, or raised crowd arms so real physical environment naturally borders your hero.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-frame-in-frame",
+    "stackLayer": "cam-finf",
+    "whenToUse": "Venue entrances, architectural portraits, cinematic room reveals, and storytelling stills.",
+    "whenToSkip": "Keep foreground frame edges darker than the hero so the viewer's eye shoots straight into the lit center.",
+    "intensities": {
+      "subtle": "Subtle doorway jamb edge framing a candid hallway portrait.",
+      "standard": "Dark architectural doorway or window frame bordering a cleanly lit hero center-frame.",
+      "harder": "Multi-layer depth shot: dark outer doorway -> midground crowd -> lit stage hero framed dead-center."
+    },
+    "recipe": "FX6 / Luna Ultra: step back through doorway/archway/balcony rail so dark physical geometry borders 2-4 sides around the lit subject.",
+    "synergies": [
+      "cam-leading-lines",
+      "cam-pull-reveal",
+      "cam-dirty-foreground"
+    ],
+    "intent": "cut",
+    "visualDemo": "Real doorway or arch geometry bordering the lit subject naturally",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-frame-in-frame",
+      "label": "ARCH FRAME"
+    }
+  },
+  {
+    "id": "cam-whip-pan-move",
+    "code": "CAM-14",
+    "name": "IN-CAMERA WHIP PAN",
+    "proTerm": "Practical Swish-Pan Physical Motion Transition",
+    "teachBack": "Snaps the camera swiftly horizontally at the tail of Shot A and whips smoothly into Shot B so the cut hides inside real optical blur.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "transition-seam",
+    "faceRisk": false,
+    "previewType": "whip",
+    "stackLayer": "cam-whippan",
+    "whenToUse": "High-energy venue transitions, multi-room tours, outfit swaps, and Wes Anderson comedy beats.",
+    "whenToSkip": "Always whip in the EXACT same direction (e.g. exit right -> enter from left) and cut mid-blur.",
+    "intensities": {
+      "subtle": "Crisp horizontal whip-out from a sign straight into a performer.",
+      "standard": "Matched practical whip-pan exit + matched whip-pan entry overlapped 3 frames at peak optical smear.",
+      "harder": "3-location continuous whip chain linking street -> green room -> stage seamlessly."
+    },
+    "recipe": "FX6 fluid-head tripod (pan drag loose) or Luna Ultra: hold 2s, snap briskly right at 180-deg shutter, cut 3 frames into peak blur to matching incoming whip.",
+    "synergies": [
+      "vid-whip-blur",
+      "sty-wes-anderson-whip",
+      "sty-cole-bennett-whip"
+    ],
+    "intent": "cut",
+    "visualDemo": "Real practical whip-pan optical blur hiding a seamless room cut",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "whip"
+    }
+  },
+  {
+    "id": "cam-orbit-180",
+    "code": "CAM-15",
+    "name": "180-DEGREE ORBIT ARC",
+    "proTerm": "Continuous Semicircular Parallax Hero Orbit",
+    "teachBack": "Circles smoothly halfway around a standing performer or couple so the background sweeps dramatically behind them in real 3D parallax.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Luna Ultra",
+      "FX6",
+      "X6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-orbit",
+    "stackLayer": "cam-orbit180",
+    "whenToUse": "Hero chorus reveals, outfit 360 showcases, dramatic conversation turns, and epic band moments.",
+    "whenToSkip": "Keep distance to subject constant so focus never drifts and avoid stumbling over venue monitors.",
+    "intensities": {
+      "subtle": "Gentle 45-degree slow arc drifting around a seated interview or portrait subject.",
+      "standard": "Smooth 180-degree continuous side-step orbit on Luna 20mm/60mm keeping hero locked center-frame.",
+      "harder": "Full 360-degree kinetic orbit ramped smoothly with Speed Warp on the chorus drop."
+    },
+    "recipe": "Luna Ultra (FlowState) or FX6: lock eyes on center reticle, side-step smoothly on a fixed radius arc around hero, optionally speed-ramp apex in Resolve.",
+    "synergies": [
+      "vid-velocity-boomerang",
+      "cam-x6-vortex",
+      "cam-60mm-compress"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Semicircular parallax orbit sweeping the room behind a locked hero",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-orbit",
+      "label": "180° ORBIT"
+    }
+  },
+  {
+    "id": "cam-leading-lines",
+    "code": "CAM-16",
+    "name": "LEADING LINES CORRIDOR",
+    "proTerm": "One-Point Vanishing Perspective Composition",
+    "teachBack": "Aligns hallways, streetlights, railings, or bar counters so every architectural line aims like an arrow straight at your subject.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-leading-lines",
+    "stackLayer": "cam-leading",
+    "whenToUse": "Night street walks, venue hallways, parking garages, and theatrical cover portraits.",
+    "whenToSkip": "Keep verticals straight (avoid accidental tilt) so architectural symmetry feels razor intentional.",
+    "intensities": {
+      "subtle": "Subtle bar-top or railing diagonal leading the eye toward a candid portrait.",
+      "standard": "Clean one-point hallway/street perspective placing the subject directly on the vanishing point.",
+      "harder": "Dramatic gothic cathedral or tunnel vanishing-point composition with backlit fog."
+    },
+    "recipe": "Luna Ultra 20mm or FX6 24-35mm: stand centered on corridor axis, level camera dead-flat, place hero straight on the converging vanishing point.",
+    "synergies": [
+      "cam-center-punch",
+      "cam-frame-in-frame",
+      "cam-push-in"
+    ],
+    "intent": "cut",
+    "visualDemo": "Architectural perspective lines aiming directly at your hero",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-leading-lines"
+    }
+  },
+  {
+    "id": "cam-neg-space",
+    "code": "CAM-17",
+    "name": "NEGATIVE SPACE ISOLATION",
+    "proTerm": "Deliberate Open-Air Short-Sided / Title Framing",
+    "teachBack": "Anchors the subject cleanly on one side leaving 60% open dark sky, wall, or haze for mood, isolation, or clean headroom typography.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-neg-space",
+    "stackLayer": "cam-negspace",
+    "whenToUse": "Poster covers needing clean title space, lonely moody cinema shots, and editorial 3:4 carousels.",
+    "whenToSkip": "Never leave cluttered bright exit signs or random heads inside your negative space; it must be clean air or wall.",
+    "intensities": {
+      "subtle": "Subject anchored on right third leaving clean dark wall on left for lower-third or quote.",
+      "standard": "Deliberate 65% open atmospheric negative space isolating a small crisp hero in moody light.",
+      "harder": "Short-sided thriller framing (subject looking tight into the near edge with huge haunting emptiness behind)."
+    },
+    "recipe": "FX6 / Luna Ultra: compose hero cleanly on left/right outer third against uncluttered dark wall or night sky, reserving clean open zone for typography or tension.",
+    "synergies": [
+      "txt-anamorphic-credits",
+      "sty-a24-slowburn",
+      "txt-chapter-numeral"
+    ],
+    "intent": "cut",
+    "visualDemo": "Deliberate open negative space built for mood and clean titles",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-neg-space",
+      "label": "OPEN SPACE"
+    }
+  },
+  {
+    "id": "cam-center-punch",
+    "code": "CAM-18",
+    "name": "CENTER-PUNCH SYMMETRY",
+    "proTerm": "Dead-Center Iconic Monolith Portrait Framing",
+    "teachBack": "Places the subject's eyes and torso dead-on the 50% vertical centerline for unmistakable iconic cover authority and zero visual confusion.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "symmetry-guides",
+    "stackLayer": "cam-centerpunch",
+    "whenToUse": "Album covers, tough solo hero poses, Opium monolith drops, and rapid match-cut sequences.",
+    "whenToSkip": "Double-check symmetrical left/right background balance so one side doesn't feel accidentally lopsided.",
+    "intensities": {
+      "subtle": "Center-punched solo artist portrait ready for rapid 1-second match-cut editing.",
+      "standard": "Dead-center 50% axis portrait with balanced background architecture and strong direct lens gaze.",
+      "harder": "Full Kubrick/Wes monolith frame: exact bilateral symmetry + centered hero + subtle slow push-in."
+    },
+    "recipe": "FX6 / Luna Ultra: turn on Center Crosshair guide, align nose bridge strictly on X=50%, square shoulders to background wall.",
+    "synergies": [
+      "sty-wes-anderson-whip",
+      "cam-leading-lines",
+      "sty-opium-sleek"
+    ],
+    "intent": "cut",
+    "visualDemo": "Dead-center 50% axis monolith framing with total icon authority",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "symmetry-guides",
+      "label": "CENTER PUNCH"
+    }
+  },
+  {
+    "id": "cam-thirds-headroom",
+    "code": "CAM-19",
+    "name": "THIRDS & CLEAN HEADROOM",
+    "proTerm": "Cinema Eye-Line & Clean Headroom Standard",
+    "teachBack": "Locks eyes directly along the upper third line with crisp breathing room above hats/hair so every shot works in 16:9, 5:4, and 9:16.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "frame-thirds",
+    "stackLayer": "cam-thirds",
+    "whenToUse": "Sit-down FX6 interviews, client deliverables, dual-aspect social shoots, and clean portraits.",
+    "whenToSkip": "Never leave giant empty ceilings above tiny heads OR slice off the top of stylish hair/hats unintentionally.",
+    "intensities": {
+      "subtle": "Standard upper-third eye-line with natural nose-room toward frame center.",
+      "standard": "Precision upper-third eye-line + safe 5:4 / 9:16 center extraction headroom for multi-platform delivery.",
+      "harder": "Locked two-camera interview composition (FX6 wide thirds + Luna tight eye-line matched)."
+    },
+    "recipe": "FX6 / Luna Ultra: enable Rule-of-Thirds + 4:5/9:16 frame guides, place eyes on upper 1/3 line, give lead space in direction subject faces.",
+    "synergies": [
+      "sty-doc-walk-talk",
+      "cam-ots-anchor",
+      "pho-carousel-panorama"
+    ],
+    "intent": "fix",
+    "visualDemo": "Upper-third eye-line and safe headroom built for multi-crop delivery",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "frame-thirds",
+      "label": "1/3 EYE-LINE"
+    }
+  },
+  {
+    "id": "cam-ecu-insert",
+    "code": "CAM-20",
+    "name": "EXTREME CLOSE-UP INSERT",
+    "proTerm": "Macro Detail Cutaway (Hands / Eyes / Gear / Fit)",
+    "teachBack": "Fills the entire frame with one tactile detail (rings, mic grip, vinyl needle, eyes, sneaker heel) to anchor rhythm and hide edit cuts.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-ecu",
+    "stackLayer": "cam-ecu",
+    "whenToUse": "Every single shoot! Saves interviews, elevates street lookbooks, and powers 4-scale music video rhythms.",
+    "whenToSkip": "Keep focus tack-sharp on the hero texture (use manual focus peaking on FX6 24-105 G at 105mm macro distance).",
+    "intensities": {
+      "subtle": "Single 0.7s hand/ring or guitar-pick detail cutaway between medium shots.",
+      "standard": "Trio of macro texture inserts (eyes, hands/hardware, venue detail) shot at 60-105mm to punctuate rhythm.",
+      "harder": "Full Edgar Wright / Aronofsky rapid macro insert sequence synced tightly to foley clicks."
+    },
+    "recipe": "FX6 at 105mm (0.38m min focus) or Luna 60mm: fill 80% of frame with tactile detail, hold steady 3 seconds per insert for clean B-roll cutting.",
+    "synergies": [
+      "sty-edgar-wright",
+      "sty-streetwear-lookbook",
+      "sty-mv-4scale-grid"
+    ],
+    "intent": "cut",
+    "visualDemo": "Macro detail cutaways adding tactile texture and invisible edit bridges",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-ecu",
+      "label": "MACRO ECU"
+    }
+  },
+  {
+    "id": "cam-cowboy-shot",
+    "code": "CAM-21",
+    "name": "COWBOY MEDIUM HERO",
+    "proTerm": "Mid-Thigh Western Stance / Fit-Showcase Framing",
+    "teachBack": "Frames from mid-thigh to cleanly above the head so hand attitude, jacket silhouette, and belt/chain details all read tough in one shot.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-cowboy",
+    "stackLayer": "cam-cowboy",
+    "whenToUse": "Artist portraits, fit checks, confrontational narrative stances, and 3:4 IG feed heroes.",
+    "whenToSkip": "Never crop awkwardly right through the knee joint; crop cleanly mid-thigh (cowboy) or include full boots.",
+    "intensities": {
+      "subtle": "Clean waist-to-mid-thigh stance showing jacket, chains, and hands clearly.",
+      "standard": "Iconic mid-thigh cowboy shot on 35-60mm capturing full torso attitude, hands, and confident head-up stance.",
+      "harder": "Low-angled cowboy hero shot with backlit rim light and open negative space for cover typography."
+    },
+    "recipe": "FX6 50mm or Luna 60mm: frame bottom edge cleanly at mid-thigh (never on knee joint), keep hands visible and posture tough.",
+    "synergies": [
+      "cam-low-hero",
+      "sty-streetwear-lookbook",
+      "pho-stacked-hero"
+    ],
+    "intent": "cut",
+    "visualDemo": "Mid-thigh iconic framing showcasing face, hands, and fit silhouette",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-cowboy",
+      "label": "COWBOY SHOT"
+    }
+  },
+  {
+    "id": "cam-wide-establish",
+    "code": "CAM-22",
+    "name": "WIDE ESTABLISHING BEAT",
+    "proTerm": "20-24mm Architectural Scene-Setter Wide",
+    "teachBack": "Opens a sequence with a grounded wide view of the street, marquee, venue exterior, or stage sea so the audience knows instantly where they are.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-wide",
+    "stackLayer": "cam-wideest",
+    "whenToUse": "Act 1 openers, location changes in recaps, festival grounds, and showing true crowd scale.",
+    "whenToSkip": "Keep establishing beats tight (1.5s to 2.5s) with real movement inside frame so they never feel like static wallpaper.",
+    "intensities": {
+      "subtle": "1.5-second venue sign or exterior establishing shot bridged by incoming audio.",
+      "standard": "Grounded 20mm Luna / 24mm FX6 wide establishing shot with strong foreground-midground-background layers.",
+      "harder": "Anamorphic 2.39-framed wide exterior establishing beat paired with pre-lap muffled club bass."
+    },
+    "recipe": "Luna Ultra 20mm or FX6 24mm: lock horizon straight, include real moving crowd/cars/lights, hold 2 seconds with incoming J-cut room sound.",
+    "synergies": [
+      "sty-prelap-sound",
+      "cam-pull-reveal",
+      "vid-club-muffle"
+    ],
+    "intent": "cut",
+    "visualDemo": "Grounded wide scene-setter anchoring location and crowd scale",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-wide",
+      "label": "24MM WIDE"
+    }
+  },
+  {
+    "id": "cam-dirty-foreground",
+    "code": "CAM-23",
+    "name": "DIRTY FOREGROUND SHOOT",
+    "proTerm": "Soft Out-of-Focus Foreground Depth Shoot-Through",
+    "teachBack": "Shoots cleanly past a blurred bottle, crowd shoulder, curtain edge, or hanging crystal to create instant multi-plane cinema depth.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-ots",
+    "stackLayer": "cam-dirtyfg",
+    "whenToUse": "Crowded bar shoots, documentary candid captures, romantic/moody scenes, and breaking flat walls.",
+    "whenToSkip": "Ensure the soft foreground object NEVER drifts across the hero's eyes or distracts with bright white glare.",
+    "intensities": {
+      "subtle": "Soft blurred crowd silhouette hugging the bottom-left 15% of frame.",
+      "standard": "FX6 50-85mm shooting past a soft foreground prop/shoulder into a razor-sharp midground subject.",
+      "harder": "Slow lateral slide past a dark foreground pillar revealing the hero cleanly on the beat."
+    },
+    "recipe": "FX6 24-105 G at 70-105mm f/4: tuck dark out-of-focus foreground element along left/right 15% edge while locking crisp focus on midground hero.",
+    "synergies": [
+      "cam-ots-anchor",
+      "cam-frame-in-frame",
+      "cam-shallow-f28"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Soft foreground shoot-through adding instant three-layer cinema depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-ots",
+      "label": "DIRTY FG"
+    }
+  },
+  {
+    "id": "cam-mirror-reflect",
+    "code": "CAM-24",
+    "name": "MIRROR / REFLECTION FRAME",
+    "proTerm": "Practical Mirror, Puddle & Glass Double-Framing",
+    "teachBack": "Frames your subject inside a real backstage mirror, chrome surface, wet street puddle, or dark window for instant visual intrigue.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-mirror",
+    "stackLayer": "cam-mirror",
+    "whenToUse": "Green-room prep intros, Gio's signature iPhone/mirror cold opens, rainy night streets, and introspective beats.",
+    "whenToSkip": "Check mirror reflections carefully for unwanted crew/camera glare (or commit cleanly to the visible camera aesthetic).",
+    "intensities": {
+      "subtle": "Candid over-shoulder mirror reflection capturing both back of head and crisp reflected gaze.",
+      "standard": "Clean backstage mirror intro framing hero + glowing vanity bulbs with deep room reflection behind.",
+      "harder": "Surreal wet-puddle inverted neon street shot flipped or tilted smoothly into the real scene."
+    },
+    "recipe": "Luna Ultra / FX6: angle 20-35 deg off mirror perpendicular to hide camera if desired, focus strictly on the virtual reflection distance (not the glass dust).",
+    "synergies": [
+      "vid-text-behind",
+      "sty-csm-cold-open",
+      "cam-frame-in-frame"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Real mirror or glass reflection creating layered dual framing",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-mirror",
+      "label": "MIRROR FRAME"
+    }
+  },
+  {
+    "id": "cam-silhouette-back",
+    "code": "CAM-25",
+    "name": "SILHOUETTE BACKLIGHT",
+    "proTerm": "Pure Shadow Figure Against Blazing Stage / Sky",
+    "teachBack": "Exposes strictly for the bright stage screen, doorway, or twilight sky behind the subject so their body becomes a razor-sharp iconic shadow.",
+    "realm": "camera",
+    "school": "Framing & Blocking",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-silhouette",
+    "stackLayer": "cam-silhouette",
+    "whenToUse": "Mysterious artist entrances, backlit stage smoke anthems, twilight roofs, and gothic RELIQUARY vibes.",
+    "whenToSkip": "Ensure the subject's posture and hands separate cleanly from their torso so the silhouette shape reads unmistakably.",
+    "intensities": {
+      "subtle": "High-contrast backlit outline with 15% subtle rim spill on hair and jacket.",
+      "standard": "Exposed strictly for bright stage/doorway backlight turning hero into a bold graphic silhouette.",
+      "harder": "Full backlit haze silhouette stepping forward from pitch-black outline into crisp key light."
+    },
+    "recipe": "FX6 / Luna Ultra: meter and lock exposure for bright background (drop ISO/ND cleanly), keep subject arms/head clearly separated against bright backdrop.",
+    "synergies": [
+      "cam-backlit-haze",
+      "cam-hair-rim-kick",
+      "vid-remjet-halation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crisp graphic silhouette cut cleanly against blazing backlight",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.42) brightness(0.84)",
+      "overlay": "cam-silhouette",
+      "label": "SILHOUETTE"
+    }
+  },
+  {
+    "id": "cam-180-shutter",
+    "code": "CAM-26",
+    "name": "180-DEG NATURAL SHUTTER",
+    "proTerm": "Cinema 1/48s at 24fps (180-Degree Motion Blur)",
+    "teachBack": "Locks shutter speed to double your frame rate (1/48s for 24fps, 1/120s for 60fps) for buttery, natural filmic motion blur.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-shutter-bar",
+    "stackLayer": "cam-180shut",
+    "whenToUse": "Default gold standard for 90% of narrative cinema, interviews, music videos, and smooth event video.",
+    "whenToSkip": "In bright Texas daylight, NEVER crank shutter to 1/2000s to darken exposure; dial in the FX6's built-in Electronic Variable ND instead.",
+    "intensities": {
+      "subtle": "24fps at 1/50s (180 deg) with FX6 Variable ND controlling outdoor exposure cleanly.",
+      "standard": "Locked 180-degree shutter across all A/B cameras so motion cadence matches seamlessly on cuts.",
+      "harder": "60fps at 1/120s for silky 40% slow-motion timelines with natural motion trail."
+    },
+    "recipe": "FX6: set Shutter Mode = Angle (180.0 deg) + Variable ND Auto/Manual. Luna Ultra: Manual Exposure locked to 1/50s (24fps) or 1/120s (60fps).",
+    "synergies": [
+      "cam-shallow-f28",
+      "vid-tungsten-2383",
+      "sty-fincher-precision"
+    ],
+    "intent": "fix",
+    "visualDemo": "True 180-degree cinema motion cadence locked cleanly with ND",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-shutter-bar",
+      "label": "180° · 1/48S"
+    }
+  },
+  {
+    "id": "cam-90-shutter",
+    "code": "CAM-27",
+    "name": "90-DEGREE CRISP ACTION",
+    "proTerm": "High-Shutter 1/100s+ Hyper-Crisp Kinetic Cadence",
+    "teachBack": "Cuts motion blur in half (90-degree or 45-degree shutter) so every flying hair strand, jump, and mosh pit punch looks razor-sharp and intense.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-shutter-bar",
+    "stackLayer": "cam-90shut",
+    "whenToUse": "High-energy mosh pits, skate tricks, fight choreography, and shots destined for Speed Warp slow-mo.",
+    "whenToSkip": "Watch out for cheap venue LED flicker banding at fast shutter speeds; test 1/120s vs 1/100s first.",
+    "intensities": {
+      "subtle": "120-degree (1/72s) subtle extra crispness for active dancefloor shots.",
+      "standard": "90-degree shutter (1/100s at 24fps) delivering sharp hyper-real action energy and spotless Speed Warp frames.",
+      "harder": "45-degree Saving Private Ryan / punk-pit staccato crispness (1/200s) for intense chaos."
+    },
+    "recipe": "FX6: Shutter Angle 90.0 deg (check LED banding on monitor). Luna Ultra: 1/100s-1/120s Manual Shutter (ideal prep for Resolve Speed Warp slow-mo).",
+    "synergies": [
+      "sty-rolling-loud-after",
+      "vid-velocity-boomerang",
+      "sty-2000s-skate-vhs"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Razor-crisp fast-shutter action cadence built for mosh & Speed Warp",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.14)",
+      "overlay": "cam-shutter-bar",
+      "label": "90° · CRISP"
+    }
+  },
+  {
+    "id": "cam-360-drag",
+    "code": "CAM-28",
+    "name": "360-DEG DREAMY SHUTTER",
+    "proTerm": "Slow-Shutter 1/12s-1/24s Wong Kar-Wai Optical Drag",
+    "teachBack": "Drops shutter speed wide open (360 deg or 1/12s) in-camera so neon lights and movement smear organically into poetic motion ribbons.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "shutter-ghost",
+    "stackLayer": "cam-360drag",
+    "whenToUse": "Dreamy late-night street walks, drunk-haze club bridges, and poetic Chungking Express sequences.",
+    "whenToSkip": "Keep the hero relatively still while the crowd rushes past them, or pair with slow step-printing so faces still read.",
+    "intensities": {
+      "subtle": "360-degree shutter (1/24s at 24fps) giving gentle dreamy motion melt in dim rooms.",
+      "standard": "Slow-shutter 1/12s-1/15s in-camera drag (hero locked still while neon crowd streaks past).",
+      "harder": "Full Wong Kar-wai 1/8s step-printed optical smear finished with 2383 + remjet halation."
+    },
+    "recipe": "FX6 Slow Shutter / Luna Ultra Manual 1/15s-1/24s: mount steady or lock hero center-frame while background crowd and neon trails streak organically.",
+    "synergies": [
+      "sty-wkw-stepprint",
+      "vid-shutter-ghost",
+      "vid-remjet-halation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Poetic in-camera slow-shutter trails streaking past a still hero",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "shutter-ghost",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "cam-deep-focus",
+    "code": "CAM-29",
+    "name": "DEEP FOCUS STORYTELLING",
+    "proTerm": "f/8-f/11 Wide Multi-Plane Deep Focus",
+    "teachBack": "Stops the lens down on a wide focal length so foreground props, midground hero, and distant background action are ALL tack-sharp together.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "frame-thirds",
+    "stackLayer": "cam-deepfocus",
+    "whenToUse": "Comedy blocking gags, rich architectural rooms, daylight street narratives, and busy club scenes where background action matters.",
+    "whenToSkip": "Needs plenty of light (daylight or strong practicals); don't force f/11 in a pitch-black basement at crazy ISO.",
+    "intensities": {
+      "subtle": "FX6 24mm at f/5.6 keeping hero and nearby crew crisp together.",
+      "standard": "Wide 20-24mm at f/8 hyperfocal staging with clear story action across both foreground and background planes.",
+      "harder": "Full Citizen Kane / Parasite deep-focus blocking where a background detail delivers the silent punchline."
+    },
+    "recipe": "FX6 24mm f/8 (or Luna 20mm natural deep DOF): stage key foreground detail 3ft away and secondary action 12ft back, focus on hyperfocal midpoint.",
+    "synergies": [
+      "sty-yorgos-deadpan",
+      "cam-frame-in-frame",
+      "cam-wide-establish"
+    ],
+    "intent": "cut",
+    "visualDemo": "Foreground, midground, and background all sharp for layered staging",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.1)",
+      "overlay": "frame-thirds",
+      "label": "DEEP FOCUS f/8"
+    }
+  },
+  {
+    "id": "cam-shallow-f28",
+    "code": "CAM-30",
+    "name": "SHALLOW DEPTH SEPARATION",
+    "proTerm": "Long-Focal Wide-Aperture Bokeh Subject Isolation",
+    "teachBack": "Shoots wide open on a longer focal length (FX6 70-105mm f/4 or Luna 60mm) to melt messy venue clutter into creamy cinema bokeh.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "lens-compress",
+    "stackLayer": "cam-shallow",
+    "whenToUse": "Sit-down interviews, intimate artist portraits, and turning ugly backgrounds into soft glowing bokeh.",
+    "whenToSkip": "Watch eye focus carefully; enable FX6 Real-Time Eye AF so lean-ins never drift soft.",
+    "intensities": {
+      "subtle": "FX6 50mm f/4 gently softening background crowd while keeping context recognizable.",
+      "standard": "FX6 85-105mm f/4 (or Luna 60mm) placing subject 6ft+ off the back wall for buttery bokeh isolation.",
+      "harder": "Maximum bokeh separation paired with Resolve AI CineFocus / practical specular background orbs."
+    },
+    "recipe": "FX6 24-105 G at 85-105mm f/4 (Eye AF ON) or Luna 60mm: maximize subject-to-background distance so rear lights melt into creamy bokeh.",
+    "synergies": [
+      "cam-60mm-compress",
+      "r21-ai-cinefocus",
+      "cam-ots-anchor"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Creamy optical bokeh peeling your hero cleanly off busy rooms",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "lens-compress",
+      "label": "BOKEH ISOLATION"
+    }
+  },
+  {
+    "id": "cam-rack-focus",
+    "code": "CAM-31",
+    "name": "RACK FOCUS FG-TO-BG",
+    "proTerm": "Deliberate Optical Focus Pull Story Shift",
+    "teachBack": "Shifts crisp focus smoothly from a foreground prop or silhouette to a background hero (or vice versa) to steer viewer attention without cutting.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-rack-focus",
+    "stackLayer": "cam-rack",
+    "whenToUse": "Dramatic entrances, revealing a hidden detail behind a speaker, and classy prestige interview transitions.",
+    "whenToSkip": "Practice the exact focus ring stop points twice before rolling so you never hunt past the subject's eyes.",
+    "intensities": {
+      "subtle": "Smooth 1.0-second focus pull from foreground microphone/prop onto interviewee eyes.",
+      "standard": "Intentional FX6 70-105mm manual focus pull shifting story power cleanly from foreground subject A to background subject B.",
+      "harder": "Beat-synced snap rack focus timed to an off-screen door slam or bass drop."
+    },
+    "recipe": "FX6 24-105 G at 85-105mm f/4: switch to Manual Focus (or Touch AF Transition Speed 3), mark Focus A and B distances, pull smoothly on the story cue.",
+    "synergies": [
+      "r21-ai-cinefocus",
+      "cam-ots-anchor",
+      "cam-dirty-foreground"
+    ],
+    "intent": "cut",
+    "visualDemo": "Smooth optical focus pull steering attention between depth planes",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-rack-focus",
+      "label": "FG -> BG RACK"
+    }
+  },
+  {
+    "id": "cam-flare-kiss",
+    "code": "CAM-32",
+    "name": "PRACTICAL LENS FLARE KISS",
+    "proTerm": "Motivated Edge-Frame Backlight Optical Veiling",
+    "teachBack": "Positions a real stage spotlight, car headlight, or MFL01 LED right on the lens edge so warm optical flare kisses the corner organically.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "anamorphic",
+    "stackLayer": "cam-flarekiss",
+    "whenToUse": "Sunset portraits, live concert stage peeks, dreamy bridge b-roll, and nostalgic memory transitions.",
+    "whenToSkip": "Never wash the entire frame into milky gray fog; keep the flare grazing the corner while blacks stay anchored.",
+    "intensities": {
+      "subtle": "Delicate warm amber edge-bloom grazing one upper corner.",
+      "standard": "Real practical backlight grazing the lens front element for an organic warm flare kiss during camera drift.",
+      "harder": "Intentional rhythmic flare pass across the lens used as a natural in-camera transition beat."
+    },
+    "recipe": "FX6 / Luna Ultra (remove hood momentarily): tilt slightly toward an off-axis stage light or MFL01 LED at 25-deg edge until warm flare kisses frame edge.",
+    "synergies": [
+      "vid-dctl-anamorphic",
+      "vid-film-burn",
+      "cam-promist-bloom"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Organic practical backlight flare grazing the frame corner",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "anamorphic"
+    }
+  },
+  {
+    "id": "cam-promist-bloom",
+    "code": "CAM-33",
+    "name": "BLACK PRO-MIST 1/4 BLOOM",
+    "proTerm": "Optical Highlight Diffusion & Digital-Edge Softening",
+    "teachBack": "Takes the clinical digital sharpness off modern 4K sensors and blooms practical bulbs into velvety cinema haloes while preserving black contrast.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "halation",
+    "stackLayer": "cam-promist",
+    "whenToUse": "Night street shoots, neon venues, skin-flattering interviews, and 35mm cinema looks.",
+    "whenToSkip": "Never stack heavy 1/2 physical mist PLUS heavy digital SoftGlow together or faces lose crisp eye clarity.",
+    "intensities": {
+      "subtle": "Subtle 1/8 Black Pro-Mist polish softening harsh LED edges while keeping shadows deep.",
+      "standard": "1/4 Black Pro-Mist optical bloom (or Resolve Film Look Creator Mist 0.25) wrapping bulbs in dreamy haloes.",
+      "harder": "Lush midnight mist glow paired with 2383 color and backlit venue haze."
+    },
+    "recipe": "FX6 77mm 1/4 Black Pro-Mist filter (or Resolve Color -> Film Look Creator Halation/Bloom + subtle Midtone Detail -10 keeping black toe locked).",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-tungsten-2383",
+      "pho-orton-glow"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Velvety highlight diffusion melting digital harshness into 35mm glow",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.06) brightness(1.04)",
+      "overlay": "halation"
+    }
+  },
+  {
+    "id": "cam-split-diopter",
+    "code": "CAM-34",
+    "name": "SPLIT-DIOPTER DUAL FOCUS",
+    "proTerm": "De Palma Dual-Plane Foreground + Background Focus",
+    "teachBack": "Keeps an extreme foreground face AND a distant background figure both tack-sharp simultaneously with a signature soft optical seam between them.",
+    "realm": "camera",
+    "school": "Optics & Depth",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "FX6",
+      "Fusion"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-diopter",
+    "stackLayer": "cam-diopter",
+    "whenToUse": "Psychological thriller dialogue, surreal horror reveals, and jaw-dropping prestige cinema frames.",
+    "whenToSkip": "Hide the soft optical seam cleanly along a vertical doorframe, pillar, or empty dark gap between the two subjects.",
+    "intensities": {
+      "subtle": "Subtle dual-plane focus composite aligning seam onto a vertical wall edge.",
+      "standard": "Classic split-diopter framing (foreground half + distant background half both tack-sharp across a clean vertical divider).",
+      "harder": "Full De Palma / Tarantino thriller composition with tense slow dialogue across both planes."
+    },
+    "recipe": "FX6 (77mm +2 Split Diopter filter) or locked-tripod Fusion dual-focus take stitched with a soft vertical feather strictly along a dark architectural line.",
+    "synergies": [
+      "sty-fincher-precision",
+      "cam-frame-in-frame",
+      "cam-rack-focus"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Foreground and distant background both tack-sharp across one seam",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-diopter",
+      "label": "SPLIT DIOPTER"
+    }
+  },
+  {
+    "id": "cam-x6-tiny-planet",
+    "code": "CAM-35",
+    "name": "360 TINY-PLANET DIVE",
+    "proTerm": "Insta360 X6 Stabilized Polar Dive-In Reframe",
+    "teachBack": "Reframes Insta360 X6 360 footage from an extreme spherical wide orb smoothly down into a locked-horizon hero shot on the beat drop.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "X6",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-tiny-planet",
+    "stackLayer": "cam-tinyplanet",
+    "whenToUse": "High-energy chorus drops, Y2K cyber-pop MVs, rooftop/courtyard reveals, and psychedelic transitions.",
+    "whenToSkip": "ALWAYS tripod-stabilize pole wobble first (zero shake!) and zoom-check subject identity in wide 360 views.",
+    "intensities": {
+      "subtle": "Brief 0.8s ultra-wide spherical punch resolving cleanly into normal 24mm framing.",
+      "standard": "Stabilized X6 Tiny Planet orb diving smoothly via FOV keyframe straight into the artist on the downbeat.",
+      "harder": "Beat-matched reverse boomerang tiny-planet dive + 360 vortex roll on chorus switch."
+    },
+    "recipe": "Insta360 Studio / Resolve KartaVR: lock FlowState + Direction Lock, keyframe FOV 165 deg -> 75 deg with smooth ease-out landing dead-on beat 1.",
+    "synergies": [
+      "cam-x6-vortex",
+      "vid-velocity-boomerang",
+      "sty-2008-amv-chaos"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Stabilized 360 spherical dive landing crisp on the chorus downbeat",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-tiny-planet",
+      "label": "X6 TINY PLANET"
+    }
+  },
+  {
+    "id": "cam-x6-crane-arc",
+    "code": "CAM-36",
+    "name": "INVISIBLE POLE CRANE ARC",
+    "proTerm": "Insta360 X6 Fake-Jib / Crane Overhead Sweep",
+    "teachBack": "Uses the X6 on a fully extended invisible selfie stick to pull off buttery 12-foot crane lifts over crowds without a jib or drone.",
+    "realm": "camera",
+    "school": "Lens & Motion",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "X6",
+      "Resolve"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-crane",
+    "stackLayer": "cam-crane",
+    "whenToUse": "Paid club/event shoots where drones are banned (no Part 107) and you still want massive theatrical crane energy.",
+    "whenToSkip": "Keep both hands braced smoothly to eliminate pole bounce, and stabilize horizon lock in post.",
+    "intensities": {
+      "subtle": "Smooth 4-foot vertical rise from crowd hands up to stage-level view.",
+      "standard": "Full 10-foot invisible-stick jib arc rising smoothly from artist close-up up over the entire dancefloor.",
+      "harder": "Sweeping overhead-to-low crane dive tracking seamlessly across a stage drop."
+    },
+    "recipe": "Insta360 X6 + extended invisible stick: enable Horizon Lock, sweep in one smooth continuous arc, reframe in Studio with tight ease curves and zero wobble.",
+    "synergies": [
+      "cam-high-godseye",
+      "cam-x6-vortex",
+      "sty-rolling-loud-after"
+    ],
+    "intent": "cut",
+    "visualDemo": "Drone-free 10-foot invisible-stick crane sweep over the crowd",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-crane",
+      "label": "X6 CRANE ARC"
+    }
+  },
+  {
+    "id": "cam-chiaroscuro",
+    "code": "CAM-37",
+    "name": "CHIAROSCURO HALF-SHADOW",
+    "proTerm": "Caravaggio / Film Noir 8:1 Split-Face Contrast",
+    "teachBack": "Lights strictly one side of the face while letting the far side drop deep into velvet obsidian shadow for pure gothic cinema drama.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "MFL01",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "rembrandt",
+    "stackLayer": "cam-chiaro",
+    "whenToUse": "Gothic portraits, dramatic confessionals, horror/noir shorts, and VAMPPSYCH signature covers.",
+    "whenToSkip": "Keep a tiny glint in the shadowed eye or subtle hair rim so the dark side doesn't disappear into a flat black void.",
+    "intensities": {
+      "subtle": "Clean 4:1 moody side-key with natural dark room falloff.",
+      "standard": "Bold 8:1 split/chiaroscuro key (FX6 softbox or MFL01 at 80-90 deg side angle) carving dramatic gothic shadow.",
+      "harder": "Full Baroque noir chiaroscuro: stark single key, negative fill flag on shadow side, and deep silver-gelatin grade."
+    },
+    "recipe": "FX6 softbox or Ulanzi MFL01 positioned 85 deg to far side of face, kill ambient room fill, expose strictly for lit cheek so shadow side drops -3 stops.",
+    "synergies": [
+      "cam-rembrandt",
+      "vid-silver-gelatin",
+      "pho-bleach-bypass"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Dramatic half-shadow gothic contrast carving deep sculptural mood",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.36) brightness(0.9)",
+      "overlay": "rembrandt"
+    }
+  },
+  {
+    "id": "cam-hair-rim-kick",
+    "code": "CAM-38",
+    "name": "HAIR & RIM SEPARATION",
+    "proTerm": "Back-Edge Kicker Peeling Dark Fits Off Dark Rooms",
+    "teachBack": "Places a crisp back-edge light (MFL01 LED or practical bulb) behind the subject so black hair and dark jackets glow cleanly off pitch-black walls.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "MFL01",
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "photo-relight-rim",
+    "stackLayer": "cam-rimkick",
+    "whenToUse": "Every dark goth/Opium outfit shot in a dark room, night interviews, and studio portraits.",
+    "whenToSkip": "Aim the rim from behind and slightly high so it kisses hair/shoulders without spilling muddy glare onto the nose.",
+    "intensities": {
+      "subtle": "Subtle warm tungsten rim kiss separating black hoodie shoulders from dark backdrop.",
+      "standard": "Dedicated MFL01 LED back-kicker (angled 135 deg behind hero) giving razor-sharp hair and shoulder edge separation.",
+      "harder": "Colored neon cyan or crimson rim kicker opposing a neutral-warm key for cyber-goth depth."
+    },
+    "recipe": "Ulanzi MFL01 LED (at 20-40% power, cool 5600K or RGB color): place behind hero out of frame angled toward back of shoulders/hair to cut crisp separation.",
+    "synergies": [
+      "pho-relight-rim",
+      "cam-warm-cool-contrast",
+      "cam-rembrandt"
+    ],
+    "intent": "fix",
+    "visualDemo": "Crisp back-edge rim light peeling dark fits off pitch-black walls",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "photo-relight-rim",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "cam-neon-spill",
+    "code": "CAM-39",
+    "name": "PRACTICAL NEON SPILL",
+    "proTerm": "Real Storefront / Bar Neon Sign Key Motivation",
+    "teachBack": "Positions your subject 2 to 4 feet from a real glowing neon sign, jukebox, or arcade glass so rich motivated color washes naturally across skin.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "practical",
+    "stackLayer": "cam-neonspill",
+    "whenToUse": "Night-street portraits, 502 Bar / dive-bar shoots, cyber-goth reels, and zero-gear run-and-gun magic.",
+    "whenToSkip": "Watch harsh single-channel pure-red or pure-blue clipping on digital sensors; expose slightly conservatively and keep WB fixed (never Auto WB).",
+    "intensities": {
+      "subtle": "Subtle neon accent grazing the cheek edge while a neutral practical lights the front.",
+      "standard": "Hero standing 3 feet from real glowing magenta/cyan storefront neon with locked manual WB (4200K).",
+      "harder": "Full midnight neon wash paired with wet window reflections and Cinestill 800T halation."
+    },
+    "recipe": "Luna Ultra / FX6: lock Manual WB (4000K-4500K so camera doesn't neutralize the neon!), angle hero 45 deg toward real neon sign, protect red/blue channel peaks.",
+    "synergies": [
+      "pho-cinestill-800t",
+      "vid-night-city",
+      "cam-motivated-practical"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Real storefront neon washing motivated midnight color across skin",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.16) saturate(1.25)",
+      "overlay": "practical"
+    }
+  },
+  {
+    "id": "cam-topdown-godfather",
+    "code": "CAM-40",
+    "name": "TOP-DOWN GODFATHER MOOD",
+    "proTerm": "Overhead Skirted Top-Key Dramatic Shadow Pool",
+    "teachBack": "Drops soft directional light straight down from directly above the subject, carving moody brow shadows and commanding boss presence.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "MFL01"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "cam-topdown",
+    "stackLayer": "cam-topdown",
+    "whenToUse": "Intense boss/villain portraits, interrogation scenes, dramatic solo performances, and gothic studio frames.",
+    "whenToSkip": "Always check eye visibility; bounce a tiny subtle white card or phone screen low if eye sockets go completely dead black.",
+    "intensities": {
+      "subtle": "Overhead venue pendant lamp lighting a subject naturally at a bar or table.",
+      "standard": "Skirted overhead softbox/LED pool directly above hero carving classic Godfather brow depth + subtle eye bounce.",
+      "harder": "Stark overhead spotlight cone cutting through light haze in a pitch-black room."
+    },
+    "recipe": "FX6 softbox / MFL01 boomed overhead (just above frame top): aim straight down at hero's crown, ask talent to lift chin slightly 5 deg so eyes catch crisp glint.",
+    "synergies": [
+      "cam-chiaroscuro",
+      "cam-backlit-haze",
+      "vid-tungsten-2383"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Overhead dramatic light pool carving commanding cinema brow shadows",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-topdown"
+    }
+  },
+  {
+    "id": "cam-underlight-horror",
+    "code": "CAM-41",
+    "name": "UNDER-LIGHTING HORROR",
+    "proTerm": "Low Upward Chin-Shadow Uncanny Horror Key",
+    "teachBack": "Places a compact light low below the face aimed upward to invert natural facial shadows for instant creepy-cute or supernatural dread.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "MFL01",
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "cam-underlight",
+    "stackLayer": "cam-underlight",
+    "whenToUse": "Horror shorts, supernatural RELIQUARY promos, eerie club moments, and creepy-cute visual gags.",
+    "whenToSkip": "Use strictly when eerie, uncanny, or villain energy is the goal; it purposely breaks flattering beauty shadows.",
+    "intensities": {
+      "subtle": "Subtle upward bounce from a lit table or glowing prop below frame.",
+      "standard": "Low MFL01 LED (crimson or cold cyan at 15%) aimed upward beneath chin for crisp uncanny brow shadows.",
+      "harder": "Full gothic horror reveal: low crimson underlight + 15-degree Dutch cant + deep room darkness."
+    },
+    "recipe": "Ulanzi MFL01 LED at 10-20% (warm amber, crimson, or icy cyan): place waist-high aimed upward at face in a dark room, expose for highlights so shadows invert dramatically.",
+    "synergies": [
+      "cam-dutch-cant",
+      "cam-phone-candle-glow",
+      "vid-crt-phosphor"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Low upward glow inverting facial shadows for eerie horror dread",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-underlight"
+    }
+  },
+  {
+    "id": "cam-window-sidekey",
+    "code": "CAM-42",
+    "name": "MOTIVATED WINDOW SIDE-KEY",
+    "proTerm": "Natural Soft Daylight Window Key + Far-Side Shadow",
+    "teachBack": "Places your subject at 45 degrees beside a real window with room overhead lights turned OFF for effortless, free A24 cinema lighting.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "rembrandt",
+    "stackLayer": "cam-windowkey",
+    "whenToUse": "Daytime interviews, intimate bedroom/apartment scenes, client portraits, and ROOMS sketches.",
+    "whenToSkip": "ALWAYS switch off ugly overhead yellow ceiling bulbs first so mixed color casts never muddy the clean window light.",
+    "intensities": {
+      "subtle": "Soft indirect north-window side light with natural room wall fill.",
+      "standard": "Hero seated 3ft from window (overhead lights OFF), camera positioned on the shadow side (short lighting) for instant 3D depth.",
+      "harder": "Dramatic shear-curtain diffused window key with deep dark room background behind."
+    },
+    "recipe": "FX6 / Luna Ultra: turn OFF ceiling lights, angle hero 45 deg to window, shoot from the shadow side (far-side key) at 5600K manual WB.",
+    "synergies": [
+      "cam-rembrandt",
+      "pho-portra-skin",
+      "cam-bounce-fill"
+    ],
+    "intent": "fix",
+    "visualDemo": "Free cinema soft-window side light shooting cleanly from the shadow side",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.12) brightness(1.03)",
+      "overlay": "rembrandt"
+    }
+  },
+  {
+    "id": "cam-bounce-fill",
+    "code": "CAM-43",
+    "name": "BOUNCE FILL SHADOW LIFT",
+    "proTerm": "Soft White/Silver Reflector Fill Controlling Contrast",
+    "teachBack": "Bounces existing key or window light gently back onto the shadow cheek so contrast stays rich and readable without adding a second harsh lamp.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra",
+      "MFL01"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "dodge-burn",
+    "stackLayer": "cam-bouncefill",
+    "whenToUse": "Sit-down interviews, harsh outdoor midday sun, and lifting dark eye sockets under top-down venue lights.",
+    "whenToSkip": "Keep the bounce subtle (3:1 or 4:1 ratio); slamming a bright silver reflector right next to the face flattens all mood.",
+    "intensities": {
+      "subtle": "White wall or foam board 4ft away gently opening shadow detail by half a stop.",
+      "standard": "Positioned white bounce card opposite key light lifting shadow cheek to clean 3:1 portrait contrast.",
+      "harder": "Negative-fill flip: swap white side for black velvet/flag to deepen shadows instead of lifting them."
+    },
+    "recipe": "FX6 kit: place white bounce board (or bounce MFL01 off a white wall) on shadow side opposite key, move closer/farther to dial exact 3:1 shadow lift.",
+    "synergies": [
+      "cam-window-sidekey",
+      "cam-topdown-godfather",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "fix",
+    "visualDemo": "Soft bounced fill opening harsh shadows while keeping sculptural depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(1.07) contrast(1.04)",
+      "overlay": "dodge-burn"
+    }
+  },
+  {
+    "id": "cam-gobo-blinds",
+    "code": "CAM-44",
+    "name": "GOBO VENETIAN STRIPES",
+    "proTerm": "Hard Light Projected Through Blinds / Lace Pattern",
+    "teachBack": "Cuts hard directional light through Venetian blinds, wrought-iron rails, or lace fabric to slice dramatic noir shadow bars across walls and faces.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "MFL01",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-gobo",
+    "stackLayer": "cam-gobo",
+    "whenToUse": "Film-noir narratives, gothic vampire promos, dramatic studio portraits, and moody music-video verses.",
+    "whenToSkip": "Keep one bright slat slicing cleanly across the subject's eyes so their gaze pierces straight through the shadow bars.",
+    "intensities": {
+      "subtle": "Subtle architectural window-bar shadows falling strictly across the back wall behind hero.",
+      "standard": "Hard bare LED/sunlight sliced through blinds casting crisp diagonal shadow stripes across wall and shoulder.",
+      "harder": "Full classic noir venetian-blind eye-slit framing with drifting smoke catching each light beam."
+    },
+    "recipe": "MFL01 bare hard LED (no softbox) placed 6ft behind blinds/cutout gobo aimed across hero; position eyes cleanly inside one crisp lit band.",
+    "synergies": [
+      "cam-chiaroscuro",
+      "vid-silver-gelatin",
+      "cam-backlit-haze"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crisp noir Venetian-blind light bars slicing across wall and face",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-gobo"
+    }
+  },
+  {
+    "id": "cam-warm-cool-contrast",
+    "code": "CAM-45",
+    "name": "WARM KEY / COOL FILL",
+    "proTerm": "In-Camera Complementary 3200K Key + 6500K Fill",
+    "teachBack": "Lights the subject's face with warm tungsten amber (3200K) while washing the background room in cool midnight blue/cyan (6500K+) in-camera.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "MFL01",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-color-contrast",
+    "stackLayer": "cam-warmcool",
+    "whenToUse": "High-production night interviews, cinematic music videos, moody bedroom scenes, and instant color-grade depth.",
+    "whenToSkip": "Set camera White Balance cleanly in the middle (~4300K) so BOTH the warm key and cool fill pop authentically.",
+    "intensities": {
+      "subtle": "Warm 3400K desk lamp key against natural cool twilight window ambient.",
+      "standard": "FX6 softbox set to 3200K warm key + MFL01 RGB/6500K cool steel-blue wash on rear room wall.",
+      "harder": "Full neon cinema split: warm amber face key opposing vivid midnight cyan/violet architectural rim."
+    },
+    "recipe": "FX6 softbox at 3200K on hero + Ulanzi MFL01 at 6500K/cyan aimed at background wall; lock camera Manual WB at 4300K for instant in-camera color contrast.",
+    "synergies": [
+      "pho-split-toning",
+      "pho-cinestill-800t",
+      "cam-hair-rim-kick"
+    ],
+    "intent": "grade",
+    "visualDemo": "Warm amber face key opposing cool midnight background wash",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-color-contrast"
+    }
+  },
+  {
+    "id": "cam-hard-flash-drag",
+    "code": "CAM-46",
+    "name": "FLASH FREEZE + DRAG SHOT",
+    "proTerm": "In-Camera Rear-Curtain Flash + 1/10s Ambient Drag",
+    "teachBack": "Fires crisp direct flash to freeze your subject tack-sharp while a slow 1/10s shutter drags background club neon into electric light trails.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "flash",
+    "stackLayer": "cam-flashdrag",
+    "whenToUse": "High-energy nightlife portraits, dancefloor hero stills, and iconic indie-sleaze party drops.",
+    "whenToSkip": "Only twist the camera smoothly AFTER the flash fires (or use rear-curtain sync) so trails streak behind without blurring the face.",
+    "intensities": {
+      "subtle": "1/30s subtle ambient glow with crisp direct flash freezing the pose.",
+      "standard": "1/10s slow shutter + crisp direct flash freezing eyes sharp while neon crowd lights smear softly behind.",
+      "harder": "Full nightlife kinetic burst: 1/6s intentional slight rotation drag + crisp direct flash hero pop."
+    },
+    "recipe": "Manual exposure 1/10s ISO 400 + direct flash (Rear-Curtain Sync if available): lock subject steady on flash pop, let ambient venue neons paint smooth streaks.",
+    "synergies": [
+      "pho-rear-curtain-drag",
+      "cam-flash-strobe",
+      "pho-direct-flash-falloff"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Sharp in-camera flash freeze paired with real slow-shutter neon drag",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.22) saturate(1.18)",
+      "overlay": "flash"
+    }
+  },
+  {
+    "id": "cam-phone-candle-glow",
+    "code": "CAM-47",
+    "name": "CANDLE / PHONE FACE GLOW",
+    "proTerm": "Ultra-Intimate Motivated Screen or Flame Key",
+    "teachBack": "Uses only the warm flicker of a candle, lighter, or cool glow of a smartphone screen to light an intimate midnight face in near-darkness.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "FX6",
+      "Luna Ultra",
+      "MFL01"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "practical",
+    "stackLayer": "cam-candleglow",
+    "whenToUse": "Late-night confessions, horror/mystery beats, intimate music-video bridges, and cozy storytelling.",
+    "whenToSkip": "Boost quietly with MFL01 at 3% matching the exact color temp (2200K candle or 6500K phone) tucked right beside the prop if the sensor gets noisy.",
+    "intensities": {
+      "subtle": "Real phone-screen cool glow illuminating eyes in a dark car or bedroom.",
+      "standard": "FX6 dual-base ISO 12800 (or Luna clean night mode) lit strictly by real candle/lighter flame + tiny 2% MFL01 warm boost.",
+      "harder": "Full gothic ritual close-up: warm flickering 2200K candle glow against pitch-black room and deep remjet halation."
+    },
+    "recipe": "FX6 Base ISO 12800 (S-Log3) or Luna Low-Light: let real candle/phone light face from 12-18 inches away; tuck MFL01 at 2% matching Kelvin if extra eye catchlight is needed.",
+    "synergies": [
+      "cam-motivated-practical",
+      "vid-remjet-halation",
+      "r21-ultranr-clean"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Intimate candle or phone-screen glow lighting a face in midnight dark",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.24) brightness(0.92) sepia(0.18)",
+      "overlay": "practical"
+    }
+  },
+  {
+    "id": "cam-backlit-haze",
+    "code": "CAM-48",
+    "name": "BACKLIT VOLUMETRIC BEAM",
+    "proTerm": "Hard Backlight Cutting Visible Shafts Through Haze",
+    "teachBack": "Shoots hard spotlights or headlights through real venue haze/fog so physical beams of light sculpt the air behind your subject.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "FX6",
+      "Luna Ultra"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-volumetric",
+    "stackLayer": "cam-volbeam",
+    "whenToUse": "Live concerts, foggy warehouse shoots, gothic cathedral exteriors, and epic chorus reveals.",
+    "whenToSkip": "Always backlight the haze (never front-light it); front-lighting haze just turns the image into flat milky gray wash.",
+    "intensities": {
+      "subtle": "Natural venue hazer catching angled overhead stage spots behind the band.",
+      "standard": "Strong hard backlight angled 30 deg behind subject cutting crisp visible volumetric sunbeams through thin haze.",
+      "harder": "Full concert cathedral aura: twin crossing hard beams slicing dark atmospheric haze with crisp rim separation."
+    },
+    "recipe": "FX6 / Luna Ultra: place hard beam source BEHIND subject aimed toward camera/floor through even thin haze (zero front spill), expose for shadows + rim glow.",
+    "synergies": [
+      "cam-silhouette-back",
+      "pho-dehaze-smoke",
+      "vid-remjet-halation"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hard backlight carving physical beams of light through room haze",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-volumetric"
+    }
+  },
+  {
+    "id": "cam-mfl01-eye-catch",
+    "code": "CAM-49",
+    "name": "MFL01 HAND LED KEY",
+    "proTerm": "Run-and-Gun Ulanzi MFL01 Pocket Key & Eye Spark",
+    "teachBack": "Holds Gio's Ulanzi MFL01 LED at arm's length 30 degrees off-axis at 15-35% power to save pitch-black faces instantly with zero flat flash glare.",
+    "realm": "camera",
+    "school": "Lighting",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "MFL01",
+      "Luna Ultra",
+      "FX6"
+    ],
+    "stageOrder": 1,
+    "conflictGroup": "lighting-key",
+    "faceRisk": false,
+    "previewType": "practical",
+    "stackLayer": "cam-mfl01",
+    "whenToUse": "Dark San Antonio street interviews, club hallways, quick venue portraits, and night crowd reactions.",
+    "whenToSkip": "Never blast the MFL01 at 100% straight on top of the lens; hold it slightly off-axis and match the room's warmth (3200K-4500K).",
+    "intensities": {
+      "subtle": "MFL01 at 10% warm tungsten strictly adding a subtle catchlight to dark eyes.",
+      "standard": "Off-axis hand-held MFL01 at 25% matched to room color temp sculpting clean readable faces in pitch-black venues.",
+      "harder": "Dual-role MFL01: quick warm interview key or colored RGB rim kicker behind subjects on the fly."
+    },
+    "recipe": "Ulanzi MFL01 LED: dial Kelvin to match room (3200K warm club / 5000K street), 15-30% brightness, hold 2ft off-axis above eye level while shooting Luna Ultra.",
+    "synergies": [
+      "cam-motivated-practical",
+      "cam-hair-rim-kick",
+      "pho-wb-skin-fence"
+    ],
+    "intent": "fix",
+    "visualDemo": "Off-axis pocket MFL01 rescue saving dark faces with natural depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "brightness(1.08) contrast(1.1)",
+      "overlay": "practical"
+    }
+  },
+  {
+    "id": "3d-2tone-anime",
+    "code": "3D-06",
+    "name": "2-TONE CONSTANT ANIME CEL",
+    "proTerm": "Shader-to-RGB Constant ColorRamp 2-Tone Cel",
+    "teachBack": "Snaps smooth 3D shading into razor-sharp 2-band anime light and shadow under Standard view transform so models look genuinely hand-drawn.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "3d-shader",
+    "faceRisk": false,
+    "previewType": "ohkubo-cel",
+    "stackLayer": "td-2tone",
+    "whenToUse": "Every stylized anime avatar, GAME LAB character, CHOP SHOP mascot, and RELIQUARY 3D test.",
+    "whenToSkip": "Always switch Color Management to Standard (not AgX/Filmic) so anime shadow colors stay vibrant and crisp.",
+    "intensities": {
+      "subtle": "Clean 2-tone cel shader with subtle cool-plum shadow tint.",
+      "standard": "Blender 5.3 EEVEE: Diffuse BSDF -> Shader to RGB -> Constant ColorRamp (lit albedo + cool tinted shadow).",
+      "harder": "Full anime hero setup: 2-tone constant cel + custom face-normal smoothing so nose shadows never go blotchy."
+    },
+    "recipe": "Blender 5.3 EEVEE: View Transform = Standard; Material: Principled/Diffuse -> Shader to RGB -> ColorRamp (Interpolation: Constant, 2 stops) -> Material Output.",
+    "synergies": [
+      "3d-ohkubo-cel",
+      "3d-ink-hull-pro",
+      "3d-gp-lineart"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Razor-sharp 2-band anime cel shading under Standard color space",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.38) saturate(1.22)",
+      "overlay": "ohkubo-cel",
+      "label": "2-TONE CEL"
+    }
+  },
+  {
+    "id": "3d-hair-rim-spec",
+    "code": "3D-07",
+    "name": "3-TONE HAIR RIM SPECULAR",
+    "proTerm": "Anime 3-Band Cel + Halo Hair Specular Strip",
+    "teachBack": "Adds a crisp anime angel-ring specular highlight band and sharp grazing rim light on top of 2-tone cel hair so characters pop on dark stages.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-velvet-rim",
+    "stackLayer": "td-hairrim",
+    "whenToUse": "YOU, VAMPED hair renders, YORUNE virtual singers, and close-up anime 3D hero shots.",
+    "whenToSkip": "Keep the hair highlight strip crisp and stylized (Constant ramp), never blurry plastic Phong shine.",
+    "intensities": {
+      "subtle": "Subtle rim band catching only the top silhouette edge of hair.",
+      "standard": "3-tone cel shader (Shadow + Mid + Bright Specular Hair Band) driven by anisotropic/view-angle ramp.",
+      "harder": "Full anime idol hair shader with dual-color cool rim kick and sharp backlit glow."
+    },
+    "recipe": "Blender EEVEE: mix Layer Weight (Fresnel/Facing -> Constant ColorRamp) into Emission/Mix Color on top of 2-tone hair cel for sharp anime halo highlight.",
+    "synergies": [
+      "3d-2tone-anime",
+      "3d-velvet-fresnel",
+      "3d-spring-bones"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crisp anime halo highlight band and rim shine across 3D hair",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.25) saturate(1.18)",
+      "overlay": "td-velvet-rim",
+      "label": "HAIR SPEC RIM"
+    }
+  },
+  {
+    "id": "3d-ink-hull-pro",
+    "code": "3D-08",
+    "name": "INVERTED-HULL SMOOTH INK",
+    "proTerm": "Solidify Flip-Normals Backface-Culled Game Outline",
+    "teachBack": "Wraps any 3D mesh in a clean variable-thickness black ink shell with backface culling and smoothed outline normals that exports cleanly to games and UE5.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8",
+      "Roblox"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "inverted-hull",
+    "stackLayer": "td-hullpro",
+    "whenToUse": "Built 3D game characters, Roblox/UE5 anime rigs, JSRF/PS2 avatars, and clean turntable assets.",
+    "whenToSkip": "Always check Backface Culling ON and smooth corner normals so sharp boxy edges never split apart.",
+    "intensities": {
+      "subtle": "Thin 1.2mm ink silhouette outline strictly around outer body contour.",
+      "standard": "Solidify Modifier (Flip Normals + Material Offset + Vertex Group weight for thin face lines / thick boots) with Backface Culling.",
+      "harder": "Full Ohkubo variable-width ink shell paired with weighted vertex-color outline thickness for real-time engines."
+    },
+    "recipe": "Blender: add Solidify modifier (Thickness -0.004, Flip Normals ON, Material Index Offset 1) -> assign pure black Emission material with Backface Culling enabled.",
+    "synergies": [
+      "3d-inverted-hull",
+      "3d-2tone-anime",
+      "3d-gp-lineart"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Clean engine-ready inverted-hull black ink outline around 3D mesh",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.24)",
+      "overlay": "inverted-hull"
+    }
+  },
+  {
+    "id": "3d-gp-lineart",
+    "code": "3D-09",
+    "name": "GREASE PENCIL LINE ART",
+    "proTerm": "Blender 5.3 Dynamic Camera-Space Line Art Creases",
+    "teachBack": "Generates razor-crisp variable-weight black ink strokes on silhouettes, material borders, and cloth creases dynamically from the active camera.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "pen-ink",
+    "stackLayer": "td-gplineart",
+    "whenToUse": "YOU, VAMPED Pen & Ink renders, architectural manga backgrounds, and close-up hero sheets.",
+    "whenToSkip": "Keep mesh topology clean and light so Grease Pencil Line Art computes fast on the fanless M3 Air.",
+    "intensities": {
+      "subtle": "Subtle contour + crease Line Art (1.5px stroke) adding crisp inner clothing folds.",
+      "standard": "Blender 5.3 Grease Pencil Line Art modifier (Contour + Crease 135 deg + Material Borders) with slight Thickness Noise.",
+      "harder": "Full Pen & Ink manga render: Grease Pencil Line Art + red/black cross-hatch shadow pass."
+    },
+    "recipe": "Blender 5.3: Add Grease Pencil -> Scene/Collection Line Art -> enable Contour, Crease (135 deg), Material Borders -> add Thickness Modifier for hand-inked taper.",
+    "synergies": [
+      "3d-pen-ink",
+      "3d-2tone-anime",
+      "3d-manga-screentone"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Dynamic camera-space ink creases and variable manga line weight",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.22)",
+      "overlay": "pen-ink"
+    }
+  },
+  {
+    "id": "3d-ps1-affine",
+    "code": "3D-10",
+    "name": "PS1 VERTEX-SNAP AFFINE",
+    "proTerm": "32-Bit Low-Poly Vertex Jitter & Nearest-Neighbor Look",
+    "teachBack": "Snaps 3D vertices to an integer screen grid with crisp unfiltered nearest-neighbor textures for genuine 1997 PlayStation 1 charm.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "3d-shader",
+    "faceRisk": false,
+    "previewType": "td-ps1-snap",
+    "stackLayer": "td-ps1",
+    "whenToUse": "Retro PS1 horror shorts, GAME LAB prototypes, Y2K music-video interludes, and CHOP SHOP sprites.",
+    "whenToSkip": "Build genuinely low-poly clean geometry (~300-2K tris) and crisp pixel textures; never fake PS1 by blurring a messy high-poly scan.",
+    "intensities": {
+      "subtle": "Subtle unfiltered Closest-interpolation textures with crisp 320x240 pixel scale.",
+      "standard": "Blender Geometry Nodes camera-space vertex snap + Closest texture filtering + 15-bit RGB555 color posterize.",
+      "harder": "Full Silent Hill / MGS1 PS1 stack: vertex jitter + affine UV feel + 4x4 Bayer ordered dither + CRT pass."
+    },
+    "recipe": "Blender 5.3: Image Texture Interpolation = Closest -> Geometry Nodes snap vertex positions in Camera Space to 0.008 grid -> Compositor Bayer dither + 320x240 nearest upscale.",
+    "synergies": [
+      "3d-crt-dither",
+      "3d-lowpoly-sprite",
+      "sty-ps1-demo-disc"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic 1997 PlayStation low-poly vertex snap and crisp pixel textures",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.24) saturate(0.92)",
+      "overlay": "td-ps1-snap",
+      "label": "PS1 VERTEX SNAP"
+    }
+  },
+  {
+    "id": "3d-ps2-gloss",
+    "code": "3D-11",
+    "name": "PS2 SPECULAR WET GLOSS",
+    "proTerm": "2002 PlayStation 2 Hard Rim + Wet Specular Look",
+    "teachBack": "Combines sleek mid-poly curves, baked bold vertex-color lighting, subtle bloom, and wet specular highlights like Jet Set Radio Future or Devil May Cry.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "3d-shader",
+    "faceRisk": false,
+    "previewType": "td-velvet-rim",
+    "stackLayer": "td-ps2gloss",
+    "whenToUse": "JSRF-coded avatars, HEX DECK / PS2 RPG prop renders, and 2000s cyber-goth music video visuals.",
+    "whenToSkip": "Keep silhouettes sleek and smoothly shaded with bold color-blocking (never flat blocky primitive boxes).",
+    "intensities": {
+      "subtle": "Smooth mid-poly shading + crisp specular highlight + subtle 480p bloom kiss.",
+      "standard": "PS2-era smooth shading + bold shadow vertex-color tint + glossy specular edge + soft EEVEE/Resolve bloom.",
+      "harder": "Full 2002 Tokyo-night PS2 showcase: wet asphalt reflection, crisp colored rim lights, and dreamy soft glare."
+    },
+    "recipe": "Blender 5.3 EEVEE: Smooth-shaded mid-poly mesh, Metallic 0.2 / Roughness 0.22 for sleek plastic-leather sheen, bold warm/cool 2-point rim lights + subtle Glare Fog Glow.",
+    "synergies": [
+      "3d-holo-foil",
+      "3d-emissive-neon",
+      "sty-ps1-demo-disc"
+    ],
+    "intent": "vibe",
+    "visualDemo": "2002 PlayStation 2 sleek glossy rim lighting and dreamy bloom",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.2) saturate(1.24) brightness(1.04)",
+      "overlay": "td-velvet-rim",
+      "label": "PS2 GLOSS"
+    }
+  },
+  {
+    "id": "3d-n64-fog",
+    "code": "3D-12",
+    "name": "N64 BILINEAR DEPTH FOG",
+    "proTerm": "Low-Res Tri-Linear Soft Texture + Thick Distance Fog",
+    "teachBack": "Wraps retro low-poly 3D worlds in cozy/haunted thick linear distance fog and soft vertex-lit gradients straight out of 1998.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "depth-fog",
+    "stackLayer": "td-n64fog",
+    "whenToUse": "Liminal space shorts, nostalgic backrooms/dreamcore visuals, and retro web games.",
+    "whenToSkip": "Keep the fog clip distance intentional so foreground architecture pops crisp while distant towers vanish into mist.",
+    "intensities": {
+      "subtle": "Subtle misty distance fade starting 15m from camera.",
+      "standard": "Blender Mist Pass / UE5 Exponential Height Fog clamping visibility at 12-20m + soft 64x64 linear-filtered textures.",
+      "harder": "Full haunted N64 liminal castle look: thick violet/indigo distance fog + baked vertex shadows + soft 3-point glow."
+    },
+    "recipe": "Blender EEVEE / UE5: enable Mist Pass (Start 4m, Depth 18m) -> Compositor Mix Mist into deep indigo/ash fog color; keep textures crisp low-res linear.",
+    "synergies": [
+      "3d-ps1-affine",
+      "vfx-ai-depth-fog",
+      "3d-gothic-cathedral"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Thick retro distance fog swallowing low-poly architecture in mist",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "depth-fog"
+    }
+  },
+  {
+    "id": "3d-crt-dither",
+    "code": "3D-13",
+    "name": "CRT DITHERED POSTERIZE",
+    "proTerm": "4x4 Bayer Ordered Dither + 15-Bit Color Quantize",
+    "teachBack": "Quantizes smooth 3D gradients into crisp patterned retro pixel dithering so 3D renders look like genuine 32-bit arcade or PS1 hardware.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-ps1-snap",
+    "stackLayer": "td-crtdither",
+    "whenToUse": "Retro game trailers, GAME LAB sprites, cyber-goth overlays, and PS1/Dreamcast reels.",
+    "whenToSkip": "Keep quantization at 16 to 32 levels per channel so silhouettes and eyes remain clear.",
+    "intensities": {
+      "subtle": "Subtle 32-level ordered Bayer dither softening dark shadow banding.",
+      "standard": "Crisp 15-bit (32-step) RGB color quantize + 4x4 Bayer dither pattern in Blender Compositor or Fusion.",
+      "harder": "Full retro arcade CRT output: Bayer dither + pixel-grid snap + subtle RGB phosphor scanlines."
+    },
+    "recipe": "Blender Compositor / Fusion DCTL: add subtle Bayer 4x4 threshold matrix before Posterize/Snap (`floor(col * 31 + bayer) / 31`) for authentic hardware dithering.",
+    "synergies": [
+      "3d-ps1-affine",
+      "vid-crt-phosphor",
+      "3d-lowpoly-sprite"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Authentic 15-bit ordered Bayer dithering turning 3D into 32-bit art",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.26) saturate(0.95)",
+      "overlay": "td-ps1-snap",
+      "label": "BAYER DITHER"
+    }
+  },
+  {
+    "id": "3d-holo-foil",
+    "code": "3D-14",
+    "name": "HOLOGRAPHIC IRIDESCENT FOIL",
+    "proTerm": "View-Angle Thin-Film Spectral Foil Shader",
+    "teachBack": "Shifts surface reflections smoothly across violet, cyan, gold, and magenta as the object turns, just like a rare holographic trading card.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-holo-foil",
+    "stackLayer": "td-holofoil",
+    "whenToUse": "3D trading card showcases, relic collectibles, cyber-goth jewelry, and YORUNE stage visuals.",
+    "whenToSkip": "Keep dark base albedo deep obsidian or brushed silver so the iridescent sheen looks rich, not washed-out pastel.",
+    "intensities": {
+      "subtle": "Subtle grazing-angle iridescent rim tint on dark obsidian armor.",
+      "standard": "Blender Principled BSDF Metallic 0.95 + Thin-Film/Layer-Weight rainbow ColorRamp + micro brushed-foil normal map.",
+      "harder": "Full prismatic rare-card foil: brushed holographic micro-facets catching crisp studio light strips."
+    },
+    "recipe": "Blender 5.3: Layer Weight (Facing) + Noise micro-scratches -> HSV/ColorRamp spectral foil -> Metallic 0.92, Roughness 0.14 (or Principled Coat Thin-Film IOR).",
+    "synergies": [
+      "3d-liquid-mercury",
+      "pho-mylar-wrap",
+      "3d-turntable-hero"
+    ],
+    "intent": "vibe",
+    "visualDemo": "View-angle spectral foil shifting colors like a rare holo card",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-holo-foil",
+      "label": "HOLO FOIL"
+    }
+  },
+  {
+    "id": "3d-liquid-mercury",
+    "code": "3D-15",
+    "name": "LIQUID CHROME MERCURY",
+    "proTerm": "Mirror-Sharp Metallic 1.0 Dark-Studio Chrome Shader",
+    "teachBack": "Turns 3D typography, halos, weapons, or jewelry into razor-sharp reflective liquid metal with pitch-black reflection troughs and bright studio strips.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "chrome-type",
+    "stackLayer": "td-mercury",
+    "whenToUse": "3D chrome rings/halos, cyber-goth typography, Y2K floating relics, and Circus Act style orbits.",
+    "whenToSkip": "NEVER light chrome with a flat gray world background (it looks like dull clay); ALWAYS use high-contrast black-and-white studio light strips or a dark HDRI.",
+    "intensities": {
+      "subtle": "Brushed dark gunmetal (Metallic 1.0, Roughness 0.18) with clean silver edge highlights.",
+      "standard": "True liquid mercury (Metallic 1.0, Roughness 0.04) lit by high-contrast black/white HDRI studio strips.",
+      "harder": "Full sculptural liquid-chrome relic with faint cyan/crimson accent rim bounce matching the live plate."
+    },
+    "recipe": "Blender 5.3: Principled BSDF Metallic 1.0, Roughness 0.04, dark World background with 2 sharp white Area Light strips + 1 colored rim strip so metal reads as real chrome.",
+    "synergies": [
+      "3d-chrome-orbit",
+      "txt-liquid-mercury",
+      "3d-chrome-hdri-match"
+    ],
+    "intent": "vfx",
+    "visualDemo": "True high-contrast mirror chrome with pitch-dark reflection valleys",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.36) saturate(0.65)",
+      "overlay": "chrome-type",
+      "label": "CHROME 1.0"
+    }
+  },
+  {
+    "id": "3d-frosted-glass",
+    "code": "3D-16",
+    "name": "FROSTED GLASS / ICE",
+    "proTerm": "Refractive Transmission BSDF + Micro-Roughness Frost",
+    "teachBack": "Builds translucent etched glass, crystal vials, or ice props that softly bend light and glow along beveled edges.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-frosted-glass",
+    "stackLayer": "td-frosted",
+    "whenToUse": "Phantom brand perfume/bottle specs, gothic crystal relics, Frutiger-Evil UI props, and album covers.",
+    "whenToSkip": "Enable Raytraced Transmission in EEVEE (or Cycles on single stills) and keep IOR accurate (1.45-1.52 for glass, 1.31 for ice).",
+    "intensities": {
+      "subtle": "Clear refractive crystal prop with crisp 1.50 IOR edge reflection.",
+      "standard": "Frosted glass (Transmission 1.0, Roughness 0.18, IOR 1.48) catching moody backlight glow cleanly.",
+      "harder": "Full gothic cathedral stained/frosted glass relic with subtle dispersion chromatic edges."
+    },
+    "recipe": "Blender 5.3: Principled BSDF Transmission Weight 1.0, IOR 1.48, Roughness 0.16-0.24 (driven by fine subtle Noise); in EEVEE enable Raytracing + Screen-Space Refraction.",
+    "synergies": [
+      "txt-glass-refract",
+      "3d-emissive-neon",
+      "3d-turntable-hero"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Refractive frosted glass bending moody light cleanly through bevels",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-frosted-glass",
+      "label": "FROSTED IOR"
+    }
+  },
+  {
+    "id": "3d-velvet-fresnel",
+    "code": "3D-17",
+    "name": "VELVET RIM FRESNEL",
+    "proTerm": "Soft Grazing-Angle Velvet & Plush Sheen Shader",
+    "teachBack": "Creates a soft luminous halo along curved fabric silhouettes using Fresnel / Sheen Weight so goth velvet, lace, and dark cloaks look rich instead of flat black.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-velvet-rim",
+    "stackLayer": "td-velvet",
+    "whenToUse": "Gothic velvet outfits, dark plush props, dark cathedral drapes, and shadowy 3D avatars.",
+    "whenToSkip": "Keep center core deep near-black and push the luminous sheen strictly to grazing edges (Fresnel Power 3-4).",
+    "intensities": {
+      "subtle": "Subtle Principled Sheen (0.6) adding soft cloth highlight on dark hoodies.",
+      "standard": "Deep obsidian/oxblood core + rich crimson/plum Fresnel grazing edge sheen making dark garments feel plush.",
+      "harder": "Full royal goth velvet drape with micro-weave normal map and crisp backlit Fresnel outline."
+    },
+    "recipe": "Blender 5.3: Principled BSDF Base Color deep oxblood/obsidian, Roughness 0.78, Sheen Weight 1.0 + Sheen Tint pale crimson/silver (or Layer Weight Fresnel ^3.5 mix).",
+    "synergies": [
+      "3d-cloth-banner",
+      "3d-hair-rim-spec",
+      "3d-gothic-cathedral"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Rich plush velvet sheen glowing along dark curved cloth silhouettes",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-velvet-rim",
+      "label": "VELVET FRESNEL"
+    }
+  },
+  {
+    "id": "3d-emissive-neon",
+    "code": "3D-18",
+    "name": "EMISSIVE NEON SIGN BLOOM",
+    "proTerm": "HDR Emission Mesh + Compositor Glare Sign Glow",
+    "teachBack": "Turns 3D neon tubes, glowing runes, and cyber screens into real light-casting sources that bounce colored spill onto nearby metal and wet floors.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-emissive-neon",
+    "stackLayer": "td-emissive",
+    "whenToUse": "VAMP TV cyber sets, THE STREET 3D assets, cyberpunk alleyways, and glowing avatar accessories.",
+    "whenToSkip": "Never blow out the entire scene with emission strength 50; balance Emission 4-10 with real dark surroundings so colors stay saturated.",
+    "intensities": {
+      "subtle": "Subtle glowing rune accents (Emission 3.5) casting soft edge light.",
+      "standard": "Bent Bezier neon-tube mesh with Emission 8.0 + Blender Compositor Fog Glow glare + wet floor bounce.",
+      "harder": "Full Tokyo-cyber alley set lit 100% by real emissive neon signage and Lumen/EEVEE raytraced reflections."
+    },
+    "recipe": "Blender 5.3 / UE5: Curve -> Bevel Depth 0.015 -> Emission shader Strength 6-10 -> Compositor Glare node (Fog Glow, Threshold 1.2) -> reflective dark floor underneath.",
+    "synergies": [
+      "txt-neon-flicker",
+      "3d-led-stage-wall",
+      "3d-ps2-gloss"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Self-lit 3D neon tubes casting real colored bounce and bloom",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-emissive-neon",
+      "label": "EMISSIVE BLOOM"
+    }
+  },
+  {
+    "id": "3d-subsurface-skin",
+    "code": "3D-19",
+    "name": "SUBSURFACE WAX / SKIN",
+    "proTerm": "Organic Subsurface Scattering Light-Through Glow",
+    "teachBack": "Lets soft red/amber light pass slightly through thin edges like ears, fingers, candles, and porcelain dolls so organic 3D forms feel alive, not plastic.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-velvet-rim",
+    "stackLayer": "td-sss",
+    "whenToUse": "Gothic wax candles, translucent porcelain/creepy-cute dolls, stylized realistic figures, and eerie props.",
+    "whenToSkip": "Keep Subsurface Scale small (0.01-0.03m) so characters look alive rather than turning into gummy bears.",
+    "intensities": {
+      "subtle": "Delicate warm SSS strictly on ear rims and fingertips under backlight.",
+      "standard": "Principled BSDF Subsurface Weight 0.25 (Christensen-Burley / Random Walk, warm red-orange radius) for believable wax/skin glow.",
+      "harder": "Full backlit gothic cathedral pillar candle glowing warm molten amber from within."
+    },
+    "recipe": "Blender 5.3: Principled BSDF Subsurface Weight 0.2-0.4, Scale 0.015, Radius (1.0, 0.35, 0.2), pair with a crisp warm backlight behind thin edges.",
+    "synergies": [
+      "cam-phone-candle-glow",
+      "3d-frosted-glass",
+      "3d-gothic-cathedral"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Warm light scattering organically through thin wax, porcelain, or skin",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.08) saturate(1.14)",
+      "overlay": "td-velvet-rim",
+      "label": "SSS GLOW"
+    }
+  },
+  {
+    "id": "3d-manga-screentone",
+    "code": "3D-20",
+    "name": "MANGA SCREENTONE HATCH",
+    "proTerm": "Screen-Space Procedural Halftone Shadow Dots",
+    "teachBack": "Replaces flat shadow bands on a 3D model with crisp manga halftone dots or diagonal ink hatching locked cleanly to camera screen space.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-screentone",
+    "stackLayer": "td-screentone",
+    "whenToUse": "RELIQUARY 3D-to-manga panels, YOU, VAMPED Pen & Ink variations, and graphic-novel reels.",
+    "whenToSkip": "Drive dot coordinates from Window/Camera Texture Coordinates (not UVs) so screentone stays uniform like real printed manga paper.",
+    "intensities": {
+      "subtle": "Light 20% screen-space halftone dot shadow strictly inside deep shadow areas.",
+      "standard": "Window-space Voronoi dot / Wave hatch pattern masked cleanly into the shadow band of a 2-tone cel shader.",
+      "harder": "Full Atsushi Ohkubo / Junji Ito manga shader: 2-tone ink + dense screentone shadows + Grease Pencil Line Art."
+    },
+    "recipe": "Blender EEVEE: Texture Coordinate (Window) -> Mapping (Scale 90) -> Voronoi/Wave -> Greater Than masked by Shader-to-RGB shadow ramp -> Multiply over lit cel.",
+    "synergies": [
+      "3d-pen-ink",
+      "3d-gp-lineart",
+      "txt-halftone-dot"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Screen-space manga halftone dots filling 3D shadow zones",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(0.75) contrast(1.32)",
+      "overlay": "td-screentone",
+      "label": "SCREENTONE"
+    }
+  },
+  {
+    "id": "3d-xray-wireframe",
+    "code": "3D-21",
+    "name": "X-RAY GHOST WIREFRAME",
+    "proTerm": "Translucent Cyan Fresnel + Wireframe Blueprint Pass",
+    "teachBack": "Turns any 3D prop, room, or rig into a glowing holographic blueprint wireframe with bright edges and ghostly transparent interior.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Fusion",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-xray",
+    "stackLayer": "td-xray",
+    "whenToUse": "Cyber-goth transitions, tech/gear breakdowns, VFX behind-the-scenes wipes, and Y2K HUD visuals.",
+    "whenToSkip": "Keep wireframe line width crisp and thin so dense meshes don't turn into solid bright blobs.",
+    "intensities": {
+      "subtle": "Subtle 25% cyan Fresnel X-ray ghost layered briefly over a hero prop.",
+      "standard": "Blender Wireframe + Layer Weight Fresnel mixed with Transparent BSDF for crisp holographic X-ray blueprint.",
+      "harder": "Animated vertical scanner sweep turning a solid 3D prop into glowing X-ray wireframe and back."
+    },
+    "recipe": "Blender 5.3: Mix Transparent BSDF + Emission Cyan driven by Layer Weight Fresnel (0.45) + Wireframe node (Pixel Size 1.2) -> Additive/Alpha Blend.",
+    "synergies": [
+      "3d-wire-to-shaded",
+      "vid-yolo-box",
+      "3d-emissive-neon"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Glowing holographic cyan X-ray wireframe revealing 3D topology",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-xray",
+      "label": "X-RAY WIRE"
+    }
+  },
+  {
+    "id": "3d-matcap-clay",
+    "code": "3D-22",
+    "name": "MATCAP CLAY TURNTABLE",
+    "proTerm": "Sculptural Neutral-Clay Topology Review Pass",
+    "teachBack": "Strips away distracting textures into clean matte gray/ivory sculptural clay with ambient occlusion so form, silhouette, and proportions read honestly.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-matcap",
+    "stackLayer": "td-clay",
+    "whenToUse": "Portfolio breakdowns, 3D avatar sculpt audits, client approvals, and satisfying clay-to-final wipes.",
+    "whenToSkip": "Pair with subtle Ambient Occlusion (Cavity) so fine folds and facial contours pop crisply.",
+    "intensities": {
+      "subtle": "Quick Workbench Matcap clay render for fast M3 Air check-ins.",
+      "standard": "Smooth neutral ivory clay override (Roughness 0.55 + AO Cavity Multiply) over dark studio turntable backdrop.",
+      "harder": "Full VFX breakdown wipe: Clay Matcap -> Wireframe -> Final Cel/PBR Shader across one spinning turntable."
+    },
+    "recipe": "Blender 5.3: View Layer Material Override with neutral clay Principled BSDF (Base #C8C4BC, Roughness 0.52) + Ambient Occlusion node multiplied 0.25 into Base Color.",
+    "synergies": [
+      "3d-wire-to-shaded",
+      "3d-turntable-hero",
+      "3d-bevel-edgewear"
+    ],
+    "intent": "fix",
+    "visualDemo": "Clean sculptural clay lighting proving silhouette and topology",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "grayscale(1) contrast(1.12) brightness(1.06)",
+      "overlay": "td-matcap",
+      "label": "MATCAP CLAY"
+    }
+  },
+  {
+    "id": "3d-triplanar-concrete",
+    "code": "3D-23",
+    "name": "TRI-PLANAR CONCRETE / BRICK",
+    "proTerm": "Zero-UV Seamless Box-Mapped Architectural Surface",
+    "teachBack": "Projects concrete, gothic stone, or brick textures seamlessly from X/Y/Z axes so kitbashed walls and arches have zero ugly UV stretching.",
+    "realm": "3d",
+    "school": "Shaders & NPR",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-matcap",
+    "stackLayer": "td-triplanar",
+    "whenToUse": "Rapidly dressing dark alleyways, cathedral walls, brutalist stages, and UE5/Blender sets without wasting hours unwrapping UVs.",
+    "whenToSkip": "Use strictly on static environment architecture; hero animated characters still require proper UV maps.",
+    "intensities": {
+      "subtle": "Clean Object-coordinate Box Projection on a single background wall.",
+      "standard": "Blender Image Texture Box Projection (Blend 0.22) + subtle world-space grime Noise breakup so tiling vanishes.",
+      "harder": "Full wet gothic stone shader: tri-planar concrete albedo + bump + puddle roughness mask on ground planes."
+    },
+    "recipe": "Blender 5.3: Texture Coordinate (Object) -> Image Texture set to Box (Blend 0.2) -> multiply subtle large-scale Noise Texture for organic dirt breakup + Bump.",
+    "synergies": [
+      "3d-gothic-cathedral",
+      "3d-bevel-edgewear",
+      "3d-shadow-catcher"
+    ],
+    "intent": "fix",
+    "visualDemo": "Seamless UV-free stone and concrete mapping across kitbashed walls",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.18) saturate(0.82)",
+      "overlay": "td-matcap",
+      "label": "TRI-PLANAR"
+    }
+  },
+  {
+    "id": "3d-camera-solve",
+    "code": "3D-24",
+    "name": "3D CAMERA SOLVE MATCHMOVE",
+    "proTerm": "Sub-Pixel 3D Camera Track Locking CG Into Footage",
+    "teachBack": "Tracks real handheld/moving FX6 or Luna Ultra shots in 3D space (<0.6px solve error) so built 3D props and titles sit bolted to the real floor.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "mythic",
+    "cost": 3,
+    "apps": [
+      "Blender",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-cam-solve",
+    "stackLayer": "td-camsolve",
+    "whenToUse": "Placing built 3D relics, chrome sculptures, or floating text into moving real-world video shots.",
+    "whenToSkip": "Always check lens distortion and aim for solve error under 0.6px; a sliding 3D prop immediately looks fake.",
+    "intensities": {
+      "subtle": "Simple 8-marker planar/tripod pan solve for locked-position camera sweeps.",
+      "standard": "Full 3D parallax camera track in Blender Motion Tracking or Fusion CameraTracker3D (<0.6px error) with ground plane set.",
+      "harder": "Multi-pass live-action matchmove exporting solved camera straight into Blender 5.3 + Shadow Catcher + Resolve Final Grade."
+    },
+    "recipe": "Blender Motion Tracking / Fusion CameraTracker3D: track 25+ high-contrast corners across depth planes, set exact focal length, Solve (<0.6px), Orient Floor + Origin.",
+    "synergies": [
+      "3d-shadow-catcher",
+      "3d-chrome-hdri-match",
+      "vfx-3d-world-title"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Solved 3D camera bolting built CG props seamlessly into real footage",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-cam-solve",
+      "label": "SOLVE 0.34PX"
+    }
+  },
+  {
+    "id": "3d-shadow-catcher",
+    "code": "3D-25",
+    "name": "SHADOW CATCHER GROUND",
+    "proTerm": "Transparent Floor Catching Real CG Contact Shadows",
+    "teachBack": "Places an invisible ground plane beneath built 3D assets that stays 100% transparent except where the 3D object casts crisp shadows onto your footage.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-shadow-catch",
+    "stackLayer": "td-shadowcatch",
+    "whenToUse": "Every single 3D-into-live-action composite (Blender Cycles/EEVEE -> Resolve) so CG props feel physically heavy.",
+    "whenToSkip": "Match the CG key light's exact angle and softness to the real room's shadows, and render straight-alpha PNG/ProRes 4444.",
+    "intensities": {
+      "subtle": "Soft ambient contact shadow strictly under a floating or resting 3D object.",
+      "standard": "Cycles Shadow Catcher ground plane (Transparent Film ON) exported as clean 16-bit PNG sequence / ProRes 4444 to Resolve.",
+      "harder": "Full shadow + wet-floor glossy reflection catcher pass composited cleanly over real asphalt footage."
+    },
+    "recipe": "Blender 5.3: add ground plane aligned to solved floor -> Object Properties -> Visibility -> Shadow Catcher ON -> Film Transparent ON -> verify Straight Alpha in Resolve.",
+    "synergies": [
+      "3d-camera-solve",
+      "3d-chrome-hdri-match",
+      "pho-contact-shadow"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Invisible ground plane catching realistic CG shadows onto live video",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-shadow-catch",
+      "label": "SHADOW CATCH"
+    }
+  },
+  {
+    "id": "3d-fog-card-stack",
+    "code": "3D-26",
+    "name": "3D FOG CARD DEPTH STACK",
+    "proTerm": "Lightweight Z-Layered Drifting Mist Planes",
+    "teachBack": "Stages 3 to 5 translucent drifting smoke cards at staggered Z-depths inside Blender, UE5, or Fusion for massive cinematic atmosphere at tiny GPU cost.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Fusion",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "depth-fog",
+    "stackLayer": "td-fogcards",
+    "whenToUse": "M3 Air friendly moody sets, cathedral hallways, haunted graveyards, and 2.5D parallax depth scenes.",
+    "whenToSkip": "Keep opacity low (10-25% per card) and feather edges softly so you never see hard rectangular card borders.",
+    "intensities": {
+      "subtle": "2 slow-drifting low-opacity mist cards floating behind a 3D hero.",
+      "standard": "4 Z-staggered drifting fog cards tinted to match practical venue lights with soft Z-depth fade.",
+      "harder": "Full parallax cathedral mist stack drifting cleanly as the 3D camera pushes past foreground pillars."
+    },
+    "recipe": "Blender / Fusion 3D: place 3-5 ImagePlane3D cards with real soft smoke alpha at staggered Z distances, animate slow opposite X drift, blend Screen 18%.",
+    "synergies": [
+      "vfx-ai-depth-fog",
+      "3d-volumetric-godray",
+      "3d-gothic-cathedral"
+    ],
+    "intent": "vfx",
+    "visualDemo": "M3-friendly Z-layered mist cards delivering instant atmospheric depth",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "depth-fog"
+    }
+  },
+  {
+    "id": "3d-orbiting-halo",
+    "code": "3D-27",
+    "name": "ORBITING 3D PROP BEHIND",
+    "proTerm": "Depth-Masked 3D Prop / Halo Circling Hero",
+    "teachBack": "Orbits a built Blender chrome ring, sword, butterflies, or rune chain cleanly AROUND a real person (front pass over, rear pass masked behind).",
+    "realm": "3d",
+    "school": "3D Motion",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Fusion",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "chrome-orbit",
+    "stackLayer": "td-orbitprop",
+    "whenToUse": "Signature Circus Act / LL50 music-video setpieces, mythic artist intros, and gothic cover loops.",
+    "whenToSkip": "Keep the orbiting prop cleanly below or behind the eyes/face (never slicing awkwardly across the hero's nose) and match subtle light-wrap.",
+    "intensities": {
+      "subtle": "Slow serene chrome halo hovering strictly behind the subject's shoulders.",
+      "standard": "Front/Back split Blender orbit pass composited cleanly around a Magic-Masked subject with subtle edge light-wrap.",
+      "harder": "Dual-axis orbiting gothic chain + chrome rings synced precisely to BPM with DOF blur."
+    },
+    "recipe": "Blender 5.3 -> export Front-Half and Back-Half alpha passes (matching camera focal length + shallow DOF) -> Resolve V1 Plate, V2 Back 3D, V3 Magic Mask Hero, V4 Front 3D.",
+    "synergies": [
+      "3d-chrome-orbit",
+      "3d-liquid-mercury",
+      "pho-edge-lightwrap"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Built 3D chrome props orbiting physically behind and around hero",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "chrome-orbit",
+      "useSubjectCutout": true
+    }
+  },
+  {
+    "id": "3d-portal-tunnel",
+    "code": "3D-28",
+    "name": "3D PORTAL / CARD TUNNEL",
+    "proTerm": "Infinite Built 3D Corridor & Photo-Card Fly-Through",
+    "teachBack": "Flies a smooth zero-shake 3D camera straight down a built corridor of floating shoot stills, gothic arches, or glowing Y2K frames synced to the track.",
+    "realm": "3d",
+    "school": "3D Motion",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Fusion"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": "full-medium-texture",
+    "faceRisk": false,
+    "previewType": "card-tunnel",
+    "stackLayer": "td-portaltunnel",
+    "whenToUse": "Thin-Air found-asset reels, concert still showcases, album trailers, and dramatic chorus transitions.",
+    "whenToSkip": "Never repeat the exact same tunnel skeleton across two videos from one shoot; vary geometry, framing, and lighting per project.",
+    "intensities": {
+      "subtle": "Short 2-second 3D corridor dive transitioning cleanly into live video.",
+      "standard": "Built Blender 3D card/arch tunnel with smooth Bezier camera fly-through, real DOF, and beat-timed still reveals.",
+      "harder": "Full portal-dive music-video centerpiece accelerating seamlessly through 12 framed stills into the chorus hero."
+    },
+    "recipe": "Blender 5.3: stage graded real stills/arches along Z-axis (or curved Bezier path), animate smooth zero-shake camera fly-through synced to BPM, add subtle DOF + fog.",
+    "synergies": [
+      "3d-card-tunnel",
+      "3d-gothic-cathedral",
+      "vid-cursed-amv"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Zero-shake 3D camera diving straight through a built frame tunnel",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "card-tunnel"
+    }
+  },
+  {
+    "id": "3d-rigid-shatter",
+    "code": "3D-29",
+    "name": "RIGID-BODY PROP DROP",
+    "proTerm": "Blender Bullet Physics Shatter & Heavy Drop Sim",
+    "teachBack": "Drops chains, glass relics, dice, or stone slabs with genuine Blender Rigid Body physics so impacts, bounces, and fractures look physically real.",
+    "realm": "3d",
+    "school": "3D Motion",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-wireframe",
+    "stackLayer": "td-rigid",
+    "whenToUse": "Title-card slams, phantom brand product reveals, gothic relic intros, and satisfying physics transitions.",
+    "whenToSkip": "Bake the simulation cache before rendering and keep shard counts reasonable (<120 pieces) so M3 Air renders stay snappy.",
+    "intensities": {
+      "subtle": "Heavy metallic prop dropping cleanly onto a floor with realistic weight settle.",
+      "standard": "Blender Cell Fracture + Rigid Body drop baked at 24/60fps landing dead-on a musical snare hit.",
+      "harder": "Slow-motion 40% glass/obsidian relic shatter exploding cleanly in studio rim light."
+    },
+    "recipe": "Blender 5.3: enable Cell Fracture add-on on hero prop -> assign Active Rigid Body + Passive Floor -> bake cache -> time landing beat strictly to audio beat.",
+    "synergies": [
+      "3d-shadow-catcher",
+      "3d-frosted-glass",
+      "vid-bass-stopdown"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Real Blender Bullet physics dropping and shattering 3D props on beat",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-wireframe",
+      "label": "RIGID SIM"
+    }
+  },
+  {
+    "id": "3d-cloth-banner",
+    "code": "3D-30",
+    "name": "CLOTH SIM CAPE / BANNER",
+    "proTerm": "Wind-Driven 3D Silk Banner & Cloak Simulation",
+    "teachBack": "Simulates flowing gothic banners, silk curtains, or avatar cloaks reacting to gentle wind turbulence for hypnotic organic movement.",
+    "realm": "3d",
+    "school": "3D Motion",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-cloth-flow",
+    "stackLayer": "td-cloth",
+    "whenToUse": "Gothic title banners, YOU, VAMPED cloak motion, cathedral set dressing, and looping background visuals.",
+    "whenToSkip": "Always add a Subdivision + Smooth shading AFTER Cloth Physics with Self-Collisions tuned gently so fabric never pokes through itself.",
+    "intensities": {
+      "subtle": "Gentle slow-breeze silk curtain drifting softly behind a 3D set.",
+      "standard": "Pinned gothic banner / cloak simulated with Blender Cloth (Silk preset) + subtle Wind & Turbulence force fields.",
+      "harder": "Loopable seamless 4-second blowing cathedral tapestry baked via MDD/Mesh Cache for infinite social loops."
+    },
+    "recipe": "Blender 5.3: subdivide plane/cloak (35x35 quads), pin top edge Vertex Group, add Cloth (Silk preset) + gentle Wind/Turbulence, bake cache, apply velvet shader.",
+    "synergies": [
+      "3d-velvet-fresnel",
+      "3d-gothic-cathedral",
+      "3d-spring-bones"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Organic wind-driven 3D silk banners and cloaks billowing smoothly",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-cloth-flow",
+      "label": "CLOTH SIM"
+    }
+  },
+  {
+    "id": "3d-volumetric-godray",
+    "code": "3D-31",
+    "name": "VOLUMETRIC GOD-RAY SPOT",
+    "proTerm": "3D Spot Beam Cutting Through World Volume Scatter",
+    "teachBack": "Shines a crisp Spot Light through a localized low-density Volume Scatter box so cathedral sunbeams slice dramatically across your 3D scene.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "cam-volumetric",
+    "stackLayer": "td-godray",
+    "whenToUse": "VAMP TV CRT Cathedral sets, gothic hero reveals, UE5 dark stages, and dramatic title backdrops.",
+    "whenToSkip": "Place Volume Scatter strictly inside a bounded room cube (never infinite World volume) to keep M3 Air EEVEE/Cycles renders super fast.",
+    "intensities": {
+      "subtle": "Delicate faint diagonal shaft of light piercing a dark room corner.",
+      "standard": "Bounded Volume Scatter cube (Density 0.015, Anisotropy 0.65) + narrow-cone Spot Light carving crisp god-rays.",
+      "harder": "Full stained-glass gothic cathedral beams projecting colored light shafts onto a wet stone floor."
+    },
+    "recipe": "Blender 5.3 EEVEE / UE5: add Room Cube with Principled Volume (Density 0.015, Anisotropy 0.65) -> aim narrow Spot Light (Spot Size 25 deg) through arch/window.",
+    "synergies": [
+      "3d-gothic-cathedral",
+      "3d-fog-card-stack",
+      "cam-backlit-haze"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Bounded volumetric spotlight carving crisp cathedral god-rays",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "cam-volumetric"
+    }
+  },
+  {
+    "id": "3d-dust-ember",
+    "code": "3D-32",
+    "name": "PARTICLE DUST / EMBER DRIFT",
+    "proTerm": "3D Camera-Depth Floating Dust Motes & Warm Embers",
+    "teachBack": "Fills empty 3D air with tiny out-of-focus floating dust motes or slow-rising embers that catch real camera parallax and shallow DOF bokeh.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Fusion",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-particles",
+    "stackLayer": "td-dust",
+    "whenToUse": "Bringing stillness alive in 3D sets, gothic shrines, VAMP TV rooms, and title cards.",
+    "whenToSkip": "Keep particle size tiny and drift ultra-slow; huge snowstorm blobs look cheap.",
+    "intensities": {
+      "subtle": "Sparse slow-drifting dust motes catching a single volumetric beam.",
+      "standard": "Blender Geometry Nodes / Fusion pEmitter floating dust & warm embers with subtle camera DOF bokeh.",
+      "harder": "Full swirling sanctuary ember bed rising softly behind a 3D relic or hero cutout."
+    },
+    "recipe": "Blender Geometry Nodes (Distribute Points in Volume -> slow Noise position offset -> tiny emissive spheres) or Fusion pEmitter + pTurbulence -> Screen 35%.",
+    "synergies": [
+      "3d-volumetric-godray",
+      "3d-fog-card-stack",
+      "pho-env-whimsy"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Subtle drifting dust motes and warm embers catching 3D parallax",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-particles",
+      "label": "DUST & EMBERS"
+    }
+  },
+  {
+    "id": "3d-spark-trail",
+    "code": "3D-33",
+    "name": "NIAGARA / FUSION SPARKS",
+    "proTerm": "Velocity-Streaked Metallic Sparks & Kinetic Trails",
+    "teachBack": "Emits crisp glowing metallic sparks or neon light ribbons trailing off moving props, gestures, or 3D weapons with real gravity bounce.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Unreal 5.8",
+      "Fusion",
+      "Blender"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-particles",
+    "stackLayer": "td-sparks",
+    "whenToUse": "Action-comedy RELIQUARY promos, guitar-smash climaxes, UE5 VPLab stage drops, and hyper-kinetic transitions.",
+    "whenToSkip": "Keep bursts brief and motivated by real physical impact or motion (never constant fireworks across a whole video).",
+    "intensities": {
+      "subtle": "Tiny subtle spark kiss flashing off a metallic title slam.",
+      "standard": "UE5 Niagara / Fusion 3D pEmitter burst with real velocity stretch, gravity arc, and floor collision bounce.",
+      "harder": "Full anime-action kinetic ribbon + metallic spark shower synced dead-on a beat drop."
+    },
+    "recipe": "UE5 Niagara Ribbon/Sprite Emitter or Fusion pEmitter (Velocity stretch ON, pDirectionalForce gravity, pBounce floor) -> render alpha pass -> Resolve glow.",
+    "synergies": [
+      "3d-rigid-shatter",
+      "3d-emissive-neon",
+      "vid-dctl-starglow"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Gravity-driven metallic sparks streaking off kinetic impacts",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-particles",
+      "label": "SPARK TRAIL"
+    }
+  },
+  {
+    "id": "3d-led-stage-wall",
+    "code": "3D-34",
+    "name": "3D LED STAGE WALL SET",
+    "proTerm": "Virtual Concert LED Wall Backdrop (VPLab / Blender)",
+    "teachBack": "Builds a massive glowing concert LED screen wall in UE5/Blender casting real animated light reflections across the stage floor and 3D performers.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Unreal 5.8",
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-emissive-neon",
+    "stackLayer": "td-ledwall",
+    "whenToUse": "YORUNE virtual concerts, VAMP TV sets, music-video backdrops, and album visualizers.",
+    "whenToSkip": "Add subtle fine pixel-pitch grid detail on close-ups so the LED wall reads as real touring hardware, not a flat pasted video.",
+    "intensities": {
+      "subtle": "Clean glowing dark-graphic stage wall casting moody ambient rim light.",
+      "standard": "Curved or tiled concert LED truss wall playing animated graphics with real reflective wet stage floor underneath.",
+      "harder": "Full virtual festival stage: 3-panel LED wall + volumetric truss spots + crowd fog cards."
+    },
+    "recipe": "UE5 VPLab / Blender 5.3: build truss-framed Emissive screen mesh driven by Image/Video Texture + subtle pixel-grid mask -> place glossy floor (Roughness 0.14) below.",
+    "synergies": [
+      "3d-emissive-neon",
+      "3d-volumetric-godray",
+      "3d-mrq-sequencer"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Virtual touring LED stage wall casting real reflections on stage",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-emissive-neon",
+      "label": "LED STAGE WALL"
+    }
+  },
+  {
+    "id": "3d-chrome-hdri-match",
+    "code": "3D-35",
+    "name": "CHROME BALL HDRI MATCH",
+    "proTerm": "On-Set Environment Reflection Match for 3D Props",
+    "teachBack": "Captures a quick 360 Insta360 X6 HDRI (or chrome ball reference) on location so Blender/UE5 3D props reflect the EXACT real room lights.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "X6",
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "chrome-orbit",
+    "stackLayer": "td-hdri",
+    "whenToUse": "Every live-action + 3D composite shot where metal, glass, or characters need 100% believable lighting integration.",
+    "whenToSkip": "Shoot the X6 360 reference frame in the EXACT spot the 3D prop will sit, right before or after the hero take.",
+    "intensities": {
+      "subtle": "Single X6 360 equirectangular JPG plugged into Blender World Environment Texture.",
+      "standard": "Bracketed X6 360 HDRI (.exr) driving exact real-world reflections and ambient bounce on 3D chrome and glass props.",
+      "harder": "Full VFX-supervisor plate lock: X6 HDRI + 3D Camera Solve + Shadow Catcher + Resolve film grain match."
+    },
+    "recipe": "On set: snap 1 bracketed 360 photo with Insta360 X6 at prop spot -> merge to equirectangular EXR -> plug into Blender World Environment Texture (rotate Z to match camera).",
+    "synergies": [
+      "3d-camera-solve",
+      "3d-shadow-catcher",
+      "3d-liquid-mercury"
+    ],
+    "intent": "fix",
+    "visualDemo": "Real on-set 360 HDRI making 3D metal reflect the exact room",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "chrome-orbit"
+    }
+  },
+  {
+    "id": "3d-stepped-12fps",
+    "code": "3D-36",
+    "name": "STEPPED 12FPS ANIME HOLD",
+    "proTerm": "Spider-Verse / Anime On-Twos (12fps) Keyframe Step",
+    "teachBack": "Steps character animation onto clean 12fps holds (animation on twos) while keeping the 3D camera gliding smoothly at 24fps for unmistakable anime swagger.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-stepped-12",
+    "stackLayer": "td-stepped12",
+    "whenToUse": "YOU, VAMPED avatar takes, YORUNE choreography, stylized anime reels, and RELIQUARY 3D tests.",
+    "whenToSkip": "Keep camera moves smooth 24fps while stepping ONLY the character rig to 12fps so motion feels electric, never laggy.",
+    "intensities": {
+      "subtle": "Selective 12fps stepped holds strictly on punchy pose hits and turns.",
+      "standard": "Blender Graph Editor Stepped Interpolation (Step Size 2 on 24fps timeline) on character rig while camera runs silky 24fps.",
+      "harder": "Full Into-the-Spider-Verse cadence: 12fps character on-twos, 24fps smooth camera, crisp 2-tone cel + ink hull."
+    },
+    "recipe": "Blender 5.3: select character Armature curves -> Graph Editor -> Add Modifier -> Stepped Interpolation (Step Size: 2, Offset: 0); keep Camera curves smooth 24fps.",
+    "synergies": [
+      "3d-2tone-anime",
+      "3d-mixamo-retarget",
+      "3d-spring-bones"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Punchy 12fps anime character timing inside a smooth 24fps camera",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-stepped-12",
+      "label": "12FPS ON-TWOS"
+    }
+  },
+  {
+    "id": "3d-spring-bones",
+    "code": "3D-37",
+    "name": "SPRING-BONE HAIR & CHAINS",
+    "proTerm": "Secondary Physics Follow-Through on Hair & Straps",
+    "teachBack": "Drives hair strands, hoodie drawstrings, chains, and earrings with real spring-bone inertia so 3D avatars never look stiff like plastic action figures.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-spring-bone",
+    "stackLayer": "td-spring",
+    "whenToUse": "Every VRM / YOU, VAMPED / YORUNE performance clip and avatar turnaround.",
+    "whenToSkip": "Clamp bone stiffness and collider spheres cleanly so hair and chains never clip straight through cheeks or chests.",
+    "intensities": {
+      "subtle": "Subtle gentle hair-tip bounce on head turns and talking takes.",
+      "standard": "VRM Spring Bones / Blender Wiggle2 / UE5 KawaiiPhysics tuned for snappy realistic hair, chains, and coat tails.",
+      "harder": "Full secondary-motion rig pass: hair, jewelry, hoodie strings, and baggy sleeves reacting naturally to dance beats."
+    },
+    "recipe": "Blender (VRM SpringBone / Wiggle2) or UE5 VRM4U KawaiiPhysics: tune Stiffness 0.35-0.55, Drag 0.25, add head/chest spherical colliders to prevent mesh clipping.",
+    "synergies": [
+      "3d-arkit-livelink",
+      "3d-mixamo-retarget",
+      "3d-stepped-12fps"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Secondary physics inertia giving hair and chains natural life",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-spring-bone",
+      "label": "SPRING BONES"
+    }
+  },
+  {
+    "id": "3d-mixamo-retarget",
+    "code": "3D-38",
+    "name": "MIXAMO RETARGET SWAGGER",
+    "proTerm": "Clean Humanoid Retarget + Clamped 1-DOF Hands",
+    "teachBack": "Transfers cool underground-rap stances, walk cycles, and hip-hop grooves onto custom VRM/Blender rigs with clamped anatomical finger curl (zero splayed hands).",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-spring-bone",
+    "stackLayer": "td-retarget",
+    "whenToUse": "Rapidly animating YOU, VAMPED or YORUNE avatars with tough cool swagger (never cutesy dances for Gio's avatar).",
+    "whenToSkip": "ALWAYS verify thumb chirality and clamp fingers to 1-DOF anatomical curl + run a 1:1 macro hand/prop clip audit.",
+    "intensities": {
+      "subtle": "Subtle cool idle breathing & head-nod loop for talking-head VAMP TV takes.",
+      "standard": "Blender Rokoko/Auto-Rig retarget from Mixamo/mocap -> locked 1-DOF finger curl -> clean seamless hip-hop loop.",
+      "harder": "Full choreographed multi-clip NLA blend (idle -> swagger walk -> mic stance) with zero foot sliding."
+    },
+    "recipe": "Blender 5.3: retarget humanoid skeleton in NLA Editor, bake clean root motion, clamp finger bones strictly to 1-DOF X-curl, visually inspect hands at 1:1 zoom.",
+    "synergies": [
+      "3d-spring-bones",
+      "3d-stepped-12fps",
+      "3d-arkit-livelink"
+    ],
+    "intent": "cut",
+    "visualDemo": "Cool humanoid motion retarget with clean anatomical hand curl",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-spring-bone",
+      "label": "RETARGET LOOP"
+    }
+  },
+  {
+    "id": "3d-arkit-livelink",
+    "code": "3D-39",
+    "name": "ARKIT 52 LIVE LINK FACE",
+    "proTerm": "Real-Time 52-Blendshape Local Facial Mocap",
+    "teachBack": "Drives all 52 ARKit facial expressions cleanly from Gio's own local iPhone Live Link Face takes directly on the Mac (face and voice stay 100% local).",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Unreal 5.8",
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-arkit-mesh",
+    "stackLayer": "td-arkit",
+    "whenToUse": "YOU, VAMPED talking takes, VAMP TV commentary clips, and expressive character comedy.",
+    "whenToSkip": "Keep Gio's real face/voice takes strictly local on the Mac (`~/Desktop/Vamppsych/03_PROJECTS/vamped`) and check jaw/lip mesh cleanness (zero painted dark mouth slits).",
+    "intensities": {
+      "subtle": "Subtle expressive brow + eye blink + clean lip-sync pass on a stationary take.",
+      "standard": "Full 52-blendshape ARKit CSV/LiveLink drive synced via 2-cam clap sync with smoothed brow/mouth curves.",
+      "harder": "Full VAMP TV take pipeline: Live Link Face + local body take + UE5 Sequencer render straight to 1080x1920."
+    },
+    "recipe": "UE5 VPLab / Blender `take_to_clip.py`: import local Live Link Face CSV zip, map 52 ARKit morph targets cleanly, apply 2-frame smooth filter to kill jitter.",
+    "synergies": [
+      "3d-spring-bones",
+      "3d-mrq-sequencer",
+      "3d-2tone-anime"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Local 52-shape facial mocap driving crisp anime expressions",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-arkit-mesh",
+      "label": "ARKIT 52 LIVE"
+    }
+  },
+  {
+    "id": "3d-uv-decal-sticker",
+    "code": "3D-40",
+    "name": "UV DECAL STICKER PROJECT",
+    "proTerm": "Shrinkwrap Mesh-Conforming Graphics & Tattoos",
+    "teachBack": "Projects real logos, band stickers, graffiti tags, or character tattoos cleanly onto curved 3D gear, hoodies, and skin with zero texture distortion.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "planar-decal",
+    "stackLayer": "td-uvdecal",
+    "whenToUse": "Avatar tattoos, skateboard/laptop stickers, streetwear chest prints, and phantom brand packaging.",
+    "whenToSkip": "Offset Shrinkwrap by 0.0005m (or bake cleanly into dedicated UV channel) so decals never Z-fight flicker during camera moves.",
+    "intensities": {
+      "subtle": "Single crisp chest graphic projected cleanly onto a 3D hoodie.",
+      "standard": "Blender Shrinkwrap Decal (or UV Project modifier) conforming crisp alpha stickers seamlessly around curved surfaces.",
+      "harder": "Full sticker-bombed 3D CRT TV or guitar prop with realistic wear-edge roughness mask."
+    },
+    "recipe": "Blender 5.3: add subdivided Decal Plane with transparent PNG logo -> Shrinkwrap Modifier (Target mesh, Offset 0.0006, Above Surface) -> match target Roughness.",
+    "synergies": [
+      "vfx-planar-decal",
+      "3d-bevel-edgewear",
+      "3d-triplanar-concrete"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Alpha stickers and tattoos conforming seamlessly to curved 3D gear",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "planar-decal",
+      "label": "UV DECAL"
+    }
+  },
+  {
+    "id": "3d-bevel-edgewear",
+    "code": "3D-41",
+    "name": "BEVEL & EDGE WEAR",
+    "proTerm": "Micro-Bevel Catchlights + Procedural Edge Scuff",
+    "teachBack": "Adds razor-fine 1-2mm bevels and subtle metallic edge wear to hard-surface 3D props so every edge catches realistic light instead of looking CG-sharp.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-matcap",
+    "stackLayer": "td-bevel",
+    "whenToUse": "Every single built 3D prop (CRTs, cameras, stone arches, weapons, jewelry, console shells).",
+    "whenToSkip": "Nothing in the real world has a 0.000mm razor edge; even tiny 1mm bevels instantly double photorealism.",
+    "intensities": {
+      "subtle": "Subtle Bevel Modifier (2 segments, 1.5mm) catching realistic specular rim lines.",
+      "standard": "Bevel Modifier + Weighted Normals + Pointiness/AO procedural edge-wear mask brightening scuffed metallic corners.",
+      "harder": "Full battle-worn gothic iron relic: beveled chamfers, brushed silver scratches on edges, and dark dirt inside crevices."
+    },
+    "recipe": "Blender 5.3: add Bevel Modifier (Width 0.002, Segments 2, Angle limit 30 deg) + Weighted Normal; in Shader use Geometry Pointiness/AO to drive subtle edge-wear roughness.",
+    "synergies": [
+      "3d-liquid-mercury",
+      "3d-triplanar-concrete",
+      "3d-matcap-clay"
+    ],
+    "intent": "fix",
+    "visualDemo": "Realistic micro-bevels and scuffed edge highlights killing CG stiffness",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.2)",
+      "overlay": "td-matcap",
+      "label": "BEVEL WEAR"
+    }
+  },
+  {
+    "id": "3d-diorama-tiltshift",
+    "code": "3D-42",
+    "name": "DIORAMA TILT-SHIFT MINI",
+    "proTerm": "Macro Shallow-DOF Miniature World Framing",
+    "teachBack": "Shoots a built 3D street, stage, or room from an elevated telephoto angle with tight narrow focus plane so it looks like a hand-crafted tabletop miniature.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-isometric",
+    "stackLayer": "td-diorama",
+    "whenToUse": "Cute/creepy ROOMS vignettes, album world teasers, site hero loops, and stylized location transitions.",
+    "whenToSkip": "Keep architectural scale clean and colors rich; overly flat grey scenes just look blurry instead of miniature.",
+    "intensities": {
+      "subtle": "Subtle telephoto 85mm camera with f/2.0 DOF softening outer edges of a room.",
+      "standard": "Elevated 100mm telephoto f/1.4 camera focused dead-center on a built miniature diorama block with cozy rim light.",
+      "harder": "Full tabletop reliquary diorama: floating cutaway floor slab rotating gently with drifting dust motes."
+    },
+    "recipe": "Blender 5.3: set Camera Focal Length 95-120mm elevated 35 deg, enable Depth of Field (F-Stop 1.4-1.8 focused on hero prop), boost subtle saturation + warm practicals.",
+    "synergies": [
+      "3d-isometric-room",
+      "3d-turntable-hero",
+      "3d-dust-ember"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Telephoto shallow-focus framing turning 3D worlds into hand-built minis",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-isometric",
+      "label": "MINI DIORAMA"
+    }
+  },
+  {
+    "id": "3d-isometric-room",
+    "code": "3D-43",
+    "name": "ISOMETRIC ROOM CUTAWAY",
+    "proTerm": "Orthographic 2-Wall Cutaway Dollhouse World",
+    "teachBack": "Frames a built bedroom, CRT shrine, or recording studio in crisp orthographic isometric projection with two front walls cut away like a classic RPG map.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-isometric",
+    "stackLayer": "td-isoroom",
+    "whenToUse": "VAMP TV set showcases, GAME LAB level art, 0TP site hero graphics, and cozy gothic room loops.",
+    "whenToSkip": "Use a true Orthographic Camera at Rotation (54.736 deg, 0, 45 deg) so every diagonal stays razor-true isometric.",
+    "intensities": {
+      "subtle": "Clean single-corner cutaway desk/TV shrine with glowing CRT screen.",
+      "standard": "True orthographic isometric room cutaway built in Blender with glowing practicals, cables, and cozy shadows.",
+      "harder": "Full animated looping isometric shrine (flickering CRT, spinning vinyl, drifting incense, blinking LEDs)."
+    },
+    "recipe": "Blender 5.3: set Camera Type = Orthographic, Rotation X=54.736 deg / Z=45 deg, build 2-wall cutaway floor slab with chunky bevel thickness and warm/cool practicals.",
+    "synergies": [
+      "3d-diorama-tiltshift",
+      "3d-emissive-neon",
+      "3d-ps1-affine"
+    ],
+    "intent": "vibe",
+    "visualDemo": "True orthographic isometric 2-wall cutaway room like a dark RPG map",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-isometric",
+      "label": "ISO CUTAWAY"
+    }
+  },
+  {
+    "id": "3d-lowpoly-sprite",
+    "code": "3D-44",
+    "name": "3D-TO-PIXEL SPRITE BAKE",
+    "proTerm": "Built 3D Rig Rendered to Crisp 96x96 Pixel Sprites",
+    "teachBack": "Renders an animated low-poly Blender character under Constant cel shading at crisp low resolution (no anti-aliasing) to generate genuine retro game sprites.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-ps1-snap",
+    "stackLayer": "td-spritebake",
+    "whenToUse": "VAMP-8 / GAME LAB / CHOP SHOP retro 2D/3D hybrid games, site mascots, and Y2K UI icons.",
+    "whenToSkip": "Set Filter Size to 0.01px (disable anti-aliasing blur) so every single sprite pixel silhouette stays razor sharp.",
+    "intensities": {
+      "subtle": "Static 64x64 or 96x96 crisp cel-shaded mascot icon with clean alpha.",
+      "standard": "8-frame animated Blender-to-pixel walk/idle sprite sheet rendered at 96x96 with 0.01px pixel filter + RGB555 palette.",
+      "harder": "Full 8-direction isometric retro RPG sprite sheet automated cleanly via Python bpy render loop."
+    },
+    "recipe": "Blender 5.3: Standard view transform, Constant 2-tone cel + inverted-hull ink, Render 96x96px, Film Filter Size = 0.01px, Transparent ON -> pack clean PNG sprite sheet.",
+    "synergies": [
+      "3d-2tone-anime",
+      "3d-ps1-affine",
+      "3d-crt-dither"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Crisp anti-alias-free pixel sprites baked straight from built 3D rigs",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.3)",
+      "overlay": "td-ps1-snap",
+      "label": "96PX SPRITE"
+    }
+  },
+  {
+    "id": "3d-gothic-cathedral",
+    "code": "3D-45",
+    "name": "KITBASH GOTHIC ARCHES",
+    "proTerm": "Modular Pointed-Arch Cathedral Set Architecture",
+    "teachBack": "Assembles lightweight instanced pointed arches, ribbed pillars, and rose windows via Array/Collection instances so massive cathedrals fly smoothly on M3 Air.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-wireframe",
+    "stackLayer": "td-cathedral",
+    "whenToUse": "VAMPPSYCH / RELIQUARY backdrops, VAMP TV CRT Cathedral, YORUNE stages, and dark title corridors.",
+    "whenToSkip": "Always use Linked Duplicates (`Alt+D`) or Array Modifiers instead of duplicating raw geometry so VRAM stays tiny.",
+    "intensities": {
+      "subtle": "Single framed pointed stone arch behind a hero relic or avatar.",
+      "standard": "Modular instanced gothic nave corridor (6-bay Array) with tri-planar dark stone and volumetric window shafts.",
+      "harder": "Full gothic sanctuary hall combining pointed arches, hanging velvet banners, flickering candles, and wet stone floor."
+    },
+    "recipe": "Blender 5.3: model 1 clean modular arch bay with beveled ribs -> Array Modifier along Y (6-10 count) -> apply tri-planar dark stone + bounded volumetric god-rays.",
+    "synergies": [
+      "3d-triplanar-concrete",
+      "3d-volumetric-godray",
+      "3d-velvet-fresnel"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Lightweight instanced gothic cathedral corridor built for M3 Air",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-wireframe",
+      "label": "GOTHIC ARCH"
+    }
+  },
+  {
+    "id": "3d-chain-array",
+    "code": "3D-46",
+    "name": "PROCEDURAL CHAIN ARRAY",
+    "proTerm": "Curve-Driven Interlocking Chrome Chain Generator",
+    "teachBack": "Drives one clean beveled metal link along any 3D Bezier curve with alternating 90-degree twists so hanging chains, jewelry, and borders build in seconds.",
+    "realm": "3d",
+    "school": "Character & World",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-wireframe",
+    "stackLayer": "td-chains",
+    "whenToUse": "Gothic hanging props, avatar belt/wallet chains, album-cover borders, and 3D frame-break elements.",
+    "whenToSkip": "Keep each link low-poly (12-16 segments smooth-shaded) so long chains stay feather-light in viewport.",
+    "intensities": {
+      "subtle": "Single draped chrome chain accent framing a corner or prop.",
+      "standard": "Array + Empty 90-deg twist + Curve Modifier generating realistic interlocking chrome chains along any drawn spline.",
+      "harder": "Animated swinging/draping chains driven by Curve hooks + liquid chrome shader and star-glow glints."
+    },
+    "recipe": "Blender 5.3: model 1 smooth beveled torus link -> Array (Constant Offset + Object Offset Empty rotated 90 deg) -> Curve Modifier on Bezier spline -> Metallic 1.0 chrome.",
+    "synergies": [
+      "3d-liquid-mercury",
+      "3d-orbiting-halo",
+      "3d-bevel-edgewear"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Bezier-driven interlocking metallic chains built procedurally in seconds",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-wireframe",
+      "label": "CHAIN ARRAY"
+    }
+  },
+  {
+    "id": "3d-wire-to-shaded",
+    "code": "3D-47",
+    "name": "WIREFRAME-TO-SHADED WIPE",
+    "proTerm": "Clean Breakdown Wipe (Wireframe -> Final Render)",
+    "teachBack": "Sweeps a crisp animated line across a built 3D shot transforming glowing wireframe topology smoothly into the finished shaded render.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-wire-wipe",
+    "stackLayer": "td-wirewipe",
+    "whenToUse": "Portfolio breakdowns, proving built-not-AI 3D craft, BTS reels, and cyber-goth intro transitions.",
+    "whenToSkip": "Render both passes from the EXACT same locked camera and frame range so alignment is pixel-identical.",
+    "intensities": {
+      "subtle": "Clean straight-edge horizontal wipe revealing final render over wireframe.",
+      "standard": "2-pass breakdown (Wireframe overlay pass -> Final Cel/PBR pass) wiped with a glowing cyan laser divider in Resolve.",
+      "harder": "3-stage master breakdown wipe: Wireframe -> Clay Matcap -> Final Graded 3D Render."
+    },
+    "recipe": "Blender 5.3: render identical camera sequence twice (Pass A: Viewport/Wireframe Freestyle, Pass B: Final) -> Resolve Edit Edge Wipe with glowing cyan hairline.",
+    "synergies": [
+      "3d-xray-wireframe",
+      "3d-matcap-clay",
+      "3d-turntable-hero"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Pixel-matched breakdown wipe proving real built 3D geometry",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-wire-wipe",
+      "label": "WIRE -> FINAL"
+    }
+  },
+  {
+    "id": "3d-turntable-hero",
+    "code": "3D-48",
+    "name": "TURNTABLE HERO REVEAL",
+    "proTerm": "Seamless 360-Degree Studio Pedestal Showcase",
+    "teachBack": "Rotates a built 3D avatar, relic, or prop smoothly 360 degrees (linear interpolation, exact loop) on a dark moody pedestal with crisp rim lighting.",
+    "realm": "3d",
+    "school": "3D Motion",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Blender",
+      "Unreal 5.8"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "td-turntable",
+    "stackLayer": "td-turntable",
+    "whenToUse": "Avatar review sheets, portfolio showcases, 3D collectible drops, and infinite looping site hero cards.",
+    "whenToSkip": "Use Linear keyframe interpolation and end at frame N-1 (e.g. 0->360 on frame 1..121, render 1..120) so the loop has zero hitch.",
+    "intensities": {
+      "subtle": "Clean 4-second 360-degree studio clay/shaded review spin.",
+      "standard": "Seamless 120-frame linear 360 turntable on dark obsidian pedestal with 3-point rim + floor reflection.",
+      "harder": "Dual-pass showcase: smooth 360 turntable combining holo/chrome specular sweep + Wireframe wipe mid-spin."
+    },
+    "recipe": "Blender 5.3: parent hero mesh to center Empty -> keyframe Z-Rot 0 deg (frame 1) to 360 deg (frame 121), Interpolation = Linear -> render frames 1..120 for seamless loop.",
+    "synergies": [
+      "3d-matcap-clay",
+      "3d-wire-to-shaded",
+      "3d-holo-foil"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Seamless 360-degree pedestal spin built for zero-hitch showcase loops",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "td-turntable",
+      "label": "360° LOOP"
+    }
+  },
+  {
+    "id": "3d-mrq-sequencer",
+    "code": "3D-49",
+    "name": "SEQUENCER MOVIE RENDER",
+    "proTerm": "Unreal Engine 5.8 MRQ Clean 16-Bit Master Render",
+    "teachBack": "Exports crisp anti-aliased 5:4 or 9:16 video/PNG masters straight out of Unreal Engine 5.8 VPLab via Movie Render Queue ready for Resolve's final grade.",
+    "realm": "3d",
+    "school": "3D Compositing",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Unreal 5.8",
+      "Resolve"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "usd-hydra",
+    "stackLayer": "td-mrq",
+    "whenToUse": "Finalizing YOU, VAMPED clips, YORUNE stages, and UE5 virtual sets before DaVinci Resolve's last pass.",
+    "whenToSkip": "Run UE5 solo (close Resolve/Blender first on 24 GB M3 Air) and use Spatial 1 / Temporal 8 AA so renders stay cool and clean.",
+    "intensities": {
+      "subtle": "Fast 1080p Temporal-4 preview master for WarRoom OS review.",
+      "standard": "UE5.8 Sequencer + Movie Render Queue (PNG 16-bit or ProRes, Temporal 8 AA, Game Overrides) feeding straight into Resolve.",
+      "harder": "Full multi-pass EXR/PNG master with clean motion blur + console warm-up frames for zero Lumen flicker."
+    },
+    "recipe": "UE5.8 VPLab: Sequencer -> Movie Render Queue -> Anti-Aliasing (Spatial 1, Temporal 8, Override AA ON), Warm-up 16 frames -> output PNG sequence -> Resolve final pass.",
+    "synergies": [
+      "3d-arkit-livelink",
+      "3d-led-stage-wall",
+      "r21-gen6-colorslice"
+    ],
+    "intent": "fix",
+    "visualDemo": "Clean anti-aliased UE5.8 Movie Render Queue handoff into Resolve",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "usd-hydra",
+      "label": "UE5.8 MRQ"
     }
   }
 ]
