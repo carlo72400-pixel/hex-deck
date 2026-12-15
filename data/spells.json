@@ -14283,5 +14283,3023 @@
       "afterText": "He offered exposure. I packed the tripod.",
       "afterStyle": "comedy"
     }
+  },
+  {
+    "id": "mus-carti-rage",
+    "code": "RAP-01",
+    "name": "CARTI / KEN CARSON RAGE DROP",
+    "proTerm": "Saw-Synth 808 Rage Cue Lock",
+    "teachBack": "Anchor high-adrenaline night cuts on distorted Opium saw synths and blown 808 drops (real tracks only, zero AI music).",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Club drops, mosh pits, late-night street reels, and dark sleek @vamppsych montages.",
+    "whenToSkip": "Skip on soft daytime interviews or quiet narrative prestige films.",
+    "intensities": {
+      "subtle": "RoFormer instrumental-only rage bed ducked under real room audio",
+      "standard": "Start right on the 808 drop (zero slow intro), onset-locked 1.1s cuts",
+      "harder": "Full rage chorus slam + 1-beat RoFormer bass stopdown on the climax shot"
+    },
+    "recipe": "Pull a real Playboi Carti / Ken Carson track (or RoFormer instrumental stem), slice straight to the main drop bar, lock picture cuts to 808 kicks, and normalize to -14 LUFS.",
+    "synergies": [
+      "mus-roformer-inst",
+      "mus-bass-stopdown",
+      "wrd-cartify-opium"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Distorted Opium saw synth + clipped 808 drop",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "STOCK LOOP",
+      "beforeCue": "Generic royalty-free trap beat (flat 120 BPM)",
+      "afterTag": "OPIUM RAGE",
+      "afterCue": "Ken Carson / Carti 808 saw-drop · RoFormer stem",
+      "bpm": "152 BPM",
+      "waveStyle": "opium",
+      "eqBars": [
+        30,
+        88,
+        96,
+        62,
+        48,
+        92,
+        98,
+        70,
+        52,
+        86,
+        94,
+        44
+      ]
+    }
+  },
+  {
+    "id": "mus-2hollis-flex",
+    "code": "RAP-02",
+    "name": "2HOLLIS ELECTRONIC FLEX",
+    "proTerm": "Hyper-Distorted Electro-Rap Pulse",
+    "teachBack": "Drive fast, glossy nocturnal edits with 2hollis-style jagged electro synths, four-on-the-floor kick tension, and icy drops.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "High-fashion night walks, studio flex cuts, AFS/event climax arcs, and cyber-goth reels.",
+    "whenToSkip": "Skip on lo-fi raw punk pits where glossy electro feels too polished.",
+    "intensities": {
+      "subtle": "Synth arpeggio intro layered under fast mirror/walk-in shots",
+      "standard": "Clean 2hollis drop (like Hurt / jeans) with velocity ramps landing on kicks",
+      "harder": "2-track beat switch: 2hollis electronic build -> darker underground closer"
+    },
+    "recipe": "Select a real 2hollis track (never AI-generated), cut directly to the synth build 2 bars before the drop, and time smooth subpixel camera push-ins to the four-on-the-floor pulse.",
+    "synergies": [
+      "mus-beat-switch-arc",
+      "mus-bpm-onset-grid",
+      "sty-opium-sleek"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Icy 2hollis electro synth pulse into hard drop",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT BED",
+      "beforeCue": "Slow generic lo-fi hip-hop instrumental",
+      "afterTag": "2HOLLIS FLEX",
+      "afterCue": "2hollis electro-rap pulse · synth tension -> slam",
+      "bpm": "138 BPM",
+      "waveStyle": "cyber",
+      "eqBars": [
+        45,
+        72,
+        94,
+        84,
+        66,
+        92,
+        96,
+        78,
+        88,
+        95,
+        68,
+        54
+      ]
+    }
+  },
+  {
+    "id": "mus-nettspend-808",
+    "code": "RAP-03",
+    "name": "NETTSPEND / OSAMASON 808 BOUNCE",
+    "proTerm": "Clipped Plugg / Jerk Underground Pocket",
+    "teachBack": "Give raw youth-culture carousels and street cuts that blown-out Nettspend / OsamaSon 808 bounce.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Skate/street energy, friend solo cuts, Fortnite frag montages, and chaotic youth drops.",
+    "whenToSkip": "Skip for older corporate clients or clean wedding/formal recaps.",
+    "intensities": {
+      "subtle": "Carved RoFormer instrumental bounce riding cleanly under voice",
+      "standard": "Raw clipped 808 pocket synced to handheld flash bursts and fast cuts",
+      "harder": "Peak chorus bounce + rapid snare-locked frame flashes (flash-safe)"
+    },
+    "recipe": "Crate-dig a real Nettspend or OsamaSon deep cut, skip dead intros to hit the 808 bounce by 0:02, and preserve transient punch with soft-clip limiting at -14 LUFS.",
+    "synergies": [
+      "mus-hook-first",
+      "mus-vampworld-crate",
+      "wrd-brainrot-gag"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Blown-out underground 808 bounce pocket",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CLEAN POP",
+      "beforeCue": "Over-compressed top-40 radio beat",
+      "afterTag": "BLOWN 808",
+      "afterCue": "Nettspend / OsamaSon clipped bounce pocket",
+      "bpm": "146 BPM",
+      "waveStyle": "opium",
+      "eqBars": [
+        92,
+        42,
+        86,
+        95,
+        38,
+        78,
+        96,
+        48,
+        84,
+        92,
+        60,
+        40
+      ]
+    }
+  },
+  {
+    "id": "mus-sematary-mound",
+    "code": "RAP-04",
+    "name": "SEMATARY HAUNTED MOUND GRIT",
+    "proTerm": "Bitcrushed Witch-House Distortion Bed",
+    "teachBack": "Score grimy rural/backyard horror, dark VHS pits, and heavy metal-rap edits with Haunted Mound distortion.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Halloween drops, BLOODBATH, heavy gothic horrorcore cuts, and cursed 2008 web-rip edits.",
+    "whenToSkip": "Skip on sleek luxury fashion or bright pop carousels.",
+    "intensities": {
+      "subtle": "Dark witch-house synth drone from a real Sematary instrumental",
+      "standard": "Crunchy distorted 808 + chainsaw/witch-house texture locked to xerox cuts",
+      "harder": "Full Haunted Mound drop paired with CRT phosphor + VHS static"
+    },
+    "recipe": "Pull an authentic Sematary / Haunted Mound track, stem with RoFormer if dialogue sits on top, and pair with 35mm grain or VHS chroma bleed so audio and picture share the same grit.",
+    "synergies": [
+      "mus-memphis-tape",
+      "vid-crt-phosphor",
+      "mus-vcr-rewind"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Crunchy witch-house distortion & dark 808 grit",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "POLITE BED",
+      "beforeCue": "Clean sterile studio synth pad",
+      "afterTag": "HAUNTED GRIT",
+      "afterCue": "Sematary witch-house distortion + blown sub",
+      "bpm": "134 BPM",
+      "waveStyle": "goth",
+      "eqBars": [
+        88,
+        94,
+        76,
+        82,
+        90,
+        96,
+        68,
+        84,
+        92,
+        74,
+        86,
+        62
+      ]
+    }
+  },
+  {
+    "id": "mus-benji-bk-pocket",
+    "code": "RAP-05",
+    "name": "BENJI BLUE BILLS / BKTHERULA POCKET",
+    "proTerm": "Confident Mid-Tempo Underground Bounce",
+    "teachBack": "Lock cool, head-up fit checks and tough portrait reels onto a laid-back, razor-sharp underground rap pocket.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Fit checks, solo hero reels, backstage studio portraits, and smooth night carousels.",
+    "whenToSkip": "Skip if the cut needs frantic 170 BPM mosh speed.",
+    "intensities": {
+      "subtle": "Smooth vocal-carved instrumental keeping the low-end groove steady",
+      "standard": "Full hook pocket synced to slow-mo Speed Warp walks and tough glances",
+      "harder": "Ad-lib accented cutaways landing right on the snare pocket"
+    },
+    "recipe": "Pick a real Benji Blue Bills or BKtheRula cut with a strong hi-hat/808 pocket, cut on bar 1 of the verse or hook, and match smooth 60mm push-ins to the bounce.",
+    "synergies": [
+      "mus-adlib-cut",
+      "mus-roformer-duck",
+      "wrd-deadpan-oneliner"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Tough, unhurried underground rap pocket groove",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "RUSHED EDM",
+      "beforeCue": "Generic frantic 160 BPM build-up",
+      "afterTag": "COOL POCKET",
+      "afterCue": "Benji Blue Bills / BKtheRula mid-tempo bounce",
+      "bpm": "126 BPM",
+      "waveStyle": "opium",
+      "eqBars": [
+        66,
+        52,
+        82,
+        60,
+        74,
+        88,
+        56,
+        70,
+        84,
+        62,
+        72,
+        48
+      ]
+    }
+  },
+  {
+    "id": "mus-vampworld-crate",
+    "code": "RAP-06",
+    "name": "VAMP WORLD CRATE DIG",
+    "proTerm": "House Playlist Deep-Cut Pull (vamp w0rld)",
+    "teachBack": "Pull a vetted underground rap track directly from Gio's Vamp World playlist so every drop matches his real taste.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-crate",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Default music-selection pass for @vamppsych reels, thin-air 3D edits, and story-first night recaps.",
+    "whenToSkip": "Never reuse a track already logged in USED_TRACKS.md for the same series.",
+    "intensities": {
+      "subtle": "RoFormer instrumental stem from a Vamp World cut under dialogue",
+      "standard": "Pitch Primary Pick A vs Alternate Pick B as playable 30s WarRoom audition cards",
+      "harder": "Full FLIPBOOK drum-onset sync mapped straight from the chosen Vamp World track"
+    },
+    "recipe": "Check USED_TRACKS.md first (zero repeats), pull 2 fresh real tracks from Gio's Vamp World crate, render 30s audition cards onto WarRoom OS, and stem via RoFormer once picked.",
+    "synergies": [
+      "mus-0way-radio",
+      "mus-roformer-inst",
+      "mus-deep-cut-dig"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Vetted underground pull from Gio's Vamp World crate",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "GENERIC SEARCH",
+      "beforeCue": "Top TikTok viral audio everyone already overused",
+      "afterTag": "VAMP WORLD",
+      "afterCue": "Fresh Vamp World crate cut · Primary A vs Alt B",
+      "bpm": "140 BPM",
+      "waveStyle": "opium",
+      "eqBars": [
+        70,
+        84,
+        62,
+        90,
+        78,
+        58,
+        92,
+        80,
+        68,
+        86,
+        74,
+        52
+      ]
+    }
+  },
+  {
+    "id": "mus-0way-radio",
+    "code": "RAP-07",
+    "name": "0WAY RADIO NIGHT DRIVE",
+    "proTerm": "Nocturnal Underground Radio Selector",
+    "teachBack": "Pull moody, bass-heavy late-night underground rap from Gio's 0way Radio lane (Tezzus, diamond*, twentythree).",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-crate",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Story-first event recaps (like AFS), Fortnite frag montages, and moody late-night driving B-roll.",
+    "whenToSkip": "Never substitute cheesy stock beats or 2slimey.",
+    "intensities": {
+      "subtle": "RoFormer instrumental loop riding cleanly behind real interview voices",
+      "standard": "Tight chorus hook entry at 0:03 carrying a 60s story-visual ping-pong",
+      "harder": "Dual-track 0way Radio pivot switching energy cleanly at Act 2"
+    },
+    "recipe": "Select a fresh real track from Gio's 0way Radio rotation (check USED_TRACKS.md), stem with RoFormer for crisp dialogue separation, and keep bass warm without mud.",
+    "synergies": [
+      "mus-vampworld-crate",
+      "mus-roformer-duck",
+      "wrd-midnight-confessional"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Nocturnal 0way Radio instrumental groove",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "SOFT STRINGS",
+      "beforeCue": "Sleepy acoustic elevator bed",
+      "afterTag": "0WAY RADIO",
+      "afterCue": "0way Radio night-drive stem · bass warm, voice clear",
+      "bpm": "132 BPM",
+      "waveStyle": "opium",
+      "eqBars": [
+        58,
+        76,
+        84,
+        64,
+        72,
+        86,
+        70,
+        60,
+        82,
+        74,
+        66,
+        48
+      ]
+    }
+  },
+  {
+    "id": "mus-beat-switch-arc",
+    "code": "RAP-08",
+    "name": "2-TRACK BEAT-SWITCH ARC",
+    "proTerm": "Two-Act Musical Pivot Transition",
+    "teachBack": "Open on an atmospheric track for the setup, then slam a hard beat switch into a second track when the night explodes.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Unified multi-act event films (like AFS Yuletide Noir: 2hollis -> Zelgin Jackson) and 45-70s reels.",
+    "whenToSkip": "Skip on ultra-short 12-second cuts where two songs feel cluttered.",
+    "intensities": {
+      "subtle": "Clean 1-beat silence gap bridging Track A outro into Track B hook",
+      "standard": "SFX riser or tape-brake on Track A -> hard downbeat slam into Track B",
+      "harder": "Key/BPM-matched dual-track blend with lighting/grade shift right on the switch"
+    },
+    "recipe": "Pick Track A (setup/tension) and Track B (payoff/climax). Place the switch right on a visual turn (door opening, lights dropping, toast). Use a 1-beat stopdown or tape brake to make the pivot feel earned.",
+    "synergies": [
+      "mus-2hollis-flex",
+      "mus-tape-brake-stop",
+      "mus-silence-vacuum"
+    ],
+    "intent": "cut",
+    "visualDemo": "Act 1 setup track pivots cleanly into Act 2 climax drop",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "ONE FLAT LOOP",
+      "beforeCue": "Same 4-bar loop repeating unchanged for 60s",
+      "afterTag": "BEAT SWITCH",
+      "afterCue": "Track A tension -> 1-beat drop -> Track B climax",
+      "bpm": "124 -> 148",
+      "waveStyle": "cyber",
+      "eqBars": [
+        44,
+        52,
+        60,
+        48,
+        12,
+        98,
+        92,
+        86,
+        94,
+        88,
+        96,
+        78
+      ]
+    }
+  },
+  {
+    "id": "mus-hook-first",
+    "code": "RAP-09",
+    "name": "HOOK-FIRST ZERO-INTRO ENTRY",
+    "proTerm": "Instant Chorus / Drop Bar-1 Start",
+    "teachBack": "Skip 15 seconds of dead song intro and start the cut dead-on the real vocal hook or beat drop at 0:00.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Short-form reels, carousels, and MV clips where Gio's 12/9 lock bans dead 0:00 intros.",
+    "whenToSkip": "Skip only when a deliberate 3-second club-door muffle build sets up the drop.",
+    "intensities": {
+      "subtle": "Trim dead silence/producer tag so bar 1 hits at 0:00",
+      "standard": "Slice directly to the song's strongest vocal/chorus hook on Frame 1",
+      "harder": "Pre-lap 1 pickup word over black (0.3s) -> full hook + hero shot at 0:00"
+    },
+    "recipe": "Find the exact timestamp of the track's main hook/drop (never start blindly at 0:00). Align Frame 1 of the hero shot to the exact transient peak in Resolve Fairlight.",
+    "synergies": [
+      "mus-bpm-onset-grid",
+      "wrd-cold-open-hook",
+      "mus-nettspend-808"
+    ],
+    "intent": "cut",
+    "visualDemo": "Slices straight past dead intros onto the main hook",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "0:00 DEAD INTRO",
+      "beforeCue": "12 seconds of empty ambient pad before drums enter",
+      "afterTag": "HOOK FIRST",
+      "afterCue": "Starts frame 1 dead-on the chorus drop transient",
+      "bpm": "0:00 SLAM",
+      "waveStyle": "opium",
+      "eqBars": [
+        94,
+        82,
+        88,
+        76,
+        92,
+        80,
+        86,
+        74,
+        90,
+        84,
+        78,
+        70
+      ]
+    }
+  },
+  {
+    "id": "mus-adlib-cut",
+    "code": "RAP-10",
+    "name": "AD-LIB CUT ACCENT",
+    "proTerm": "Vocal Ad-Lib Micro-Cut Punctuation",
+    "teachBack": "Cut to a tight flash portrait, prop close-up, or 2-frame xerox hit right on the rapper's 'what!' / 'yeah!' / 'slatt!' ad-lib.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Underground rap MVs, rapid street cuts, and high-personality party reels.",
+    "whenToSkip": "Keep ad-lib hits selective (2 to 4 per edit) so it stays punchy, not spastic.",
+    "intensities": {
+      "subtle": "1 tight insert cutaway timed to the cleanest ad-lib in the bar",
+      "standard": "3 sharp ad-lib cutaways cycling tight portrait / crowd / prop details",
+      "harder": "Ad-lib synced to a 2-frame Xerox flash or kinetic 1-word lyric pop (verified lyric)"
+    },
+    "recipe": "Solo the RoFormer vocal stem in Resolve to spot every ad-lib spike cleanly. Drop an insert cut or subtle graphic pop dead on the transient.",
+    "synergies": [
+      "mus-benji-bk-pocket",
+      "mus-carti-rage",
+      "vid-xerox-flash"
+    ],
+    "intent": "cut",
+    "visualDemo": "Syncs tight flash inserts straight onto vocal ad-libs",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "OFF-BEAT CUTS",
+      "beforeCue": "Random cuts ignoring vocal energy spikes",
+      "afterTag": "AD-LIB HITS",
+      "afterCue": "Flash inserts locked to exact vocal ad-lib transients",
+      "bpm": "TRANSIENT",
+      "waveStyle": "opium",
+      "eqBars": [
+        36,
+        94,
+        34,
+        40,
+        88,
+        32,
+        38,
+        96,
+        42,
+        34,
+        90,
+        36
+      ]
+    }
+  },
+  {
+    "id": "mus-unreleased-leak",
+    "code": "RAP-11",
+    "name": "UNRELEASED LEAK VIBE",
+    "proTerm": "Lo-Fi Demo / SoundCloud Vault Texture",
+    "teachBack": "Give raw BTS clips and underground teasers that gritty, slightly clipped SoundCloud-leak / studio-speaker immediacy.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Late-night studio teasers, phone-cam BTS drops, and raw underground artist previews.",
+    "whenToSkip": "Never degrade a client's clean final studio master without asking.",
+    "intensities": {
+      "subtle": "Gentle 14kHz high-shelf roll-off + slight warm tape saturation",
+      "standard": "Real underground SoundCloud/demo cut with crisp mid-range presence",
+      "harder": "Brief room-speaker phone-recording intro snapping cleanly into full master"
+    },
+    "recipe": "Pick an authentic underground SoundCloud/archive track (zero AI generation). For intro contrast, bandpass 220Hz to 4.5kHz for 2 bars, then bypass EQ on the beat drop.",
+    "synergies": [
+      "mus-club-door-muffle",
+      "mus-vampworld-crate",
+      "wrd-three-word-tease"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Raw underground SoundCloud-vault demo immediacy",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "OVER-POLISHED",
+      "beforeCue": "Sterile commercial jingle mix",
+      "afterTag": "VAULT LEAK",
+      "afterCue": "Gritty underground demo cut · studio immediacy",
+      "bpm": "142 BPM",
+      "waveStyle": "goth",
+      "eqBars": [
+        62,
+        74,
+        86,
+        80,
+        68,
+        90,
+        76,
+        84,
+        72,
+        88,
+        64,
+        56
+      ]
+    }
+  },
+  {
+    "id": "mus-texas-screw",
+    "code": "RAP-12",
+    "name": "TEXAS CHOPPED & SCREWED HAZE",
+    "proTerm": "DJ Screw / UGK / Z-Ro Syrup Slow-Down",
+    "teachBack": "Anchor hypnotic Houston/San Antonio night-cruising visuals in real UGK, Z-Ro, or DJ Screw chopped-and-screwed haze.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "Rubberband"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Purple/oxblood night cruising, slow-mo 60mm portraits, and Texas underground homages.",
+    "whenToSkip": "Skip if the footage demands fast breakcore or punk tempo.",
+    "intensities": {
+      "subtle": "Original real UGK / Z-Ro / Screw track with rich low-end preservation",
+      "standard": "Slow-mo Speed Warp footage locked to heavy 68 BPM syrup snare swings",
+      "harder": "Authentic 1-beat DJ Screw double-chop repeat on a key visual turnaround"
+    },
+    "recipe": "Pull a real DJ Screw, UGK, or Z-Ro cut (or pitch-slow an approved track ~18% via Rubberband with formant weight kept deep). Time slow, dreamy dissolves and 60mm glides to the syrupy snare.",
+    "synergies": [
+      "mus-rubberband-pitch",
+      "mus-tape-brake-stop",
+      "vid-shutter-ghost"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Hypnotic Houston/SA chopped-and-screwed purple haze",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FAST TEMPO",
+      "beforeCue": "Rushed 150 BPM daytime pop track",
+      "afterTag": "CHOPPED & SCREWED",
+      "afterCue": "DJ Screw / UGK / Z-Ro syrupy low-end haze",
+      "bpm": "68 BPM",
+      "waveStyle": "goth",
+      "eqBars": [
+        96,
+        88,
+        72,
+        54,
+        42,
+        68,
+        94,
+        84,
+        62,
+        46,
+        74,
+        88
+      ]
+    }
+  },
+  {
+    "id": "mus-memphis-tape",
+    "code": "RAP-13",
+    "name": "MEMPHIS DARK TAPE LOOP",
+    "proTerm": "1990s Three 6 / Phonk Cassette Loop",
+    "teachBack": "Score eerie alleyways, Pen & Pixel drops, and dark occult carousels with real 90s Memphis cassette bass and cowbell grit.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Three 6 Mafia / Pen & Pixel promos, haunted night reels, and raw street-horror edits.",
+    "whenToSkip": "Skip trendy TikTok 'drift phonk' clichés; stick to authentic 90s Memphis tape grit.",
+    "intensities": {
+      "subtle": "Warm cassette hiss bed + deep sub loop from a real 90s Memphis cut",
+      "standard": "Dark Three 6 / Tommy Wright III tape loop locked to gritty flash cuts",
+      "harder": "Cassette rewind SFX intro -> dark Memphis bass drop + VHS scanlines"
+    },
+    "recipe": "Crate-dig authentic 1990s Memphis underground (Three 6 Mafia, Project Pat, Koopsta Knicca, zero TikTok drift-phonk slop). Keep tape hiss subtle so highs stay clean on phone speakers.",
+    "synergies": [
+      "mus-sematary-mound",
+      "mus-vcr-rewind",
+      "mus-vinyl-warmth"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Authentic 90s Memphis cassette bass & occult tape grit",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DRIFT PHONK",
+      "beforeCue": "Generic overused TikTok cowbell remix",
+      "afterTag": "MEMPHIS TAPE",
+      "afterCue": "Real 90s Three 6 / Memphis dark cassette loop",
+      "bpm": "130 BPM",
+      "waveStyle": "goth",
+      "eqBars": [
+        84,
+        90,
+        66,
+        78,
+        86,
+        60,
+        88,
+        74,
+        82,
+        68,
+        76,
+        58
+      ]
+    }
+  },
+  {
+    "id": "mus-hard-taste-filter",
+    "code": "RAP-14",
+    "name": "HARD TASTE FILTER (ZERO 2SLIMEY)",
+    "proTerm": "VAMPPSYCH Music Veto & Authenticity Gate",
+    "teachBack": "Enforce Gio's strict music rules: real existing tracks ONLY (zero AI music generation), zero 2slimey, and zero cheesy stock beats.",
+    "realm": "music",
+    "school": "Underground Rap & Opium",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Audition"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Run on EVERY song audition, reel pitch, and carousel audio pick before Gio ever hears it.",
+    "whenToSkip": "Never bypass. Hard permanent house rule.",
+    "intensities": {
+      "subtle": "Filter out mainstream radio spam and royalty-free stock tracks",
+      "standard": "Strict Gio gate: zero 2slimey, zero AI music gen, zero repeats in USED_TRACKS.md",
+      "harder": "Deliver 2 vetted deep-cut audition cards (Pick A vs Pick B) on WarRoom OS"
+    },
+    "recipe": "Audit every candidate track: (1) Real human-made released/underground track (zero AI music generators). (2) Strictly zero 2slimey. (3) Not used in a recent shoot. (4) Matches the exact room's energy.",
+    "synergies": [
+      "mus-deep-cut-dig",
+      "mus-vampworld-crate",
+      "wrd-gianni-humanizer"
+    ],
+    "intent": "fix",
+    "visualDemo": "Blocks cheesy stock beats, AI music, and 2slimey cold",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "BAD PICKS",
+      "beforeCue": "Cheesy stock beat / AI-generated loop / banned artists",
+      "afterTag": "TASTE LOCKED",
+      "afterCue": "100% real vetted underground tracks · zero stock/AI",
+      "bpm": "VERIFIED",
+      "waveStyle": "mix",
+      "eqBars": [
+        52,
+        68,
+        78,
+        88,
+        92,
+        84,
+        76,
+        90,
+        82,
+        74,
+        68,
+        60
+      ]
+    }
+  },
+  {
+    "id": "mus-deftones-shoegaze",
+    "code": "ALT-01",
+    "name": "DEFTONES / FLESHWATER SHOEGAZE",
+    "proTerm": "Lush Distorted Guitar Wall Wash",
+    "teachBack": "Wrap dreamy 35mm night memories, dark portraits, and slow-mo crowds in Deftones, Fleshwater, or Glixen shoegaze guitars.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "35mm memory edits, hair-zine issues (DFTS), moody twilight portraits, and nostalgic band cuts.",
+    "whenToSkip": "Skip on bright daytime comedy sketches.",
+    "intensities": {
+      "subtle": "RoFormer guitar-wash instrumental bed swelling under quiet ambient voice",
+      "standard": "Massive shoegaze chorus bloom syncing with halation and shutter-drag trails",
+      "harder": "Quiet verse breath -> deafening Deftones wall-of-sound drop on hero reveal"
+    },
+    "recipe": "Pick a real Deftones, Fleshwater, or Glixen track (zero AI music). Open on the clean guitar chime or vocal breath, then open the picture wide when the wall of fuzz hits.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-shutter-ghost",
+      "mus-reverb-decay"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Dreamy Deftones / Fleshwater wall-of-sound wash",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DRY TRACK",
+      "beforeCue": "Thin acoustic strum with zero atmosphere",
+      "afterTag": "SHOEGAZE WASH",
+      "afterCue": "Deftones / Fleshwater / Glixen warm fuzz bloom",
+      "bpm": "118 BPM",
+      "waveStyle": "alt",
+      "eqBars": [
+        54,
+        68,
+        82,
+        90,
+        94,
+        92,
+        88,
+        90,
+        86,
+        80,
+        74,
+        66
+      ]
+    }
+  },
+  {
+    "id": "mus-ptv-mcr-emo",
+    "code": "ALT-02",
+    "name": "PIERCE THE VEIL / MCR ANTHEM",
+    "proTerm": "2000s Post-Hardcore Dramatic Surge",
+    "teachBack": "Fuel live punk/scene shows, crowd screams, and nostalgic Warped-era edits with Pierce The Veil or MCR guitar fireworks.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Live band MVs, 502 Bar / SINFEST punk sets, emo-night recaps, and dramatic teen-nostalgia reels.",
+    "whenToSkip": "Skip on icy minimalist Opium drops.",
+    "intensities": {
+      "subtle": "Clean emo guitar arpeggio bridge under candid friend moments",
+      "standard": "Explosive snare-roll chorus slam synced to mosh pit and crowd singing",
+      "harder": "Live crowd vocal sing-along pre-lapped right into the studio chorus"
+    },
+    "recipe": "Select a real Pierce The Veil, MCR, or deep-cut 2000s post-hardcore anthem. Lock cuts to crash cymbals and guitar bends; weave 50% lip-sync/stage with 50% night story B-roll.",
+    "synergies": [
+      "mus-prelap-crowd",
+      "mus-crowd-roar",
+      "sty-evanescence-mv"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Explosive 2000s emo/post-hardcore chorus surge",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT ROCK",
+      "beforeCue": "Generic royalty-free corporate rock loop",
+      "afterTag": "EMO ANTHEM",
+      "afterCue": "Pierce The Veil / MCR snare-roll chorus drop",
+      "bpm": "164 BPM",
+      "waveStyle": "alt",
+      "eqBars": [
+        48,
+        62,
+        74,
+        96,
+        92,
+        84,
+        96,
+        90,
+        86,
+        94,
+        88,
+        72
+      ]
+    }
+  },
+  {
+    "id": "mus-cc-snowstrippers",
+    "code": "ALT-03",
+    "name": "CRYSTAL CASTLES / SNOW STRIPPERS",
+    "proTerm": "Strobe Cyber-Goth Witch-Synth Pulse",
+    "teachBack": "Supercharge club strobe photography, digicam chaos, and nocturnal cyber-goth reels with Crystal Castles / Snow Strippers synths.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Flash-lit club carousels, dark neon dancefloors, Y2K cyber-goth drops, and rapid night reels.",
+    "whenToSkip": "Keep visual strobes strictly flash-safe (<= 3 Hz) even when the synth arpeggio flies.",
+    "intensities": {
+      "subtle": "Icy arpeggiated synth pulse ducked cleanly under club chatter",
+      "standard": "Snow Strippers / Crystal Castles strobe-synth hook with crisp 1.0s onset cuts",
+      "harder": "Club-door muffle intro -> blinding synth chorus drop + prism edge bloom"
+    },
+    "recipe": "Pull a real Crystal Castles, Snow Strippers, or Bassvictim track. Cut right to the hypnotic lead synth hook, match shutter-flash stills to kick hits, and keep skin tones clean.",
+    "synergies": [
+      "mus-club-door-muffle",
+      "mus-bpm-onset-grid",
+      "wrd-cute-goth-combos"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Icy cyber-goth synth pulse for nocturnal dancefloors",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "MILD HOUSE",
+      "beforeCue": "Generic coffee-shop chill house beat",
+      "afterTag": "CYBER GOTH",
+      "afterCue": "Crystal Castles / Snow Strippers sharp synth lead",
+      "bpm": "136 BPM",
+      "waveStyle": "cyber",
+      "eqBars": [
+        86,
+        46,
+        92,
+        64,
+        96,
+        52,
+        90,
+        68,
+        94,
+        58,
+        88,
+        74
+      ]
+    }
+  },
+  {
+    "id": "mus-machinegirl-breakcore",
+    "code": "ALT-04",
+    "name": "MACHINE GIRL BREAKCORE SPRINT",
+    "proTerm": "175 BPM Amen-Break Hyper-Kinetic Cut",
+    "teachBack": "Turn anime-coded action, PS2 cyber-chaos, and fast mixed-media montages into a relentless Machine Girl breakcore sprint.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "2008 Cursed AMV reels, fast Blender 3D tunnels, gaming speedruns, and chaotic club climaxes.",
+    "whenToSkip": "Skip on slow portrait slideshows or calm interview pieces.",
+    "intensities": {
+      "subtle": "Short 6-second breakcore burst during a high-energy chase/mosh sequence",
+      "standard": "Rapid Amen-break snare chopping locked to triptych splits and speed ramps",
+      "harder": "Full Machine Girl sprint with abrupt 1-beat silence freeze -> drop back in"
+    },
+    "recipe": "Pick an authentic Machine Girl or underground breakcore cut. Map snare rolls in Resolve markers and cut on rhythmic clusters rather than random frames so motion feels razor-controlled.",
+    "synergies": [
+      "mus-bpm-onset-grid",
+      "mus-silence-vacuum",
+      "sty-2008-amv-chaos"
+    ],
+    "intent": "cut",
+    "visualDemo": "175 BPM sliced Amen-break sprint for cyber chaos",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "SLOW BEAT",
+      "beforeCue": "Plodding 90 BPM beat killing cut momentum",
+      "afterTag": "BREAKCORE",
+      "afterCue": "Machine Girl sliced Amen-break · 175 BPM rush",
+      "bpm": "175 BPM",
+      "waveStyle": "cyber",
+      "eqBars": [
+        98,
+        76,
+        94,
+        88,
+        98,
+        64,
+        96,
+        84,
+        98,
+        72,
+        92,
+        86
+      ]
+    }
+  },
+  {
+    "id": "mus-yeule-glitch",
+    "code": "ALT-05",
+    "name": "YEULE GLITCH LULLABY",
+    "proTerm": "Fragile Cyber-Ethereal Vocal Haze",
+    "teachBack": "Pair haunting, delicate digital nostalgia and creepy-cute goth portraits with yeule-style glitch lullaby textures.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Creepy-cute art drops, YORUNE teasers, liminal night stills, and tender gothic essays.",
+    "whenToSkip": "Skip on loud mosh-pit party recaps.",
+    "intensities": {
+      "subtle": "Soft ethereal synth/vocal haze gliding behind still photo push-ins",
+      "standard": "Fragile yeule lullaby verse with subtle micro-glitch percussion hits",
+      "harder": "Ethereal whisper intro -> distorted digital swell on final hero frame"
+    },
+    "recipe": "Choose a real yeule track (or similar ethereal cyber-goth deep cut). Let shots breathe (2.2s to 3.5s holds) with slow subpixel drift and soft lens halation.",
+    "synergies": [
+      "wrd-midnight-confessional",
+      "wrd-cute-goth-combos",
+      "mus-reverb-decay"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Haunting cyber-ethereal lullaby & micro-glitch shimmer",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "LOUD BASS",
+      "beforeCue": "Heavy club drop clashing with quiet art",
+      "afterTag": "GLITCH LULLABY",
+      "afterCue": "yeule delicate cyber-ethereal vocal haze",
+      "bpm": "104 BPM",
+      "waveStyle": "alt",
+      "eqBars": [
+        34,
+        48,
+        62,
+        56,
+        74,
+        68,
+        42,
+        60,
+        78,
+        64,
+        50,
+        38
+      ]
+    }
+  },
+  {
+    "id": "mus-coldwave-bass",
+    "code": "ALT-06",
+    "name": "COLDWAVE POST-PUNK BASS",
+    "proTerm": "Chorus-Drenched Gothic Bassline Drive",
+    "teachBack": "Give monochrome silver-gelatin B&W shoots and cathedral/alley visuals an unmistakable 80s darkwave / post-punk pulse.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "1920s/gothic Catholic B&W sets, cemetery/cathedral shoots, and nocturnal fashion walks.",
+    "whenToSkip": "Skip on bright bubbly gyaru or comedy-heavy vlogs.",
+    "intensities": {
+      "subtle": "Steady chorus-soaked post-punk bassline carrying slow tracking shots",
+      "standard": "Crisp drum-machine snare + coldwave guitar shimmer synced to B&W stills",
+      "harder": "Dark cathedral reverb intro -> driving post-punk bass drop"
+    },
+    "recipe": "Dig an authentic coldwave / darkwave / post-punk cut (Molchat Doma, Lebanon Hanover, Clan of Xymox, or deeper underground). Match crisp silver-gelatin contrast to the metallic snare.",
+    "synergies": [
+      "mus-reverb-decay",
+      "mus-metal-chain-clink",
+      "wrd-three-word-tease"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Chorus-drenched darkwave bassline & stark drum machine",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "WARM ACOUSTIC",
+      "beforeCue": "Sunny indie-folk guitar strumming",
+      "afterTag": "COLDWAVE BASS",
+      "afterCue": "Stark 80s post-punk chorus bass + cold snare",
+      "bpm": "128 BPM",
+      "waveStyle": "goth",
+      "eqBars": [
+        78,
+        72,
+        60,
+        82,
+        66,
+        74,
+        80,
+        62,
+        76,
+        68,
+        78,
+        56
+      ]
+    }
+  },
+  {
+    "id": "mus-crunkcore-chaos",
+    "code": "ALT-07",
+    "name": "2000S CRUNKCORE CHAOS DROP",
+    "proTerm": "MySpace / Scene-Era Party Detonation",
+    "teachBack": "Unleash pure 2008 MySpace/WHIMSI-FEST scene chaos with era-accurate crunkcore synth leads and loud dancefloor drops.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "WHIMSI-FEST recaps, scene-kid throwback edits, candypunk hero drops, and wild house-party cuts.",
+    "whenToSkip": "Skip on prestige film-society cuts or minimalist gothic drops.",
+    "intensities": {
+      "subtle": "Short 4-second era-accurate scene sound bite punching up a vlog gag",
+      "standard": "Club-door muffle intro -> full crunkcore dancefloor chaos explosion",
+      "harder": "Layered with cascading zero-shake UI popups + paper-rip wipes on snare hits"
+    },
+    "recipe": "Pull a real 2007 to 2010 scene/crunkcore/electro-clash party track (enforces Gio's WHIMSI v9 lesson). Start muffled under intro dialogue, then smash to full stereo when the dancefloor hits.",
+    "synergies": [
+      "mus-club-door-muffle",
+      "vid-paper-rip",
+      "wrd-brainrot-gag"
+    ],
+    "intent": "vibe",
+    "visualDemo": "2008 MySpace scene-party crunkcore detonation",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "GENERIC EDM",
+      "beforeCue": "Modern corporate festival house loop",
+      "afterTag": "CRUNKCORE DROP",
+      "afterCue": "Era-accurate 2008 scene synth + dancefloor smash",
+      "bpm": "140 BPM",
+      "waveStyle": "cyber",
+      "eqBars": [
+        88,
+        92,
+        68,
+        96,
+        84,
+        94,
+        72,
+        98,
+        86,
+        90,
+        78,
+        82
+      ]
+    }
+  },
+  {
+    "id": "mus-bloghaus-stomp",
+    "code": "ALT-08",
+    "name": "INDIE SLEAZE BLOGHAUS STOMP",
+    "proTerm": "2007 Cobrasnake Flash-Club Electro",
+    "teachBack": "Power sweaty flash-photography carousels and chaotic indie-club nights with gritty 2007 bloghaus electro stomp.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Indie Sleaze graded photo sets, direct-flash club portraits, and late-night party recaps.",
+    "whenToSkip": "Skip on slow narrative interviews.",
+    "intensities": {
+      "subtle": "Driving four-on-the-floor distorted bass kick under flash photo flips",
+      "standard": "Full bloghaus electro stomp timed to 0.8s direct-flash portrait bursts",
+      "harder": "Pre-lapped live crowd roar slamming into crunchy French-electro synth"
+    },
+    "recipe": "Pull an authentic indie-sleaze / bloghaus track (Justice, The Dare, Frost Children, Crystal Castles, Uffie). Cut flash-lit photos strictly on every 2nd or 4th kick.",
+    "synergies": [
+      "cam-flash-strobe",
+      "mus-bpm-onset-grid",
+      "mus-shutter-click"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Sweaty 2007 Cobrasnake flash-club electro stomp",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CHILL LOFI",
+      "beforeCue": "Sleepy bedroom lo-fi beat",
+      "afterTag": "BLOGHAUS STOMP",
+      "afterCue": "Gritty indie-sleaze electro stomp · flash synced",
+      "bpm": "126 BPM",
+      "waveStyle": "cyber",
+      "eqBars": [
+        90,
+        44,
+        88,
+        46,
+        92,
+        48,
+        90,
+        44,
+        94,
+        50,
+        88,
+        46
+      ]
+    }
+  },
+  {
+    "id": "mus-anime-ost-swell",
+    "code": "ALT-09",
+    "name": "ANIME OST DRAMATIC SWELL",
+    "proTerm": "Strings + Choir Sakuga Tension Build",
+    "teachBack": "Score RELIQUARY reveals, Soul Eater / Chainsaw Man coded transitions, and epic anime-framed payoffs with real OST drama.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "RELIQUARY lore carousels/episodes, 3D avatar reveals, and dramatic narrative turning points.",
+    "whenToSkip": "Never use on mundane comedy unless playing it for deliberate anti-joke contrast.",
+    "intensities": {
+      "subtle": "Minimal piano/strings ostinato building quiet gothic dread",
+      "standard": "Swelling strings + choir hit landing dead on a hero silhouette reveal",
+      "harder": "Full dramatic orchestral swell -> sudden dead silence cut into comedy punchline"
+    },
+    "recipe": "Use a real festival-safe or reference anime-style orchestral/choir cue (zero AI music gen). Time the peak brass/choir hit to the exact frame of the character reveal or title lock.",
+    "synergies": [
+      "wrd-reliquary-heist",
+      "wrd-csm-quiet-chaos",
+      "mus-silence-vacuum"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Dramatic anime OST strings & gothic choir swell",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT AMBIENT",
+      "beforeCue": "Featureless background drone with no arc",
+      "afterTag": "ANIME OST SWELL",
+      "afterCue": "Building piano + strings -> gothic choir peak",
+      "bpm": "BUILD",
+      "waveStyle": "alt",
+      "eqBars": [
+        24,
+        32,
+        42,
+        54,
+        66,
+        78,
+        88,
+        96,
+        98,
+        92,
+        84,
+        70
+      ]
+    }
+  },
+  {
+    "id": "mus-femme-pop",
+    "code": "ALT-10",
+    "name": "FEMME POP GLOSS HOOK",
+    "proTerm": "High-Gloss Pop Chorus Confidence",
+    "teachBack": "Give playful fashion sets, gyaru/cute-goth portraits, and radiant hero girl reels infectious Sabrina / Dua / Charli pop gloss.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Hero girl portrait reels, glam/salon shoots (DFTS / Cam), and upbeat stylish carousels.",
+    "whenToSkip": "Skip on grimy death-metal or dark horrorcore drops.",
+    "intensities": {
+      "subtle": "Sparkling disco/pop instrumental groove cleanly ducked under banter",
+      "standard": "Hook-first Charli xcx / Sabrina / Dua Lipa chorus synced to confident poses",
+      "harder": "Hyper-pop club remix drop timed to fast multi-pose editorial cuts"
+    },
+    "recipe": "Pull a real Charli xcx, Dua Lipa, Sabrina Carpenter, or underground hyper-pop deep cut. Start straight on the glossy chorus hook and match crisp high-energy pose flips.",
+    "synergies": [
+      "wrd-gyaru-jirai-kaomoji",
+      "wrd-cute-goth-combos",
+      "mus-hook-first"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Confident Sabrina / Dua / Charli glossy pop hook",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DRAB BED",
+      "beforeCue": "Dull muted background beat with zero sparkle",
+      "afterTag": "POP GLOSS HOOK",
+      "afterCue": "Charli / Dua / Sabrina crisp chorus bounce",
+      "bpm": "124 BPM",
+      "waveStyle": "alt",
+      "eqBars": [
+        68,
+        82,
+        74,
+        88,
+        72,
+        86,
+        78,
+        90,
+        74,
+        84,
+        80,
+        70
+      ]
+    }
+  },
+  {
+    "id": "mus-liminal-drone",
+    "code": "ALT-11",
+    "name": "LIMINAL AMBIENT DRONE",
+    "proTerm": "Hollow Sub-Harmonic Architectural Hum",
+    "teachBack": "Bath empty hallways, late-night essays, and eerie MIMIC/VAMP TV rooms in a subtle, haunted liminal ambient drone.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Video essays, creepy found-footage intros, darkroom transitions, and moody B&W stills.",
+    "whenToSkip": "Keep strictly subtle (-24 to -18 dBFS under VO) so it never muddies speech.",
+    "intensities": {
+      "subtle": "Faint hollow fluorescent/sub-bass room hum barely felt under narration",
+      "standard": "Haunted ambient synth pad giving essays and quiet scenes real weight",
+      "harder": "Slowly detuning liminal drone swelling into a sudden silence vacuum"
+    },
+    "recipe": "Pull from Gio's VAMPPSYCH 94-file sound library horror atmos stems (zero AI music). High-pass below 35Hz, notch 250-500Hz for clean voiceover clarity, and automate swells between sentences.",
+    "synergies": [
+      "mus-midnight-siren",
+      "mus-sub-riser",
+      "wrd-monologue-knife"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Haunted hollow fluorescent & sub-harmonic room drone",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DEAD SILENCE",
+      "beforeCue": "Sterile digital zero silence with abrupt mic cuts",
+      "afterTag": "LIMINAL DRONE",
+      "afterCue": "Subtle haunted architectural hum (-20 dB under VO)",
+      "bpm": "DRONE",
+      "waveStyle": "goth",
+      "eqBars": [
+        42,
+        46,
+        50,
+        48,
+        54,
+        52,
+        56,
+        54,
+        58,
+        52,
+        48,
+        44
+      ]
+    }
+  },
+  {
+    "id": "mus-raw-acoustic",
+    "code": "ALT-12",
+    "name": "RAW ACOUSTIC BRIDGE",
+    "proTerm": "Stripped Intimate Guitar / Piano Breath",
+    "teachBack": "Pull all the drums away for a 6-second raw, human acoustic bridge so the audience actually feels the people in the room.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "music-genre",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Human shoutouts, behind-the-scenes friendships, heartfelt speeches, and quiet mid-film valleys.",
+    "whenToSkip": "Never stay soft too long on a party reel; use it as the breath before the drop.",
+    "intensities": {
+      "subtle": "4-second stripped acoustic chord bed under an endearing human moment",
+      "standard": "Intimate mid-cut bridge breathing before slamming back into full band/rap energy",
+      "harder": "Real unpolished room-mic guitar/piano moment fading into studio climax"
+    },
+    "recipe": "Select a real acoustic/indie bridge (beabadoobee, Alex G, Elliot Smith, or live venue acoustic audio). Keep human laughter and room tone audible so it feels alive, not scripted.",
+    "synergies": [
+      "mus-beat-switch-arc",
+      "mus-prelap-crowd",
+      "wrd-csm-quiet-chaos"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Stripped human breath before the energy detonates",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "NONSTOP LOUD",
+      "beforeCue": "Brick-walled loudness with zero dynamic contrast",
+      "afterTag": "ACOUSTIC BRIDGE",
+      "afterCue": "Warm stripped human moment -> sets up big drop",
+      "bpm": "92 BPM",
+      "waveStyle": "alt",
+      "eqBars": [
+        36,
+        44,
+        52,
+        48,
+        40,
+        46,
+        50,
+        42,
+        38,
+        44,
+        40,
+        34
+      ]
+    }
+  },
+  {
+    "id": "mus-deep-cut-dig",
+    "code": "ALT-13",
+    "name": "DEEP-CUT UNDERGROUND DIG",
+    "proTerm": "Anti-Mainstream Crate Curation Pass",
+    "teachBack": "Kill every obvious overplayed TikTok/Billboard track and dig two layers deeper into niche underground artists.",
+    "realm": "music",
+    "school": "Emo, Alt & Cyber",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "WarRoom",
+      "Audition"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "DFTS issues, art-outing MVs, and every @vamppsych carousel/reel (enforces Gio 12/6 DFTS lock).",
+    "whenToSkip": "Never default to the #1 most-streamed song in an artist's catalog unless Gio asks for it.",
+    "intensities": {
+      "subtle": "Swap an obvious top-3 hit for a killer album deep cut by the same artist",
+      "standard": "Dig into niche underground peers (Bassvictim, Fleshwater, daine, Frost Children, Glixen)",
+      "harder": "Deliver 2 distinct deep-cut audition lanes (Primary A vs Alt B) with exact hook timestamps"
+    },
+    "recipe": "Reject the first obvious mainstream song that comes to mind. Dig into B-sides, underground scene peers, and Gio's Vamp World / 0way Radio crates so viewers ask 'ID on this song?'",
+    "synergies": [
+      "mus-hard-taste-filter",
+      "mus-vampworld-crate",
+      "wrd-otp-house-voice"
+    ],
+    "intent": "fix",
+    "visualDemo": "Kills overplayed hits to surface real underground IDs",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "OBVIOUS HIT",
+      "beforeCue": "Overplayed #1 TikTok viral audio everyone skips",
+      "afterTag": "DEEP CUT DIG",
+      "afterCue": "Niche underground ID · Bassvictim / Glixen / daine",
+      "bpm": "RARE ID",
+      "waveStyle": "mix",
+      "eqBars": [
+        48,
+        66,
+        84,
+        72,
+        92,
+        60,
+        88,
+        76,
+        94,
+        68,
+        82,
+        58
+      ]
+    }
+  },
+  {
+    "id": "mus-roformer-inst",
+    "code": "MIX-01",
+    "name": "ROFORMER INSTRUMENTAL-ONLY BED",
+    "proTerm": "BS-RoFormer Vocal-Stripped Music Stem",
+    "teachBack": "Strip the song's vocals cleanly with local BS-RoFormer so Gio's voiceover or interview speakers ride effortlessly over the real beat.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "RoFormer",
+      "ffmpeg"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "stem-bed",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Interview montages, story-first recaps (AFS), gaming commentary, and voiceover essays.",
+    "whenToSkip": "Skip when the song's chorus vocals are the hero of a pure visual MV.",
+    "intensities": {
+      "subtle": "Pull vocals down -10 dB keeping ghost harmonies alive in the background",
+      "standard": "100% RoFormer instrumental-only stem locked under crisp leveled dialogue",
+      "harder": "Instrumental under speech -> seamlessly fade original vocals back in on B-roll breaks"
+    },
+    "recipe": "Run local BS-RoFormer (`~/.cache/audio-separator-models`) to split vocals vs instrumental. Lay the instrumental stem on A2 at -14 to -18 dB under dialogue, then push up to -4 dB in pauses.",
+    "synergies": [
+      "mus-roformer-duck",
+      "mus-lufs-14-lock",
+      "mus-0way-radio"
+    ],
+    "intent": "fix",
+    "visualDemo": "Clean BS-RoFormer vocal removal so dialogue never clashes",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "VOCAL CLASH",
+      "beforeCue": "Rapper vocals fighting directly over speaker's voice",
+      "afterTag": "ROFORMER INST",
+      "afterCue": "100% clean instrumental stem · voices crystal clear",
+      "bpm": "STEM SPLIT",
+      "waveStyle": "mix",
+      "eqBars": [
+        72,
+        68,
+        42,
+        24,
+        20,
+        26,
+        44,
+        70,
+        76,
+        68,
+        58,
+        52
+      ]
+    }
+  },
+  {
+    "id": "mus-roformer-duck",
+    "code": "MIX-02",
+    "name": "ROFORMER VOCAL-CARVED DUCK",
+    "proTerm": "Frequency-Carved Party-Energy Ducking",
+    "teachBack": "Keep the bass and drums pumping under dialogue instead of dropping the whole track to dead 0.10 silence (Gio 12/6 lock).",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "RoFormer",
+      "ffmpeg"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "stem-bed",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Loud party vlogs, club interviews (WHIMSI / 502), and energetic street clips with talking.",
+    "whenToSkip": "Never crush the whole mix down to a lifeless whisper when someone speaks.",
+    "intensities": {
+      "subtle": "-4 dB dip at 1.2kHz to 3.5kHz (voice pocket) while lows stay warm",
+      "standard": "RoFormer vocal stem muted under speech + 1-3.5kHz EQ carve keeping 808/drums pumping",
+      "harder": "Dynamic sidechain EQ triggered by dialogue track + instant full-band snap on pauses"
+    },
+    "recipe": "Mute the RoFormer vocal stem whenever a speaker talks, keep the bass/drum stem active with a gentle 800Hz-3.5kHz midrange pocket (-6 dB), and let the full mix surge back between lines.",
+    "synergies": [
+      "mus-roformer-inst",
+      "mus-club-door-muffle",
+      "mus-lufs-14-lock"
+    ],
+    "intent": "fix",
+    "visualDemo": "Keeps bass pumping while carving a clean vocal pocket",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT 0.10 DIP",
+      "beforeCue": "Whole song drops to awkward dead silence on speech",
+      "afterTag": "CARVED DUCK",
+      "afterCue": "Bass/drums stay lit · 1-3kHz pocket carved for voice",
+      "bpm": "EQ POCKET",
+      "waveStyle": "mix",
+      "eqBars": [
+        86,
+        82,
+        68,
+        34,
+        28,
+        32,
+        46,
+        62,
+        74,
+        70,
+        64,
+        58
+      ]
+    }
+  },
+  {
+    "id": "mus-club-door-muffle",
+    "code": "MIX-03",
+    "name": "CLUB-DOOR MUFFLE -> DROP",
+    "proTerm": "450Hz Low-Pass Filter Intro Sweep",
+    "teachBack": "Make the song sound like you are standing right outside the venue door, then slam the filter wide open on the beat drop.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "ffmpeg"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Party openers, WHIMSI-FEST / 502 Bar intros, hallway walk-ins, and mirror openers.",
+    "whenToSkip": "Skip if the edit needs full-spectrum clarity from Frame 1.",
+    "intensities": {
+      "subtle": "Gentle 900Hz low-pass for 2 seconds opening smoothly on the cut",
+      "standard": "450Hz 24dB/oct low-pass muffle during opener -> instant full-band slam on beat 1",
+      "harder": "RoFormer bass-only muffle + muffled crowd murmur -> door-open stereo explosion"
+    },
+    "recipe": "Resolve Fairlight / ffmpeg: apply Low-Pass Filter at 450Hz (Q=0.9) on intro bars, automate instant bypass dead-on beat 1 of the drop while cutting straight into the lit crowd.",
+    "synergies": [
+      "mus-crunkcore-chaos",
+      "mus-cc-snowstrippers",
+      "mus-roformer-duck"
+    ],
+    "intent": "vibe",
+    "visualDemo": "450Hz outside-the-club muffle blows wide open on drop",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "RAW START",
+      "beforeCue": "Full volume starts flat with zero buildup tension",
+      "afterTag": "CLUB MUFFLE",
+      "afterCue": "450Hz low-pass outside door -> instant full-band slam",
+      "bpm": "450Hz -> FULL",
+      "waveStyle": "mix",
+      "eqBars": [
+        88,
+        76,
+        42,
+        16,
+        10,
+        12,
+        94,
+        96,
+        90,
+        86,
+        92,
+        84
+      ]
+    }
+  },
+  {
+    "id": "mus-bass-stopdown",
+    "code": "MIX-04",
+    "name": "1-BEAT BASS STOPDOWN",
+    "proTerm": "Single-Beat Sub/Drum Mute Impact",
+    "teachBack": "Mute the bass and drums for literally one beat right before a killer line, title slam, or pose hit, then drop back in twice as hard.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "RoFormer"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Title slams, peak dancefloor moments, guitar smashes, and WHIMSI v9 rhythm accents.",
+    "whenToSkip": "Use 1 to 2 times per cut max so the drop stays surprising.",
+    "intensities": {
+      "subtle": "Half-beat drum mute right before the chorus downbeat",
+      "standard": "Exact 1-beat RoFormer bass + drum drop -> snap back in on the hero cut",
+      "harder": "1-beat stopdown + solo vocal phrase or shutter click -> massive bass return"
+    },
+    "recipe": "Slice the RoFormer drums+bass stems cleanly on the beat before the hero frame (leave vocals/reverb tail hanging for 1 beat), then restore full gain dead-on the next downbeat.",
+    "synergies": [
+      "mus-carti-rage",
+      "mus-shutter-click",
+      "vid-text-behind"
+    ],
+    "intent": "cut",
+    "visualDemo": "Drops bass for 1 beat so the return hits twice as hard",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT ENERGY",
+      "beforeCue": "Continuous drums blur past the biggest visual beat",
+      "afterTag": "1-BEAT DROP",
+      "afterCue": "Drums/bass cut 1 beat -> explosive downbeat slam",
+      "bpm": "1-BEAT",
+      "waveStyle": "mix",
+      "eqBars": [
+        86,
+        82,
+        78,
+        84,
+        8,
+        6,
+        98,
+        92,
+        86,
+        88,
+        84,
+        80
+      ]
+    }
+  },
+  {
+    "id": "mus-prelap-crowd",
+    "code": "MIX-05",
+    "name": "PRE-LAP CROWD SWELL BRIDGE",
+    "proTerm": "J-Cut Ambient Audio Lead-In",
+    "teachBack": "Fade in the next room's live crowd cheer, mic check, or street energy 1.2 seconds BEFORE the picture cuts so transitions feel like cinema.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Interview-to-stage transitions, party vlogs, documentary recaps, and scene switches.",
+    "whenToSkip": "Avoid bleeding messy room noise over a crisp quiet punchline.",
+    "intensities": {
+      "subtle": "0.6s smooth J-cut audio pre-lap before the visual cut",
+      "standard": "1.2s rising crowd/venue ambience pulling the viewer straight into the next room",
+      "harder": "2.0s cheering swell peaking right as the stage strobe + studio track kick in"
+    },
+    "recipe": "Extend clip B's audio head 1.0 to 1.5 seconds left under clip A (J-cut) with an exponential fade-in so the room's energy pulls the eye forward before the frame changes.",
+    "synergies": [
+      "mus-crowd-roar",
+      "mus-ptv-mcr-emo",
+      "vid-lj-cut"
+    ],
+    "intent": "cut",
+    "visualDemo": "J-cut crowd swell pulls the viewer into the next room",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "HARD AUDIO SEAM",
+      "beforeCue": "Abrupt jarring room-tone pop right on the picture cut",
+      "afterTag": "J-CUT SWELL",
+      "afterCue": "1.2s live crowd pre-lap bridges rooms seamlessly",
+      "bpm": "J-CUT",
+      "waveStyle": "mix",
+      "eqBars": [
+        30,
+        36,
+        44,
+        56,
+        70,
+        86,
+        94,
+        88,
+        80,
+        76,
+        72,
+        68
+      ]
+    }
+  },
+  {
+    "id": "mus-reverb-decay",
+    "code": "MIX-06",
+    "name": "REVERB TAIL DECAY TO BLACK",
+    "proTerm": "Cinematic Echo Out-Point Wash",
+    "teachBack": "Instead of a clumsy linear fade-out, catch the final chord or snare in a lush dark hall reverb that rings out into black.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Fusion"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Film endings, 35mm memory closers, coldwave/shoegaze cuts, and pre-stinger blackouts.",
+    "whenToSkip": "Skip on seamless IG loops that need to wrap tightly back to 0:00.",
+    "intensities": {
+      "subtle": "1.2s crisp plate reverb tail on the final drum hit over black",
+      "standard": "2.5s dark cathedral hall decay blooming cleanly as picture cuts to black",
+      "harder": "Long 4.0s washed-out shoegaze tail leading into a dry post-credits stinger"
+    },
+    "recipe": "In Resolve Fairlight, send the last beat to a Dark Hall Reverb bus (2.8s decay, 3kHz damping), hard-cut the dry music right on the final frame, and let the wet tail dissolve to black.",
+    "synergies": [
+      "mus-deftones-shoegaze",
+      "mus-coldwave-bass",
+      "wrd-post-credits-stinger"
+    ],
+    "intent": "grade",
+    "visualDemo": "Final hit blooms into dark cathedral reverb over black",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "LAZY FADE",
+      "beforeCue": "Awkward 3-second linear volume slider fade-out",
+      "afterTag": "REVERB DECAY",
+      "afterCue": "Hard dry cut -> 2.5s dark hall tail into black",
+      "bpm": "2.5s TAIL",
+      "waveStyle": "goth",
+      "eqBars": [
+        92,
+        86,
+        72,
+        58,
+        46,
+        36,
+        28,
+        22,
+        16,
+        12,
+        8,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mus-bpm-onset-grid",
+    "code": "MIX-07",
+    "name": "BPM-LOCKED ONSET GRID",
+    "proTerm": "Spectral Transient Cut Alignment (62%+ Lock)",
+    "teachBack": "Measure the track's exact BPM and snare/kick transients so over 60% of picture cuts land dead-on rhythmic hits (never drifting).",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "Python",
+      "cut_read"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Music videos, 5:4 performance cuts, Fortnite frag chains, and high-energy party montages.",
+    "whenToSkip": "Leave ~30% of cuts slightly off-grid on human gestures so the edit feels alive, not robotic.",
+    "intensities": {
+      "subtle": "Lock major scene changes and drops to bar-1 downbeats",
+      "standard": "62% onset-locked cuts (Gio Evanescence MV benchmark) across 1.1 to 1.3s ASL",
+      "harder": "Double-time snare burst section locked frame-exact to transient peaks"
+    },
+    "recipe": "Extract beat/onset timestamps (librosa or Resolve Fairlight transient markers). Snap hero cuts and motion peaks 1 to 2 frames ahead of the audio hit for perceptual dead-on sync.",
+    "synergies": [
+      "mus-hook-first",
+      "mus-cc-snowstrippers",
+      "mus-machinegirl-breakcore"
+    ],
+    "intent": "cut",
+    "visualDemo": "Aligns 62%+ of cuts dead-on kick and snare onsets",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DRIFTING CUTS",
+      "beforeCue": "Random cut lengths missing every drum hit",
+      "afterTag": "ONSET GRID",
+      "afterCue": "62%+ transient-locked cuts · 1-frame perceptual lead",
+      "bpm": "GRID LOCK",
+      "waveStyle": "mix",
+      "eqBars": [
+        94,
+        28,
+        34,
+        92,
+        30,
+        32,
+        96,
+        28,
+        36,
+        94,
+        30,
+        28
+      ]
+    }
+  },
+  {
+    "id": "mus-rubberband-pitch",
+    "code": "MIX-08",
+    "name": "RUBBERBAND PITCH-DOWN HAZE",
+    "proTerm": "Formant-Safe Slowed / Pitch-Shifted Mood",
+    "teachBack": "Drop a track's speed and pitch smoothly using Rubberband (zero chipmunk/metallic artifacts) for hypnotic slow-mo memory vibes.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "ffmpeg",
+      "Resolve",
+      "Rubberband"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Chopped & Screwed bridges, Speed Warp slow-mo night portraits, and dreamy 35mm flashbacks.",
+    "whenToSkip": "Never slow a client's featured artist song without their sign-off.",
+    "intensities": {
+      "subtle": "-1 semitone / 94% tempo for subtle nocturnal weight",
+      "standard": "-2.5 semitones / 84% tempo via ffmpeg rubberband + light warm reverb",
+      "harder": "Full DJ Screw -4 semitone / 76% syrup haze paired with 24fps Speed Warp"
+    },
+    "recipe": "Run `vibe.py` / `ffmpeg -af rubberband=tempo=0.84:pitch=0.86` (never naive atempo distortion). Pair with gentle high-shelf warmth and -14 LUFS loudness lock.",
+    "synergies": [
+      "mus-texas-screw",
+      "mus-reverb-decay",
+      "vid-shutter-ghost"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Smooth Rubberband pitch-down with zero metallic artifacts",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "NAIVE STRETCH",
+      "beforeCue": "Tinny robotic artifacts from cheap speed slider",
+      "afterTag": "RUBBERBAND",
+      "afterCue": "-2.5 st / 84% tempo · warm syrup weight preserved",
+      "bpm": "-2.5 ST",
+      "waveStyle": "goth",
+      "eqBars": [
+        88,
+        82,
+        74,
+        66,
+        58,
+        76,
+        86,
+        78,
+        68,
+        60,
+        72,
+        64
+      ]
+    }
+  },
+  {
+    "id": "mus-tape-brake-stop",
+    "code": "MIX-09",
+    "name": "VINYL / TAPE BRAKE STOP",
+    "proTerm": "Pitch-Drop Turntable Power-Down Cut",
+    "teachBack": "Drag the track to a dead pitch-dropping halt in 0.4 seconds to punch a comedy freeze, beat switch, or record-scratch turn.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "ALTAR",
+      "ffmpeg"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Comedy hard-cuts, Dabo freezes, 2-track beat switches, and unexpected mid-reel reveals.",
+    "whenToSkip": "Do not overuse; once per reel keeps it razor sharp.",
+    "intensities": {
+      "subtle": "Fast 0.25s tight tape stop straight into a dry spoken line",
+      "standard": "0.45s classic turntable power-down pitch curve -> 0.2s beat -> Track B drop",
+      "harder": "Slow 0.8s heavy cassette drag melting straight into black"
+    },
+    "recipe": "Apply a pitch-envelope tape-stop curve (1.0 -> 0.0 over 0.35 to 0.45s) on the cut-out beat (ALTAR Tape Stop handle or Resolve Fairlight Elastique pitch curve), followed by dead silence or Track B.",
+    "synergies": [
+      "mus-beat-switch-arc",
+      "wrd-abrupt-tone-cut",
+      "vid-dabo-freeze"
+    ],
+    "intent": "cut",
+    "visualDemo": "0.4s turntable pitch-drop brake into hard cut or Track B",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "ABRUPT CHOP",
+      "beforeCue": "Harsh unmotivated audio click on music stop",
+      "afterTag": "TAPE BRAKE",
+      "afterCue": "0.4s vinyl power-down curve -> crisp dead stop",
+      "bpm": "0.4s STOP",
+      "waveStyle": "mix",
+      "eqBars": [
+        90,
+        86,
+        78,
+        66,
+        50,
+        34,
+        20,
+        10,
+        4,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mus-deadpan-roomtone",
+    "code": "MIX-10",
+    "name": "DEADPAN ROOM-TONE DROP",
+    "proTerm": "Music Pull-Out to Naked Room Air",
+    "teachBack": "Yank the music completely out right before a funny deadpan line so the real awkward room air makes the joke hit 10x harder.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Interview punchlines, ROOMS comedy beats, awkward BTS moments, and anti-joke walls.",
+    "whenToSkip": "Keep real room tone underneath (never digital zero mute so it doesn't sound like audio broke).",
+    "intensities": {
+      "subtle": "Cut music 0.3s before the punchline, slam back in right after",
+      "standard": "Instant music drop -> 2.0s real room tone + deadpan answer -> beat slam",
+      "harder": "Full 4-second painful room-tone stare with faint AC hum before hard cut"
+    },
+    "recipe": "Hard-cut the music track on the bar before the punchline (no fade) while keeping real recorded room tone at -34 dBFS underneath the speaker's dry voice.",
+    "synergies": [
+      "wrd-deadpan-oneword",
+      "wrd-antijoke-wall",
+      "mus-phone-ping-sting"
+    ],
+    "intent": "cut",
+    "visualDemo": "Yanks music out to naked room air for deadpan comedy",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "MUSIC OVER JOKE",
+      "beforeCue": "Loud beat drowning out the dry comedic timing",
+      "afterTag": "ROOM TONE DROP",
+      "afterCue": "Music cuts cold -> real room air frames the punchline",
+      "bpm": "DRY AIR",
+      "waveStyle": "mix",
+      "eqBars": [
+        82,
+        78,
+        84,
+        14,
+        12,
+        16,
+        14,
+        12,
+        14,
+        90,
+        86,
+        82
+      ]
+    }
+  },
+  {
+    "id": "mus-lufs-14-lock",
+    "code": "MIX-11",
+    "name": "-14 LUFS SOCIAL LOUDNESS LOCK",
+    "proTerm": "Broadcast-Clean Integrated Loudness & -1 dBTP Ceiling",
+    "teachBack": "Master every IG/TikTok/YouTube export to -14 LUFS integrated with -1.0 dBTP true-peak ceiling so phones never crush or pump your mix.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "ffmpeg",
+      "the-eye"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Mandatory final audio pass on EVERY exported reel, interview cut, and video essay.",
+    "whenToSkip": "Never ship an unmeasured mix that clips at 0 dBFS or whispers at -26 LUFS.",
+    "intensities": {
+      "subtle": "Single-pass Resolve Fairlight -14 LUFS YouTube/Social loudness normalize",
+      "standard": "2-pass ffmpeg loudnorm (-14 LUFS, -1.0 dBTP, LRA 9) + THE EYE sound_read check",
+      "harder": "Full stem-balanced master: dialogue -14 LUFS, music bed -22 to -16 LUFS, zero clipping"
+    },
+    "recipe": "Run Resolve 21.2 `NormalizeAudioLevel` (-14 LUFS) or `vibe.py` 2-pass `loudnorm=I=-14:TP=-1.0:LRA=9`, then verify with `sound_read.py` before shipping.",
+    "synergies": [
+      "mus-roformer-inst",
+      "mus-roformer-duck",
+      "mus-hard-taste-filter"
+    ],
+    "intent": "fix",
+    "visualDemo": "Locks -14 LUFS / -1 dBTP so IG/TikTok never crushes audio",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CLIPPING MIX",
+      "beforeCue": "Red-lining +2 dB peaks crushed by Instagram limiter",
+      "afterTag": "-14 LUFS LOCK",
+      "afterCue": "-14.0 LUFS integrated · -1.0 dBTP true-peak clean",
+      "bpm": "-14 LUFS",
+      "waveStyle": "mix",
+      "eqBars": [
+        72,
+        76,
+        74,
+        78,
+        75,
+        76,
+        74,
+        77,
+        75,
+        76,
+        74,
+        72
+      ]
+    }
+  },
+  {
+    "id": "mus-dual-mashup",
+    "code": "MIX-12",
+    "name": "DUAL-TRACK MASHUP PIVOT",
+    "proTerm": "RoFormer Acapella-Over-New-Beat Flip",
+    "teachBack": "Blend an iconic underground vocal stem over a totally different instrumental mood for a custom one-of-one edit signature.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 2,
+    "apps": [
+      "Resolve",
+      "RoFormer",
+      "ALTAR"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "One-of-one @vamppsych signature edits, party recap climaxes, and custom promo drops.",
+    "whenToSkip": "Always BPM-match and key-check first; out-of-key mashups sound cursed in the bad way.",
+    "intensities": {
+      "subtle": "Fly one 4-bar vocal hook acapella cleanly over a new instrumental bridge",
+      "standard": "Key + BPM matched RoFormer vocal A locked over instrumental B",
+      "harder": "Full live switch: original Track A -> mashup bridge -> full Track B explosion"
+    },
+    "recipe": "Stem both real tracks with BS-RoFormer, match BPM with Rubberband (within +-6% max), align snare transients on bar 1, and glue together with light bus compression + shared room reverb.",
+    "synergies": [
+      "mus-roformer-inst",
+      "mus-beat-switch-arc",
+      "mus-rubberband-pitch"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Blends RoFormer vocal A over instrumental B cleanly",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "RAW CROSSFADE",
+      "beforeCue": "Clashing double drums fighting in a messy fade",
+      "afterTag": "STEM MASHUP",
+      "afterCue": "Vocal stem A locked in-key over instrumental stem B",
+      "bpm": "STEM BLEND",
+      "waveStyle": "cyber",
+      "eqBars": [
+        68,
+        86,
+        78,
+        92,
+        64,
+        88,
+        82,
+        94,
+        70,
+        84,
+        76,
+        80
+      ]
+    }
+  },
+  {
+    "id": "mus-shutter-click",
+    "code": "SFX-01",
+    "name": "REAL CAMERA SHUTTER-CLICK HIT",
+    "proTerm": "Mechanical SLR Shutter Transient Accent",
+    "teachBack": "Punctuate still-photo inserts, Dabo freezes, and flash bursts with a crisp real mechanical shutter click from Gio's SFX vault.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Photo-burst montages, Dabo freezes, flash carousels, and 35mm contact-sheet cuts.",
+    "whenToSkip": "Keep it crisp and slightly tucked (-10 dB under peak music) so it never pierces ears.",
+    "intensities": {
+      "subtle": "Single crisp mechanical click on a freeze-frame hero still",
+      "standard": "3-hit burst shutter click synced to rapid flash photo flips",
+      "harder": "Shutter click + faint motor-drive film advance zip into the next scene"
+    },
+    "recipe": "Pull a real mechanical camera shutter file from Gio's 94-file VAMPPSYCH sound library (zero cheesy cartoon clicks). Align the transient 1 frame before the still pops in.",
+    "synergies": [
+      "vid-dabo-freeze",
+      "mus-bloghaus-stomp",
+      "mus-bass-stopdown"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Crisp mechanical SLR shutter hit synced to flash stills",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "SILENT FREEZE",
+      "beforeCue": "Still frame pops on screen with zero tactile snap",
+      "afterTag": "SHUTTER CLICK",
+      "afterCue": "Real mechanical SLR click locked to flash frame",
+      "bpm": "FOLEY HIT",
+      "waveStyle": "sfx",
+      "eqBars": [
+        18,
+        96,
+        42,
+        16,
+        12,
+        92,
+        38,
+        14,
+        10,
+        94,
+        36,
+        12
+      ]
+    }
+  },
+  {
+    "id": "mus-vcr-rewind",
+    "code": "SFX-02",
+    "name": "VCR TAPE-CLICK & REWIND ZIP",
+    "proTerm": "Analog Cassette Transport Mechanical Foley",
+    "teachBack": "Sell VHS/Hi8/CRT transitions and cold-open rewinds with authentic VCR cassette clunks and high-speed tape rewind zips.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Cold-open flash-backs, CRT/VHS themed edits, 2008 AMV cuts, and camcorder found footage.",
+    "whenToSkip": "Skip on sleek modern digital luxury cuts.",
+    "intensities": {
+      "subtle": "Tiny mechanical VHS play-button click at 0:00",
+      "standard": "High-speed tape rewind zip + clunk lock straight into the opening frame",
+      "harder": "Full tape insert -> static hiss burst -> tracking click -> scene play"
+    },
+    "recipe": "Layer real VCR transport foley from the VAMPPSYCH SFX vault right under a 6-frame rewind speed-ramp or CRT head-switching bar.",
+    "synergies": [
+      "vid-crt-phosphor",
+      "mus-sematary-mound",
+      "mus-memphis-tape"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Authentic VCR clunk and rewind zip selling analog cuts",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "SILENT REWIND",
+      "beforeCue": "Reverse video speed-ramp with awkward dead audio",
+      "afterTag": "VCR REWIND",
+      "afterCue": "Analog tape zip + mechanical clunk into beat 1",
+      "bpm": "ANALOG SFX",
+      "waveStyle": "sfx",
+      "eqBars": [
+        44,
+        62,
+        78,
+        92,
+        86,
+        68,
+        22,
+        96,
+        36,
+        20,
+        14,
+        10
+      ]
+    }
+  },
+  {
+    "id": "mus-midnight-siren",
+    "code": "SFX-03",
+    "name": "MIDNIGHT STREET & SIREN BED",
+    "proTerm": "Nocturnal Urban Exterior Atmos Layer",
+    "teachBack": "Ground night walks, alley shots, and 0TP THE STREET visuals in real distant traffic, humid night air, and far-off sirens.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Night exteriors, AFS/club arrival shots, gothic essays, and moody street openers.",
+    "whenToSkip": "Keep sirens far in the distance (-22 dB, high-cut at 3kHz) so they feel atmospheric, not alarming.",
+    "intensities": {
+      "subtle": "Quiet midnight street air + faint distant highway hum (-26 dB)",
+      "standard": "Nocturnal city bed with one distant fading siren tail under establishing wide",
+      "harder": "Layered rain-on-asphalt + distant neon transformer buzz + urban air"
+    },
+    "recipe": "Bed real night exterior atmos from the VAMPPSYCH sound library across the entire exterior sequence so cuts between camera angles share one continuous physical world.",
+    "synergies": [
+      "mus-liminal-drone",
+      "mus-prelap-crowd",
+      "wrd-date-city-stamp"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Distant midnight traffic, air, and soft siren atmosphere",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "STERILE CLIP",
+      "beforeCue": "Dead muted exterior B-roll feeling flat and fake",
+      "afterTag": "MIDNIGHT BED",
+      "afterCue": "Continuous night air + distant siren glue (-22 dB)",
+      "bpm": "ATMOS",
+      "waveStyle": "sfx",
+      "eqBars": [
+        28,
+        34,
+        40,
+        48,
+        56,
+        62,
+        54,
+        44,
+        38,
+        32,
+        30,
+        26
+      ]
+    }
+  },
+  {
+    "id": "mus-metal-chain-clink",
+    "code": "SFX-04",
+    "name": "METALLIC BLADE / CHAIN CLINK",
+    "proTerm": "Cold Steel Resonance Impact Accent",
+    "teachBack": "Give chrome title reveals, gothic hardware, and RELIQUARY relic flashes a razor-sharp cold steel shimmer.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "3D chrome titles, RELIQUARY transitions, gothic B&W hardware shots, and dramatic logo reveals.",
+    "whenToSkip": "Never use cartoon sword-unsheathe stock spam; keep it dry, real, and metallic.",
+    "intensities": {
+      "subtle": "Delicate chain/ring clink tucked under a silver title fade-in",
+      "standard": "Crisp metallic ring + short high-frequency shimmer on chrome graphic lock",
+      "harder": "Heavy iron gate latch + cold blade ring landing dead-on a hard cut"
+    },
+    "recipe": "Layer real recorded metal/chain foley from the VAMPPSYCH SFX vault with a tight 0.8s metallic plate tail. High-pass at 400Hz so it cuts cleanly through heavy 808 bass.",
+    "synergies": [
+      "3d-chrome-orbit",
+      "mus-coldwave-bass",
+      "wrd-reliquary-heist"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Cold real steel & chain shimmer for chrome/gothic reveals",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CHEESY WHOOSH",
+      "beforeCue": "Overused generic trailer plastic swoop SFX",
+      "afterTag": "METAL CLINK",
+      "afterCue": "Dry cold steel & chain resonance · cuts through bass",
+      "bpm": "STEEL SFX",
+      "waveStyle": "sfx",
+      "eqBars": [
+        14,
+        20,
+        98,
+        72,
+        48,
+        32,
+        22,
+        16,
+        12,
+        10,
+        8,
+        6
+      ]
+    }
+  },
+  {
+    "id": "mus-sub-riser",
+    "code": "SFX-05",
+    "name": "SUB-BASS TENSION RISER",
+    "proTerm": "Low-End Pitch-Sweep Anticipation Build",
+    "teachBack": "Build stomach-level dread or drop anticipation underneath a 2-second montage push without cluttering the midrange.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Horror reveals, beat-switch builds, pre-drop walk-ins, and high-stakes essay turns.",
+    "whenToSkip": "Cut the riser dead-clean 1 frame before the impact so the hit punches maximum contrast.",
+    "intensities": {
+      "subtle": "Soft 40Hz to 90Hz sub swell felt more than heard (-14 dB)",
+      "standard": "2.0s rising dark sub-bass + faint breathy air sweep -> hard stop on beat 1",
+      "harder": "3.5s twin sub-riser + reverse cymbal inhale slamming into total silence vacuum"
+    },
+    "recipe": "Place a clean sub-riser from the VAMPPSYCH sound library leading directly into the cut point. Always hard-cut the tail 2 frames before the beat drop for maximum punch.",
+    "synergies": [
+      "mus-silence-vacuum",
+      "mus-beat-switch-arc",
+      "mus-liminal-drone"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Clean 40-90Hz tension riser cutting dead on impact",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "FLAT BUILD",
+      "beforeCue": "Big drop arrives with zero physical buildup",
+      "afterTag": "SUB RISER",
+      "afterCue": "2.0s low-end sweep -> 2-frame gap -> heavy drop",
+      "bpm": "RISER",
+      "waveStyle": "sfx",
+      "eqBars": [
+        14,
+        20,
+        28,
+        38,
+        48,
+        60,
+        74,
+        88,
+        96,
+        6,
+        98,
+        82
+      ]
+    }
+  },
+  {
+    "id": "mus-crowd-roar",
+    "code": "SFX-06",
+    "name": "LIVE CROWD ROAR SWELL",
+    "proTerm": "Authentic Venue Energy & Pit Bed",
+    "teachBack": "Keep the real venue screams, claps, and mosh roar riding underneath music-video cuts so viewers feel like they were inside the room.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Live band MVs, 502 Bar / WHIMSI-FEST cuts, and artist crowd spotlights.",
+    "whenToSkip": "Never paste fake stadium cheer tracks; pull authentic room audio from the actual shoot.",
+    "intensities": {
+      "subtle": "Real camera scratch-mic crowd cheering blended at -16 dB during chorus peaks",
+      "standard": "Dynamic crowd swells riding up between band phrases and on crowd-surf shots",
+      "harder": "Full raw room roar opening the first 2 seconds before the studio master slams in"
+    },
+    "recipe": "High-pass the real shoot camera audio at 180Hz (kills muffled PA mud), compress lightly, and automate volume swells whenever the edit cuts to crowd faces or hands in the air.",
+    "synergies": [
+      "mus-prelap-crowd",
+      "mus-ptv-mcr-emo",
+      "mus-club-door-muffle"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Real shoot crowd roar blended under studio track peaks",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DEAD STUDIO",
+      "beforeCue": "Muted venue footage feeling sterile and distant",
+      "afterTag": "CROWD SWELL",
+      "afterCue": "HPF 180Hz real shoot room roar riding chorus peaks",
+      "bpm": "LIVE ROOM",
+      "waveStyle": "sfx",
+      "eqBars": [
+        44,
+        58,
+        72,
+        86,
+        92,
+        88,
+        76,
+        84,
+        94,
+        90,
+        74,
+        62
+      ]
+    }
+  },
+  {
+    "id": "mus-gear-zipper-foley",
+    "code": "SFX-07",
+    "name": "TACTILE GEAR / ZIPPER FOLEY",
+    "proTerm": "Close-Mic Physical Movement Detail",
+    "teachBack": "Layer subtle close-mic lens clicks, jacket rustles, and bag zippers over close-up B-roll so silent shots feel tactile and expensive.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Prep montages, outfit close-ups, camera-gear sequences, and quiet narrative openings.",
+    "whenToSkip": "Keep super natural and quiet (-18 dB); loud foley feels like a cartoon.",
+    "intensities": {
+      "subtle": "One soft cloth/zipper texture on an outfit detail insert",
+      "standard": "3 micro-foley hits (lens cap snap, boot step, zipper pull) over a fast prep sequence",
+      "harder": "Edgar Wright-style rhythmic foley chain synced straight to the track's BPM"
+    },
+    "recipe": "Record or pull dry close-mic foley (camera strap, boot heel, denim rustle, zip) and sync frame-exact to movement. High-pass at 120Hz and tuck naturally inside the room tone.",
+    "synergies": [
+      "sty-edgar-wright",
+      "mus-shutter-click",
+      "wrd-literal-broll-cue"
+    ],
+    "intent": "vfx",
+    "visualDemo": "Close-mic leather, zipper, and lens clicks selling tactile B-roll",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "MUTE INSERT",
+      "beforeCue": "Silent close-ups feeling weightless and flat",
+      "afterTag": "TACTILE FOLEY",
+      "afterCue": "Close-mic cloth/zipper/lens details synced to motion",
+      "bpm": "MICRO SFX",
+      "waveStyle": "sfx",
+      "eqBars": [
+        20,
+        68,
+        34,
+        18,
+        76,
+        26,
+        22,
+        82,
+        40,
+        18,
+        64,
+        24
+      ]
+    }
+  },
+  {
+    "id": "mus-heartbeat-pulse",
+    "code": "SFX-08",
+    "name": "LOW HEARTBEAT PULSE",
+    "proTerm": "Sub-60Hz Dramatic Tension Thump",
+    "teachBack": "Drop a slow, muffled low-end heartbeat pulse underneath a freeze-frame reveal, horror walk-in, or tense script monologue.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Horror/MIMIC beats, dramatic narrative turns, and tense cold opens before chaos breaks.",
+    "whenToSkip": "Keep low-passed under 110Hz so it feels visceral without sounding cheesy.",
+    "intensities": {
+      "subtle": "2 quiet muffled thumps under a silent stare hold",
+      "standard": "Steady 64 BPM sub-heartbeat pulsing under a tense reveal before silence cut",
+      "harder": "Heartbeat accelerates from 65 -> 110 BPM into a sudden smash cut"
+    },
+    "recipe": "Low-pass a real muffled pulse at 110Hz, keep peaks around -14 dBFS, and stop it cold right before the scream, laugh, or beat drop.",
+    "synergies": [
+      "mus-silence-vacuum",
+      "mus-sub-riser",
+      "wrd-csm-quiet-chaos"
+    ],
+    "intent": "vibe",
+    "visualDemo": "Muffled sub-110Hz heartbeat pulse building silent dread",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "NO TENSION",
+      "beforeCue": "Quiet beat feels empty instead of loaded",
+      "afterTag": "HEARTBEAT",
+      "afterCue": "Sub-110Hz double-thump pulse -> cuts cold on reveal",
+      "bpm": "64 BPM",
+      "waveStyle": "sfx",
+      "eqBars": [
+        84,
+        58,
+        12,
+        10,
+        88,
+        60,
+        12,
+        10,
+        92,
+        62,
+        10,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mus-vinyl-warmth",
+    "code": "SFX-09",
+    "name": "SUBTLE VINYL WARMTH BED",
+    "proTerm": "Analog Surface Crackle Glue Layer",
+    "teachBack": "Lay an ultra-faint analog dust and vinyl-warmth bed across quiet transitions so digital edits feel like physical film/tape.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "35mm film memory cuts, zine photo slideshows, essays, and darkroom B&W reels.",
+    "whenToSkip": "Keep crackle subtle (-30 to -24 dBFS); heavy fake crackle sounds like a cheap lo-fi filter.",
+    "intensities": {
+      "subtle": "Barely audible analog floor (-30 dB) gluing silent pauses together",
+      "standard": "Warm vinyl crackle + gentle tape hiss matching 500T film grain visuals",
+      "harder": "Needle-drop click at 0:00 opening straight into a classic/screwed groove"
+    },
+    "recipe": "Use a real recorded vinyl run-in crackle loop from the VAMPPSYCH SFX vault at -28 dBFS, high-pass at 300Hz so it never interferes with sub-bass.",
+    "synergies": [
+      "mus-memphis-tape",
+      "mus-deftones-shoegaze",
+      "vid-remjet-halation"
+    ],
+    "intent": "grade",
+    "visualDemo": "Ultra-subtle -28 dB analog vinyl warmth gluing pauses",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "DIGITAL ZERO",
+      "beforeCue": "Sterile digital silence between edits",
+      "afterTag": "VINYL WARMTH",
+      "afterCue": "Soft -28 dB real surface dust matching 35mm grain",
+      "bpm": "-28 dB",
+      "waveStyle": "sfx",
+      "eqBars": [
+        26,
+        30,
+        24,
+        38,
+        28,
+        26,
+        42,
+        28,
+        24,
+        34,
+        26,
+        28
+      ]
+    }
+  },
+  {
+    "id": "mus-phone-ping-sting",
+    "code": "SFX-10",
+    "name": "PHONE PING / VIBRATE COMEDY STING",
+    "proTerm": "Diegetic Notification Timing Punch",
+    "teachBack": "Drop a single crisp phone buzz or retro chat ping right on a deadpan reaction, brainrot meme popup, or awkward pause.",
+    "realm": "music",
+    "school": "Foley & SFX Craft",
+    "rarity": "common",
+    "cost": 1,
+    "apps": [
+      "Resolve",
+      "VAMPPSYCH SFX"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Comedy shorts, ROOMS sketches, brainrot punch-ins, and internet-essay visual gags.",
+    "whenToSkip": "Skip cheesy cartoon boings or Vine booms; real tactile UI/phone pings stay timeless.",
+    "intensities": {
+      "subtle": "Quiet table phone-vibrate buzz during an awkward silent beat",
+      "standard": "Crisp retro AIM / PS2 / iPhone ping synced dead-on a visual gag popup",
+      "harder": "Rapid 3-ping cascade synced to escalating zero-shake UI cards"
+    },
+    "recipe": "Pull a clean authentic notification ping or desk vibrate from the SFX vault, place frame-accurate on the popup or eye-flick, and cut cleanly without overlapping speech.",
+    "synergies": [
+      "mus-deadpan-roomtone",
+      "wrd-brainrot-gag",
+      "wrd-deadpan-oneword"
+    ],
+    "intent": "cut",
+    "visualDemo": "Crisp tactile phone buzz / retro ping timing comedy gags",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CHEESY BOING",
+      "beforeCue": "Overused Vine boom or cartoon slide whistle",
+      "afterTag": "TACTILE PING",
+      "afterCue": "Clean phone buzz / retro UI ping dead-on the gag",
+      "bpm": "STING",
+      "waveStyle": "sfx",
+      "eqBars": [
+        10,
+        12,
+        10,
+        92,
+        48,
+        12,
+        10,
+        14,
+        10,
+        12,
+        10,
+        10
+      ]
+    }
+  },
+  {
+    "id": "mus-silence-vacuum",
+    "code": "SFX-11",
+    "name": "SILENCE-BEFORE-DROP VACUUM",
+    "proTerm": "0.35s Total Audio Vacuum Before Impact",
+    "teachBack": "Suck every single sound out of the timeline for 8 to 12 frames right before the biggest cut so the drop detonates in your chest.",
+    "realm": "music",
+    "school": "Stem & Mix Moves",
+    "rarity": "mythic",
+    "cost": 1,
+    "apps": [
+      "Resolve"
+    ],
+    "stageOrder": 5,
+    "conflictGroup": "",
+    "faceRisk": false,
+    "previewType": "music-wave",
+    "stackLayer": "music-sound",
+    "whenToUse": "Beat drops, horror jump-turns, montage climaxes, and major thesis knife-twists.",
+    "whenToSkip": "Keep the vacuum short (0.25s to 0.55s) so viewers feel anticipation, never a glitch.",
+    "intensities": {
+      "subtle": "6-frame (0.25s) crisp mute gap before the chorus kick hits",
+      "standard": "10-frame (0.4s) total audio vacuum right after a riser -> massive stereo drop",
+      "harder": "Reverse-inhale sweep sucked straight into 0.5s vacuum -> hero frame explosion"
+    },
+    "recipe": "Mute ALL audio tracks (music, stems, atmos) for 8 to 12 frames immediately preceding the impact downbeat. Add a 1-frame micro-fade at both edges to prevent digital clicks.",
+    "synergies": [
+      "mus-sub-riser",
+      "mus-beat-switch-arc",
+      "wrd-monologue-knife"
+    ],
+    "intent": "cut",
+    "visualDemo": "0.4s total audio vacuum makes the drop hit 2x harder",
+    "previewSpec": {
+      "mode": "wipe",
+      "plate": "stage",
+      "overlay": "music-wave",
+      "beforeTag": "CROWDED DROP",
+      "beforeCue": "Busy buildup muddies the downbeat impact",
+      "afterTag": "VACUUM DROP",
+      "afterCue": "10-frame total silence vacuum -> chest-hitting slam",
+      "bpm": "0.4s GAP",
+      "waveStyle": "mix",
+      "eqBars": [
+        72,
+        82,
+        92,
+        96,
+        2,
+        2,
+        2,
+        100,
+        94,
+        88,
+        86,
+        84
+      ]
+    }
   }
 ]

@@ -168,6 +168,27 @@ window.HexPreview = (() => {
     `;
   }
 
+  function buildMusicPane(spec, isAfter) {
+    const tag = escapePreviewText(isAfter ? (spec.afterTag || "MIX") : (spec.beforeTag || "RAW AUDIO"));
+    const cue = escapePreviewText(isAfter ? (spec.afterCue || "") : (spec.beforeCue || ""));
+    const bpm = escapePreviewText(isAfter ? (spec.bpm || "SYNC") : "FLAT");
+    const waveCls = isAfter ? `wave-${spec.waveStyle || "mix"}` : "";
+    const bars = isAfter
+      ? (Array.isArray(spec.eqBars) && spec.eqBars.length ? spec.eqBars : [50, 75, 90, 62, 84, 96, 70, 58, 88, 76, 64, 48])
+      : [32, 36, 30, 34, 32, 38, 30, 34, 32, 36, 30, 28];
+    const eqHTML = bars.slice(0, 12).map((h) => `<span class="vp-music-eq-bar" style="height:${Math.max(8, Math.min(100, Number(h) || 20))}%"></span>`).join("");
+    return `
+      <div class="vp-music-card ${isAfter ? "is-after" : "is-before"} ${waveCls}">
+        <div class="vp-music-top">
+          <span class="vp-music-pill">${tag}</span>
+          <span class="vp-music-bpm">${bpm}</span>
+        </div>
+        <div class="vp-music-eq">${eqHTML}</div>
+        <div class="vp-music-cue">${cue}</div>
+      </div>
+    `;
+  }
+
   function buildOverlay(name, label, plate, spec) {
     const sub = plate.subject || PLATES.hero.subject;
     const pos = plate.pos || "center 24%";
@@ -548,6 +569,8 @@ window.HexPreview = (() => {
         return `<div class="vp-fx-wirewipe"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "WIRE -> SHADED"}</div>`;
       case "words-diff":
         return buildWordsPane(spec || {}, true);
+      case "music-wave":
+        return buildMusicPane(spec || {}, true);
       case "td-turntable":
         return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><ellipse cx="100" cy="122" rx="68" ry="14" fill="none" stroke="#f7d27a" stroke-dasharray="5 3" stroke-width="1.4"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "360° TURNTABLE"}</text></svg>`;
       default:
@@ -627,7 +650,9 @@ window.HexPreview = (() => {
     }
 
     const wordsSpell = list.find((s) => s.previewSpec?.overlay === "words-diff");
+    const musicSpell = list.find((s) => s.previewSpec?.overlay === "music-wave");
     const beforeWordsHTML = wordsSpell ? buildWordsPane(wordsSpell.previewSpec, false) : "";
+    const beforeMusicHTML = (!wordsSpell && musicSpell) ? buildMusicPane(musicSpell.previewSpec, false) : "";
 
     // Always manual user-draggable RAW | FX comparison (starts clean at 50%, zero distracting auto-sweep!)
     return `
@@ -636,6 +661,7 @@ window.HexPreview = (() => {
           <img class="vp-plate-img" src="${plate.base}" style="object-position:${plate.pos};${beforeFilterCSS}" alt="" loading="lazy" />
           ${hasDefringeBefore && plate.subject ? `<img class="vp-subject-cutout vp-fx-defringe-before" src="${plate.subject}" style="object-position:${plate.pos};" alt="" />` : ""}
           ${beforeWordsHTML}
+          ${beforeMusicHTML}
         </div>
 
         <div class="vp-pane vp-after-pane">

@@ -242,6 +242,7 @@
 .realm-dot.camera { background: var(--realm-camera); box-shadow: 0 0 6px var(--realm-camera); }
 .realm-dot.d3 { background: var(--realm-3d); box-shadow: 0 0 6px var(--realm-3d); }
 .realm-dot.words { background: #e8cf96; box-shadow: 0 0 6px #e8cf96; }
+.realm-dot.music { background: #5be6f5; box-shadow: 0 0 6px #5be6f5; }
 
 /* === LOWER DARK-LACQUER SCROLL BODY === */
 .card-body {

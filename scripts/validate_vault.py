@@ -17,11 +17,11 @@ REQUIRED_SPELL_KEYS = {
     "previewType", "stackLayer", "whenToUse", "whenToSkip", "intensities",
     "recipe", "synergies", "intent", "visualDemo", "previewSpec"
 }
-VALID_REALMS = {"video", "style", "text", "photo", "camera", "3d", "words"}
+VALID_REALMS = {"video", "style", "text", "photo", "camera", "3d", "words", "music"}
 VALID_RARITIES = {"common", "rare", "mythic"}
 VALID_INTENTS = {"fix", "cut", "vfx", "vibe", "grade"}
 FORBIDDEN_RE = re.compile(
-    r"(generative fill|adobe firefly|adobe ai|face.?match|symbiote|impact frame)",
+    r"(generative fill|adobe firefly|adobe ai|face.?match|symbiote|impact frame|\b2slimey\b|\bsuno\b|\budio\b|ai music|generate music)",
     re.IGNORECASE,
 )
 
@@ -83,12 +83,11 @@ def main():
         if ov and ov not in supported_overlays:
             errors.append(f"{sid}: unsupported previewSpec.overlay '{ov}'")
 
-        recipe_blob = f"{sp.get('name','')} {sp.get('recipe','')} {sp.get('teachBack','')}"
-        m = FORBIDDEN_RE.search(recipe_blob)
-        if m:
-            # Allow explicit negation like "zero Generative Fill" or "without Adobe AI"
-            ctx = recipe_blob[max(0, m.start() - 25):m.end() + 15].lower()
-            if not any(neg in ctx for neg in ("no ", "zero ", "never ", "without ", "free")):
+        recipe_blob = f"{sp.get('name','')} {sp.get('recipe','')} {sp.get('teachBack','')} {sp.get('whenToUse','')}"
+        for m in FORBIDDEN_RE.finditer(recipe_blob):
+            # Allow explicit negation like "zero Generative Fill", "zero 2slimey", "zero AI music"
+            ctx = recipe_blob[max(0, m.start() - 28):m.end() + 20].lower()
+            if not any(neg in ctx for neg in ("no ", "zero ", "never ", "without ", "free", "not ")):
                 errors.append(f"{sid}: forbidden phrase '{m.group(0)}' in '{ctx}'")
 
     # Check synergies
@@ -116,6 +115,13 @@ def main():
             errors.append(f"Ritual {rid}: needs at least 2 ingredients")
 
     counts = Counter(s["realm"] for s in spells)
+    for r in sorted(VALID_REALMS):
+        if counts.get(r, 0) != 50:
+            errors.append(f"Realm '{r}' has {counts.get(r, 0)} spells (expected exact 50)")
+    if len(spells) != 400:
+        errors.append(f"Total spells is {len(spells)} (expected exact 400)")
+    if len(rituals) < 115:
+        errors.append(f"Total rituals is {len(rituals)} (expected 115+)")
     print(f"Spells total: {len(spells)} | By realm: {dict(counts)}")
     print(f"Rituals total: {len(rituals)} (ordered: {sum(1 for r in rituals if r.get('ordered'))})")
     if warnings:

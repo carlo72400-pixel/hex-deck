@@ -1551,5 +1551,670 @@
       "Peak (Style): Stretch final chorus euphoria to 40% Speed Warp backlit haze wash.",
       "Close (Text): Fade cleanly into a minimalist wide-tracked Quiet End-Slate with reverb tail."
     ]
+  },
+  {
+    "id": "rit-cartified-cute-goth",
+    "code": "ORD-33",
+    "name": "CARTIFIED CUTE GOTH CAPTION",
+    "subtitle": "Opium Lowercase Framed in Unicode Wings",
+    "ordered": true,
+    "ingredients": [
+      "wrd-cartify-opium",
+      "wrd-cute-goth-combos"
+    ],
+    "rarity": "mythic",
+    "vibe": "BASE icy Opium lowercase syntax wrapped in MUTATE cute-goth Unicode wings: dark vamp minimalism softened with starry emojicombos.",
+    "whenToUse": "Night club carousels, WHIMSI-FEST dark portraits, and @vamppsych creepy-cute drops.",
+    "executionPlan": [
+      "Node 1 (BASE): Strip caption to 5 cryptic lowercase words with spaced dots and `++`.",
+      "Node 2 (MUTATE): Frame top/bottom with authentic emojicombos.com/cute Unicode wings and stars.",
+      "Final Check: Zero semicolons, zero AI hype words, zero links."
+    ]
+  },
+  {
+    "id": "rit-kawaii-opium-corruption",
+    "code": "ORD-34",
+    "name": "KAWAII OPIUM CORRUPTION",
+    "subtitle": "Cute Unicode Glitched by Vamp Syntax",
+    "ordered": true,
+    "ingredients": [
+      "wrd-cute-goth-combos",
+      "wrd-cartify-opium"
+    ],
+    "rarity": "mythic",
+    "vibe": "Reversing the order starts with a sweet starry shrine and corrupts the core line with stark Opium fragmentation and `* !` tension.",
+    "whenToUse": "Jirai kei / gothic idol edits, YORUNE drops, and playful-dark photo dumps.",
+    "executionPlan": [
+      "Node 1 (BASE): Build a clean 2-line cute-goth Unicode border first.",
+      "Node 2 (MUTATE): Fracture the inner message into cryptic lowercase fragments (`still awake . ++`).",
+      "Final Check: Verify crisp line wrapping on S25 Ultra IG feed."
+    ]
+  },
+  {
+    "id": "rit-deadpan-twist-cold-open",
+    "code": "ORD-35",
+    "name": "DEADPAN TWIST COLD OPEN",
+    "subtitle": "Power Reversal That Keeps Escalating Flat",
+    "ordered": true,
+    "ingredients": [
+      "wrd-mid-scene-twist",
+      "wrd-deadpan-escalation"
+    ],
+    "rarity": "mythic",
+    "vibe": "Flip the power balance early with a stark fact, then escalate the fallout two more notches completely stone-faced.",
+    "whenToUse": "ROOMS sketches, comedy shorts, and sharp 45-second narrative hooks.",
+    "executionPlan": [
+      "Node 1 (BASE): Flip who holds leverage by beat 2 with one dry concrete receipt.",
+      "Node 2 (MUTATE): Heighten the weird fallout twice ('if this is true, what else is true?') with zero yelling.",
+      "Final Check: Cut the second the third rung lands."
+    ]
+  },
+  {
+    "id": "rit-calm-chaos-rugpull",
+    "code": "ORD-36",
+    "name": "CALM CHAOS RUG-PULL",
+    "subtitle": "Deadpan Ladder Into Late Knife-Flip",
+    "ordered": true,
+    "ingredients": [
+      "wrd-deadpan-escalation",
+      "wrd-mid-scene-twist"
+    ],
+    "rarity": "mythic",
+    "vibe": "Let everyone calmly normalize an escalating mess, then yank the rug out on the final beat with a brutal reveal.",
+    "whenToUse": "RELIQUARY heist scenes and twist-ending narrative shorts.",
+    "executionPlan": [
+      "Node 1 (BASE): Build 3 stone-faced rungs of escalating absurdity inside one room.",
+      "Node 2 (MUTATE): Drop a mid-beat BUT reversal proving the calmest person caused it.",
+      "Final Check: Zero explanation after the reveal line."
+    ]
+  },
+  {
+    "id": "rit-vamp-world-beat-switch",
+    "code": "ORD-37",
+    "name": "VAMP WORLD BEAT-SWITCH",
+    "subtitle": "2hollis Electro Tension Into Underground Detonation",
+    "ordered": true,
+    "ingredients": [
+      "mus-2hollis-flex",
+      "mus-beat-switch-arc"
+    ],
+    "rarity": "mythic",
+    "vibe": "Open on icy 2hollis synth tension for the walk-in, then pivot cleanly on a beat switch into a heavy underground closer.",
+    "whenToUse": "Multi-act event films (AFS Yuletide Noir blueprint) and 60s signature reels.",
+    "executionPlan": [
+      "Node 1 (BASE): Cut Act 1 walk-in and room setup to a real 2hollis synth pulse.",
+      "Node 2 (MUTATE): Hit a 1-beat stopdown right on the turning-point frame and pivot into Track B.",
+      "Final Check: Normalize both halves cleanly to -14 LUFS."
+    ]
+  },
+  {
+    "id": "rit-electro-climax-hijack",
+    "code": "ORD-38",
+    "name": "ELECTRO CLIMAX HIJACK",
+    "subtitle": "Story Opener Hijacked by 2hollis Hyper-Drop",
+    "ordered": true,
+    "ingredients": [
+      "mus-beat-switch-arc",
+      "mus-2hollis-flex"
+    ],
+    "rarity": "mythic",
+    "vibe": "Start grounded in raw room audio or slow groove, then hijack the entire second half with a blazing 2hollis electro-rap flex.",
+    "whenToUse": "Studio reveal videos, backstage-to-stage transformations, and late-night party payoffs.",
+    "executionPlan": [
+      "Node 1 (BASE): Set up the 2-act structural pivot with human voice and raw room air.",
+      "Node 2 (MUTATE): Detonate Act 2 into a glossy 2hollis electro-rap drop synced to fast cuts.",
+      "Final Check: Lock 62%+ cuts to kick transients."
+    ]
+  },
+  {
+    "id": "rit-shoegaze-35mm-memory",
+    "code": "ORD-39",
+    "name": "SHOEGAZE 35MM MEMORY",
+    "subtitle": "Fleshwater Guitar Wash Over Warm Remjet Bloom",
+    "ordered": true,
+    "ingredients": [
+      "mus-deftones-shoegaze",
+      "vid-remjet-halation"
+    ],
+    "rarity": "mythic",
+    "vibe": "Dreamlike 35mm memory: warm red remjet halation blooming in time with a massive Deftones / Fleshwater shoegaze wash.",
+    "whenToUse": "Nostalgic night recaps, hair-zine issues (DFTS), and romantic twilight reels.",
+    "executionPlan": [
+      "Node 1 (BASE): Lock picture holds and slow 60mm pushes to a real Deftones / Fleshwater / Glixen cut.",
+      "Node 2 (MUTATE): Pass final Resolve timeline through Fusion SoftGlow red remjet halation + 500T grain.",
+      "Final Check: Fence skin tones clean so halation never red-pushes faces."
+    ]
+  },
+  {
+    "id": "rit-halation-fuzz-bloom",
+    "code": "ORD-40",
+    "name": "HALATION FUZZ BLOOM",
+    "subtitle": "35mm Film Plate Scored With Dream-Fuzz Crescendo",
+    "ordered": true,
+    "ingredients": [
+      "vid-remjet-halation",
+      "mus-deftones-shoegaze"
+    ],
+    "rarity": "mythic",
+    "vibe": "Start with a glowing 35mm film-stock frame first, then swell distorted shoegaze guitars underneath as the night unfolds.",
+    "whenToUse": "Slow-opening portraits that bloom into full band or crowd euphoria.",
+    "executionPlan": [
+      "Node 1 (BASE): Establish bright practical neon/tungsten halation in Resolve first.",
+      "Node 2 (MUTATE): Bring in a RoFormer shoegaze guitar stem swelling on the chorus turn.",
+      "Final Check: Finish with a 2.5s dark hall reverb tail to black."
+    ]
+  },
+  {
+    "id": "rit-outside-the-pit-slam",
+    "code": "ORD-41",
+    "name": "OUTSIDE THE PIT SLAM",
+    "subtitle": "450Hz Door Muffle Exploding Into Rage 808s",
+    "ordered": true,
+    "ingredients": [
+      "mus-club-door-muffle",
+      "mus-carti-rage"
+    ],
+    "rarity": "mythic",
+    "vibe": "Walk up to the venue door under muffled 450Hz bass, then kick the door open straight into full-blast Carti / Ken Carson 808 chaos.",
+    "whenToUse": "Club openers, 502 Bar / BLOODBATH drops, and mirror-to-pit reels.",
+    "executionPlan": [
+      "Node 1 (BASE): Apply 450Hz low-pass filter on the first 3 seconds during walk-in/opener.",
+      "Node 2 (MUTATE): Bypass filter dead-on the Carti/Ken drop bar as picture cuts into the packed floor.",
+      "Final Check: Keep cuts onset-locked with zero camera shake."
+    ]
+  },
+  {
+    "id": "rit-rage-choke-pullback",
+    "code": "ORD-42",
+    "name": "RAGE CHOKE PULLBACK",
+    "subtitle": "Full Rage Drop Sucked Behind a Closed Door",
+    "ordered": true,
+    "ingredients": [
+      "mus-carti-rage",
+      "mus-club-door-muffle"
+    ],
+    "rarity": "mythic",
+    "vibe": "Start loud at 100% rage energy, then slam a 450Hz low-pass door shut mid-reel for an icy, disorienting breath or whispered line.",
+    "whenToUse": "Mid-video perspective shifts, backstage breathers, and surreal club storytelling.",
+    "executionPlan": [
+      "Node 1 (BASE): Open frame 1 at full Carti / Ken Carson chorus intensity.",
+      "Node 2 (MUTATE): Snap 450Hz muffle on when stepping into a hallway/green room, then pop back open.",
+      "Final Check: Maintain -14 LUFS loudness across both zones."
+    ]
+  },
+  {
+    "id": "rit-story-first-vamp-doc",
+    "code": "ORD-43",
+    "name": "STORY-FIRST VAMP DOC",
+    "subtitle": "Instrumental Stem Carrying a 3-Second Real-Voice Hook",
+    "ordered": true,
+    "ingredients": [
+      "mus-roformer-inst",
+      "wrd-cold-open-hook"
+    ],
+    "rarity": "mythic",
+    "vibe": "AFS Story-First formula: clean BS-RoFormer underground instrumental riding smoothly under a razor-tight 0:00 human hook.",
+    "whenToUse": "Film-scene recaps, interviews, creator profiles, and documentary reels.",
+    "executionPlan": [
+      "Node 1 (BASE): Split a Vamp World / 0way Radio track with BS-RoFormer (instrumental only).",
+      "Node 2 (MUTATE): Trim all throat-clearing so the highest-stakes real spoken line hits by 0:03.",
+      "Final Check: Intercut literal matching B-roll every 1.8 to 2.5 seconds."
+    ]
+  },
+  {
+    "id": "rit-cold-voice-stem-drop",
+    "code": "ORD-44",
+    "name": "COLD VOICE -> STEM DROP",
+    "subtitle": "Naked 0:00 Spoken Hook Into Instrumental Groove",
+    "ordered": true,
+    "ingredients": [
+      "wrd-cold-open-hook",
+      "mus-roformer-inst"
+    ],
+    "rarity": "mythic",
+    "vibe": "Hit Frame 1 with pure dry human voice and room tone for 3 seconds, then drop the RoFormer instrumental right on the reveal word.",
+    "whenToUse": "Essays, host-led stories, and punchy vertical interviews.",
+    "executionPlan": [
+      "Node 1 (BASE): Open dry with zero music on the sharpest spoken hook sentence.",
+      "Node 2 (MUTATE): Enter the RoFormer instrumental stem cleanly on the first cutaway beat.",
+      "Final Check: Level speakers evenly so nobody gets buried."
+    ]
+  },
+  {
+    "id": "rit-20-word-booking-sniper",
+    "code": "ORD-45",
+    "name": "20-WORD BOOKING SNIPER",
+    "subtitle": "Ultra-Short DM Backed by One Real Proof Number",
+    "ordered": true,
+    "ingredients": [
+      "wrd-cold-dm-yes",
+      "wrd-numbers-over-hype"
+    ],
+    "rarity": "rare",
+    "vibe": "A surgical 20-word DM that drops one concrete proof number ('24h turnaround' / '11 promos') and ends on an easy yes-question.",
+    "whenToUse": "Cold outreach to local SA/ATX brands, boutiques, and promoters.",
+    "executionPlan": [
+      "Node 1 (BASE): Lock the 2-line (~20 word) yes-question DM frame with zero links or prices.",
+      "Node 2 (MUTATE): Replace any adjective with one real number from shipped work.",
+      "Final Check: Zero hype words ('passionate', 'cinematic'), zero semicolons."
+    ]
+  },
+  {
+    "id": "rit-proof-first-client-close",
+    "code": "ORD-46",
+    "name": "PROOF-FIRST CLIENT CLOSE",
+    "subtitle": "Quantified Track Record Into Casual Yes-Ask",
+    "ordered": true,
+    "ingredients": [
+      "wrd-numbers-over-hype",
+      "wrd-cold-dm-yes"
+    ],
+    "rarity": "rare",
+    "vibe": "Lead sentence 1 with the exact deliverable/turnaround proof, then ask one relaxed yes-question in sentence 2.",
+    "whenToUse": "Warm-ish brand emails and hiring-manager direct messages (sign Gianni Ortiz).",
+    "executionPlan": [
+      "Node 1 (BASE): Lead with concrete shipped count + Resolve/Photoshop 24-48h turnaround.",
+      "Node 2 (MUTATE): Close on one low-friction yes-question with an easy out.",
+      "Final Check: Sign Gianni Ortiz on email; zero links on cold IG DM #1."
+    ]
+  },
+  {
+    "id": "rit-ma-to-mayhem-smash",
+    "code": "ORD-47",
+    "name": "MA-TO-MAYHEM SMASH",
+    "subtitle": "Quiet Slice-of-Life Into 0.4s Audio Vacuum Explosion",
+    "ordered": true,
+    "ingredients": [
+      "wrd-csm-quiet-chaos",
+      "mus-silence-vacuum"
+    ],
+    "rarity": "mythic",
+    "vibe": "Hold an awkward, tender quiet beat, pull all sound into a 10-frame vacuum, then detonate straight into total visual chaos.",
+    "whenToUse": "RELIQUARY episodes, anime-coded reels, and dramatic concert openings.",
+    "executionPlan": [
+      "Node 1 (BASE): Play a mundane 3-second human moment with subtle natural room tone.",
+      "Node 2 (MUTATE): Cut ALL audio for 10 frames before smashing into peak chaos/music.",
+      "Final Check: Micro-fade 1 frame on audio cut edges to avoid clicks."
+    ]
+  },
+  {
+    "id": "rit-vacuum-whiplash-tag",
+    "code": "ORD-48",
+    "name": "VACUUM WHIPLASH TAG",
+    "subtitle": "Chaos Sucked Silent Into Awkward Human Line",
+    "ordered": true,
+    "ingredients": [
+      "mus-silence-vacuum",
+      "wrd-csm-quiet-chaos"
+    ],
+    "rarity": "mythic",
+    "vibe": "Suck loud music into a dead vacuum and drop straight into a painfully quiet, mundane slice-of-life line.",
+    "whenToUse": "Mid-montage comedy breaks, Adult Swim tonal turns, and killer reel endings.",
+    "executionPlan": [
+      "Node 1 (BASE): Mute full mix for 8 frames at peak visual mayhem.",
+      "Node 2 (MUTATE): Hard-cut to a quiet wide shot with one dry human line and faint room hum.",
+      "Final Check: Let the quiet beat sit 1.5s before moving on."
+    ]
+  },
+  {
+    "id": "rit-purple-syrup-cruiser",
+    "code": "ORD-49",
+    "name": "PURPLE SYRUP CRUISER",
+    "subtitle": "Houston Slow-Down Stretched Deep for 60mm Night Glides",
+    "ordered": true,
+    "ingredients": [
+      "mus-texas-screw",
+      "mus-rubberband-pitch"
+    ],
+    "rarity": "mythic",
+    "vibe": "Pure Texas late-night hypnosis: real UGK / Z-Ro / Screw groove warmed down smoothly with zero metallic artifacts.",
+    "whenToUse": "Slow-mo night street portraits, purple/oxblood neon grades, and dreamy car B-roll.",
+    "executionPlan": [
+      "Node 1 (BASE): Select a real UGK, Z-Ro, or DJ Screw underground cut.",
+      "Node 2 (MUTATE): Apply subtle Rubberband weight shift if matching 48/60fps Speed Warp footage.",
+      "Final Check: Protect sub-bass clarity and lock -14 LUFS."
+    ]
+  },
+  {
+    "id": "rit-screwed-memory-tape",
+    "code": "ORD-50",
+    "name": "SCREWED MEMORY TAPE",
+    "subtitle": "Pitch-Dropped Track Turned Into Chopped Screw Bridge",
+    "ordered": true,
+    "ingredients": [
+      "mus-rubberband-pitch",
+      "mus-texas-screw"
+    ],
+    "rarity": "rare",
+    "vibe": "Take a normal-speed underground cut, drop it -2.5 semitones cleanly, and chop one iconic DJ Screw beat repeat right at the bridge.",
+    "whenToUse": "Mid-reel slow-motion transitions and nostalgic underground rap remixes.",
+    "executionPlan": [
+      "Node 1 (BASE): Pitch-slow the track smoothly via ffmpeg rubberband (tempo=0.84, pitch=0.86).",
+      "Node 2 (MUTATE): Add one clean half-bar DJ Screw chop repeat right on the visual turnaround.",
+      "Final Check: Keep vocal intelligibility clean."
+    ]
+  },
+  {
+    "id": "rit-adult-swim-ping-gag",
+    "code": "ORD-51",
+    "name": "ADULT SWIM PING GAG",
+    "subtitle": "Chronically Online Line Timed to a Retro UI Ping",
+    "ordered": true,
+    "ingredients": [
+      "wrd-brainrot-gag",
+      "mus-phone-ping-sting"
+    ],
+    "rarity": "rare",
+    "vibe": "Drop an effortlessly deadpan internet line punctuated dead-on by a crisp retro chat/phone ping.",
+    "whenToUse": "Fortnite highlights, party vlogs, and rapid internet-humor punch-ins.",
+    "executionPlan": [
+      "Node 1 (BASE): Trim the gag line under 8 words in lowercase deadpan voice.",
+      "Node 2 (MUTATE): Fire a crisp retro UI/phone ping dead-on the visual meme or text pop.",
+      "Final Check: Zero Vine booms; keep timing razor tight."
+    ]
+  },
+  {
+    "id": "rit-ping-to-deadpan-reveal",
+    "code": "ORD-52",
+    "name": "PING-TO-DEADPAN REVEAL",
+    "subtitle": "Audio Ping Bait Into Unhinged Caption/Text Reveal",
+    "ordered": true,
+    "ingredients": [
+      "mus-phone-ping-sting",
+      "wrd-brainrot-gag"
+    ],
+    "rarity": "rare",
+    "vibe": "Trigger the viewer's reflex with a real phone buzz first, then flash the dumbest real-talk gag line on screen.",
+    "whenToUse": "0:00 scroll-stoppers, gaming hooks, and text-message comedy beats.",
+    "executionPlan": [
+      "Node 1 (BASE): Lead with a crisp desk phone-vibrate or notification ping at 0:00.",
+      "Node 2 (MUTATE): Cut immediately to the 6-word internet gag with zero explanation.",
+      "Final Check: Hold text long enough to read cleanly (0.7s+)."
+    ]
+  },
+  {
+    "id": "rit-full-vamppsych-drop",
+    "code": "MYTH-46",
+    "name": "FULL @VAMPPSYCH DROP",
+    "subtitle": "Opium Visuals + Carti/Ken Drop + Cartified Cute-Goth Copy",
+    "ingredients": [
+      "sty-opium-sleek",
+      "mus-carti-rage",
+      "wrd-cartify-opium"
+    ],
+    "rarity": "mythic",
+    "vibe": "The complete end-to-end @vamppsych signature drop: sleek dark Opium visual cut, blown-808 rage track, and icy lowercase caption.",
+    "whenToUse": "Flagship night-drop reels and carousels that define the @vamppsych feed.",
+    "executionPlan": [
+      "Step 1 (Cut): Lock sleek dark 5:4 Opium visual pacing with zero camera shake.",
+      "Step 2 (Sound): Score with a vetted Carti / Ken Carson track (hook-first, -14 LUFS).",
+      "Step 3 (Words): Ship with a 5-word Cartified lowercase caption and clean handle tags."
+    ]
+  },
+  {
+    "id": "rit-whimsi-cute-goth-drop",
+    "code": "MYTH-47",
+    "name": "WHIMSI CUTE-GOTH DROP",
+    "subtitle": "Environmental Whimsy + Cyber-Goth Synth + EmojiCombos",
+    "ingredients": [
+      "pho-env-whimsy",
+      "mus-cc-snowstrippers",
+      "wrd-cute-goth-combos"
+    ],
+    "rarity": "mythic",
+    "vibe": "25% Screen stardust & moth light leaks over flash club photos, paired with Snow Strippers synths and authentic emojicombos.com/cute copy.",
+    "whenToUse": "WHIMSI-FEST / creepy-cute nightlife carousels with playable song auditions.",
+    "executionPlan": [
+      "Step 1 (Photo): Layer 25% Screen environmental whimsy (faces 100% clear, blink-checked).",
+      "Step 2 (Music): Pair with a deep-cut Snow Strippers / Crystal Castles 30s audition.",
+      "Step 3 (Caption): Wrap a 7-word lowercase line in authentic cute-goth Unicode combos."
+    ]
+  },
+  {
+    "id": "rit-hairzine-indie-issue",
+    "code": "MYTH-48",
+    "name": "HAIR-ZINE INDIE ISSUE",
+    "subtitle": "DFTS Riso Print + Shoegaze Wash + Numbered Micro-Note",
+    "ingredients": [
+      "pho-riso-halftone",
+      "mus-deftones-shoegaze",
+      "wrd-hairzine-micro"
+    ],
+    "rarity": "mythic",
+    "vibe": "DYE FOR THE SCENE signature package: real riso halftone print grit, Fleshwater/Glixen shoegaze stem, and numbered print-zine caption.",
+    "whenToUse": "Numbered editorial series with Cam, 0TP issues, and indie salon/fashion drops.",
+    "executionPlan": [
+      "Step 1 (Print): Build real riso/halftone editorial cover with zero AI art.",
+      "Step 2 (Sound): Score reel with a RoFormer Fleshwater / Glixen / Deftones shoegaze bed.",
+      "Step 3 (Words): Ship with `issue 0X //` colophon caption and clean credits."
+    ]
+  },
+  {
+    "id": "rit-reliquary-anime-pilot",
+    "code": "MYTH-49",
+    "name": "RELIQUARY ANIME PILOT",
+    "subtitle": "Ohkubo Cel + Apostates Heist Beat + Anime OST Swell",
+    "ingredients": [
+      "3d-ohkubo-cel",
+      "wrd-reliquary-heist",
+      "mus-anime-ost-swell"
+    ],
+    "rarity": "mythic",
+    "vibe": "Sharp 2-tone Soul Eater cel aesthetics colliding with a BUT/THEREFORE Apostates heist complication and swelling anime choir.",
+    "whenToUse": "RELIQUARY trailers, animated teasers, and canon lore drops.",
+    "executionPlan": [
+      "Step 1 (Story): Lock the Apostates heist plan vs instant failure beat (BUT / THEREFORE).",
+      "Step 2 (Visual): Render crisp Ohkubo Constant 2-tone cel framing in Blender.",
+      "Step 3 (Sound): Time the orchestral/choir OST swell straight to the title reveal."
+    ]
+  },
+  {
+    "id": "rit-deadpan-interview-gold",
+    "code": "MYTH-50",
+    "name": "DEADPAN INTERVIEW GOLD",
+    "subtitle": "Room-Tone Pull-Out + 1-Word Button + Retro UI Ping",
+    "ingredients": [
+      "mus-deadpan-roomtone",
+      "wrd-deadpan-oneword",
+      "mus-phone-ping-sting"
+    ],
+    "rarity": "mythic",
+    "vibe": "Kill the beat into awkward real room tone, drop the flattest one-word answer on Earth, and punctuate the meme cutaway with a crisp ping.",
+    "whenToUse": "Club street interviews, ROOMS comedy beats, and viral personality cuts.",
+    "executionPlan": [
+      "Step 1 (Cut): Trim straight to the setup question and cut all host filler.",
+      "Step 2 (Mix): Yank music cold to real room tone right before the 1-word deadpan answer.",
+      "Step 3 (Punch): Flash the visual gag + clean UI ping, then slam music back in."
+    ]
+  },
+  {
+    "id": "rit-gothic-essay-blade",
+    "code": "MYTH-51",
+    "name": "GOTHIC ESSAY BLADE",
+    "subtitle": "Liminal Drone + Receipt Anchor + Monologue Knife-Twist",
+    "ingredients": [
+      "mus-liminal-drone",
+      "wrd-essay-receipt",
+      "wrd-monologue-knife"
+    ],
+    "rarity": "mythic",
+    "vibe": "VAMPPSYCH video essay mastery: verified dates and receipts riding over a haunted liminal hum, ending on a 4-word thesis blade.",
+    "whenToUse": "TikTok/IG/YouTube gothic video essays and culture breakdowns.",
+    "executionPlan": [
+      "Step 1 (Receipts): Lock one verified date, number, or real quote in every paragraph.",
+      "Step 2 (Cadence): Shape the thesis into short-short-long -> 4-word knife-twist.",
+      "Step 3 (Sound): Bed subtle -20 dB liminal room drone under 140 wpm voiceover."
+    ]
+  },
+  {
+    "id": "rit-0tp-night-dispatch",
+    "code": "MYTH-52",
+    "name": "0TP NIGHT DISPATCH",
+    "subtitle": "Direct Flash + Bloghaus Stomp + 0TP Editorial Voice",
+    "ingredients": [
+      "cam-flash-strobe",
+      "mus-bloghaus-stomp",
+      "wrd-otp-house-voice"
+    ],
+    "rarity": "mythic",
+    "vibe": "0FF THE PRINT underground night journalism: raw direct-flash stills, gritty bloghaus electro stomp, and tight 8-word-sentence room reporting.",
+    "whenToUse": "0fftheprint.com night stories, SEEN / THE HOUR AFTER, and flyer-wall drops.",
+    "executionPlan": [
+      "Step 1 (Shoot): Crisp direct on-camera flash selects (blink-checked, faces clear).",
+      "Step 2 (Words): Write short-sentence 0TP report with 1 real room receipt and zero PR hype.",
+      "Step 3 (Music): Attach a gritty 2007 bloghaus / indie-sleaze track for the IG drop."
+    ]
+  },
+  {
+    "id": "rit-freelance-clean-bag",
+    "code": "MYTH-53",
+    "name": "FREELANCE CLEAN BAG",
+    "subtitle": "Rate & Apple Pay Quote + Pre-Delivery Gate + Delivery Drop",
+    "ingredients": [
+      "wrd-rate-applepay-quote",
+      "wrd-pre-delivery-invoice",
+      "wrd-client-delivery-drop"
+    ],
+    "rarity": "rare",
+    "vibe": "Zero-awkwardness end-to-end freelance client ops: transparent $125/hr quote, firm Apple Pay gate, and crisp counted Drive drop.",
+    "whenToUse": "Every paid San Antonio / Austin event or brand shoot.",
+    "executionPlan": [
+      "Step 1 (Book): Quote $125/hr + exact deliverables + Apple Pay terms plainly.",
+      "Step 2 (Gate): Send finished counts + Apple Pay invoice before sharing Drive link.",
+      "Step 3 (Deliver): Drop verified cloud Drive link + handle credit signed Gianni Ortiz."
+    ]
+  },
+  {
+    "id": "rit-haunted-vhs-ritual",
+    "code": "MYTH-54",
+    "name": "HAUNTED VHS RITUAL",
+    "subtitle": "CRT Phosphor + Sematary Grit + VCR Rewind Foley",
+    "ingredients": [
+      "vid-crt-phosphor",
+      "mus-sematary-mound",
+      "mus-vcr-rewind"
+    ],
+    "rarity": "mythic",
+    "vibe": "Full physical analog horror medium: RGB phosphor grille, mechanical VCR tape clunk, and crunchy Haunted Mound distortion.",
+    "whenToUse": "Halloween / BLOODBATH reels, horrorcore teasers, and cursed found-footage drops.",
+    "executionPlan": [
+      "Step 1 (Audio Intro): Open with real VCR tape-insert clunk and 6-frame rewind zip.",
+      "Step 2 (Medium): Commit full CRT phosphor grille + VHS chroma lag + bottom head-switch bar.",
+      "Step 3 (Music): Slam into distorted Sematary / witch-house bass locked to -14 LUFS."
+    ]
+  },
+  {
+    "id": "rit-tokyo-jirai-idol-pack",
+    "code": "MYTH-55",
+    "name": "TOKYO JIRAI IDOL PACK",
+    "subtitle": "Stacked Hero Card + Femme Pop Hook + Jirai Kaomoji",
+    "ingredients": [
+      "pho-stacked-hero",
+      "mus-femme-pop",
+      "wrd-gyaru-jirai-kaomoji"
+    ],
+    "rarity": "mythic",
+    "vibe": "High-gloss Akihabara mag portrait stacking paired with Sabrina/Charli pop bounce and authentic Heisei jirai kaomoji.",
+    "whenToUse": "Hero girl drops, gyaru/jirai fashion carousels, and YORUNE promo cards.",
+    "executionPlan": [
+      "Step 1 (Layout): Build 2-to-3 pose Z-stacked hero card (zero dead space, faces crisp).",
+      "Step 2 (Music): Pair with an infectious femme pop or hyper-pop chorus hook.",
+      "Step 3 (Caption): Trim with authentic Tokyo jirai kaomoji and tiny Heisei stars."
+    ]
+  },
+  {
+    "id": "rit-silver-cathedral-elegy",
+    "code": "MYTH-56",
+    "name": "SILVER CATHEDRAL ELEGY",
+    "subtitle": "Antique Ink Engravings + Coldwave Bass + Metallic Chain Clink",
+    "ingredients": [
+      "pho-ink-engravings",
+      "mus-coldwave-bass",
+      "mus-metal-chain-clink"
+    ],
+    "rarity": "mythic",
+    "vibe": "1920s Gothic Catholic silver-gelatin B&W paired with stark antique woodcut engravings, coldwave post-punk bass, and steel clinks.",
+    "whenToUse": "Dark gothic Catholic drops, cathedral portraits, and monochrome art zines.",
+    "executionPlan": [
+      "Step 1 (Visual): Silver-gelatin B&W with stark Dore/Holbein antique ink engravings (zero glossy stickers).",
+      "Step 2 (SFX): Accent title/slide locks with dry real metal chain clinks.",
+      "Step 3 (Music): Score with chorus-soaked 80s coldwave post-punk bass."
+    ]
+  },
+  {
+    "id": "rit-tarantino-heist-banter",
+    "code": "MYTH-57",
+    "name": "TARANTINO HEIST BANTER",
+    "subtitle": "Tarantino 35mm Type + Mundane Banter + Tactile Gear Foley",
+    "ingredients": [
+      "vid-tarantino-type",
+      "wrd-tarantino-banter",
+      "mus-gear-zipper-foley"
+    ],
+    "rarity": "mythic",
+    "vibe": "Characters argue petty food takes while zipping gear bags with crisp close-mic foley under bold Kodachrome-gold 35mm titles.",
+    "whenToUse": "Narrative short openings, RELIQUARY crew scenes, and stylized BTS openers.",
+    "executionPlan": [
+      "Step 1 (Script): Write hyper-specific petty banter while hands prep serious gear.",
+      "Step 2 (Sound): Layer crisp close-mic zipper, strap, and lens foley over natural room air.",
+      "Step 3 (Title): Slam backlit Kodachrome-gold 35mm optical title clear of faces."
+    ]
+  },
+  {
+    "id": "rit-punk-pit-anthem",
+    "code": "MYTH-58",
+    "name": "PUNK PIT ANTHEM",
+    "subtitle": "MTV2 TRL Mixed Media + PTV/MCR Surge + Live Crowd Roar",
+    "ingredients": [
+      "sty-mtv2-trl",
+      "mus-ptv-mcr-emo",
+      "mus-crowd-roar"
+    ],
+    "rarity": "mythic",
+    "vibe": "Ashton Holloway / 502 Bar punk MV standard: 2000s MTV2 cool grade, roaring real pit audio, and explosive post-hardcore chorus cuts.",
+    "whenToUse": "Live rock/punk band music videos and wild house-show recaps.",
+    "executionPlan": [
+      "Step 1 (Picture): 50/50 split of lip-sync stage energy + wild crowd/backyard found footage (zero countdown).",
+      "Step 2 (Audio): Blend HPF 180Hz real shoot pit roar underneath the studio chorus peaks.",
+      "Step 3 (Grade): Crisp neutral-cool 2000s MTV color grade (zero yellow piss cast)."
+    ]
+  },
+  {
+    "id": "rit-cursed-breakcore-amv",
+    "code": "MYTH-59",
+    "name": "CURSED BREAKCORE AMV",
+    "subtitle": "2008 AMV Chaos + Machine Girl Sprint + BPM Onset Lock",
+    "ingredients": [
+      "sty-2008-amv-chaos",
+      "mus-machinegirl-breakcore",
+      "mus-bpm-onset-grid"
+    ],
+    "rarity": "mythic",
+    "vibe": "Full-throttle 2008 Internet Angel maximalism: 175 BPM sliced Amen-breaks locked frame-exact to triptych splits and neon clones.",
+    "whenToUse": "Circus-Act style cyber-pop climaxes, fast gaming frag chains, and 3D tunnel reels.",
+    "executionPlan": [
+      "Step 1 (Grid): Map Machine Girl Amen-break clusters onto Resolve timeline markers.",
+      "Step 2 (FX): Fire 35-45% blended triptych splits, paper wipes, and 2-frame Xerox hits (faces guarded).",
+      "Step 3 (Master): Verify flash-safety (<= 3 Hz) and -14 LUFS loudness lock."
+    ]
+  },
+  {
+    "id": "rit-human-voice-shield",
+    "code": "MYTH-60",
+    "name": "HUMAN VOICE SHIELD",
+    "subtitle": "Raw Gianni Humanizer + Anti-Guru Strip + Hard Taste Filter",
+    "ingredients": [
+      "wrd-gianni-humanizer",
+      "wrd-anti-guru-strip",
+      "mus-hard-taste-filter"
+    ],
+    "rarity": "mythic",
+    "vibe": "The ultimate VAMPPSYCH quality firewall: zero AI-smell prose, zero guru funnels, zero cheesy stock beats, zero 2slimey, 100% real craft.",
+    "whenToUse": "Final pre-flight gate before posting ANY drop, pitch, or video essay.",
+    "executionPlan": [
+      "Step 1 (Copy): Strip every banned tell word, em/en dash, semicolon, and influencer CTA.",
+      "Step 2 (Audio): Confirm 100% real human track (zero AI music gen, zero 2slimey, zero stock loops).",
+      "Step 3 (Gate): Run meta_clean.py + THE EYE check before publishing."
+    ]
   }
 ]
