@@ -3,7 +3,7 @@
 - **Kind:** app (Standalone Git-backed PWA + WarRoom OS companion: PS2 Occult TCG / Dark RPG Creative Spellbook & Hearthstone-style Card Fusion Engine)
 - **Repo:** `/Users/vmp/Developer/hex-deck/` (GitHub Pages PWA, zero build-step static HTML/CSS/JS + JSON vault)
 - **Created:** 2026-12-14
-- **Core Loop:** Browse 4 Realms (Video, Photo/PS, Camera/Lighting, 3D/Blender) with live animated CSS/Canvas/SVG previews -> Tap to inspect pro term, 1-line teach-back, and exact tool recipe -> Tap or drag 2 to 3 cards onto the Hearthstone Fusion Mat to stack previews live and synthesize a Named Secret Ritual or Custom Fused Outcome (with Rule Conflict Guard) -> Tweak intensity/notes in the Cast Tray -> Hit **CAST** to fire straight to WarRoom OS on Wi-Fi OR copy a structured Cast Block for Antigravity chat anywhere.
+- **Core Loop:** Browse 6 Binder Realms (Video & VFX, Edit Styles, Text & Type, Photo & PS, Camera, 3D: 50 spells each, 300 total) on cohesive xxxHOLiC anime plates with manual draggable 50% RAW | FX wipes -> Slice any 50-card tab with live school sub-filter pills, job intent filters, and instant debounced search -> Tap direct `1 | 2 | 3` slot buttons to slam 2 to 3 cards onto the sticky Hearthstone Fusion Altar (order-sensitive Node 1 BASE -> Node 2 MUTATE -> Node 3 FINISH with `SWAP` support) to unlock 85 Secret Fusion Rituals or Custom Chains -> Hit **CAST** to fire straight to WarRoom OS / Resolve 21.2.2 on Wi-Fi OR copy a structured Cast Block anywhere.
 
 ## 1. Visual & Aesthetic Lock
 - **Skin:** **PS2 Occult TCG / Dark RPG Compendium** (distinct from WarRoom OS and ALTAR).

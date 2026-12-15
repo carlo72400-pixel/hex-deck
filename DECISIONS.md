@@ -21,3 +21,10 @@
 - Added universal Pointer Events drag-and-drop (`js/drag-drop.js`), removed native `draggable="true"` conflict, and slimmed card footers to a drag handle + quick slot button.
 - Added 60fps scroll animation freezer (`body.is-scrolling` + `IntersectionObserver` + `content-visibility: auto`).
 - Added 4 DaVinci Resolve 21.2 Studio spells (`Krokodove`, `Gen 6 ColorSlice`, `USD 25.11 + Hydra 2.0`, `AI UltraNR`) and `SYNC POCKET ALTAR` bridge to WarRoom OS (`POST /api/hexdeck/altar`).
+
+
+## 2026-12-14: v5.0 300-Spell / 85-Ritual Expansion & 60fps Architecture
+- Expanded vault from 104 spells / 41 rituals to **300 pro spells (exact 50 per binder tab)** and **85 Secret Fusion Rituals (40 order-locked, 12 new reversible cross-realm SWAP pairs)**, grounded in Gio's real kit (Sony FX6 24-105 G, Luna Ultra 20/60mm, Insta360 X6, Ulanzi MFL01, Resolve 21.2.2, Blender 5.2/5.3, UE 5.8, Photoshop manual craft with zero Adobe AI) and creative locks.
+- Fixed 24 legacy spells missing `conflictGroup`/`stackLayer`, cleaned 43 legacy synergy short-IDs, and repaired 3 legacy ritual ingredient IDs; added `scripts/validate_vault.py` to enforce schema integrity, zero em/en dashes, and creative locks on every future addition.
+- Upgraded `js/preview-engine.js` and `css/previews.css` with reusable zero-generation CSS/SVG visual overlays layered cleanly over the locked xxxHOLiC anime plates and `plate-3d-relic.webp` (all wipes static at 50% until user drags).
+- Refactored `#spell-grid` in `js/app.js` to delegated event handling, pre-indexed debounced search, school sub-filter pills with live counts, progressive 30-card batch appending via `IntersectionObserver`, and a searchable Compendium modal to keep scrolling at 60fps across Mac, iPad Safari, and S25 Ultra. Bumped `sw.js` cache to `hex-deck-v13`.

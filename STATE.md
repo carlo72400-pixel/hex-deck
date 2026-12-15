@@ -1,7 +1,23 @@
-# HEX DECK — STATE
+# HEX DECK: STATE
 
 - **Last Updated:** 2026-12-14
-- **Live URL:** https://carlo72400-pixel.github.io/hex-deck/
-- **Active Version:** v4.2 (xxxHOLiC Anime Layered Plates + Manual Draggable RAW/FX Wipes + Direct 1/2/3 Slot Buttons + Order-Sensitive Fusion + 14 Resolve 21.2.2 Spells + Direct Cast to Resolve 21.2 + WarRoom OS Pocket Altar)
-- **Vault Totals:** 90 pro spells across 5 binder tabs, 37 Secret Mythic Rituals (12 Order-Locked rituals, including 4 new Resolve 21.2.2 rituals).
-- **Self-Play Proof:** Verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with 0 console errors and 0 failed requests: manual `RAW | FX` drag on every card, direct `1/2/3` slot buttons, `90` spells / `37` rituals, `14` Resolve 21.2.2 spells, `⚡ CAST RESOLVE 21.2` button, and live connection into WarRoom OS `RESOLVE 21.2.2 LIVE DECK`.
+- **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
+- **Active Version:** v5.0 (300 Pro Spells across 6 Binder Tabs [50 each] + 85 Secret Fusion Rituals [40 Order-Locked] + 60fps Delegated Batch Grid + Reusable xxxHOLiC Anime Preview Primitives + Direct 1/2/3 Slot Buttons + Manual Draggable 50% RAW/FX Wipes + Resolve 21.2.2 Live Cast)
+- **Vault Totals:**
+  - `VIDEO & VFX`: 50
+  - `EDIT STYLES`: 50
+  - `TEXT & TYPE`: 50
+  - `PHOTO & PS`: 50
+  - `CAMERA`: 50
+  - `3D`: 50
+  - **Total Spells:** 300 (0 validation errors, 0 broken synergies, 0 em/en dashes)
+  - **Secret Fusion Rituals:** 85 (40 order-locked including 12 new reversible cross-realm SWAP pairs; 0 broken ingredient IDs)
+- **Performance Architecture (60fps at 300 Cards):**
+  - Event delegation on `#spell-grid` (cuts ~1,500 per-card listeners down to 4 delegated handlers)
+  - Progressive 30-card batch rendering with automatic `IntersectionObserver` bottom sentinel (`rootMargin: 900px`) + `content-visibility: auto` + `body.is-scrolling` animation freezer
+  - Pre-indexed `sp._search` strings + 75ms debounced search + live school sub-filter count pills inside every 50-card tab
+  - Searchable 85-ritual Secret Compendium modal
+  - Service worker cache bumped to `hex-deck-v13`
+- **Self-Play Proof (2026-12-14):**
+  - `scripts/validate_vault.py`: PASSED (300 spells, 50/tab, 85 rituals, 0 errors, 0 warnings).
+  - Headless Chrome CDP verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with **0 console errors** and **0 failed HTTP requests**: all 6 tabs report exact `50` counts, `ALL` reports `300`, school sub-filters filter cleanly (`Lighting (16)`), live Fusion Altar `SWAP` switches `MIDNIGHT NOIR VENETIAN` <-> `SLATTED CATHEDRAL WALL`, and screenshots visually verified.
