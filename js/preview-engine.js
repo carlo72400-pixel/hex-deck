@@ -1,11 +1,102 @@
-/* HEX DECK v3: Data-Driven Crystal-Clear RAW | FX Before/After Visual Preview Engine
- * Zero new images needed when adding future spells: every spell's `previewSpec` in spells.json
- * composes live filters, before-problem states, occlusion cutouts, and shader overlays automatically.
+/* HEX DECK v4: xxxHOLiC Anime-Layered, Order-Sensitive Sequential Preview Engine
+ * - 100% cohesive xxxHOLiC anime plates + pixel-exact Vision foreground cutouts (+ 3D Gothic Relic plate for 3D tab)
+ * - True Sequential Node Wrapping (1 · BASE -> 2 · MUTATE -> 3 · FINISH): swapping pedestal order genuinely changes the live render!
+ * - Zero new image generations needed when adding future spells via scripts/forge_spell.py.
  */
 
 window.HexPreview = (() => {
-  const BASE_PLATE = "./art/plate-base.webp";
-  const SUBJECT_CUTOUT = "./art/plate-subject.webp";
+  const PLATES = {
+    hero: {
+      base: "./art/plate-holic-hero.webp",
+      subject: "./art/plate-holic-hero-subject.webp",
+      pos: "center 24%"
+    },
+    wall: {
+      base: "./art/plate-holic-wall.webp",
+      subject: "./art/plate-holic-wall-subject.webp",
+      pos: "center 30%"
+    },
+    stage: {
+      base: "./art/plate-holic-stage.webp",
+      subject: "./art/plate-holic-stage-subject.webp",
+      pos: "center 24%"
+    },
+    relic3d: {
+      base: "./art/plate-3d-relic.webp",
+      subject: "",
+      pos: "center 38%"
+    }
+  };
+
+  const WALL_OVERLAYS = new Set([
+    "planar-decal",
+    "env-morph",
+    "world-3d-title",
+    "ransom",
+    "tarantino",
+    "serif-cinema",
+    "film-grotesk",
+    "kinetic-lyric",
+    "smoke-dissolve",
+    "video-text",
+    "blend-if",
+    "cleanup",
+    "clean-vanish"
+  ]);
+
+  const STAGE_OVERLAYS = new Set([
+    "whip",
+    "zoom-punch",
+    "luma-burn",
+    "paper-rip",
+    "object-wipe",
+    "film-burn",
+    "xerox",
+    "split-panels",
+    "burst-hold",
+    "lj-cut",
+    "cold-hook",
+    "match-action",
+    "beat-switch",
+    "velocity",
+    "club-muffle",
+    "bass-stop",
+    "stem-duck",
+    "dabo-freeze",
+    "shutter-ghost",
+    "starglow",
+    "anamorphic",
+    "prism",
+    "yolo",
+    "vortex",
+    "card-tunnel",
+    "krokodove",
+    "ultranr"
+  ]);
+
+  function choosePlate(list) {
+    if (!list || !list.length) return PLATES.hero;
+    const primary = list[0];
+    const allRealms = list.map((s) => s.realm);
+    const allOverlays = list.map((s) => s.previewSpec?.overlay || s.previewType || "");
+
+    if (primary.realm === "3d" || allOverlays.includes("usd-hydra")) {
+      return PLATES.relic3d;
+    }
+    if (allOverlays.some((o) => WALL_OVERLAYS.has(o))) {
+      return PLATES.wall;
+    }
+    if (allRealms.includes("text") && !allOverlays.includes("text-behind") && !allOverlays.includes("curved-warp")) {
+      return PLATES.wall;
+    }
+    if (allOverlays.some((o) => STAGE_OVERLAYS.has(o))) {
+      return PLATES.stage;
+    }
+    if (primary.school && /transition|pacing|audio|story|cut/i.test(primary.school)) {
+      return PLATES.stage;
+    }
+    return PLATES.hero;
+  }
 
   function buildAudioBars(modeClass) {
     let bars = "";
@@ -15,7 +106,9 @@ window.HexPreview = (() => {
     return `<div class="vp-audio-viz ${modeClass}">${bars}</div>`;
   }
 
-  function buildOverlay(name, label, useSubject) {
+  function buildOverlay(name, label, plate) {
+    const sub = plate.subject || PLATES.hero.subject;
+    const pos = plate.pos || "center 24%";
     switch (name) {
       case "halation":
         return `<div class="vp-fx-halation"></div>`;
@@ -27,12 +120,12 @@ window.HexPreview = (() => {
         return `
           <svg class="vp-fx-starglow" viewBox="0 0 200 150" preserveAspectRatio="none">
             <g stroke="#fff5d6" stroke-linecap="round">
-              <line x1="20" y1="6" x2="20" y2="38" stroke-width="1.3" opacity="0.92"/>
-              <line x1="4" y1="22" x2="36" y2="22" stroke-width="1.3" opacity="0.92"/>
-              <line x1="39" y1="26" x2="39" y2="54" stroke-width="1.1" opacity="0.88"/>
-              <line x1="25" y1="40" x2="53" y2="40" stroke-width="1.1" opacity="0.88"/>
-              <line x1="96" y1="54" x2="96" y2="74" stroke-width="1" opacity="0.72" stroke="#85e9ff"/>
-              <line x1="86" y1="64" x2="106" y2="64" stroke-width="1" opacity="0.72" stroke="#85e9ff"/>
+              <line x1="28" y1="6" x2="28" y2="38" stroke-width="1.3" opacity="0.92"/>
+              <line x1="12" y1="22" x2="44" y2="22" stroke-width="1.3" opacity="0.92"/>
+              <line x1="68" y1="16" x2="68" y2="44" stroke-width="1.1" opacity="0.88"/>
+              <line x1="54" y1="30" x2="82" y2="30" stroke-width="1.1" opacity="0.88"/>
+              <line x1="118" y1="48" x2="118" y2="68" stroke-width="1" opacity="0.78" stroke="#85e9ff"/>
+              <line x1="108" y1="58" x2="128" y2="58" stroke-width="1" opacity="0.78" stroke="#85e9ff"/>
             </g>
           </svg>`;
       case "anamorphic":
@@ -50,7 +143,7 @@ window.HexPreview = (() => {
       case "ransom":
         return `<div class="vp-fx-ransom"><span>H</span><span>E</span><span>X</span><span>!</span></div>`;
       case "yolo":
-        return `<div class="vp-fx-yolo"><div class="vp-fx-yolo-tag">${label || "PERSON 0.97"}</div></div>`;
+        return `<div class="vp-fx-yolo"><div class="vp-fx-yolo-tag">${label || "SUBJECT 0.98"}</div></div>`;
       case "planar-decal":
         return `<div class="vp-fx-planar">${label || "WALL LOCK"}</div>`;
       case "world-3d-title":
@@ -60,15 +153,17 @@ window.HexPreview = (() => {
       case "depth-fog":
         return `<div class="vp-fx-depth-fog"></div>`;
       case "clone-split":
-        return `<img class="vp-fx-clone" src="${SUBJECT_CUTOUT}" alt="" />`;
+        return sub ? `<img class="vp-fx-clone" src="${sub}" style="object-position:${pos};" alt="" />` : "";
       case "cleanup":
         return `<div class="vp-fx-cleanup-patch"></div>`;
       case "halo":
-        return `<img class="vp-subject-cutout vp-fx-halo" src="${SUBJECT_CUTOUT}" alt="" />`;
+        return sub ? `<img class="vp-subject-cutout vp-fx-halo" src="${sub}" style="object-position:${pos};" alt="" />` : "";
       case "lightwrap":
-        return `<img class="vp-subject-cutout vp-fx-lightwrap" src="${SUBJECT_CUTOUT}" alt="" />`;
+        return sub ? `<img class="vp-subject-cutout vp-fx-lightwrap" src="${sub}" style="object-position:${pos};" alt="" />` : "";
       case "shutter-ghost":
-        return `<img class="vp-fx-ghost" src="${SUBJECT_CUTOUT}" alt="" /><img class="vp-fx-ghost g2" src="${SUBJECT_CUTOUT}" alt="" />`;
+        return sub
+          ? `<img class="vp-fx-ghost" src="${sub}" style="object-position:${pos};" alt="" /><img class="vp-fx-ghost g2" src="${sub}" style="object-position:${pos};" alt="" />`
+          : "";
       case "whimsy":
         return `<div class="vp-fx-whimsy"></div>`;
       case "shrink-wrap":
@@ -82,23 +177,50 @@ window.HexPreview = (() => {
       case "dodge-burn":
         return `<div class="vp-fx-dodgeburn"></div>`;
       case "freq-sep":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="126" cy="64" r="22" fill="none" stroke="#44e8a6" stroke-dasharray="3 2" stroke-width="1.2"/><text x="102" y="96" fill="#44e8a6" font-family="monospace" font-size="7.5">PORES KEPT</text></svg>`;
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="114" cy="54" r="22" fill="none" stroke="#44e8a6" stroke-dasharray="3 2" stroke-width="1.2"/><text x="90" y="88" fill="#44e8a6" font-family="monospace" font-size="7.5">DETAIL KEPT</text></svg>`;
       case "stacked-hero":
         return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="14" y="18" width="46" height="96" rx="2" fill="rgba(149,72,255,0.22)" stroke="#f3c45f"/><rect x="144" y="28" width="42" height="86" rx="2" fill="rgba(207,35,69,0.25)" stroke="#cf2345"/><rect x="66" y="10" width="72" height="122" rx="2" fill="none" stroke="#f7d27a" stroke-width="1.6"/></svg>`;
       case "rembrandt":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><polygon points="18,16 128,58 98,118" fill="rgba(243,196,95,0.2)"/><circle cx="20" cy="20" r="6" fill="#f7d27a"/><text x="30" y="23" fill="#fff6e6" font-family="monospace" font-size="7.5">45° FAR KEY</text></svg>`;
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><polygon points="18,16 116,52 92,116" fill="rgba(243,196,95,0.2)"/><circle cx="20" cy="20" r="6" fill="#f7d27a"/><text x="30" y="23" fill="#fff6e6" font-family="monospace" font-size="7.5">45° FAR KEY</text></svg>`;
       case "practical":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="22" cy="24" r="16" fill="rgba(255,168,68,0.28)"/><line x1="34" y1="32" x2="115" y2="68" stroke="#ffd58c" stroke-dasharray="3 3" stroke-width="1.4"/></svg>`;
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="28" cy="22" r="16" fill="rgba(255,168,68,0.28)"/><line x1="40" y1="30" x2="112" y2="64" stroke="#ffd58c" stroke-dasharray="3 3" stroke-width="1.4"/></svg>`;
       case "flash":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="122" cy="68" r="46" fill="rgba(255,255,255,0.16)"/><path d="M118 14 L128 14 L122 28 L130 28 L116 46 L120 31 L113 31 Z" fill="#fff6e6"/></svg>`;
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="116" cy="60" r="46" fill="rgba(255,255,255,0.16)"/><path d="M114 12 L124 12 L118 26 L126 26 L112 44 L116 29 L109 29 Z" fill="#fff6e6"/></svg>`;
       case "lens-compress":
         return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="52" y="14" width="118" height="122" fill="none" stroke="#f7d27a" stroke-dasharray="4 3" stroke-width="1.3"/><text x="58" y="26" fill="#f7d27a" font-family="monospace" font-size="8">60MM+ TIGHT</text></svg>`;
       case "ohkubo-cel":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect width="200" height="150" fill="#0d0a16" fill-opacity="0.72"/><circle cx="100" cy="74" r="38" fill="#f4ece0" stroke="#06040b" stroke-width="3.5"/><path d="M100 36 A 38 38 0 0 1 100 112 C 122 92, 122 56, 100 36 Z" fill="#2c1c45"/></svg>`;
+        return `<div class="vp-fx-3d-tag" style="border-color:#f7d27a;color:#f7d27a;">2-TONE CEL · INK</div>`;
       case "pen-ink":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><pattern id="vpH3" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="6" stroke="#cf2345" stroke-width="1.3"/></pattern></defs><rect width="200" height="150" fill="#0d0a16" fill-opacity="0.72"/><circle cx="100" cy="74" r="38" fill="#f4ece0" stroke="#06040b" stroke-width="3"/><path d="M100 36 A 38 38 0 0 1 100 112 C 120 92, 120 56, 100 36 Z" fill="url(#vpH3)"/></svg>`;
+        return `<div class="vp-fx-hatch"></div><div class="vp-fx-3d-tag" style="border-color:#cf2345;color:#ff9ab5;">PEN &amp; INK HATCH</div>`;
       case "inverted-hull":
-        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect width="200" height="150" fill="#0d0a16" fill-opacity="0.72"/><polygon points="100,26 142,114 58,114" fill="#181024" stroke="#f4ece0" stroke-width="7"/><polygon points="100,26 142,114 58,114" fill="#57dcff" fill-opacity="0.32" stroke="#06040b" stroke-width="2.5"/></svg>`;
+        return `<div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">OUTLINE HULL · CLEAN</div>`;
+      case "krokodove":
+        return `
+          <svg class="vp-svg-overlay" viewBox="0 0 200 150">
+            <g stroke="#57dcff" fill="none" opacity="0.88">
+              <circle cx="100" cy="74" r="46" stroke-dasharray="6 4" stroke-width="1.4"/>
+              <circle cx="100" cy="74" r="30" stroke="#f7d27a" stroke-width="1.2"/>
+              <polygon points="100,22 146,102 54,102" stroke="#cf2345" stroke-width="1.2"/>
+            </g>
+            <text x="10" y="140" fill="#57dcff" font-family="monospace" font-size="7.5">R21.2 KROKODOVE</text>
+          </svg>`;
+      case "gen6-colorslice":
+        return `<div class="vp-fx-colorslice"><span>R21.2 GEN 6 SLICE</span></div>`;
+      case "usd-hydra":
+        return `
+          <svg class="vp-svg-overlay" viewBox="0 0 200 150">
+            <g stroke="rgba(149,72,255,0.62)" stroke-width="0.9">
+              <line x1="12" y1="126" x2="188" y2="126"/>
+              <line x1="28" y1="112" x2="172" y2="112"/>
+              <line x1="48" y1="100" x2="152" y2="100"/>
+              <line x1="100" y1="100" x2="100" y2="146"/>
+              <line x1="72" y1="100" x2="36" y2="146"/>
+              <line x1="128" y1="100" x2="164" y2="146"/>
+            </g>
+            <text x="10" y="140" fill="#d8b8ff" font-family="monospace" font-size="7.5">USD 25.11 · HYDRA 2</text>
+          </svg>`;
+      case "ultranr":
+        return `<div class="vp-fx-ultranr"><span>ULTRANR · ZERO NOISE</span></div>`;
       case "paper-rip":
         return `<div class="vp-paper-tear"></div>`;
       case "object-wipe":
@@ -160,81 +282,87 @@ window.HexPreview = (() => {
     }
   }
 
+  /* Builds true sequential nested signal-chain layers (Node 1 -> Node 2 -> Node 3)
+   * so putting SILVER-GELATIN before REMJET HALATION keeps halation glowing red on B&W,
+   * whereas REMJET HALATION before SILVER-GELATIN turns the halation monochrome white-silver!
+   */
+  function buildSequentialChain(list, plate) {
+    let html = `<img class="vp-plate-img" src="${plate.base}" style="object-position:${plate.pos};" alt="" loading="lazy" />`;
+
+    for (const sp of list) {
+      const spec = sp.previewSpec || { mode: "wipe", overlay: sp.previewType };
+      const filterCSS = spec.afterFilter ? `filter:${spec.afterFilter};` : "";
+      const tintHTML = spec.tint ? `<div class="vp-tint" style="background:${spec.tint};"></div>` : "";
+      const overlayHTML = spec.overlay ? buildOverlay(spec.overlay, spec.label, plate) : "";
+      const subjectHTML = spec.useSubjectCutout && plate.subject
+        ? `<img class="vp-subject-cutout" src="${plate.subject}" style="object-position:${plate.pos};" alt="" loading="lazy" />`
+        : "";
+
+      html = `
+        <div class="vp-node-stage" style="${filterCSS}">
+          ${html}
+        </div>
+        ${tintHTML}
+        ${overlayHTML}
+        ${subjectHTML}
+      `;
+    }
+    return html;
+  }
+
   function renderStage(spells, options = {}) {
     const list = (Array.isArray(spells) ? spells : [spells]).filter(Boolean);
     const interactive = Boolean(options.interactive);
     const splitPct = typeof options.split === "number" ? options.split : 50;
+    const plate = choosePlate(list);
 
     if (!list.length) {
       return `
         <div class="vp-stage">
-          <img class="vp-plate-img" src="${BASE_PLATE}" alt="" loading="lazy" />
+          <img class="vp-plate-img" src="${PLATES.hero.base}" style="object-position:${PLATES.hero.pos};" alt="" loading="lazy" />
         </div>
       `;
     }
 
-    // Aggregate data-driven previewSpecs across 1..3 fused cards!
     const beforeFilters = [];
-    const afterFilters = [];
-    const tints = [];
-    const overlays = [];
     const motionClasses = [];
     let isWipe = false;
-    let needsSubject = false;
     let hasDefringeBefore = false;
 
     for (const sp of list) {
       const spec = sp.previewSpec || { mode: "wipe", overlay: sp.previewType };
       if (spec.mode === "wipe") isWipe = true;
       if (spec.beforeFilter) beforeFilters.push(spec.beforeFilter);
-      if (spec.afterFilter) afterFilters.push(spec.afterFilter);
-      if (spec.tint) tints.push(spec.tint);
-      if (spec.useSubjectCutout) needsSubject = true;
       if (spec.overlay === "defringe") hasDefringeBefore = true;
       if (spec.overlay === "whip") motionClasses.push("fx-whip");
       if (spec.overlay === "zoom-punch") motionClasses.push("fx-zoompunch");
       if (spec.overlay === "luma-burn") motionClasses.push("fx-lumaburn");
       if (spec.overlay === "parallax") motionClasses.push("fx-parallax");
       if (spec.overlay === "dabo-freeze") motionClasses.push("fx-dabo");
-      if (spec.overlay) {
-        overlays.push(buildOverlay(spec.overlay, spec.label, spec.useSubjectCutout));
-      }
     }
 
     const beforeFilterCSS = beforeFilters.length ? `filter:${beforeFilters.join(" ")};` : "";
-    const afterFilterCSS = afterFilters.length ? `filter:${afterFilters.join(" ")};` : "";
-    const tintHTML = tints.map((t) => `<div class="vp-tint" style="background:${t};"></div>`).join("");
-    const subjectHTML = needsSubject ? `<img class="vp-subject-cutout" src="${SUBJECT_CUTOUT}" alt="" loading="lazy" />` : "";
+    const afterChainHTML = buildSequentialChain(list, plate);
 
-    // Pure Motion Demo (transitions, pacing, audio, 3D)
-    if (!isWipe || list.length === 1 && (list[0].previewSpec?.mode === "motion")) {
+    if (!isWipe || (list.length === 1 && list[0].previewSpec?.mode === "motion")) {
       return `
         <div class="vp-stage mode-motion ${motionClasses.join(" ")}">
-          <img class="vp-plate-img" src="${BASE_PLATE}" style="${afterFilterCSS}" alt="" loading="lazy" />
-          ${tintHTML}
-          ${overlays.join("")}
-          ${subjectHTML}
+          ${afterChainHTML}
           <span class="vp-corner-tag fx">LIVE FX</span>
         </div>
       `;
     }
 
-    // Crystal-Clear RAW | FX Before/After Split-Wipe (with optional interactive drag slider!)
     const modeClass = interactive ? "mode-wipe manual-split" : "mode-wipe auto-sweep";
     return `
       <div class="vp-stage ${modeClass} ${motionClasses.join(" ")}" style="--split:${splitPct}%;">
-        <!-- BEFORE / RAW PANE -->
         <div class="vp-pane vp-before-pane">
-          <img class="vp-plate-img" src="${BASE_PLATE}" style="${beforeFilterCSS}" alt="" loading="lazy" />
-          ${hasDefringeBefore ? `<img class="vp-subject-cutout vp-fx-defringe-before" src="${SUBJECT_CUTOUT}" alt="" />` : ""}
+          <img class="vp-plate-img" src="${plate.base}" style="object-position:${plate.pos};${beforeFilterCSS}" alt="" loading="lazy" />
+          ${hasDefringeBefore && plate.subject ? `<img class="vp-subject-cutout vp-fx-defringe-before" src="${plate.subject}" style="object-position:${plate.pos};" alt="" />` : ""}
         </div>
 
-        <!-- AFTER / FX PANE -->
         <div class="vp-pane vp-after-pane">
-          <img class="vp-plate-img" src="${BASE_PLATE}" style="${afterFilterCSS}" alt="" loading="lazy" />
-          ${tintHTML}
-          ${overlays.join("")}
-          ${subjectHTML}
+          ${afterChainHTML}
         </div>
 
         <span class="vp-corner-tag raw">RAW</span>

@@ -604,10 +604,26 @@
   transition: all 0.18s ease;
 }
 
-.fusion-slot.drag-over {
-  border-color: var(--gold-bright);
-  background: rgba(149, 72, 255, 0.22);
-  transform: scale(1.03);
+.fusion-slot.drag-over,
+.fusion-slot.drop-hover {
+  border-style: solid;
+  border-color: var(--emerald);
+  background: rgba(68, 232, 166, 0.22);
+  box-shadow: 0 0 22px rgba(68, 232, 166, 0.55);
+  transform: scale(1.04);
+}
+
+.mini-slot-pill.drop-hover {
+  border-style: solid;
+  border-color: var(--emerald);
+  background: rgba(68, 232, 166, 0.32);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+#btn-open-cast.drop-hover {
+  transform: scale(1.16) translateY(-4px);
+  filter: drop-shadow(0 0 24px rgba(68, 232, 166, 0.9));
 }
 
 .fusion-slot.filled {
@@ -617,7 +633,89 @@
   justify-content: space-between;
   align-items: stretch;
   text-align: left;
+  cursor: grab;
+  touch-action: none;
   box-shadow: var(--bevel-top), 0 6px 18px rgba(0, 0, 0, 0.75), 0 0 18px rgba(217, 167, 74, 0.22);
+}
+
+/* Signal-Chain Flow Arrows Between Pedestals */
+.signal-chain-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.09em;
+  color: var(--gold-bright);
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(243, 196, 95, 0.08);
+  border: 1px solid rgba(243, 196, 95, 0.28);
+}
+
+.swap-hint-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(87, 220, 255, 0.12);
+  border: 1px solid rgba(87, 220, 255, 0.45);
+  color: #9cebff;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.swap-hint-pill:hover {
+  background: rgba(87, 220, 255, 0.24);
+  border-color: #9cebff;
+}
+
+/* Universal Touch / Apple Pencil / Mouse Floating Drag Ghost */
+body.hex-dragging {
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grabbing !important;
+}
+
+.hex-drag-ghost {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 168px;
+  z-index: 9999;
+  pointer-events: none;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: linear-gradient(160deg, rgba(38, 20, 56, 0.96), rgba(11, 7, 18, 0.98));
+  border: 2px solid var(--gold-bright);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.92), 0 0 26px rgba(243, 196, 95, 0.45);
+  will-change: transform;
+}
+.hex-drag-ghost .ghost-code {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  letter-spacing: 0.1em;
+}
+.hex-drag-ghost .ghost-name {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #fff6e6;
+  margin-top: 2px;
+  line-height: 1.15;
+}
+.hex-drag-ghost .ghost-hint {
+  font-family: var(--font-mono);
+  font-size: 0.52rem;
+  color: #88f7ca;
+  margin-top: 5px;
+  letter-spacing: 0.06em;
 }
 
 .fusion-slot.slam-in {

@@ -13,6 +13,10 @@ const HexApp = (() => {
   let fusionSlots = [null, null, null];
   let currentFusionResult = null;
   let activeDrawerIntensity = "standard";
+  let cardObserver = null;
+  let scrollResumeTimer = null;
+
+  const PEDESTAL_TITLES = ["1 · BASE", "2 · MUTATE", "3 · FINISH"];
 
   const FRAME_BY_RARITY = {
     common: "./art/frame-common.webp",
@@ -83,10 +87,32 @@ const HexApp = (() => {
     document.documentElement.style.setProperty("--header-offset", `${tbh + mh}px`);
   }
 
+  function initScrollAndViewportPerf() {
+    // 60fps Zero-Lag Scroll Freezer: immediately pause all animations while scrolling
+    window.addEventListener("scroll", () => {
+      if (!document.body.classList.contains("is-scrolling")) {
+        document.body.classList.add("is-scrolling");
+      }
+      clearTimeout(scrollResumeTimer);
+      scrollResumeTimer = setTimeout(() => {
+        document.body.classList.remove("is-scrolling");
+      }, 160);
+    }, { passive: true });
+
+    if ("IntersectionObserver" in window) {
+      cardObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          entry.target.dataset.inview = entry.isIntersecting ? "1" : "0";
+        }
+      }, { rootMargin: "120px 0px" });
+    }
+  }
+
   /* === DATA INIT === */
   async function init() {
     syncFixedOffsets();
     window.addEventListener("resize", syncFixedOffsets);
+    initScrollAndViewportPerf();
     try {
       const [sRes, rRes] = await Promise.all([
         fetch("./data/spells.json"),
@@ -199,6 +225,11 @@ const HexApp = (() => {
     });
 
     // Fusion Altar Controls
+    const swapBtn = $("btn-fusion-swap");
+    if (swapBtn) {
+      swapBtn.addEventListener("click", () => swapFusionPedestals(0, 1));
+    }
+
     $("btn-fusion-clear").addEventListener("click", () => {
       HexSFX.remove();
       fusionSlots = [null, null, null];
@@ -211,6 +242,31 @@ const HexApp = (() => {
       const collapsed = sec.classList.toggle("collapsed");
       $("btn-fusion-toggle").textContent = collapsed ? "SHOW ALTAR" : "HIDE";
     });
+
+    // Universal Pointer Drag-and-Drop Engine (iPad Touch / Apple Pencil / Desktop Mouse)
+    if (window.HexDrag) {
+      HexDrag.init({
+        onDropSlot: (payload, targetIdx) => {
+          if (!payload || !payload.id) return;
+          if (payload.fromSlot != null) {
+            swapFusionPedestals(payload.fromSlot, targetIdx);
+          } else {
+            placeInFusionSlot(payload.id, targetIdx);
+            showToast(`Slotted ${payload.name} on ${PEDESTAL_TITLES[targetIdx]}`);
+          }
+        },
+        onDropCast: (payload) => {
+          if (!payload || !payload.id || !window.HexCast) return;
+          const sp = spellMap.get(payload.id);
+          if (!sp) return;
+          HexCast.addSpellToTray(sp, "standard");
+          HexSFX.cast();
+          renderCastTray();
+          renderGrid();
+          showToast(`Charged Cast Orb with ${sp.name}`);
+        }
+      });
+    }
 
     document.querySelectorAll(".fusion-slot").forEach((slotEl) => {
       slotEl.addEventListener("dragover", (e) => {
@@ -360,8 +416,7 @@ const HexApp = (() => {
         <div class="spell-card-wrap">
           <article class="spell-card ${inFusion ? "in-fusion" : ""} ${isBanned ? "banned" : ""}"
                    data-id="${sp.id}"
-                   data-rarity="${sp.rarity}"
-                   draggable="true">
+                   data-rarity="${sp.rarity}">
             <div class="card-visual-shell">
               <div class="card-art-window">
                 ${HexPreview.renderStage([sp])}
@@ -397,11 +452,9 @@ const HexApp = (() => {
             </div>
 
             <div class="card-actions">
-              <button class="card-btn ${inFusion ? "fuse-active" : ""}" data-action="fuse" data-id="${sp.id}" type="button">
-                ${inFusion ? "SLOTTED ✓" : "+ FUSE"}
-              </button>
-              <button class="card-btn ${inCast ? "cast-active" : ""}" data-action="cast" data-id="${sp.id}" type="button">
-                ${inCast ? "IN TRAY ✓" : "+ CAST"}
+              <span class="card-drag-cue" aria-hidden="true">⋮⋮ DRAG TO ALTAR / ORB</span>
+              <button class="card-quick-slot ${inFusion ? "fuse-active" : ""}" data-action="fuse" data-id="${sp.id}" type="button">
+                ${inFusion ? "SLOTTED ✓" : "+ SLOT"}
               </button>
             </div>
           </article>
@@ -409,20 +462,41 @@ const HexApp = (() => {
       `;
     }).join("");
 
-    // Bind 3D tilt + actions
+    // Observe visible cards so off-screen previews pause automatically
+    if (cardObserver) {
+      cardObserver.disconnect();
+      grid.querySelectorAll(".spell-card-wrap").forEach((wrap) => {
+        wrap.dataset.inview = "0";
+        cardObserver.observe(wrap);
+      });
+    } else {
+      grid.querySelectorAll(".spell-card-wrap").forEach((wrap) => {
+        wrap.dataset.inview = "1";
+      });
+    }
+
+    // Bind 3D tilt, universal pointer drag-drop, + actions
     grid.querySelectorAll(".spell-card").forEach((card) => {
       const id = card.dataset.id;
+      const sp = spellMap.get(id);
+
+      if (window.HexDrag && sp) {
+        card.addEventListener("pointerdown", (e) => {
+          HexDrag.startCandidate(e, { id: sp.id, code: sp.code, name: sp.name });
+        });
+      }
 
       card.addEventListener("pointermove", (e) => {
+        if (document.body.classList.contains("is-scrolling") || document.body.classList.contains("hex-dragging")) return;
         const rect = card.getBoundingClientRect();
         const nx = (e.clientX - rect.left) / rect.width;
         const ny = (e.clientY - rect.top) / rect.height;
         card.style.setProperty("--mx", `${(nx * 100).toFixed(1)}%`);
         card.style.setProperty("--my", `${(ny * 100).toFixed(1)}%`);
-        card.style.setProperty("--rx", `${((0.5 - ny) * 8).toFixed(2)}deg`);
-        card.style.setProperty("--ry", `${((nx - 0.5) * 10).toFixed(2)}deg`);
-        card.style.setProperty("--px", `${((nx - 0.5) * 9).toFixed(1)}px`);
-        card.style.setProperty("--py", `${((ny - 0.5) * 7).toFixed(1)}px`);
+        card.style.setProperty("--rx", `${((0.5 - ny) * 7).toFixed(2)}deg`);
+        card.style.setProperty("--ry", `${((nx - 0.5) * 9).toFixed(2)}deg`);
+        card.style.setProperty("--px", `${((nx - 0.5) * 8).toFixed(1)}px`);
+        card.style.setProperty("--py", `${((ny - 0.5) * 6).toFixed(1)}px`);
       });
 
       card.addEventListener("pointerleave", () => {
@@ -438,6 +512,7 @@ const HexApp = (() => {
       });
 
       card.addEventListener("click", (e) => {
+        if (window.__hexJustDraggedAt && Date.now() - window.__hexJustDraggedAt < 260) return;
         const actionBtn = e.target.closest("[data-action]");
         if (actionBtn) {
           e.stopPropagation();
@@ -449,14 +524,6 @@ const HexApp = (() => {
             renderGrid();
           } else if (act === "fuse") {
             toggleInFusion(id);
-          } else if (act === "cast") {
-            if (window.HexCast) {
-              const added = HexCast.toggleSpellInTray(spellMap.get(id));
-              added ? HexSFX.slot() : HexSFX.remove();
-              showToast(added ? `Added ${spellMap.get(id).name} to Cast Orb` : `Removed from Cast Orb`);
-              renderCastTray();
-              renderGrid();
-            }
           }
           return;
         }
@@ -471,12 +538,12 @@ const HexApp = (() => {
     const strip = $("ritual-quick-strip");
     if (!strip) return;
     const picks = [
+      "rit-ord-blood-noir",
+      "rit-ord-found-broadcast",
+      "rit-ord-resolve21-cinema",
       "rit-midnight-memory",
       "rit-clean-club-portrait",
-      "rit-808-cyber-drop",
-      "rit-stage-led-rescue",
-      "rit-graffiti-wall",
-      "rit-mimic-vanish"
+      "rit-graffiti-wall"
     ].map((id) => rituals.find((r) => r.id === id)).filter(Boolean);
 
     strip.innerHTML = `<span class="fusion-hint" style="margin-right:4px;white-space:nowrap;">TRY COMBO:</span>` +
@@ -527,8 +594,36 @@ const HexApp = (() => {
   function placeInFusionSlot(spellId, slotIndex) {
     fusionSlots = fusionSlots.map((id) => (id === spellId ? null : id));
     fusionSlots[slotIndex] = spellId;
+    $("fusion-section").classList.remove("collapsed");
+    $("btn-fusion-toggle").textContent = "HIDE";
     renderFusionMat(true);
     renderGrid();
+  }
+
+  function swapFusionPedestals(idxA, idxB) {
+    if (idxA === idxB || idxA < 0 || idxB < 0 || idxA > 2 || idxB > 2) return;
+    if (!fusionSlots[idxA] && !fusionSlots[idxB]) {
+      showToast("Slot at least 2 cards first, then swap their order!");
+      return;
+    }
+    const tmp = fusionSlots[idxA];
+    fusionSlots[idxA] = fusionSlots[idxB];
+    fusionSlots[idxB] = tmp;
+    HexSFX.slot();
+    renderFusionMat(true);
+    renderGrid();
+  }
+
+  async function syncAltarToWarRoom() {
+    if (!window.HexCast) return;
+    HexSFX.cast();
+    const res = await HexCast.syncPocketAltar(currentFusionResult, fusionSlots);
+    updateWarRoomHUD();
+    if (res.ok) {
+      showToast(`Synced ${res.count} Rituals/Favs to WarRoom OS Pocket Altar!`);
+    } else {
+      showToast(`WarRoom OS offline (${res.error}). Open WarRoom OS on Mac to sync Pocket Altar.`);
+    }
   }
 
   function renderFusionMat(triggerFX) {
@@ -539,10 +634,11 @@ const HexApp = (() => {
       el.classList.remove("slam-in");
       if (!sp) {
         el.classList.remove("filled");
+        el.onpointerdown = null;
         el.innerHTML = `
-          <span class="slot-empty-num">PEDESTAL ${idx === 0 ? "I" : idx === 1 ? "II" : "III"}</span>
+          <span class="slot-empty-num">${PEDESTAL_TITLES[idx]}</span>
           <span class="slot-empty-plus">+</span>
-          <span class="slot-empty-num">${idx === 2 ? "OPTIONAL" : "TAP +FUSE"}</span>
+          <span class="slot-empty-num">${idx === 2 ? "OPTIONAL" : "DROP CARD"}</span>
         `;
       } else {
         el.classList.add("filled");
@@ -552,12 +648,17 @@ const HexApp = (() => {
         }
         el.innerHTML = `
           <div class="slot-filled-top">
-            <span class="slot-code">${escapeHTML(sp.code)}</span>
+            <span class="slot-code">${PEDESTAL_TITLES[idx]}</span>
             <button class="slot-remove" data-remove-slot="${idx}" type="button" aria-label="Remove card">&times;</button>
           </div>
           <div class="slot-name">${escapeHTML(sp.name)}</div>
-          <div class="slot-term">${escapeHTML(sp.proTerm)}</div>
+          <div class="slot-term">⋮⋮ Drag to reorder</div>
         `;
+        if (window.HexDrag) {
+          el.onpointerdown = (e) => {
+            HexDrag.startCandidate(e, { id: sp.id, code: sp.code, name: sp.name, fromSlot: idx });
+          };
+        }
       }
     });
 
@@ -578,8 +679,8 @@ const HexApp = (() => {
       const labels = [0, 1, 2].map((i) => {
         const sp = fusionSlots[i] ? spellMap.get(fusionSlots[i]) : null;
         return sp
-          ? `<span class="mini-slot-pill filled">${escapeHTML(sp.name)}</span>`
-          : `<span class="mini-slot-pill">${i === 0 ? "I · EMPTY" : i === 1 ? "II · EMPTY" : "III · OPT"}</span>`;
+          ? `<span class="mini-slot-pill filled" data-slot="${i}">${i + 1}. ${escapeHTML(sp.name)}</span>`
+          : `<span class="mini-slot-pill" data-slot="${i}">${PEDESTAL_TITLES[i]}</span>`;
       });
       miniSlots.innerHTML = labels.join("");
     }
@@ -598,8 +699,8 @@ const HexApp = (() => {
       previewEl.innerHTML = HexPreview.renderStage([]);
       metaEl.innerHTML = `
         <div class="outcome-badge-row"><span class="outcome-badge">ALTAR IDLE</span></div>
-        <h3 class="outcome-title">SLAM 2 OR 3 CARDS TO FUSE</h3>
-        <p class="outcome-vibe">Combine any Photo Fix, Text FX, Fusion VFX, Story Cut, Transition, Grade, Audio, Lighting, or 3D spell. Watch the live RAW | FX wipe stack together and unlock 25 Secret Mythic Rituals.</p>
+        <h3 class="outcome-title">DRAG 2 OR 3 CARDS ONTO PEDESTALS</h3>
+        <p class="outcome-vibe">Order changes the spell! Drop Node 1 (BASE) -> Node 2 (MUTATE) -> Node 3 (FINISH), drag pedestals to swap, and unlock ${rituals.length} Secret Mythic Rituals.</p>
       `;
       return;
     }
@@ -668,8 +769,12 @@ const HexApp = (() => {
     }
 
     const badgeHTML = result.isSecretRitual
-      ? `<span class="outcome-badge mythic">✦ SECRET RITUAL // ${escapeHTML(result.code)}</span>`
-      : `<span class="outcome-badge custom">FUSED OUTCOME // ${activeSpells.length} CARDS</span>`;
+      ? `<span class="outcome-badge mythic">✦ ${result.isOrderedRitual ? "ORDER-LOCKED RITUAL" : "SECRET RITUAL"} // ${escapeHTML(result.code)}</span>`
+      : `<span class="outcome-badge custom">SIGNAL CHAIN // ${activeSpells.length} NODES</span>`;
+
+    const swapHintHTML = result.swapHint
+      ? `<button id="btn-swap-hint" class="swap-hint-pill" type="button">⇄ SWAP I ↔ II TO UNLOCK: ${escapeHTML(result.swapHint)}</button>`
+      : "";
 
     const warningsHTML = `
       <div class="outcome-warnings">
@@ -684,16 +789,24 @@ const HexApp = (() => {
         <span class="outcome-badge">WEIGHT ${costGems(result.totalWeight)}</span>
       </div>
       <h3 class="outcome-title">${escapeHTML(result.name)}</h3>
+      <div class="card-pro-term" style="font-size:0.64rem;">CHAIN: ${escapeHTML(result.signalChain || "")}</div>
+      ${swapHintHTML}
       <p class="outcome-vibe">${escapeHTML(result.vibe)}</p>
       ${warningsHTML}
       <ol class="outcome-steps">
         ${result.executionPlan.map((step) => `<li>${escapeHTML(step)}</li>`).join("")}
       </ol>
       <div class="outcome-actions">
-        <button id="btn-cast-fusion" class="btn-rpg primary" type="button">+ ADD FUSION TO CAST</button>
+        <button id="btn-cast-fusion" class="btn-rpg primary" type="button">+ ADD TO CAST</button>
         <button id="btn-save-fusion-deck" class="btn-rpg mythic" type="button">SAVE DECK</button>
+        <button id="btn-sync-pocket" class="btn-rpg" type="button">✦ SYNC POCKET ALTAR</button>
       </div>
     `;
+
+    const swapHintBtn = $("btn-swap-hint");
+    if (swapHintBtn) {
+      swapHintBtn.addEventListener("click", () => swapFusionPedestals(0, 1));
+    }
 
     $("btn-cast-fusion").addEventListener("click", () => {
       if (!window.HexCast || !currentFusionResult) return;
@@ -711,6 +824,8 @@ const HexApp = (() => {
       updateCompendiumHUD();
       showToast(`Saved "${deckName}" to Saved Decks`);
     });
+
+    $("btn-sync-pocket").addEventListener("click", syncAltarToWarRoom);
   }
 
   /* === DUAL-LAYER SPELL PAGE DRAWER (WITH INTERACTIVE DRAGGABLE RAW <-> FX SLIDER!) === */
@@ -884,7 +999,7 @@ const HexApp = (() => {
     const chips = $("tray-chips");
 
     if (!items.length) {
-      chips.innerHTML = `<span class="tray-empty-msg">Tap +CAST on cards or fuse a ritual to charge the Cast Orb</span>`;
+      chips.innerHTML = `<span class="tray-empty-msg">Drag any card onto the Cast Orb or fuse a ritual on the Altar</span>`;
       return;
     }
 
@@ -1183,6 +1298,7 @@ const HexApp = (() => {
         </p>
         <div class="outcome-actions" style="margin-top:10px;">
           <button id="btn-wr-save" class="btn-rpg primary" type="button">SAVE &amp; TEST CONNECTION</button>
+          <button id="btn-wr-sync-pocket" class="btn-rpg mythic" type="button">✦ SYNC POCKET ALTAR NOW</button>
           <span class="outcome-badge ${online ? "mythic" : ""}" id="wr-test-status">${online ? "CONNECTED" : "OFFLINE / STANDALONE"}</span>
         </div>
       </div>
@@ -1198,6 +1314,13 @@ const HexApp = (() => {
       $("wr-test-status").textContent = ok ? "CONNECTED LIVE" : "UNREACHABLE (STANDALONE MODE)";
       showToast(ok ? "Connected to WarRoom OS!" : "WarRoom OS offline. Standalone Cast Block ready.");
     });
+    const wrSyncBtn = $("btn-wr-sync-pocket");
+    if (wrSyncBtn) {
+      wrSyncBtn.addEventListener("click", async () => {
+        HexCast.setWarRoomURL($("wr-url-input").value.trim());
+        await syncAltarToWarRoom();
+      });
+    }
   }
 
   function openModal() {

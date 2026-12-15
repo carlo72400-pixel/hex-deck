@@ -35,7 +35,7 @@
       <div class="topbar-controls">
         <button id="btn-compendium" class="hud-pill" type="button" title="Discovered Secret Rituals">
           <span class="status-dot mythic"></span>
-          <span id="compendium-count">RITUALS 0/25</span>
+          <span id="compendium-count">RITUALS 0/33</span>
         </button>
         <button id="btn-decks" class="hud-pill" type="button" title="Saved Decks and Favs">
           DECKS (<span id="deck-count">0</span>)
@@ -54,9 +54,9 @@
   <!-- MOBILE STICKY MINI-ALTAR (stays pinned on S25 Ultra while scrolling the binder!) -->
   <div id="mobile-sticky-altar" class="mobile-sticky-altar" aria-label="Sticky Mini Fusion Altar">
     <div id="mini-altar-slots" class="mini-altar-slots">
-      <span class="mini-slot-pill">I · EMPTY</span>
-      <span class="mini-slot-pill">II · EMPTY</span>
-      <span class="mini-slot-pill">III · OPT</span>
+      <span class="mini-slot-pill" data-slot="0">1 · BASE</span>
+      <span class="mini-slot-pill" data-slot="1">2 · MUTATE</span>
+      <span class="mini-slot-pill" data-slot="2">3 · FINISH</span>
     </div>
     <button id="btn-jump-altar" class="mini-altar-btn" type="button">ALTAR ↑</button>
   </div>
@@ -75,9 +75,10 @@
           <div class="fusion-header">
             <div class="fusion-title-group">
               <h2 class="fusion-heading">FUSION ALTAR</h2>
-              <span class="fusion-hint">Stays pinned as you browse the binder</span>
+              <span class="fusion-hint">Drag cards onto pedestals · Order changes the effect</span>
             </div>
             <div class="fusion-header-actions">
+              <button id="btn-fusion-swap" class="hud-pill" type="button" title="Swap Pedestal 1 and 2 to invert signal chain">⇄ SWAP</button>
               <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
               <button id="btn-fusion-toggle" class="hud-pill" type="button">HIDE</button>
             </div>
@@ -85,21 +86,28 @@
 
           <div class="fusion-body">
             <div>
+              <div class="signal-chain-bar" aria-label="Signal Chain Order">
+                <span>1 · BASE</span>
+                <span>→</span>
+                <span>2 · MUTATE</span>
+                <span>→</span>
+                <span>3 · FINISH</span>
+              </div>
               <div id="fusion-slots" class="fusion-slots-row">
                 <div class="fusion-slot" data-slot="0">
-                  <span class="slot-empty-num">SLOT I</span>
+                  <span class="slot-empty-num">1 · BASE</span>
                   <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">+FUSE</span>
+                  <span class="slot-empty-num">DROP CARD</span>
                 </div>
                 <div class="fusion-slot" data-slot="1">
-                  <span class="slot-empty-num">SLOT II</span>
+                  <span class="slot-empty-num">2 · MUTATE</span>
                   <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">+FUSE</span>
+                  <span class="slot-empty-num">DROP CARD</span>
                 </div>
                 <div class="fusion-slot" data-slot="2">
-                  <span class="slot-empty-num">SLOT III</span>
+                  <span class="slot-empty-num">3 · FINISH</span>
                   <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">OPT</span>
+                  <span class="slot-empty-num">OPTIONAL</span>
                 </div>
               </div>
 
@@ -212,7 +220,7 @@
       <div class="tray-summary">
         <div id="tray-count" class="tray-count-badge">0</div>
         <div id="tray-chips" class="tray-chips">
-          <span class="tray-empty-msg">Tap +CAST on cards or fuse a ritual to charge the Cast Orb</span>
+          <span class="tray-empty-msg">Drag any card onto the Cast Orb or fuse a ritual on the Altar</span>
         </div>
       </div>
       <div class="tray-actions">
@@ -234,6 +242,7 @@
   <script src="./js/sfx.js"></script>
   <script src="./js/preview-engine.js"></script>
   <script src="./js/fusion-engine.js"></script>
+  <script src="./js/drag-drop.js"></script>
   <script src="./js/cast-bridge.js"></script>
   <script src="./js/app.js"></script>
 </body>

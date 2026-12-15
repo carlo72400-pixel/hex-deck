@@ -13,3 +13,11 @@
   - Masked Marvel Snap Frame-Break overlays strictly to outer card corners so the center `RAW | FX` Before/After wipe (plus draggable interactive slider in the Spell Drawer) stays 100% unobstructed.
   - Redesigned workspace into a **Pinned Sticky Fusion Altar** (`position: fixed` on desktop side column + compact `#mobile-sticky-altar` bar on S25 Ultra) paired with a physical **3-Ring School Card Binder** featuring angled translucent color-coded plastic school-divider tabs with paper insert labels and glossy pocket sleeves.
   - Expanded vault to **76 God-Level Pro Spells + 25 Secret Mythic Rituals**, including a dedicated **`TEXT & TYPE` binder tab** (13 font/warp/environment-morph/occlusion/video-matte text spells), DaVinci Fusion VFX, Photo Color Correction & Retouching, Edit Storytelling, and Resolve `VP_*.dctl` plugins, plus a 1-tap Job Intent Filter and live WarRoom OS CORS bridge.
+
+
+## 2026-12-14 — v4: xxxHOLiC Anime Plates, Universal Drag-Drop, Order-Matters Fusion, 60fps Scroll Freeze & Pocket Altar Sync
+- Replaced photoreal human test plates with 3 clean `xxxHOLiC` anime plates ref-locked to official `xxxHOLiC` art (`plate-holic-hero`, `plate-holic-wall`, `plate-holic-stage`) + Swift Vision foreground cutouts, keeping `plate-3d-relic` for 3D spells.
+- Upgraded `js/preview-engine.js` to true sequential nested node rendering (`1 · BASE -> 2 · MUTATE -> 3 · FINISH`) and `js/fusion-engine.js` to check `ordered: true` rituals first (with `⇄ SWAP` alternate hints).
+- Added universal Pointer Events drag-and-drop (`js/drag-drop.js`), removed native `draggable="true"` conflict, and slimmed card footers to a drag handle + quick slot button.
+- Added 60fps scroll animation freezer (`body.is-scrolling` + `IntersectionObserver` + `content-visibility: auto`).
+- Added 4 DaVinci Resolve 21.2 Studio spells (`Krokodove`, `Gen 6 ColorSlice`, `USD 25.11 + Hydra 2.0`, `AI UltraNR`) and `SYNC POCKET ALTAR` bridge to WarRoom OS (`POST /api/hexdeck/altar`).

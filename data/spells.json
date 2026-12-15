@@ -3011,5 +3011,165 @@
       "vid-shutter-ghost",
       "txt-theatrical-serif"
     ]
+  },
+  {
+    "id": "r21-krokodove-mograph",
+    "code": "R21-01",
+    "name": "KROKODOVE FUSION FX",
+    "proTerm": "Resolve 21 Native Procedural Motion Graphics",
+    "teachBack": "Uses Resolve 21's newly integrated Krokodove toolset inside Fusion for beveled 3D shapes, kinetic grids, and procedural geometric transitions without external plugins.",
+    "realm": "video",
+    "school": "Fusion VFX",
+    "intent": "vfx",
+    "rarity": "rare",
+    "cost": 2,
+    "apps": [
+      "Resolve 21.2",
+      "Fusion"
+    ],
+    "stageOrder": 4,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "krokodove",
+    "stackLayer": "fx-krokodove",
+    "visualDemo": "Left: clean stage shot | Right: crisp procedural kinetic Fusion geometry & HUD accents",
+    "previewSpec": {
+      "mode": "wipe",
+      "overlay": "krokodove",
+      "plate": "stage"
+    },
+    "whenToUse": "Sleek title bumpers, audio-reactive HUD geometry, and procedural motion transitions right inside Resolve 21 Fusion.",
+    "whenToSkip": "Keep geometry clean and secondary; never clutter over a performer's face.",
+    "intensities": {
+      "subtle": "Minimal hairline kinetic corner reticle built natively with Krokodove tools",
+      "standard": "Resolve 21 Fusion Krokodove procedural shape/extrude accent locked to beat hits",
+      "harder": "Full procedural geometric wipe & extruded emblem sequence in Fusion"
+    },
+    "recipe": "DaVinci Resolve 21.2 Fusion: Shift+Space -> Krokodove procedural shape/extrude/transform tools -> composite cleanly with soft glow.",
+    "synergies": [
+      "vfx-3d-world-title",
+      "vid-dctl-starglow",
+      "vid-beat-switch"
+    ]
+  },
+  {
+    "id": "r21-gen6-colorslice",
+    "code": "R21-02",
+    "name": "GEN 6 FILM DENSITY",
+    "proTerm": "Resolve 21.2 Gen 6 LUT + Subtractive ColorSlice",
+    "teachBack": "Deepens rich reds, blacks, and skin tone density like physical movie film instead of boosting loud cheap digital saturation.",
+    "realm": "video",
+    "school": "Color & Looks",
+    "intent": "grade",
+    "rarity": "rare",
+    "cost": 1,
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": "primary-grade",
+    "faceRisk": false,
+    "previewType": "gen6-density",
+    "stackLayer": "grade-gen6",
+    "visualDemo": "Left: thin digital color | Right: thick subtractive film density + rich oxblood reds",
+    "previewSpec": {
+      "mode": "wipe",
+      "afterFilter": "contrast(1.22) saturate(1.18) brightness(0.95)",
+      "tint": "linear-gradient(180deg, rgba(168,18,42,0.16), rgba(14,26,42,0.2))"
+    },
+    "whenToUse": "Giving Luna Ultra I-Log or FX6 S-Log3 footage deep, velvety cinematic color weight right out of Resolve 21.2.",
+    "whenToSkip": "Verify exposure first with Resolve 21.2 Gen 6 False Color so shadows stay clean and readable on phones.",
+    "intensities": {
+      "subtle": "Gentle ColorSlice density pull on reds and blues while leaving skin untouched",
+      "standard": "Resolve 21.2 Gen 6 color pipeline + ColorSlice rich subtractive film density + False Color check",
+      "harder": "Deep theatrical print density paired with subtle 500T grain and remjet bloom"
+    },
+    "recipe": "DaVinci Resolve 21.2 Color: CST -> Gen 6 False Color exposure check -> ColorSlice Density + Gen 6 Film Look LUT -> Skin Hue Fence.",
+    "synergies": [
+      "vid-remjet-halation",
+      "vid-dctl-anamorphic",
+      "r21-ultranr-clean"
+    ]
+  },
+  {
+    "id": "r21-usd-hydra-3d",
+    "code": "R21-03",
+    "name": "FUSION USD 3D PROP",
+    "proTerm": "Resolve 21 USD + Hydra 2.0 Live 3D Compositing",
+    "teachBack": "Drops real Blender 3D chrome props, halos, or relics straight into Fusion with live real-time lighting and shadows matching your filmed room.",
+    "realm": "3d",
+    "school": "3D Motion",
+    "intent": "vfx",
+    "rarity": "mythic",
+    "cost": 3,
+    "apps": [
+      "Resolve 21.2",
+      "Fusion",
+      "Blender 5.2"
+    ],
+    "stageOrder": 3,
+    "conflictGroup": null,
+    "faceRisk": true,
+    "previewType": "chrome-orbit",
+    "stackLayer": "fx-usd3d",
+    "visualDemo": "Live 3D Blender USD metallic prop relit inside Resolve 21 Fusion Hydra 2.0 behind subject",
+    "previewSpec": {
+      "mode": "motion",
+      "overlay": "chrome-orbit",
+      "useSubjectCutout": true
+    },
+    "whenToUse": "Compositing custom Blender 3D chrome emblems, swords, or halos directly into live Resolve timelines without slow re-renders.",
+    "whenToSkip": "Export lightweight quad meshes from Blender as `.usdc` so the fanless M3 Air stays cool and fast.",
+    "intensities": {
+      "subtle": "Floating tarnished silver USD relic slowly rotating in deep background DOF",
+      "standard": "Blender USD export -> Resolve 21 Fusion uLoader + Hydra 2.0 lighting matched to room practicals",
+      "harder": "Camera-tracked 3D USD prop orbiting front-and-back through hair_matte.py occlusion"
+    },
+    "recipe": "Blender 5.2 Export USD (.usdc) -> Resolve 21.2 Fusion uLoader + uLight + uRenderer (Hydra 2.0) -> comp behind hair_matte.py.",
+    "synergies": [
+      "3d-chrome-orbit",
+      "vfx-3d-world-title",
+      "vid-remjet-halation"
+    ]
+  },
+  {
+    "id": "r21-ultranr-clean",
+    "code": "R21-04",
+    "name": "AI ULTRANR DENOISE",
+    "proTerm": "Resolve Studio Neural Low-Light Noise Scrub",
+    "teachBack": "Cleans ugly high-ISO digital club grain out of pitch-dark night shots using Resolve Studio's neural engine while keeping sharp hair and fabric detail.",
+    "realm": "photo",
+    "school": "Color Correction",
+    "intent": "fix",
+    "rarity": "common",
+    "cost": 2,
+    "apps": [
+      "Resolve 21.2"
+    ],
+    "stageOrder": 6,
+    "conflictGroup": null,
+    "faceRisk": false,
+    "previewType": "ultranr",
+    "stackLayer": "fix-ultranr",
+    "visualDemo": "Left: crunchy high-ISO color noise in dark club | Right: clean silky shadows keeping sharp edges",
+    "previewSpec": {
+      "mode": "wipe",
+      "beforeFilter": "contrast(1.15) saturate(1.22)",
+      "afterFilter": "contrast(1.06) brightness(1.03)",
+      "overlay": "ultranr"
+    },
+    "whenToUse": "Node 1 on dark venue Luna Ultra clips and high-ISO concert shots BEFORE lifting shadows or adding film grain.",
+    "whenToSkip": "Keep spatial threshold light (never turn faces waxy), then add crisp 35mm grain back at the very end.",
+    "intensities": {
+      "subtle": "Light chroma-only UltraNR cleaning color speckles while keeping full natural sharpness",
+      "standard": "Resolve Studio UltraNR spatial neural denoise on Node 1 before exposure & LUT",
+      "harder": "Temporal (2-frame) + UltraNR rescue for extreme pitch-dark club footage"
+    },
+    "recipe": "DaVinci Resolve 21.2 Studio Color: Node 1 (before grade) -> Noise Reduction -> Spatial Mode: UltraNR -> gentle threshold -> cache node.",
+    "synergies": [
+      "pho-dng-recovery",
+      "r21-gen6-colorslice",
+      "pho-wb-skin-fence"
+    ]
   }
 ]

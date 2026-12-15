@@ -1,29 +1,8 @@
-# HEX DECK: Live State (`STATE.md`)
+# HEX DECK — STATE
 
 - **Last Updated:** 2026-12-14
-- **Current Phase:** v3 Shipped & Verified (76 Pro Spells + 25 Rituals, Dedicated TEXT & TYPE Divider, Physical 3-Ring School Card Binder, Fixed Sticky Fusion Altar on Desktop & S25 Ultra, Data-Driven `RAW | FX` Before/After Engine, WarRoom OS CORS Bridge, `forge_spell.py` CLI, 0 console errors)
-
-## Module Ledger
-| Module | Owned Files | Status | Last Verified Proof |
-| --- | --- | --- | --- |
-| project-brain | `SPEC.md`, `STATE.md`, `DECISIONS.md`, `.gitignore` | working | Initialized via `project_brain.py`, drift checks pass |
-| spell-vault | `data/spells.json`, `data/rituals.json` | working | 41 real spells + 14 secret rituals validated (referential integrity + live render) |
-| theme-css | `css/tokens.css`, `css/layout.css`, `css/cards.css`, `css/previews.css` | working | Visual check on 1440x900 & 412x915 (0 overflow, crisp PS2 Occult TCG contrast) |
-| sfx-audio | `js/sfx.js` | working | `node --check`, `window.HexSFX` bound, mute toggle verified |
-| preview-engine | `js/preview-engine.js` | working | Live multi-card Fusion Mat stacking verified |
-| app-shell | `index.html`, `js/app.js` | working | 0 console errors, 0 failed network requests across 32 loads |
-| fusion-engine | `js/fusion-engine.js` | working | Verified `MYTH-01 MIDNIGHT MEMORY`, Compendium `1/14`, Conflict Guard (`TUNGSTEN 2383 + 2008 CURSED AMV`) |
-| cast-bridge | `js/cast-bridge.js` | working | Verified Cast Tray, `[HEX DECK // SPELL CAST]` block, Save Deck `DECKS (1)`, Favs `FAVS 1`, WarRoom OS push |
-| pwa-deploy | `manifest.json`, `sw.js`, `icons/*` | working | Relative-path PWA manifest, `sw.js` v2, 192px & 512px custom icons |
-
-## DO NOT BREAK (Invariants)
-1. Zero browser console errors and zero failed network requests on both desktop (1440x900) and S25 Ultra portrait (412x915).
-2. All 4 Realms (Video, Photo/PS, Camera/Lighting, 3D/Blender) load cleanly from `data/spells.json` with live animated CSS/Canvas/SVG previews and 1-line plain-English teach-backs.
-3. Tapping any card opens its full Dual-Layer Spell Page drawer (when to use/skip, intensity presets, exact tool recipe, combo synergies, fav/ban) with instant ESC / backdrop close.
-4. Hearthstone 2-to-3 Card Fusion Mat supports both tap-to-slot (mobile one-hand) and drag-and-drop (iPad/desktop), stacks visual effects live, detects Secret Named Rituals, auto-synthesizes any combo, and flags rule conflicts.
-5. Dual Cast always produces a clean structured Cast Block for clipboard copy AND cleanly posts to WarRoom OS when reachable on LAN without throwing unhandled errors offline.
-6. Sound On by default with persistent 1-tap mute button.
-7. Works offline via `sw.js` and installs cleanly via `manifest.json` on GitHub Pages (relative paths only, zero root-absolute `/...` asset breaks).
-
-## Next Slice
-- **Done for v1.** Future spells auto-forge into `data/spells.json` via `tutorial-decoder` or approved shoot tricks and deploy via `git push`.
+- **Live URL:** https://carlo72400-pixel.github.io/hex-deck/
+- **Active Version:** v4 (xxxHOLiC Anime Layered Plates + Universal Pointer Drag-Drop + Order-Sensitive Signal-Chain Fusion + 60fps Scroll Freezer + Resolve 21.2 + WarRoom OS Pocket Altar Sync)
+- **Vault Totals:** 80 pro spells across 5 binder tabs (`VIDEO & VFX 41`, `TEXT & TYPE 13`, `PHOTO & PS 15`, `CAMERA 5`, `3D 6`), 33 Secret Mythic Rituals (8 Order-Locked rituals where Node 1 -> Node 2 -> Node 3 sequence changes the visual & recipe).
+- **Preview Plates:** 100% cohesive `xxxHOLiC` anime plates (`plate-holic-hero`, `plate-holic-wall`, `plate-holic-stage` + pixel-exact macOS Vision foreground cutouts) + `plate-3d-relic` for the 3D tab. All photoreal human plates removed to Mac Trash. All 22 WebPs metadata-clean (`meta_clean.py --check`).
+- **Self-Play Proof:** Verified Desktop (`1440x900`) and S25 Ultra (`412x915`) with 0 console errors, 0 failed network requests, live pointer drag ghost -> pedestal drop, live `⇄ SWAP` order flip (`BLOOD-DRENCHED NOIR` <-> `BURNT SILVER WAVE`), `body.is-scrolling` 60fps scroll freeze, and live sync into WarRoom OS Pocket Altar.

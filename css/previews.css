@@ -1,4 +1,24 @@
-/* HEX DECK v3: Crystal-Clear Data-Driven RAW | FX Before/After Visual Preview Engine */
+/* HEX DECK v4: xxxHOLiC Anime-Layered Sequential Preview Engine + 60fps Zero-Lag Scroll Freeze */
+
+/* 60fps Scroll Freezer: instantly pause ALL animations/transitions while scrolling or off-screen! */
+body.is-scrolling .vp-stage,
+body.is-scrolling .vp-stage *,
+body.is-scrolling .spell-card,
+body.is-scrolling .cast-orb-btn {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+
+.spell-card-wrap:not([data-inview="1"]) .vp-stage,
+.spell-card-wrap:not([data-inview="1"]) .vp-stage * {
+  animation-play-state: paused !important;
+}
+
+.vp-node-stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
 
 .vp-stage {
   position: relative;
@@ -699,7 +719,7 @@
 }
 .vp-fx-videotext span {
   font-family: var(--font-display); font-size: 3rem; font-weight: 800; letter-spacing: 0.14em;
-  background: url("../art/plate-base.webp") center / cover;
+  background: url("../art/plate-holic-stage.webp") center / cover;
   -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: brightness(1.45) contrast(1.25) drop-shadow(0 0 12px rgba(87, 220, 255, 0.45));
 }
@@ -713,4 +733,70 @@
 @keyframes smokeFocus {
   0% { filter: blur(4px); opacity: 0.35; letter-spacing: 0.4em; }
   55%, 100% { filter: blur(0px); opacity: 1; letter-spacing: 0.26em; }
+}
+
+/* === 3D RELIC & DAVINCI RESOLVE 21.2 STUDIO PREVIEWS === */
+.vp-fx-3d-tag {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  z-index: 9;
+  padding: 3px 6px;
+  border-radius: 3px;
+  background: rgba(8, 6, 14, 0.86);
+  border: 1px solid #f7d27a;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+}
+
+.vp-fx-hatch {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  background: repeating-linear-gradient(
+    -38deg,
+    transparent 0px,
+    transparent 4px,
+    rgba(207, 35, 69, 0.34) 4px,
+    rgba(207, 35, 69, 0.34) 5.5px
+  );
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.vp-fx-colorslice,
+.vp-fx-ultranr {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  z-index: 9;
+  display: flex;
+  justify-content: flex-start;
+  pointer-events: none;
+}
+.vp-fx-colorslice span {
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: rgba(14, 6, 18, 0.88);
+  border: 1px solid #ff5c84;
+  color: #ffd79e;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.vp-fx-ultranr span {
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: rgba(6, 16, 14, 0.88);
+  border: 1px solid #44e8a6;
+  color: #88f7ca;
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
 }

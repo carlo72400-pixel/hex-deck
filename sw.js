@@ -1,6 +1,6 @@
-/* HEX DECK v4 Offline-First PWA Service Worker (Crystal-Clear RAW | FX Plate + HOLIC Art Pack) */
+/* HEX DECK v4 Offline-First PWA Service Worker (xxxHOLiC Anime Layered Plates + Drag-Drop + Order Fusion) */
 
-const CACHE_NAME = "hex-deck-v6";
+const CACHE_NAME = "hex-deck-v7";
 const ASSETS = [
   "./",
   "./index.html",
@@ -14,6 +14,7 @@ const ASSETS = [
   "./js/sfx.js",
   "./js/preview-engine.js",
   "./js/fusion-engine.js",
+  "./js/drag-drop.js",
   "./js/cast-bridge.js",
   "./js/app.js",
   "./icons/icon-192.png",
@@ -26,8 +27,13 @@ const ASSETS = [
   "./art/card-back.webp",
   "./art/popout-lilies.webp",
   "./art/orb-cast.webp",
-  "./art/plate-base.webp",
-  "./art/plate-subject.webp"
+  "./art/plate-holic-hero.webp",
+  "./art/plate-holic-hero-subject.webp",
+  "./art/plate-holic-wall.webp",
+  "./art/plate-holic-wall-subject.webp",
+  "./art/plate-holic-stage.webp",
+  "./art/plate-holic-stage-subject.webp",
+  "./art/plate-3d-relic.webp"
 ];
 
 self.addEventListener("install", (event) => {

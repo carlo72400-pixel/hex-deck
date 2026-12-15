@@ -465,5 +465,151 @@
       "Step 2 (Glint): Hit specular metal edges with VP_StarGlow.dctl 4-point starbursts.",
       "Step 3 (Grade): Finish under VP_ArtOuting_2008CursedAMV.cube with fenced skin."
     ]
+  },
+  {
+    "id": "rit-ord-blood-noir",
+    "code": "ORD-01",
+    "name": "BLOOD-DRENCHED NOIR",
+    "subtitle": "Order Chain: Monochrome First -> Crimson Glow On Top",
+    "ingredients": [
+      "vid-silver-gelatin",
+      "vid-remjet-halation"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Because SILVER-GELATIN runs FIRST and REMJET HALATION runs SECOND, the entire world turns pitch-black B&W while blood-red halation glows alive in color on top.",
+    "whenToUse": "Sin City / VAMPPSYCH selective crimson aura over stark 1920s monochrome.",
+    "executionPlan": [
+      "Node 1 (BASE): Crush scene into stark Silver-Gelatin B&W monochrome.",
+      "Node 2 (MUTATE): Bloom saturated blood-red Remjet Halation ON TOP of the monochrome highlights (color survives!)."
+    ]
+  },
+  {
+    "id": "rit-ord-burnt-silver",
+    "code": "ORD-02",
+    "name": "BURNT SILVER WAVE",
+    "subtitle": "Order Chain: Halation First -> Crushed B&W Second",
+    "ingredients": [
+      "vid-remjet-halation",
+      "vid-silver-gelatin"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Reversed order changes EVERYTHING: Halation blooms FIRST, then Silver-Gelatin crushes that glow into radiant white-silver 1960s French New Wave light flare with zero color.",
+    "whenToUse": "Pure black-and-white art-house cinema, silver-gelatin darkroom reels, and dreamy B&W bridges.",
+    "executionPlan": [
+      "Node 1 (BASE): Bloom wide Remjet Halation around practical Edison bulbs first.",
+      "Node 2 (FINISH): Crush the entire image + glow into pure high-contrast Silver-Gelatin monochrome."
+    ]
+  },
+  {
+    "id": "rit-ord-found-broadcast",
+    "code": "ORD-03",
+    "name": "FOUND-FOOTAGE BROADCAST",
+    "subtitle": "Order Chain: Title First -> Baked Inside CRT Tape",
+    "ingredients": [
+      "vid-text-behind",
+      "vid-crt-phosphor"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Because TEXT BEHIND runs BEFORE CRT PHOSPHOR, your title gets warped by RGB scanlines and VHS bleed so it looks genuinely recorded onto a 2002 broadcast tape.",
+    "whenToUse": "Authentic found-footage openers, late-night horror teasers, and Y2K TV rips.",
+    "executionPlan": [
+      "Node 1 (BASE): Sandwich title behind subject using pixel-exact cutout.",
+      "Node 2 (FINISH): Run the ENTIRE comp (subject + title) through CRT RGB Phosphor Grille & chroma lag."
+    ]
+  },
+  {
+    "id": "rit-ord-cyber-gallery",
+    "code": "ORD-04",
+    "name": "CYBER-GALLERY OVERLAY",
+    "subtitle": "Order Chain: CRT World First -> Razor-Sharp 4K Title Over",
+    "ingredients": [
+      "vid-crt-phosphor",
+      "vid-text-behind"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Reversed order flips the vibe: gritty retro CRT footage plays underneath while a razor-crisp clean modern 4K title slices sharply behind the subject.",
+    "whenToUse": "High-fashion cyber-editorial reels, exhibition promos, and modern music videos.",
+    "executionPlan": [
+      "Node 1 (BASE): Treat the footage with full CRT Phosphor Grille scanlines first.",
+      "Node 2 (FINISH): Composite razor-sharp clean 4K headroom lettering behind the crisp foreground matte."
+    ]
+  },
+  {
+    "id": "rit-ord-neon-fever",
+    "code": "ORD-05",
+    "name": "NEON FEVER TRAIL",
+    "subtitle": "Order Chain: Ghosts First -> Fried Through 2008 AMV",
+    "ingredients": [
+      "vid-shutter-ghost",
+      "vid-cursed-amv"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Shutter ghosts smear FIRST, then get slammed through super-saturated 2008 Cursed AMV contrast so the trails ignite in electric cyan and magenta.",
+    "whenToUse": "Psychedelic rave climaxes, hyperpop chorus peaks, and chaotic club drops.",
+    "executionPlan": [
+      "Node 1 (BASE): Generate 25-35% Shutter Ghost step-print motion trails first.",
+      "Node 2 (FINISH): Slam the trails + subject together through VP_ArtOuting_2008CursedAMV.cube."
+    ]
+  },
+  {
+    "id": "rit-ord-dream-webrip",
+    "code": "ORD-06",
+    "name": "SOFT DREAM WEB-RIP",
+    "subtitle": "Order Chain: 2008 AMV Grade First -> Soft Ghost Echo After",
+    "ingredients": [
+      "vid-cursed-amv",
+      "vid-shutter-ghost"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Reversed order keeps it silky: bold 2008 AMV colors lock cleanly first, then gentle transparent shutter echoes drift smoothly off the graded silhouette.",
+    "whenToUse": "Dreamy Y2K bridges, slow-mo party portraits, and nostalgic internet-angel sequences.",
+    "executionPlan": [
+      "Node 1 (BASE): Grade cleanly in VP_ArtOuting_2008CursedAMV.cube with skin fenced.",
+      "Node 2 (FINISH): Add gentle 20% Shutter Ghost echo trailing softly over the finished grade."
+    ]
+  },
+  {
+    "id": "rit-ord-resolve21-cinema",
+    "code": "ORD-07",
+    "name": "RESOLVE 21.2 MASTER",
+    "subtitle": "UltraNR First -> Gen 6 Film Density -> Anamorphic Flare",
+    "ingredients": [
+      "r21-ultranr-clean",
+      "r21-gen6-colorslice",
+      "vid-dctl-anamorphic"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Full Resolve 21.2 flagship pipeline: neural UltraNR scrubs club noise clean first, Gen 6 ColorSlice thickens film color density, and anamorphic streaks finish the bulbs.",
+    "whenToUse": "Your flagship 2026 DaVinci Resolve 21.2 night cinema master look.",
+    "executionPlan": [
+      "Node 1 (BASE): Studio AI UltraNR scrubs high-ISO digital noise cleanly before grading.",
+      "Node 2 (MUTATE): Gen 6 ColorSlice builds deep subtractive film density & rich oxblood tones.",
+      "Node 3 (FINISH): VP_AnamorphicFlare.dctl stretches practical bulbs into cinema streaks."
+    ]
+  },
+  {
+    "id": "rit-ord-scorched-wall",
+    "code": "ORD-08",
+    "name": "SCORCHED WALL GRAFFITI",
+    "subtitle": "Order Chain: Wall Morph First -> 35mm Film Burn Over",
+    "ingredients": [
+      "txt-env-morph",
+      "vid-film-burn"
+    ],
+    "ordered": true,
+    "rarity": "mythic",
+    "vibe": "Letters sink physically into the brick mortar FIRST, then a warm 35mm emulsion burn flares right across the wall and text as one real celluloid strip.",
+    "whenToUse": "Raw punk/alt title transitions where typography feels filmed on real 35mm stock.",
+    "executionPlan": [
+      "Node 1 (BASE): Displace and Blend-If text directly into brick wall mortar.",
+      "Node 2 (FINISH): Flare 35% Screen 35mm Film Burn across both wall and lettering."
+    ]
   }
 ]

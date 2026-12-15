@@ -1,10 +1,17 @@
-/* HEX DECK: Hearthstone-Style 2-to-3 Card Fusion Engine
- * - Matches Secret Named Rituals (order-independent 2 or 3 card sets)
- * - Auto-synthesizes ANY arbitrary 2 or 3 card combo into a real ordered execution pipeline
- * - Enforces Gio's hard rules via automatic Conflict Guard + Face Guard
+/* HEX DECK v4: Order-Sensitive Signal-Chain Fusion Engine (I -> II -> III)
+ * - Checks ORDERED rituals FIRST so card sequence changes the outcome (e.g. B&W -> Halation != Halation -> B&W!)
+ * - Checks unordered secret rituals next, plus 2-card rituals augmented with a 3rd card
+ * - Preserves exact Pedestal order (1 · BASE -> 2 · MUTATE -> 3 · FINISH) in dynamic synthesis
+ * - Detects when swapping Pedestals I <-> II unlocks a different Secret Ritual!
  */
 
 window.HexFusion = (() => {
+  const PEDESTAL_ROLES = [
+    "Node 1 · BASE",
+    "Node 2 · MUTATE",
+    "Node 3 · FINISH"
+  ];
+
   const STAGE_LABELS = {
     1: "Shoot / Capture",
     2: "Picture Cut & Pacing",
@@ -23,26 +30,59 @@ window.HexFusion = (() => {
     "3d-shader": "Two primary 3D shaders slotted (Ohkubo Cel vs Pen & Ink). Pick one master shader pass for the hero rig."
   };
 
+  function exactOrderedMatch(idsA, idsB) {
+    if (idsA.length !== idsB.length) return false;
+    return idsA.every((id, i) => id === idsB[i]);
+  }
+
   function exactSetMatch(idsA, idsB) {
     if (idsA.length !== idsB.length) return false;
     const setB = new Set(idsB);
     return idsA.every((id) => setB.has(id));
   }
 
-  function findSecretRitual(activeSpells, rituals) {
-    const activeIds = activeSpells.map((s) => s.id);
-    // Exact 2-card or 3-card ritual match first
+  function findSecretRitual(orderedSpells, rituals) {
+    const activeIds = orderedSpells.map((s) => s.id);
+
+    // 1. Exact ORDER-SENSITIVE ritual match FIRST (Node 1 -> Node 2 -> Node 3 matters!)
     for (const r of rituals) {
-      if (exactSetMatch(activeIds, r.ingredients)) {
+      if (r.ordered && exactOrderedMatch(activeIds, r.ingredients)) {
         return r;
       }
     }
-    // Also allow a 2-card ritual to unlock cleanly if embedded inside a 3-card stack with zero conflicts
+
+    // 2. Exact unordered secret ritual match (only non-ordered rituals)
+    for (const r of rituals) {
+      if (!r.ordered && exactSetMatch(activeIds, r.ingredients)) {
+        return r;
+      }
+    }
+
+    // 3. Embedded 2-card ritual inside a 3-card stack (ordered first, then unordered)
     if (activeIds.length === 3) {
+      for (const r of rituals) {
+        if (r.ordered && r.ingredients.length === 2) {
+          const i0 = activeIds.indexOf(r.ingredients[0]);
+          const i1 = activeIds.indexOf(r.ingredients[1]);
+          if (i0 !== -1 && i1 !== -1 && i0 < i1) {
+            const extra = orderedSpells.find((s) => !r.ingredients.includes(s.id));
+            return {
+              ...r,
+              name: `${r.name} + ${extra.name}`,
+              vibe: `${r.vibe} Chained with ${extra.proTerm}.`,
+              executionPlan: [
+                ...r.executionPlan,
+                `Bonus Node (${STAGE_LABELS[extra.stageOrder] || "Pass"}): ${extra.recipe}`
+              ],
+              _augmented: true
+            };
+          }
+        }
+      }
       const activeSet = new Set(activeIds);
       for (const r of rituals) {
-        if (r.ingredients.length === 2 && r.ingredients.every((id) => activeSet.has(id))) {
-          const extra = activeSpells.find((s) => !r.ingredients.includes(s.id));
+        if (!r.ordered && r.ingredients.length === 2 && r.ingredients.every((id) => activeSet.has(id))) {
+          const extra = orderedSpells.find((s) => !r.ingredients.includes(s.id));
           return {
             ...r,
             name: `${r.name} + ${extra.name}`,
@@ -55,6 +95,18 @@ window.HexFusion = (() => {
           };
         }
       }
+    }
+    return null;
+  }
+
+  function findSwapAlternate(orderedSpells, rituals) {
+    if (orderedSpells.length < 2) return null;
+    const swapped = [...orderedSpells];
+    [swapped[0], swapped[1]] = [swapped[1], swapped[0]];
+    const alt = findSecretRitual(swapped, rituals);
+    const cur = findSecretRitual(orderedSpells, rituals);
+    if (alt && (!cur || alt.id !== cur.id)) {
+      return alt.name;
     }
     return null;
   }
@@ -78,34 +130,40 @@ window.HexFusion = (() => {
     return conflicts;
   }
 
-  function synthesizeDynamicName(sortedSpells) {
-    const first = sortedSpells[0].name.split(" ")[0];
-    const lastWords = sortedSpells[sortedSpells.length - 1].name.split(" ");
+  function synthesizeDynamicName(orderedSpells) {
+    const first = orderedSpells[0].name.split(" ")[0];
+    const lastWords = orderedSpells[orderedSpells.length - 1].name.split(" ");
     const tail = lastWords[lastWords.length - 1];
     if (first === tail) {
-      return `${sortedSpells[0].name} × ${sortedSpells[1].name}`;
+      return `${orderedSpells[0].name} → ${orderedSpells[1].name}`;
     }
-    return `${first} ${tail} PROTOCOL`;
+    return `${first} → ${tail} CHAIN`;
   }
 
   function fuse(activeSpells, rituals) {
-    const sorted = [...activeSpells].sort((a, b) => (a.stageOrder || 4) - (b.stageOrder || 4));
-    const conflicts = detectConflicts(sorted);
-    const faceGuard = sorted.some((s) => s.faceRisk);
-    const totalWeight = Math.min(3, Math.ceil(sorted.reduce((sum, s) => sum + (s.cost || 1), 0) / 1.8));
-    const apps = [...new Set(sorted.flatMap((s) => s.apps || []))];
+    // Keep EXACT pedestal signal-chain order (1 · BASE -> 2 · MUTATE -> 3 · FINISH)!
+    const ordered = [...activeSpells];
+    const conflicts = detectConflicts(ordered);
+    const faceGuard = ordered.some((s) => s.faceRisk);
+    const totalWeight = Math.min(3, Math.ceil(ordered.reduce((sum, s) => sum + (s.cost || 1), 0) / 1.8));
+    const apps = [...new Set(ordered.flatMap((s) => s.apps || []))];
+    const signalChain = ordered.map((s, i) => `${i + 1}. ${s.name}`).join(" → ");
+    const swapHint = findSwapAlternate(ordered, rituals);
 
-    const secret = findSecretRitual(sorted, rituals);
+    const secret = findSecretRitual(ordered, rituals);
     if (secret) {
       return {
         isSecretRitual: true,
+        isOrderedRitual: Boolean(secret.ordered),
         ritualId: secret.id,
         code: secret.code,
         name: secret.name,
         subtitle: secret.subtitle,
         vibe: secret.vibe,
         executionPlan: secret.executionPlan,
-        ingredients: sorted,
+        ingredients: ordered,
+        signalChain,
+        swapHint,
         apps,
         conflicts,
         faceGuard,
@@ -113,26 +171,28 @@ window.HexFusion = (() => {
       };
     }
 
-    // Dynamic Any-Combo Synthesis (ordered by real pro production pipeline!)
-    const dynamicSteps = sorted.map((sp, i) => {
-      const stage = STAGE_LABELS[sp.stageOrder] || "Pass";
-      return `Step ${i + 1} (${stage} / ${sp.apps.join(", ")}): ${sp.name} (${sp.proTerm}) -> ${sp.recipe}`;
+    const dynamicSteps = ordered.map((sp, i) => {
+      const role = PEDESTAL_ROLES[i] || `Node ${i + 1}`;
+      return `${role} (${sp.apps.join(", ")}): ${sp.name} (${sp.proTerm}) -> ${sp.recipe}`;
     });
 
-    const realms = [...new Set(sorted.map((s) => s.realm))];
-    const crossRealmNote = realms.length > 1
-      ? `Cross-realm hybrid (${realms.map((r) => r.toUpperCase()).join(" × ")}): executes cleanly in pro pipeline order.`
-      : `Custom ${realms[0].toUpperCase()} combo synthesized from ${sorted.length} cards in strict pipeline order.`;
+    const realms = [...new Set(ordered.map((s) => s.realm))];
+    const chainNote = realms.length > 1
+      ? `Order-locked cross-realm chain (${signalChain}): Node 1 sets the base signal, then each next card transforms what comes out of it.`
+      : `Order-locked ${realms[0].toUpperCase()} signal chain (${signalChain}). Swap pedestal order to change how the passes stack.`;
 
     return {
       isSecretRitual: false,
+      isOrderedRitual: false,
       ritualId: null,
-      code: `SYN-${sorted.map((s) => s.code.slice(-2)).join("")}`,
-      name: synthesizeDynamicName(sorted),
-      subtitle: sorted.map((s) => s.proTerm).join(" + "),
-      vibe: `${crossRealmNote} ${sorted.map((s) => s.teachBack).join(" ")}`,
+      code: `CHN-${ordered.map((s) => s.code.slice(-2)).join("")}`,
+      name: synthesizeDynamicName(ordered),
+      subtitle: ordered.map((s) => s.proTerm).join(" → "),
+      vibe: `${chainNote} ${ordered.map((s) => s.teachBack).join(" ")}`,
       executionPlan: dynamicSteps,
-      ingredients: sorted,
+      ingredients: ordered,
+      signalChain,
+      swapHint,
       apps,
       conflicts,
       faceGuard,

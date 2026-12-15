@@ -155,7 +155,7 @@ window.HexCast = (() => {
 
   function addFusionToTray(fusionResult) {
     if (!fusionResult) return;
-    const uid = `fusion:${fusionResult.ingredients.map((s) => s.id).sort().join("+")}`;
+    const uid = `fusion:${fusionResult.ingredients.map((s) => s.id).join(">")}`;
     const existing = state.tray.find((t) => t.id === uid);
     const entry = {
       id: uid,
@@ -165,10 +165,12 @@ window.HexCast = (() => {
       apps: fusionResult.apps || [],
       recipe: fusionResult.executionPlan.join(" | "),
       ingredients: fusionResult.ingredients.map((s) => `${s.name} (${s.proTerm})`),
+      signalChain: fusionResult.signalChain || fusionResult.ingredients.map((s) => s.name).join(" → "),
       intensity: "standard",
       note: "",
       isFusion: true,
-      isSecretRitual: Boolean(fusionResult.isSecretRitual)
+      isSecretRitual: Boolean(fusionResult.isSecretRitual),
+      isOrderedRitual: Boolean(fusionResult.isOrderedRitual)
     };
     if (existing) {
       Object.assign(existing, entry);
@@ -324,6 +326,92 @@ window.HexCast = (() => {
     }
   }
 
+  async function syncPocketAltar(activeFusion, activeSlots) {
+    const base = getWarRoomURL();
+    const resolveSpellSummary = (id) => {
+      const sp = spellMap.get(id);
+      if (!sp) return null;
+      return {
+        id: sp.id,
+        code: sp.code,
+        name: sp.name,
+        proTerm: sp.proTerm,
+        realm: sp.realm,
+        school: sp.school,
+        apps: sp.apps || [],
+        recipe: sp.recipe
+      };
+    };
+
+    const pocketItems = [];
+    if (activeFusion) {
+      pocketItems.push({
+        id: activeFusion.ritualId || `active-${Date.now()}`,
+        code: activeFusion.code,
+        name: activeFusion.name,
+        kind: activeFusion.isSecretRitual ? "ritual" : "chain",
+        ordered: Boolean(activeFusion.isOrderedRitual),
+        signalChain: activeFusion.signalChain || activeFusion.ingredients.map((s) => s.name).join(" → "),
+        vibe: activeFusion.vibe,
+        apps: activeFusion.apps || [],
+        executionPlan: activeFusion.executionPlan || [],
+        spellIds: activeFusion.ingredients.map((s) => s.id)
+      });
+    }
+
+    for (const d of state.savedDecks) {
+      const names = (d.spellIds || []).map((id) => spellMap.get(id)?.name || id);
+      pocketItems.push({
+        id: `deck:${d.name}`,
+        code: "DECK",
+        name: d.name,
+        kind: "deck",
+        ordered: true,
+        signalChain: names.join(" → "),
+        vibe: d.note || "",
+        apps: [...new Set((d.spellIds || []).flatMap((id) => spellMap.get(id)?.apps || []))],
+        executionPlan: (d.spellIds || []).map((id, i) => {
+          const sp = spellMap.get(id);
+          return sp ? `Node ${i + 1}: ${sp.name} (${sp.proTerm}) -> ${sp.recipe}` : `Node ${i + 1}: ${id}`;
+        }),
+        spellIds: d.spellIds || []
+      });
+    }
+
+    const favorites = state.favorites.map(resolveSpellSummary).filter(Boolean);
+    const payload = {
+      updatedAt: new Date().toISOString(),
+      source: "hex-deck-v4",
+      activeSlots: (activeSlots || []).map((id) => (id ? resolveSpellSummary(id) : null)),
+      activeFusion: pocketItems[0] || null,
+      rituals: pocketItems,
+      favorites,
+      tray: state.tray
+    };
+
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 2400);
+      const res = await fetch(`${base}/api/hexdeck/altar`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        mode: "cors",
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      if (!res.ok) {
+        warRoomOnline = false;
+        return { ok: false, error: `HTTP ${res.status}` };
+      }
+      warRoomOnline = true;
+      return { ok: true, count: pocketItems.length + favorites.length };
+    } catch (err) {
+      warRoomOnline = false;
+      return { ok: false, error: err && err.name === "AbortError" ? "Timeout" : "Offline" };
+    }
+  }
+
   async function exportStateToClipboard() {
     return copyText(JSON.stringify(state, null, 2));
   }
@@ -375,6 +463,7 @@ window.HexCast = (() => {
     pingWarRoom,
     isWarRoomOnline: () => warRoomOnline,
     pushToWarRoom,
+    syncPocketAltar,
     exportStateToClipboard,
     importStateJSON
   };
