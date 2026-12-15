@@ -5,6 +5,26 @@
  */
 
 window.HexPreview = (() => {
+  let customPlate = null; // { url, label, source, forceAll }
+
+  function setCustomPlate(plate) {
+    if (!plate || !plate.url) {
+      customPlate = null;
+      return null;
+    }
+    customPlate = {
+      url: String(plate.url),
+      label: String(plate.label || "MY SHOT"),
+      source: String(plate.source || "board"),
+      forceAll: Boolean(plate.forceAll)
+    };
+    return customPlate;
+  }
+
+  function getCustomPlate() {
+    return customPlate;
+  }
+
   const PLATES = {
     hero: {
       base: "./art/plate-holic-hero.webp",
@@ -129,16 +149,25 @@ window.HexPreview = (() => {
   ]);
 
   function choosePlate(list) {
-    if (!list || !list.length) return PLATES.hero;
+    if (!list || !list.length) {
+      return customPlate ? { base: customPlate.url, subject: "", pos: "center center", isLive: true } : PLATES.hero;
+    }
     const primary = list[0];
     const allRealms = list.map((s) => s.realm);
     const allOverlays = list.map((s) => s.previewSpec?.overlay || s.previewType || "");
 
     if (primary.realm === "words" || allOverlays.includes("words-diff")) {
-      return PLATES.words;
+      return customPlate && customPlate.forceAll
+        ? { base: customPlate.url, subject: "", pos: "center center", isLive: true }
+        : PLATES.words;
     }
     if (primary.realm === "music" || allOverlays.includes("music-wave")) {
-      return PLATES.music;
+      return customPlate && customPlate.forceAll
+        ? { base: customPlate.url, subject: "", pos: "center center", isLive: true }
+        : PLATES.music;
+    }
+    if (customPlate && customPlate.url) {
+      return { base: customPlate.url, subject: "", pos: "center center", isLive: true };
     }
     if (primary.realm === "3d" || allOverlays.includes("usd-hydra")) {
       return PLATES.stage3d;
@@ -697,5 +726,5 @@ window.HexPreview = (() => {
     `;
   }
 
-  return { renderStage };
+  return { renderStage, setCustomPlate, getCustomPlate };
 })();

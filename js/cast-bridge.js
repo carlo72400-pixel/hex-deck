@@ -451,37 +451,136 @@ window.HexCast = (() => {
     }
   }
 
-  async function castFusionToResolve21(activeFusion, wrapCompound = false) {
-    if (!activeFusion) return { ok: false, error: "No active fusion" };
+  async function fetchLiveFrames() {
     const base = getWarRoomURL();
-    const pin = {
-      id: activeFusion.ritualId || `hex_${Date.now().toString().slice(-6)}`,
-      spell_id: activeFusion.ritualId || "",
-      spell_ids: (activeFusion.ingredients || []).map((s) => s.id),
-      spell_code: activeFusion.code || "HEX",
-      spell_name: activeFusion.name || "HEX RITUAL",
-      signal_chain: activeFusion.signalChain || (activeFusion.ingredients || []).map((s) => s.name).join(" → "),
-      execution_plan: activeFusion.executionPlan || [],
-    };
+    if (!base) return { ok: false, frames: [] };
     try {
       const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), 4500);
-      const res = await fetch(`${base}/api/studio/resolve/r21/cast`, {
+      const timer = setTimeout(() => ctrl.abort(), 2400);
+      const res = await fetch(`${base}/api/hexdeck/live-frames`, { mode: "cors", signal: ctrl.signal });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) return { ok: false, frames: [] };
+      warRoomOnline = true;
+      const frames = (data.frames || []).map((f) => ({
+        ...f,
+        url: f.thumb_url && f.thumb_url.startsWith("/") ? `${base}${f.thumb_url}` : (f.thumb_url || ""),
+        fullUrl: f.full_url && f.full_url.startsWith("/") ? `${base}${f.full_url}` : (f.full_url || "")
+      }));
+      return { ok: true, slug: data.slug || "", boardName: data.board_name || "", frames };
+    } catch (_) {
+      return { ok: false, frames: [] };
+    }
+  }
+
+  async function fetchCustomVibePacks() {
+    const base = getWarRoomURL();
+    if (!base) return [];
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 2000);
+      const res = await fetch(`${base}/api/hexdeck/vibe-packs`, { mode: "cors", signal: ctrl.signal });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok && Array.isArray(data.packs)) {
+        warRoomOnline = true;
+        return data.packs;
+      }
+    } catch (_) {}
+    return [];
+  }
+
+  async function saveCustomVibePack(pack) {
+    const base = getWarRoomURL();
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 2400);
+      const res = await fetch(`${base}/api/hexdeck/vibe-packs`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ spell_pins: [pin], wrap_compound: Boolean(wrapCompound) }),
+        body: JSON.stringify({ action: "save", pack }),
         mode: "cors",
-        signal: ctrl.signal,
+        signal: ctrl.signal
       });
       clearTimeout(timer);
       const data = await res.json().catch(() => ({}));
-      if (!res.ok || !data.ok) {
-        return { ok: false, error: data.error || `HTTP ${res.status}` };
+      if (res.ok && data.ok) {
+        warRoomOnline = true;
+        return { ok: true, packs: data.packs || [] };
       }
+    } catch (_) {}
+    return { ok: false };
+  }
+
+  async function deleteCustomVibePack(id) {
+    const base = getWarRoomURL();
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 2400);
+      const res = await fetch(`${base}/api/hexdeck/vibe-packs`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "delete", id }),
+        mode: "cors",
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok) return { ok: true, packs: data.packs || [] };
+    } catch (_) {}
+    return { ok: false };
+  }
+
+  async function castToStoryboardSequence(spellsList, scope = "all") {
+    const base = getWarRoomURL();
+    const payload = {
+      scope,
+      spells: (spellsList || []).map((s) => ({
+        id: s.id,
+        name: s.name,
+        plain: s.teachBack || s.plain || "",
+        pro: s.proTerm || s.pro || "",
+        realm: s.realm || ""
+      }))
+    };
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 3200);
+      const res = await fetch(`${base}/api/hexdeck/cast-sequence`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        mode: "cors",
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) return { ok: false, error: data.error || `HTTP ${res.status}` };
       warRoomOnline = true;
       return { ok: true, data };
     } catch (err) {
-      warRoomOnline = false;
+      return { ok: false, error: err && err.name === "AbortError" ? "Timeout" : "WarRoom Offline" };
+    }
+  }
+
+  async function executeLiveBatch(payload) {
+    const base = getWarRoomURL();
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5000);
+      const res = await fetch(`${base}/api/hexdeck/execute`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        mode: "cors",
+        signal: ctrl.signal
+      });
+      clearTimeout(timer);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.ok) return { ok: false, error: data.error || `HTTP ${res.status}` };
+      warRoomOnline = true;
+      return { ok: true, data };
+    } catch (err) {
       return { ok: false, error: err && err.name === "AbortError" ? "Timeout" : "WarRoom Offline" };
     }
   }
@@ -539,6 +638,12 @@ window.HexCast = (() => {
     pushToWarRoom,
     syncPocketAltar,
     castFusionToResolve21,
+    fetchLiveFrames,
+    fetchCustomVibePacks,
+    saveCustomVibePack,
+    deleteCustomVibePack,
+    castToStoryboardSequence,
+    executeLiveBatch,
     exportStateToClipboard,
     importStateJSON
   };

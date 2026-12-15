@@ -69,6 +69,31 @@ const HexApp = (() => {
     }
   ];
   let activeVibePackId = null;
+  const CUSTOM_PACKS_KEY = "hexdeck_custom_vibe_packs_v1";
+  let customVibePacks = [];
+  let liveFramesCache = [];
+  let livePlateOpen = false;
+  let storyboardScope = "all";
+
+  function loadLocalCustomPacks() {
+    try {
+      const raw = localStorage.getItem(CUSTOM_PACKS_KEY);
+      if (raw) {
+        const arr = JSON.parse(raw);
+        if (Array.isArray(arr)) customVibePacks = arr;
+      }
+    } catch (_) {}
+  }
+
+  function saveLocalCustomPacks() {
+    try {
+      localStorage.setItem(CUSTOM_PACKS_KEY, JSON.stringify(customVibePacks));
+    } catch (_) {}
+  }
+
+  function allVibePacks() {
+    return [...customVibePacks, ...VIBE_PACKS];
+  }
 
   const FRAME_BY_RARITY = {
     common: "./art/frame-common.webp",
@@ -198,32 +223,194 @@ const HexApp = (() => {
       return;
     }
 
+    loadLocalCustomPacks();
     if (window.HexCast) {
       HexCast.init(spellMap, updateAllUI);
       if (window.location.pathname.startsWith("/hex-deck") || window.location.port === "8970" || window.location.port === "8971") {
-        HexCast.pingWarRoom().then(updateWarRoomHUD);
+        HexCast.pingWarRoom().then((online) => {
+          updateWarRoomHUD(online);
+          if (online) {
+            HexCast.fetchCustomVibePacks().then((remotePacks) => {
+              if (remotePacks && remotePacks.length) {
+                const seen = new Set(remotePacks.map((p) => p.id));
+                customVibePacks = [...remotePacks, ...customVibePacks.filter((p) => !seen.has(p.id))];
+                saveLocalCustomPacks();
+                renderVibePacksBar();
+              }
+            });
+          }
+        });
       }
     }
 
     bindStaticControls();
+    bindVibeAndLivePlateTools();
     renderVibePacksBar();
     renderRitualQuickStrip();
     updateAllUI();
     registerPWA();
   }
 
+  function bindVibeAndLivePlateTools() {
+    const saveBtn = $("btn-save-vibe-pack");
+    if (saveBtn && !saveBtn._bound) {
+      saveBtn._bound = true;
+      saveBtn.addEventListener("click", async () => {
+        const altarIds = fusionSlots.filter(Boolean);
+        const trayIds = (window.HexCast ? HexCast.getTray() : [])
+          .flatMap((t) => (t.isFusion && Array.isArray(t.spellIds) ? t.spellIds : [t.id]))
+          .filter((id) => spellMap.has(id));
+        const stackIds = [...new Set([...altarIds, ...trayIds])];
+        if (!stackIds.length) {
+          showToast("Slot 1-3 cards on the Altar or add cards to the Cast Tray first!");
+          return;
+        }
+        const defaultName = currentFusionResult?.name || "MY CUSTOM PACK";
+        const name = window.prompt("Name your Custom Vibe Pack (e.g. RELIQUARY Ep 1, BLOODBATH Night):", defaultName);
+        if (!name || !name.trim()) return;
+        const desc = window.prompt("Short 1-line note (what this pack does):", stackIds.slice(0, 4).map((id) => spellMap.get(id)?.name || id).join(" + ")) || "Custom saved stack";
+        const pack = {
+          id: `custom_${Date.now().toString(36)}`,
+          name: `✦ ${name.trim().slice(0, 38)}`,
+          desc: desc.trim().slice(0, 96),
+          altar: (altarIds.length ? altarIds : stackIds).slice(0, 3),
+          stack: stackIds.slice(0, 12),
+          custom: true
+        };
+        customVibePacks.unshift(pack);
+        saveLocalCustomPacks();
+        activeVibePackId = pack.id;
+        renderVibePacksBar();
+        HexSFX.fusionCustom();
+        if (window.HexCast) {
+          await HexCast.saveCustomVibePack(pack);
+        }
+        showToast(`Saved Custom Vibe Pack "${pack.name}"!`);
+      });
+    }
+
+    const plateBtn = $("btn-live-plate");
+    const fileInp = $("input-live-plate-file");
+    if (plateBtn && !plateBtn._bound) {
+      plateBtn._bound = true;
+      plateBtn.addEventListener("click", async () => {
+        livePlateOpen = !livePlateOpen;
+        const bar = $("live-plate-bar");
+        if (!bar) return;
+        bar.classList.toggle("hidden", !livePlateOpen);
+        if (livePlateOpen) {
+          bar.innerHTML = `<span class="lp-hint">Pulling frames from active WarRoom board...</span>`;
+          if (window.HexCast) {
+            const res = await HexCast.fetchLiveFrames();
+            liveFramesCache = res.ok ? (res.frames || []) : [];
+          }
+          renderLivePlateBar();
+        }
+      });
+    }
+    if (fileInp && !fileInp._bound) {
+      fileInp._bound = true;
+      fileInp.addEventListener("change", (e) => {
+        const f = e.target.files?.[0];
+        if (!f) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          applyCustomPreviewPlate({ url: String(reader.result || ""), label: f.name.slice(0, 24), source: "upload" });
+        };
+        reader.readAsDataURL(f);
+        e.target.value = "";
+      });
+    }
+  }
+
+  function applyCustomPreviewPlate(plateObj) {
+    if (!window.HexPreview) return;
+    HexPreview.setCustomPlate(plateObj);
+    const btn = $("btn-live-plate");
+    if (btn) {
+      btn.classList.toggle("active", Boolean(plateObj));
+      btn.textContent = plateObj ? `📸 ON: ${plateObj.label.slice(0, 14)}` : "📸 TEST ON MY SHOT";
+    }
+    renderLivePlateBar();
+    renderFusionMat(false);
+    renderGrid();
+    showToast(plateObj ? `Testing all spells live on "${plateObj.label}"!` : "Switched back to xxxHOLiC default plates.");
+  }
+
+  function renderLivePlateBar() {
+    const bar = $("live-plate-bar");
+    if (!bar) return;
+    const cur = window.HexPreview ? HexPreview.getCustomPlate() : null;
+    const thumbs = liveFramesCache.slice(0, 14).map((fr, i) => `
+      <button type="button" class="lp-thumb-btn ${cur && cur.url === fr.url ? "active" : ""}" data-lp-idx="${i}" title="${escapeHTML(fr.label)} (${escapeHTML(fr.source)})">
+        <img src="${escapeHTML(fr.url)}" alt="${escapeHTML(fr.label)}" loading="lazy" />
+        <span>${escapeHTML(fr.label.slice(0, 14))}</span>
+      </button>
+    `).join("");
+
+    bar.innerHTML = `
+      <div class="lp-controls">
+        <button type="button" class="hud-pill vp-mini-btn ${!cur ? "active" : ""}" data-lp-reset="1">✦ xxxHOLiC PLATES</button>
+        <button type="button" class="hud-pill vp-mini-btn" data-lp-upload="1">📤 UPLOAD PHOTO</button>
+        <button type="button" class="hud-pill vp-mini-btn" data-lp-refresh="1">↻ REFRESH BOARD</button>
+        <span class="lp-hint">${liveFramesCache.length ? `${liveFramesCache.length} real shoot frames ready` : "Upload any photo or open a photo board in WarRoom"}</span>
+      </div>
+      ${thumbs ? `<div class="lp-strip">${thumbs}</div>` : ""}
+    `;
+    if (!bar._bound) {
+      bar._bound = true;
+      bar.addEventListener("click", async (e) => {
+        if (e.target.closest("[data-lp-reset]")) {
+          applyCustomPreviewPlate(null);
+          return;
+        }
+        if (e.target.closest("[data-lp-upload]")) {
+          $("input-live-plate-file")?.click();
+          return;
+        }
+        if (e.target.closest("[data-lp-refresh]")) {
+          if (window.HexCast) {
+            const res = await HexCast.fetchLiveFrames();
+            liveFramesCache = res.ok ? (res.frames || []) : [];
+          }
+          renderLivePlateBar();
+          return;
+        }
+        const tbtn = e.target.closest("[data-lp-idx]");
+        if (tbtn) {
+          const fr = liveFramesCache[Number(tbtn.dataset.lpIdx)];
+          if (fr) applyCustomPreviewPlate({ url: fr.url, label: fr.label, source: fr.source });
+        }
+      });
+    }
+  }
+
   function renderVibePacksBar() {
     const bar = $("vibe-packs-bar");
     if (!bar) return;
-    bar.innerHTML = VIBE_PACKS.map((pk) => `
-      <button type="button" class="vibe-pack-btn ${activeVibePackId === pk.id ? "active" : ""}" data-vibe-pack="${pk.id}" title="${escapeHTML(pk.desc)}">
-        <span class="vp-btn-name">${escapeHTML(pk.name)}</span>
-        <span class="vp-btn-desc">${escapeHTML(pk.desc)}</span>
-      </button>
+    bar.innerHTML = allVibePacks().map((pk) => `
+      <div class="vibe-pack-wrap">
+        <button type="button" class="vibe-pack-btn ${pk.custom ? "is-custom" : ""} ${activeVibePackId === pk.id ? "active" : ""}" data-vibe-pack="${escapeHTML(pk.id)}" title="${escapeHTML(pk.desc)}">
+          <span class="vp-btn-name">${escapeHTML(pk.name)}</span>
+          <span class="vp-btn-desc">${escapeHTML(pk.desc)}</span>
+        </button>
+        ${pk.custom ? `<button type="button" class="vibe-pack-del" data-del-pack="${escapeHTML(pk.id)}" title="Delete custom pack">×</button>` : ""}
+      </div>
     `).join("");
     if (!bar._bound) {
       bar._bound = true;
-      bar.addEventListener("click", (e) => {
+      bar.addEventListener("click", async (e) => {
+        const del = e.target.closest("[data-del-pack]");
+        if (del) {
+          e.stopPropagation();
+          const pid = del.dataset.delPack;
+          customVibePacks = customVibePacks.filter((p) => p.id !== pid);
+          saveLocalCustomPacks();
+          renderVibePacksBar();
+          if (window.HexCast) await HexCast.deleteCustomVibePack(pid);
+          showToast("Removed custom Vibe Pack.");
+          return;
+        }
         const btn = e.target.closest("[data-vibe-pack]");
         if (!btn) return;
         loadVibePack(btn.dataset.vibePack);
@@ -232,7 +419,7 @@ const HexApp = (() => {
   }
 
   async function loadVibePack(packId) {
-    const pk = VIBE_PACKS.find((p) => p.id === packId);
+    const pk = allVibePacks().find((p) => p.id === packId);
     if (!pk) return;
     activeVibePackId = pk.id;
     renderVibePacksBar();
@@ -1107,8 +1294,17 @@ const HexApp = (() => {
       </ol>
       <div class="outcome-actions">
         ${IS_EMBEDDED ? `<button id="btn-stamp-board" class="btn-rpg primary" type="button">🎯 STAMP ON BOARD</button>` : ""}
+        <button id="btn-execute-live" class="btn-rpg mythic" type="button">⚡ EXECUTE LIVE / QUEUE</button>
+        <div class="sb-cast-inline">
+          <select id="sel-sb-scope" class="sb-scope-select" aria-label="Storyboard beat range">
+            <option value="all" ${storyboardScope === "all" ? "selected" : ""}>All Shots</option>
+            <option value="opener" ${storyboardScope === "opener" ? "selected" : ""}>Act 1 (Opener)</option>
+            <option value="middle" ${storyboardScope === "middle" ? "selected" : ""}>Middle / Drop</option>
+            <option value="ending" ${storyboardScope === "ending" ? "selected" : ""}>Ending</option>
+          </select>
+          <button id="btn-cast-storyboard" class="btn-rpg" type="button">🎬 CAST TO STORYBOARD</button>
+        </div>
         <button id="btn-cast-fusion" class="btn-rpg ${IS_EMBEDDED ? "" : "primary"}" type="button">+ ADD TO CAST</button>
-        <button id="btn-cast-resolve21" class="btn-rpg mythic" type="button">⚡ CAST RESOLVE 21.2</button>
         <button id="btn-sync-pocket" class="btn-rpg" type="button">✦ SYNC POCKET ALTAR</button>
         <button id="btn-save-fusion-deck" class="btn-rpg" type="button">SAVE DECK</button>
       </div>
@@ -1132,16 +1328,45 @@ const HexApp = (() => {
       showToast(`Charged Cast Orb with ${currentFusionResult.name}`);
     });
 
-    $("btn-cast-resolve21").addEventListener("click", async () => {
+    $("btn-execute-live").addEventListener("click", async () => {
       if (!window.HexCast || !currentFusionResult) return;
       HexSFX.cast();
-      showToast(`Casting ${currentFusionResult.name} straight to Resolve 21.2.2...`);
-      const res = await HexCast.castFusionToResolve21(currentFusionResult, false);
+      showToast(`Running ${currentFusionResult.name} across Resolve / Blender / UE5...`);
+      const res = await HexCast.executeLiveBatch({
+        spell_ids: (currentFusionResult.ingredients || []).map((s) => s.id),
+        spell_name: currentFusionResult.name,
+        signal_chain: currentFusionResult.signalChain || "",
+        execution_plan: currentFusionResult.executionPlan || [],
+        wrap_compound: false,
+        queue_if_standby: true
+      });
       updateWarRoomHUD();
       if (res.ok) {
-        showToast(`✓ Cast live onto Resolve timeline "${res.data?.timeline || "active"}"!`);
+        const d = res.data || {};
+        if (d.executed_count > 0) {
+          showToast(`✓ Executed ${d.executed_count} spell(s) live!${d.queued_count ? ` (${d.queued_count} parked in Standby Flush Queue)` : ""}`);
+        } else if (d.queued_count > 0) {
+          showToast(`Standby: parked ${d.queued_count} job(s) in WarRoom Flush Queue (total ${d.queue_total})!`);
+        } else {
+          showToast(`Logged ${currentFusionResult.name} to WarRoom LIVE BAY!`);
+        }
       } else {
-        showToast(`Resolve 21.2: ${res.error}`);
+        showToast(`Execute: ${res.error}`);
+      }
+    });
+
+    $("sel-sb-scope")?.addEventListener("change", (e) => {
+      storyboardScope = e.target.value || "all";
+    });
+
+    $("btn-cast-storyboard")?.addEventListener("click", async () => {
+      if (!window.HexCast || !currentFusionResult) return;
+      HexSFX.cast();
+      const res = await HexCast.castToStoryboardSequence(currentFusionResult.ingredients || [], storyboardScope);
+      if (res.ok) {
+        showToast(`🎬 Stamped ${currentFusionResult.name} onto ${res.data?.stamped_shots || 0} Storyboard shot(s) (${storyboardScope.toUpperCase()})!`);
+      } else {
+        showToast(`Storyboard cast: ${res.error}`);
       }
     });
 

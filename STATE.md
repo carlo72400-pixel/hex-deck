@@ -1,8 +1,8 @@
 # HEX DECK: STATE
 
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2026-12-15
 - **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
-- **Active Version:** v6.5 (400 Pro Spells across 8 Binder Tabs [50 each] + 120 Secret Fusion Rituals [60 Order-Locked] + Plain-English-First Card Hierarchy + 6 One-Click Cross-Realm VIBE PACKS + Ref-Locked xxxHOLiC Words/Music/3D Stage Plates + Dedicated Blender 5.2/5.3 & Unreal 5.8 Engine Filters + sw.js v15)
+- **Active Version:** v7.0 (400 Pro Spells + 120 Secret Rituals + Live Plate Swap "TEST ON MY SHOT" pulling real WarRoom shoot frames + Custom User Vibe Packs synced to WarRoom + Whole-Sequence/Act Storyboard Casting + Real Top-40 Live Execution / Standby Flush Queue + sw.js v16)
 - **Vault Totals:**
   - `VIDEO & VFX`: 50
   - `EDIT STYLES`: 50

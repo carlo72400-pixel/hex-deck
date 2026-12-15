@@ -187,11 +187,19 @@
 
           <div class="binder-page-inner">
             <!-- 1-CLICK VIBE PACKS STARTER LAUNCHER (VISUAL + WORDS + MUSIC + 3D) -->
-            <div class="vibe-packs-dock" aria-label="1-Click Vibe Packs">
+            <div class="vibe-packs-dock" aria-label="1-Click Vibe Packs & Live Shoot Preview">
               <div class="vibe-packs-head">
-                <span class="vibe-packs-title">⚡ 1-CLICK VIBE PACKS</span>
-                <span class="vibe-packs-sub">Loads Visual + Words + Music + 3D straight to Altar &amp; WarRoom</span>
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span class="vibe-packs-title">⚡ 1-CLICK VIBE PACKS</span>
+                  <span class="vibe-packs-sub">Loads Visual + Words + Music + 3D straight to Altar &amp; WarRoom</span>
+                </div>
+                <div class="vibe-packs-tools">
+                  <button id="btn-save-vibe-pack" class="hud-pill vp-mini-btn" type="button" title="Save your current Altar + Cast Tray as a Custom Vibe Pack">＋ SAVE PACK</button>
+                  <button id="btn-live-plate" class="hud-pill vp-mini-btn" type="button" title="Test spells live on your actual WarRoom photo or upload your own shot">📸 TEST ON MY SHOT</button>
+                  <input id="input-live-plate-file" type="file" accept="image/*" style="display:none;" />
+                </div>
               </div>
+              <div id="live-plate-bar" class="live-plate-bar hidden" aria-label="Live Shoot Frame Selector"></div>
               <div id="vibe-packs-bar" class="vibe-packs-bar"></div>
             </div>
 
