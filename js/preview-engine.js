@@ -41,7 +41,33 @@ window.HexPreview = (() => {
     "video-text",
     "blend-if",
     "cleanup",
-    "clean-vanish"
+    "clean-vanish",
+    "type-blackletter",
+    "type-y2k-tribal",
+    "type-anamorphic-credits",
+    "type-curtain-reveal",
+    "type-terminal",
+    "type-floor-decal",
+    "type-cylinder-wrap",
+    "type-glass-refract",
+    "type-foil-emboss",
+    "type-riso-headline",
+    "type-zine-tape",
+    "type-mask-wipe",
+    "type-fog-fade",
+    "type-chapter-num",
+    "type-swiss-grid",
+    "type-neon-sign",
+    "type-halftone-dot",
+    "type-katakana-bar",
+    "type-ribbon-wave",
+    "type-slice-glitch",
+    "type-stamp-ink",
+    "type-diff-invert",
+    "type-countdown",
+    "type-polaroid-scribble",
+    "type-metal-sigil",
+    "type-quiet-slate"
   ]);
 
   const STAGE_OVERLAYS = new Set([
@@ -71,12 +97,28 @@ window.HexPreview = (() => {
     "vortex",
     "card-tunnel",
     "krokodove",
-    "ultranr"
+    "ultranr",
+    "fisheye-vignette",
+    "wide-glow",
+    "strobe-beat",
+    "multicam-quad",
+    "split-duel",
+    "demo-disc",
+    "vhs-osd",
+    "rewind-hud",
+    "telop-punch",
+    "hard-title-card",
+    "evidence-board",
+    "type-karaoke-bounce",
+    "type-crt-sub"
   ]);
 
   function choosePlate(list) {
     if (!list || !list.length) return PLATES.hero;
     const primary = list[0];
+    if (primary.previewSpec?.plate && PLATES[primary.previewSpec.plate]) {
+      return PLATES[primary.previewSpec.plate];
+    }
     const allRealms = list.map((s) => s.realm);
     const allOverlays = list.map((s) => s.previewSpec?.overlay || s.previewType || "");
 
@@ -86,13 +128,13 @@ window.HexPreview = (() => {
     if (allOverlays.some((o) => WALL_OVERLAYS.has(o))) {
       return PLATES.wall;
     }
-    if (allRealms.includes("text") && !allOverlays.includes("text-behind") && !allOverlays.includes("curved-warp")) {
+    if (allRealms.includes("text") && !allOverlays.includes("text-behind") && !allOverlays.includes("curved-warp") && !allOverlays.includes("type-char-card") && !allOverlays.includes("type-prop-callout")) {
       return PLATES.wall;
     }
     if (allOverlays.some((o) => STAGE_OVERLAYS.has(o))) {
       return PLATES.stage;
     }
-    if (primary.school && /transition|pacing|audio|story|cut/i.test(primary.school)) {
+    if (primary.school && /transition|pacing|audio|story|cut|music video|tv|internet/i.test(primary.school)) {
       return PLATES.stage;
     }
     return PLATES.hero;
@@ -277,6 +319,215 @@ window.HexPreview = (() => {
         return `<div class="vp-fx-videotext"><span>${label || "0TP"}</span></div>`;
       case "smoke-dissolve":
         return `<div class="vp-fx-smoketext">${label || "MEMORY"}</div>`;
+      /* === EDIT STYLES & GRAMMARS === */
+      case "fisheye-vignette":
+        return `<div class="vp-fx-fisheye"></div><div class="vp-fx-badge-br">${label || "VX1000 FISHEYE"}</div>`;
+      case "wide-glow":
+        return `<div class="vp-fx-wideglow"></div><div class="vp-fx-badge-br">${label || "90s WIDE GLOW"}</div>`;
+      case "symmetry-guides":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><line x1="100" y1="8" x2="100" y2="142" stroke="#f7d27a" stroke-dasharray="4 3" stroke-width="1.1"/><line x1="20" y1="75" x2="180" y2="75" stroke="rgba(247,210,122,0.45)" stroke-width="0.8"/><circle cx="100" cy="75" r="8" fill="none" stroke="#f7d27a" stroke-width="1.1"/><text x="10" y="140" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "CENTER SYMMETRY"}</text></svg>`;
+      case "strobe-beat":
+        return `<div class="vp-fx-strobe"></div><div class="vp-fx-badge-br">${label || "BEAT PULSE"}</div>`;
+      case "frame-thirds":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><g stroke="rgba(247,210,122,0.55)" stroke-width="0.8"><line x1="66.6" y1="0" x2="66.6" y2="150"/><line x1="133.3" y1="0" x2="133.3" y2="150"/><line x1="0" y1="50" x2="200" y2="50"/><line x1="0" y1="100" x2="200" y2="100"/></g><circle cx="133.3" cy="50" r="4" fill="#cf2345"/><text x="8" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "RULE OF THIRDS"}</text></svg>`;
+      case "telop-punch":
+        return `<div class="vp-fx-telop">${label || "衝撃 // PUNCH!"}</div>`;
+      case "hard-title-card":
+        return `<div class="vp-fx-eva-card">${label || "EPISODE 01 : VAMP"}</div>`;
+      case "multicam-quad":
+        return `<div class="vp-fx-quad"><span>CAM A</span><span>CAM B</span><span>CROWD</span><span>TIGHT</span></div>`;
+      case "split-duel":
+        return `<div class="vp-fx-duel"><span>A</span><span>B</span></div>`;
+      case "evidence-board":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><line x1="22" y1="26" x2="112" y2="54" stroke="#cf2345" stroke-width="1.4"/><line x1="112" y1="54" x2="174" y2="30" stroke="#cf2345" stroke-width="1.4"/><circle cx="22" cy="26" r="3.5" fill="#f7d27a"/><circle cx="174" cy="30" r="3.5" fill="#f7d27a"/><rect x="8" y="124" width="76" height="16" rx="2" fill="rgba(8,6,14,0.88)" stroke="#cf2345"/><text x="14" y="135" fill="#fff6e6" font-family="monospace" font-size="7">${label || "EXHIBIT 04"}</text></svg>`;
+      case "demo-disc":
+        return `<div class="vp-fx-demodisc"><span>${label || "DISC 01 // DEMO"}</span><small>60HZ</small></div>`;
+      case "vhs-osd":
+        return `<div class="vp-fx-vhs-osd"><span>PLAY ►</span><small>${label || "DEC 14 2006  SP"}</small></div>`;
+      case "rewind-hud":
+        return `<div class="vp-fx-rewind">◄◄ REW 4X · ${label || "COLD OPEN"}</div>`;
+      case "stinger-tag":
+        return `<div class="vp-fx-stinger">${label || "AFTER CREDITS"}</div>`;
+      /* === TEXT & TYPE PREVIEWS === */
+      case "type-blackletter":
+        return `<div class="vp-fx-blackletter">${label || "SANCTUARY"}</div>`;
+      case "type-y2k-tribal":
+        return `<div class="vp-fx-y2ktribal"><span>✦</span>${label || "CYBER"}<span>✦</span></div>`;
+      case "type-crt-sub":
+        return `<div class="vp-fx-crtsub">${label || "no turning back tonight."}</div>`;
+      case "type-anamorphic-credits":
+        return `<div class="vp-fx-anacredits"><small>A FILM BY</small><b>${label || "VAMPPSYCH"}</b></div>`;
+      case "type-curtain-reveal":
+        return `<div class="vp-fx-curtain"><span>${label || "REVEAL"}</span></div>`;
+      case "type-terminal":
+        return `<div class="vp-fx-terminal">&gt; ${label || "EXEC_VAMP"}<span class="vp-cursor">_</span></div>`;
+      case "type-floor-decal":
+        return `<div class="vp-fx-floordecal">${label || "STREET LEVEL"}</div>`;
+      case "type-cylinder-wrap":
+        return `<div class="vp-fx-cylwrap">${label || "WRAPPED"}</div>`;
+      case "type-glass-refract":
+        return `<div class="vp-fx-glassrefract">${label || "GLASS"}</div>`;
+      case "type-foil-emboss":
+        return `<div class="vp-fx-foilemboss">${label || "RELIQUARY"}</div>`;
+      case "type-riso-headline":
+        return `<div class="vp-fx-risohead" data-txt="${label || "0FF PRINT"}">${label || "0FF PRINT"}</div>`;
+      case "type-zine-tape":
+        return `<div class="vp-fx-zinetape"><span>${label || "ISSUE 04"}</span></div>`;
+      case "type-mask-wipe":
+        return `<div class="vp-fx-maskwipe"><span>${label || "PASS-BY"}</span></div>`;
+      case "type-fog-fade":
+        return `<div class="vp-fx-fogfade">${label || "DISTANT"}</div>`;
+      case "type-prop-callout":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="52" cy="96" r="4" fill="#44e8a6"/><polyline points="52,96 28,124 88,124" fill="none" stroke="#44e8a6" stroke-width="1.2"/><text x="30" y="120" fill="#88f7ca" font-family="monospace" font-size="7.5">${label || "PROP LOCK"}</text></svg>`;
+      case "type-char-card":
+        return `<div class="vp-fx-charcard"><b>${label || "CAST 01"}</b><small>PROTAGONIST</small></div>`;
+      case "type-chapter-num":
+        return `<div class="vp-fx-chapnum">${label || "CHAPTER IV"}</div>`;
+      case "type-swiss-grid":
+        return `<div class="vp-fx-swiss"><b>${label || "SAN ANTONIO"}</b><span>29.42° N // 0TP</span></div>`;
+      case "type-neon-sign":
+        return `<div class="vp-fx-neonsign">${label || "OPEN LATE"}</div>`;
+      case "type-halftone-dot":
+        return `<div class="vp-fx-halftonetype">${label || "PRESS"}</div>`;
+      case "type-katakana-bar":
+        return `<div class="vp-fx-katakana">${label || "ヴァンプ 01"}</div>`;
+      case "type-ribbon-wave":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><defs><path id="vpWavePath" d="M 14,34 Q 58,14 100,32 T 186,28" /></defs><text fill="#f7d27a" font-family="Cinzel, serif" font-size="10.5" font-weight="800" letter-spacing="2.4"><textPath href="#vpWavePath" startOffset="50%" text-anchor="middle">${label || "RIBBON FLOW TYPE"}</textPath></text></svg>`;
+      case "type-slice-glitch":
+        return `<div class="vp-fx-sliceglitch"><span>${label || "SLICED"}</span><span>${label || "SLICED"}</span></div>`;
+      case "type-stamp-ink":
+        return `<div class="vp-fx-stampink">${label || "APPROVED"}</div>`;
+      case "type-diff-invert":
+        return `<div class="vp-fx-diffinvert">${label || "INVERT"}</div>`;
+      case "type-countdown":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="34" cy="34" r="18" fill="none" stroke="#f7d27a" stroke-width="1.3"/><line x1="16" y1="34" x2="52" y2="34" stroke="rgba(247,210,122,0.55)"/><line x1="34" y1="16" x2="34" y2="52" stroke="rgba(247,210,122,0.55)"/><text x="29" y="39" fill="#fff6e6" font-family="monospace" font-size="14" font-weight="800">3</text></svg>`;
+      case "type-polaroid-scribble":
+        return `<div class="vp-fx-polaroid-txt">${label || "dec 14 · late night"}</div>`;
+      case "type-metal-sigil":
+        return `<div class="vp-fx-metalsigil">⟐ ${label || "VAMPPSYCH"} ⟐</div>`;
+      case "type-karaoke-bounce":
+        return `<div class="vp-fx-karaoke"><b>DROP</b> <span>THE BASS</span></div>`;
+      case "type-quiet-slate":
+        return `<div class="vp-fx-quietslate">${label || "FIN."}</div>`;
+      /* === PHOTO & PS PREVIEWS === */
+      case "photo-sprocket":
+        return `<div class="vp-fx-sprocket"></div><div class="vp-fx-badge-br">${label || "35MM SHEET"}</div>`;
+      case "photo-polaroid":
+        return `<div class="vp-fx-polaroid-frame"><span>${label || "POLAROID LIFT"}</span></div>`;
+      case "photo-torn-collage":
+        return `<div class="vp-fx-torn"></div>`;
+      case "photo-mylar-wrap":
+        return `<div class="vp-fx-mylar"></div>`;
+      case "photo-scanner-smear":
+        return `<div class="vp-fx-scanner"></div>`;
+      case "photo-cmyk-plate":
+        return `<div class="vp-fx-cmyk"></div><div class="vp-fx-badge-br">${label || "CMYK OFFSET"}</div>`;
+      case "photo-halftone-duotone":
+        return `<div class="vp-fx-duotone"></div>`;
+      case "photo-vignette-tunnel":
+        return `<div class="vp-fx-vigtunnel"></div>`;
+      case "photo-carousel-split":
+        return `<div class="vp-fx-carousel3"><span>1</span><span>2</span><span>3</span></div>`;
+      case "photo-contact-shadow":
+        return `<div class="vp-fx-contactshadow"></div><div class="vp-fx-badge-br">${label || "CONTACT SHADOW"}</div>`;
+      case "photo-ring-catch":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="100" cy="64" r="34" fill="none" stroke="rgba(255,255,255,0.62)" stroke-width="2" stroke-dasharray="6 3"/><text x="10" y="140" fill="#fff6e6" font-family="monospace" font-size="7.5">${label || "RING FLASH"}</text></svg>`;
+      case "photo-relight-rim":
+        return sub ? `<img class="vp-subject-cutout vp-fx-rimlight" src="${sub}" style="object-position:${pos};" alt="" />` : `<div class="vp-fx-badge-br">${label || "RIM RELIGHT"}</div>`;
+      case "photo-glare-fix":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="76" y="34" width="48" height="22" rx="3" fill="none" stroke="#44e8a6" stroke-dasharray="3 2" stroke-width="1.2"/><text x="74" y="68" fill="#44e8a6" font-family="monospace" font-size="7">${label || "GLARE CLEAN"}</text></svg>`;
+      /* === CAMERA, FRAMING, OPTICS & LIGHTING === */
+      case "cam-move-push":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="44" y="30" width="112" height="84" fill="none" stroke="#f7d27a" stroke-dasharray="4 3" stroke-width="1.2"/><path d="M16 16 L40 32 M184 16 L160 32 M16 134 L40 118 M184 134 L160 118" stroke="#57dcff" stroke-width="1.5"/><text x="10" y="142" fill="#57dcff" font-family="monospace" font-size="7.5">${label || "PUSH IN"}</text></svg>`;
+      case "cam-move-pull":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="58" y="42" width="84" height="62" fill="none" stroke="rgba(255,255,255,0.5)" stroke-dasharray="3 2"/><path d="M48 34 L18 16 M152 34 L182 16 M48 116 L18 134 M152 116 L182 134" stroke="#f7d27a" stroke-width="1.5"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "PULL REVEAL"}</text></svg>`;
+      case "cam-dolly-zoom":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="28" y="18" width="144" height="108" fill="none" stroke="#cf2345" stroke-width="1.2"/><rect x="52" y="36" width="96" height="72" fill="none" stroke="#57dcff" stroke-dasharray="4 2" stroke-width="1.2"/><text x="10" y="142" fill="#ff9ab5" font-family="monospace" font-size="7.5">${label || "DOLLY ZOOM"}</text></svg>`;
+      case "cam-angle-low":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><polygon points="48,14 152,14 184,136 16,136" fill="none" stroke="#f7d27a" stroke-dasharray="5 3" stroke-width="1.2"/><text x="12" y="144" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "LOW HERO ANGLE"}</text></svg>`;
+      case "cam-angle-high":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><polygon points="16,14 184,14 152,136 48,136" fill="none" stroke="#57dcff" stroke-dasharray="5 3" stroke-width="1.2"/><text x="12" y="144" fill="#57dcff" font-family="monospace" font-size="7.5">${label || "HIGH OVERHEAD"}</text></svg>`;
+      case "cam-dutch":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><line x1="10" y1="98" x2="190" y2="54" stroke="#cf2345" stroke-dasharray="5 3" stroke-width="1.4"/><text x="10" y="142" fill="#ff9ab5" font-family="monospace" font-size="7.5">${label || "15° DUTCH CANT"}</text></svg>`;
+      case "cam-ots":
+        return `<div class="vp-fx-ots"></div><div class="vp-fx-badge-br">${label || "OTS ANCHOR"}</div>`;
+      case "cam-frame-in-frame":
+        return `<div class="vp-fx-frameinframe"></div><div class="vp-fx-badge-br">${label || "FRAME IN FRAME"}</div>`;
+      case "cam-orbit":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M 26,106 A 84,36 0 0,0 174,106" fill="none" stroke="#57dcff" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="174,106 164,100 167,112" fill="#57dcff"/><text x="10" y="142" fill="#57dcff" font-family="monospace" font-size="7.5">${label || "180° ORBIT ARC"}</text></svg>`;
+      case "cam-leading-lines":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><g stroke="#f7d27a" stroke-width="1.1" opacity="0.82"><line x1="0" y1="14" x2="100" y2="62"/><line x1="200" y1="14" x2="100" y2="62"/><line x1="0" y1="140" x2="100" y2="62"/><line x1="200" y1="140" x2="100" y2="62"/></g><circle cx="100" cy="62" r="4" fill="#cf2345"/></svg>`;
+      case "cam-neg-space":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="12" y="16" width="96" height="114" fill="rgba(8,6,14,0.32)" stroke="rgba(247,210,122,0.65)" stroke-dasharray="4 3"/><text x="20" y="32" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "OPEN NEGATIVE SPACE"}</text></svg>`;
+      case "cam-ecu":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M54 38 H72 M54 38 V56 M146 38 H128 M146 38 V56 M54 112 H72 M54 112 V94 M146 112 H128 M146 112 V94" fill="none" stroke="#f7d27a" stroke-width="1.8"/><text x="64" y="130" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "ECU INSERT"}</text></svg>`;
+      case "cam-cowboy":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><line x1="12" y1="118" x2="188" y2="118" stroke="#f7d27a" stroke-dasharray="4 3" stroke-width="1.3"/><text x="12" y="112" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "MID-THIGH COWBOY"}</text></svg>`;
+      case "cam-wide":
+        return `<div class="vp-fx-letterbox"></div><div class="vp-fx-badge-br">${label || "2.39 WIDE"}</div>`;
+      case "cam-mirror":
+        return `<div class="vp-fx-mirrorline"></div><div class="vp-fx-badge-br">${label || "MIRROR FRAME"}</div>`;
+      case "cam-silhouette":
+        return `<div class="vp-fx-silhouette"></div><div class="vp-fx-badge-br">${label || "BACKLIGHT SILHOUETTE"}</div>`;
+      case "cam-shutter-bar":
+        return `<div class="vp-fx-badge-br" style="border-color:#57dcff;color:#9cebff;">${label || "180° SHUTTER"}</div>`;
+      case "cam-rack-focus":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><rect x="14" y="20" width="54" height="106" fill="none" stroke="rgba(255,255,255,0.45)" stroke-dasharray="3 2"/><rect x="108" y="20" width="76" height="106" fill="none" stroke="#44e8a6" stroke-width="1.4"/><text x="14" y="140" fill="#44e8a6" font-family="monospace" font-size="7.5">${label || "FG → BG RACK"}</text></svg>`;
+      case "cam-diopter":
+        return `<div class="vp-fx-diopter"></div><div class="vp-fx-badge-br">${label || "SPLIT DIOPTER"}</div>`;
+      case "cam-tiny-planet":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><circle cx="100" cy="75" r="46" fill="none" stroke="#57dcff" stroke-dasharray="5 3" stroke-width="1.4"/><circle cx="100" cy="75" r="24" fill="none" stroke="#f7d27a" stroke-width="1.2"/><text x="10" y="142" fill="#57dcff" font-family="monospace" font-size="7.5">${label || "360 TINY PLANET"}</text></svg>`;
+      case "cam-crane":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M 32,126 Q 48,46 156,22" fill="none" stroke="#f7d27a" stroke-width="1.8" stroke-dasharray="5 3"/><polygon points="156,22 145,20 149,30" fill="#f7d27a"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "CRANE ARC"}</text></svg>`;
+      case "cam-gobo":
+        return `<div class="vp-fx-gobo"></div>`;
+      case "cam-volumetric":
+        return `<div class="vp-fx-volumetric"></div>`;
+      case "cam-color-contrast":
+        return `<div class="vp-fx-colorcontrast"></div>`;
+      case "cam-underlight":
+        return `<div class="vp-fx-underlight"></div>`;
+      case "cam-topdown":
+        return `<div class="vp-fx-topdown"></div>`;
+      /* === 3D, BLENDER, UE5 & FUSION 3D === */
+      case "td-wireframe":
+        return `<div class="vp-fx-wireframe"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "3D WIREFRAME"}</div>`;
+      case "td-ps1-snap":
+        return `<div class="vp-fx-ps1"></div><div class="vp-fx-3d-tag" style="border-color:#f7d27a;color:#f7d27a;">${label || "PS1 VERTEX SNAP"}</div>`;
+      case "td-holo-foil":
+        return `<div class="vp-fx-holofoil"></div><div class="vp-fx-3d-tag" style="border-color:#d8b8ff;color:#f4e6ff;">${label || "HOLO IRIDESCENT"}</div>`;
+      case "td-frosted-glass":
+        return `<div class="vp-fx-frosted"></div><div class="vp-fx-3d-tag" style="border-color:#85e9ff;color:#c9f5ff;">${label || "GLASS TRANSMISSION"}</div>`;
+      case "td-velvet-rim":
+        return `<div class="vp-fx-velvet"></div><div class="vp-fx-3d-tag" style="border-color:#ff7aa8;color:#ffb8d0;">${label || "FRESNEL RIM"}</div>`;
+      case "td-emissive-neon":
+        return `<div class="vp-fx-emissive"></div><div class="vp-fx-3d-tag" style="border-color:#ff52b8;color:#ffb5e1;">${label || "EMISSIVE BLOOM"}</div>`;
+      case "td-screentone":
+        return `<div class="vp-fx-screentone"></div><div class="vp-fx-3d-tag" style="border-color:#f4ece0;color:#fff6e6;">${label || "MANGA SCREENTONE"}</div>`;
+      case "td-xray":
+        return `<div class="vp-fx-xray"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "X-RAY SHELL"}</div>`;
+      case "td-matcap":
+        return `<div class="vp-fx-3d-tag" style="border-color:#d6c8b4;color:#f4ece0;">${label || "MATCAP CLAY"}</div>`;
+      case "td-cam-solve":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><g stroke="#44e8a6" stroke-width="1"><line x1="42" y1="48" x2="50" y2="48"/><line x1="46" y1="44" x2="46" y2="52"/><line x1="144" y1="66" x2="152" y2="66"/><line x1="148" y1="62" x2="148" y2="70"/><line x1="88" y1="106" x2="96" y2="106"/><line x1="92" y1="102" x2="92" y2="110"/></g><line x1="20" y1="130" x2="42" y2="130" stroke="#cf2345" stroke-width="1.6"/><line x1="20" y1="130" x2="20" y2="108" stroke="#44e8a6" stroke-width="1.6"/><line x1="20" y1="130" x2="34" y2="118" stroke="#57dcff" stroke-width="1.6"/><text x="48" y="134" fill="#88f7ca" font-family="monospace" font-size="7.5">${label || "3D CAM SOLVE"}</text></svg>`;
+      case "td-shadow-catch":
+        return `<div class="vp-fx-shadowcatch"></div><div class="vp-fx-3d-tag" style="border-color:#d6c8b4;color:#f4ece0;">${label || "SHADOW CATCHER"}</div>`;
+      case "td-particles":
+        return `<div class="vp-fx-particles"></div><div class="vp-fx-3d-tag" style="border-color:#f7d27a;color:#ffe6a8;">${label || "3D PARTICLES"}</div>`;
+      case "td-cloth-flow":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><path d="M 18,52 Q 70,28 118,56 T 186,42" fill="none" stroke="#d8b8ff" stroke-width="1.4" stroke-dasharray="4 3"/><path d="M 18,74 Q 72,52 122,78 T 186,66" fill="none" stroke="rgba(216,184,255,0.6)" stroke-width="1.1"/><text x="10" y="140" fill="#d8b8ff" font-family="monospace" font-size="7.5">${label || "CLOTH SIM"}</text></svg>`;
+      case "td-stepped-12":
+        return `<div class="vp-fx-3d-tag" style="border-color:#f7d27a;color:#f7d27a;">${label || "12 FPS STEPPED"}</div>`;
+      case "td-spring-bone":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><polyline points="154,24 162,56 172,88 180,118" fill="none" stroke="#f7d27a" stroke-width="1.5"/><circle cx="154" cy="24" r="3" fill="#cf2345"/><circle cx="162" cy="56" r="3" fill="#f7d27a"/><circle cx="172" cy="88" r="3" fill="#f7d27a"/><circle cx="180" cy="118" r="3" fill="#44e8a6"/><text x="10" y="140" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "SPRING BONES"}</text></svg>`;
+      case "td-arkit-mesh":
+        return `<div class="vp-fx-3d-tag" style="border-color:#44e8a6;color:#88f7ca;">${label || "ARKIT 52 SHAPES"}</div>`;
+      case "td-isometric":
+        return `<div class="vp-fx-iso"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "ISO CUTAWAY"}</div>`;
+      case "td-wire-wipe":
+        return `<div class="vp-fx-wirewipe"></div><div class="vp-fx-3d-tag" style="border-color:#57dcff;color:#9cebff;">${label || "WIRE -> SHADED"}</div>`;
+      case "td-turntable":
+        return `<svg class="vp-svg-overlay" viewBox="0 0 200 150"><ellipse cx="100" cy="122" rx="68" ry="14" fill="none" stroke="#f7d27a" stroke-dasharray="5 3" stroke-width="1.4"/><text x="10" y="142" fill="#f7d27a" font-family="monospace" font-size="7.5">${label || "360° TURNTABLE"}</text></svg>`;
       default:
         return "";
     }

@@ -802,3 +802,423 @@ body.is-scrolling .cast-orb-btn {
   font-weight: 800;
   letter-spacing: 0.08em;
 }
+
+
+/* === v5 EXPANSION: REUSABLE ZERO-CLUTTER PREVIEW PRIMITIVES (300 SPELLS) === */
+.vp-fx-badge-br {
+  position: absolute; right: 7px; bottom: 7px; z-index: 9;
+  padding: 2px 6px; border-radius: 3px;
+  background: rgba(7, 5, 12, 0.86); border: 1px solid rgba(243, 196, 95, 0.72);
+  color: #f7d27a; font-family: var(--font-mono); font-size: 0.52rem; font-weight: 800;
+  letter-spacing: 0.08em; pointer-events: none;
+}
+
+/* Edit Styles */
+.vp-fx-fisheye {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  background: radial-gradient(circle at 50% 50%, transparent 56%, rgba(4, 3, 7, 0.78) 80%, #030205 94%);
+}
+.vp-fx-wideglow {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(ellipse 85% 65% at 50% 44%, rgba(255, 224, 150, 0.24), rgba(149, 72, 255, 0.16) 55%, transparent 82%);
+}
+.vp-fx-strobe {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  border: 2px solid rgba(255, 62, 118, 0.65);
+  box-shadow: inset 0 0 20px rgba(255, 62, 118, 0.32);
+}
+.vp-fx-telop {
+  position: absolute; left: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  padding: 3px 7px; border-radius: 3px;
+  background: #cf2345; color: #fff6e6; border: 1.5px solid #fff6e6;
+  font-family: var(--font-display); font-size: 0.64rem; font-weight: 800; letter-spacing: 0.08em;
+  box-shadow: 2px 2px 0 #07050c;
+}
+.vp-fx-eva-card {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 9; pointer-events: none;
+  padding: 6px 8px; background: rgba(4, 3, 7, 0.92);
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  font-family: var(--font-display); font-size: 0.68rem; font-weight: 800;
+  letter-spacing: 0.16em; color: #f6efe2; text-align: left;
+}
+.vp-fx-quad {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+}
+.vp-fx-quad span {
+  border: 1px solid rgba(6, 4, 11, 0.9); padding: 4px;
+  font-family: var(--font-mono); font-size: 0.48rem; font-weight: 700; color: rgba(247, 210, 122, 0.85);
+  text-shadow: 0 1px 4px #000;
+}
+.vp-fx-duel {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  display: grid; grid-template-columns: 1fr 1fr;
+}
+.vp-fx-duel span {
+  padding: 6px; font-family: var(--font-mono); font-size: 0.56rem; font-weight: 800; color: #f7d27a;
+}
+.vp-fx-duel span:first-child { border-right: 2px solid #050408; }
+.vp-fx-demodisc {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  padding: 4px 7px; border-radius: 2px; background: rgba(8, 14, 34, 0.86);
+  border: 1px solid #57dcff; display: flex; justify-content: space-between;
+  font-family: var(--font-mono); font-size: 0.54rem; font-weight: 700; color: #9cebff;
+}
+.vp-fx-vhs-osd {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--font-mono); font-size: 0.58rem; font-weight: 700; color: #e8f5ff;
+  text-shadow: 1px 1px 0 #000, 0 0 6px rgba(120, 210, 255, 0.65);
+}
+.vp-fx-rewind {
+  position: absolute; left: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  padding: 2px 6px; background: rgba(6, 4, 12, 0.86); border: 1px solid #f7d27a;
+  font-family: var(--font-mono); font-size: 0.55rem; font-weight: 800; color: #f7d27a;
+}
+.vp-fx-stinger {
+  position: absolute; right: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  padding: 3px 6px; background: rgba(5, 4, 8, 0.9); border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.12em; color: #dce2ee;
+}
+
+/* Text & Type (strictly headroom/margins, zero face obstruction) */
+.vp-fx-blackletter {
+  position: absolute; left: 0; right: 0; top: 11%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; letter-spacing: 0.24em;
+  color: #f6efe2; text-shadow: 0 2px 0 #050408, 0 0 12px rgba(207, 35, 69, 0.55);
+}
+.vp-fx-y2ktribal {
+  position: absolute; left: 0; right: 0; top: 12%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; letter-spacing: 0.18em;
+  color: #9cebff; text-shadow: 0 2px 0 #1b0a33, 0 0 12px rgba(87, 220, 255, 0.72);
+}
+.vp-fx-y2ktribal span { color: #ff52b8; margin: 0 5px; }
+.vp-fx-crtsub {
+  position: absolute; left: 8px; right: 8px; bottom: 9px; text-align: center; z-index: 9; pointer-events: none;
+  font-family: var(--font-mono); font-size: 0.64rem; font-weight: 700; color: #fff5c8;
+  text-shadow: 0 1px 2px #000, -1px 0 3px rgba(255, 60, 120, 0.55), 1px 0 3px rgba(60, 220, 255, 0.55);
+}
+.vp-fx-anacredits {
+  position: absolute; left: 0; right: 0; bottom: 10px; z-index: 8; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; gap: 1px;
+  text-shadow: 0 2px 8px #000;
+}
+.vp-fx-anacredits small { font-family: var(--font-mono); font-size: 0.45rem; letter-spacing: 0.34em; color: #d6c8b4; }
+.vp-fx-anacredits b { font-family: var(--font-display); font-size: 0.92rem; letter-spacing: 0.34em; color: #fff6e6; }
+.vp-fx-curtain {
+  position: absolute; left: 10%; right: 10%; top: 14%; z-index: 8; pointer-events: none;
+  text-align: center; border-top: 1px solid #f7d27a; border-bottom: 1px solid #f7d27a; padding: 3px 0;
+  font-family: var(--font-display); font-size: 0.96rem; font-weight: 800; letter-spacing: 0.24em; color: #fff6e6;
+  background: rgba(6, 4, 11, 0.52);
+}
+.vp-fx-terminal {
+  position: absolute; left: 8px; bottom: 9px; z-index: 9; pointer-events: none;
+  padding: 3px 7px; background: rgba(4, 10, 8, 0.88); border: 1px solid #44e8a6;
+  font-family: var(--font-mono); font-size: 0.62rem; font-weight: 700; color: #88f7ca;
+}
+.vp-fx-floordecal {
+  position: absolute; left: 10%; right: 10%; bottom: 8%; text-align: center; z-index: 6; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; letter-spacing: 0.16em;
+  color: rgba(247, 210, 122, 0.82); transform: perspective(130px) rotateX(56deg);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+.vp-fx-cylwrap {
+  position: absolute; left: 12%; right: 12%; top: 14%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; letter-spacing: 0.18em;
+  color: #f6efe2; transform: perspective(150px) rotateY(-28deg) skewX(6deg);
+  text-shadow: 0 3px 10px #000;
+}
+.vp-fx-glassrefract {
+  position: absolute; left: 12%; right: 12%; top: 13%; text-align: center; z-index: 8; pointer-events: none;
+  padding: 3px 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(5px); border: 1px solid rgba(255, 255, 255, 0.35);
+  font-family: var(--font-display); font-size: 0.95rem; font-weight: 800; letter-spacing: 0.24em; color: rgba(255, 255, 255, 0.92);
+}
+.vp-fx-foilemboss {
+  position: absolute; left: 0; right: 0; top: 13%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.12rem; font-weight: 800; letter-spacing: 0.2em;
+  background: linear-gradient(135deg, #fff2c2 0%, #d49b38 35%, #fff8dc 52%, #8e5f1a 75%, #f7d27a 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 1px #08040c);
+}
+.vp-fx-risohead {
+  position: absolute; left: 0; right: 0; top: 13%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; letter-spacing: 0.16em;
+  color: #f4ece0; text-shadow: -2px 1px 0 rgba(224, 49, 99, 0.85), 2px -1px 0 rgba(68, 232, 166, 0.85);
+}
+.vp-fx-zinetape {
+  position: absolute; left: 10px; bottom: 10px; z-index: 9; pointer-events: none;
+  transform: rotate(-3deg);
+}
+.vp-fx-zinetape span {
+  display: inline-block; padding: 3px 9px; background: #ede3cf; color: #120d18;
+  font-family: var(--font-mono); font-size: 0.62rem; font-weight: 800; letter-spacing: 0.1em;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.85);
+}
+.vp-fx-maskwipe {
+  position: absolute; left: 0; right: 0; top: 14%; text-align: center; z-index: 8; pointer-events: none;
+}
+.vp-fx-maskwipe span {
+  padding: 2px 10px; border-right: 2px solid #f7d27a;
+  font-family: var(--font-display); font-size: 1rem; font-weight: 800; letter-spacing: 0.22em; color: #fff6e6;
+  text-shadow: 0 2px 10px #000;
+}
+.vp-fx-fogfade {
+  position: absolute; left: 0; right: 0; top: 14%; text-align: center; z-index: 5; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.25rem; font-weight: 800; letter-spacing: 0.28em;
+  color: rgba(210, 224, 240, 0.52); filter: blur(0.9px);
+}
+.vp-fx-charcard {
+  position: absolute; left: 8px; bottom: 10px; z-index: 9; pointer-events: none;
+  padding: 4px 8px; background: rgba(7, 5, 13, 0.88); border-left: 3px solid #cf2345;
+  display: flex; flex-direction: column;
+}
+.vp-fx-charcard b { font-family: var(--font-display); font-size: 0.72rem; letter-spacing: 0.12em; color: #fff6e6; }
+.vp-fx-charcard small { font-family: var(--font-mono); font-size: 0.48rem; color: #f7d27a; letter-spacing: 0.12em; }
+.vp-fx-chapnum {
+  position: absolute; left: 10px; top: 14px; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 0.74rem; font-weight: 800; letter-spacing: 0.24em;
+  color: #f7d27a; border-bottom: 1px solid rgba(247, 210, 122, 0.6); padding-bottom: 2px;
+  text-shadow: 0 2px 6px #000;
+}
+.vp-fx-swiss {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 9; pointer-events: none;
+  padding: 4px 7px; background: rgba(244, 238, 228, 0.92); color: #0a0810;
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--font-sans); font-size: 0.58rem; font-weight: 800; letter-spacing: 0.08em;
+}
+.vp-fx-swiss span { font-family: var(--font-mono); font-size: 0.48rem; color: #cf2345; }
+.vp-fx-neonsign {
+  position: absolute; left: 0; right: 0; top: 12%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-mono); font-size: 0.92rem; font-weight: 800; letter-spacing: 0.22em;
+  color: #ffd0e4; text-shadow: 0 0 6px #ff2e86, 0 0 16px #ff2e86, 0 0 26px rgba(255, 46, 134, 0.8);
+}
+.vp-fx-halftonetype {
+  position: absolute; left: 0; right: 0; top: 12%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.45rem; font-weight: 800; letter-spacing: 0.16em;
+  background-image: radial-gradient(#f7d27a 1.2px, #cf2345 1.3px); background-size: 4px 4px;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 2px 4px #000);
+}
+.vp-fx-katakana {
+  position: absolute; left: 7px; top: 24px; bottom: 12px; z-index: 8; pointer-events: none;
+  writing-mode: vertical-rl; text-orientation: upright;
+  font-family: var(--font-mono); font-size: 0.56rem; font-weight: 800; letter-spacing: 0.14em;
+  color: #f7d27a; text-shadow: 0 1px 5px #000;
+}
+.vp-fx-sliceglitch {
+  position: absolute; left: 0; right: 0; top: 14%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; letter-spacing: 0.2em; color: #fff6e6;
+}
+.vp-fx-sliceglitch span:first-child { display: block; clip-path: inset(0 0 50% 0); transform: translateX(-3px); }
+.vp-fx-sliceglitch span:last-child { display: block; margin-top: -1.25em; clip-path: inset(50% 0 0 0); transform: translateX(3px); color: #9cebff; }
+.vp-fx-stampink {
+  position: absolute; right: 10px; bottom: 10px; z-index: 9; pointer-events: none;
+  padding: 3px 7px; border: 2px solid #cf2345; color: #ff6b8b; border-radius: 3px;
+  font-family: var(--font-mono); font-size: 0.56rem; font-weight: 800; letter-spacing: 0.12em;
+  transform: rotate(-7deg); background: rgba(14, 5, 10, 0.65);
+}
+.vp-fx-diffinvert {
+  position: absolute; left: 0; right: 0; top: 13%; text-align: center; z-index: 9; pointer-events: none;
+  font-family: var(--font-display); font-size: 1.35rem; font-weight: 800; letter-spacing: 0.2em;
+  color: #ffffff; mix-blend-mode: difference;
+}
+.vp-fx-polaroid-txt {
+  position: absolute; left: 8px; right: 8px; bottom: 6px; text-align: center; z-index: 9; pointer-events: none;
+  padding: 3px 6px; background: rgba(244, 238, 228, 0.92); color: #1a1420;
+  font-family: Georgia, serif; font-style: italic; font-size: 0.64rem;
+}
+.vp-fx-metalsigil {
+  position: absolute; left: 0; right: 0; top: 12%; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 0.92rem; font-weight: 800; letter-spacing: 0.2em;
+  color: #e4ebf7; text-shadow: 0 2px 0 #07050c, 0 0 12px rgba(190, 210, 245, 0.6);
+}
+.vp-fx-karaoke {
+  position: absolute; left: 8px; right: 8px; bottom: 9px; text-align: center; z-index: 9; pointer-events: none;
+  font-family: var(--font-display); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em;
+  text-shadow: 0 2px 6px #000;
+}
+.vp-fx-karaoke b { color: #f7d27a; }
+.vp-fx-karaoke span { color: rgba(255, 255, 255, 0.65); }
+.vp-fx-quietslate {
+  position: absolute; left: 0; right: 0; bottom: 10px; text-align: center; z-index: 8; pointer-events: none;
+  font-family: var(--font-display); font-size: 0.72rem; letter-spacing: 0.42em; color: rgba(244, 236, 224, 0.85);
+}
+
+/* Photo & PS */
+.vp-fx-sprocket {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  border-left: 10px dashed rgba(244, 236, 224, 0.35);
+  border-right: 10px dashed rgba(244, 236, 224, 0.35);
+  box-shadow: inset 10px 0 0 rgba(5, 4, 8, 0.85), inset -10px 0 0 rgba(5, 4, 8, 0.85);
+}
+.vp-fx-polaroid-frame {
+  position: absolute; inset: 6px; z-index: 8; pointer-events: none;
+  border: 5px solid #efe7da; border-bottom-width: 22px;
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.vp-fx-polaroid-frame span {
+  margin-bottom: -18px; font-family: var(--font-mono); font-size: 0.5rem; font-weight: 700; color: #191321;
+}
+.vp-fx-torn {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  background: linear-gradient(90deg, rgba(242, 234, 220, 0.9) 0%, rgba(242, 234, 220, 0.9) 7%, transparent 9%);
+  clip-path: polygon(0 0, 11% 0, 7% 18%, 12% 36%, 6% 56%, 11% 78%, 7% 100%, 0 100%);
+}
+.vp-fx-mylar {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none; mix-blend-mode: screen;
+  background:
+    linear-gradient(122deg, transparent 15%, rgba(156, 235, 255, 0.32) 22%, rgba(255, 130, 210, 0.25) 26%, transparent 33%),
+    linear-gradient(48deg, transparent 48%, rgba(255, 240, 180, 0.26) 54%, transparent 62%);
+}
+.vp-fx-scanner {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none; mix-blend-mode: screen;
+  background: repeating-linear-gradient(90deg, transparent 0 4px, rgba(255, 255, 255, 0.12) 4px 7px, rgba(87, 220, 255, 0.14) 7px 10px);
+}
+.vp-fx-cmyk {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none; mix-blend-mode: screen;
+  box-shadow: inset 6px 0 12px rgba(0, 230, 255, 0.35), inset -6px 0 12px rgba(255, 20, 140, 0.35), inset 0 -6px 12px rgba(255, 220, 30, 0.28);
+}
+.vp-fx-duotone {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none; mix-blend-mode: overlay;
+  background-image: radial-gradient(rgba(247, 210, 122, 0.5) 1px, transparent 1.2px);
+  background-size: 4px 4px;
+}
+.vp-fx-vigtunnel {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  background: radial-gradient(circle at 50% 48%, transparent 36%, rgba(4, 3, 8, 0.88) 92%);
+}
+.vp-fx-carousel3 {
+  position: absolute; inset: 0; z-index: 8; pointer-events: none;
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+}
+.vp-fx-carousel3 span {
+  border-right: 1px dashed rgba(247, 210, 122, 0.72); padding: 4px;
+  font-family: var(--font-mono); font-size: 0.54rem; font-weight: 800; color: #f7d27a;
+}
+.vp-fx-carousel3 span:last-child { border-right: none; }
+.vp-fx-contactshadow {
+  position: absolute; left: 16%; right: 16%; bottom: 6%; height: 14px; z-index: 7; pointer-events: none;
+  border-radius: 50%; background: radial-gradient(ellipse, rgba(0, 0, 0, 0.92), transparent 72%);
+}
+.vp-fx-rimlight {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  filter: drop-shadow(-3px -1px 4px rgba(255, 196, 108, 0.85)) drop-shadow(3px 0 4px rgba(95, 215, 255, 0.75));
+}
+
+/* Camera & Lighting */
+.vp-fx-ots {
+  position: absolute; left: -12%; bottom: -8%; width: 42%; height: 68%; z-index: 7; pointer-events: none;
+  border-radius: 50% 50% 0 0; background: radial-gradient(circle at 40% 35%, rgba(16, 12, 24, 0.92), rgba(5, 4, 8, 0.96));
+  filter: blur(2px);
+}
+.vp-fx-frameinframe {
+  position: absolute; inset: 12px; z-index: 7; pointer-events: none;
+  border: 2px solid rgba(247, 210, 122, 0.72); box-shadow: 0 0 0 16px rgba(5, 4, 9, 0.55);
+}
+.vp-fx-letterbox {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  border-top: 16px solid #040307; border-bottom: 16px solid #040307;
+}
+.vp-fx-mirrorline {
+  position: absolute; top: 0; bottom: 0; left: 50%; width: 1.5px; z-index: 8; pointer-events: none;
+  background: linear-gradient(180deg, transparent, #9cebff, transparent);
+}
+.vp-fx-silhouette {
+  position: absolute; inset: 0; z-index: 5; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(circle at 50% 42%, rgba(255, 215, 150, 0.62), transparent 58%);
+}
+.vp-fx-diopter {
+  position: absolute; top: 0; bottom: 0; left: 48%; width: 6px; z-index: 8; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  backdrop-filter: blur(2px);
+}
+.vp-fx-gobo {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none; mix-blend-mode: multiply;
+  background: repeating-linear-gradient(-22deg, rgba(0, 0, 0, 0.72) 0 8px, transparent 8px 18px);
+}
+.vp-fx-volumetric {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: screen;
+  background: linear-gradient(122deg, transparent 10%, rgba(255, 224, 150, 0.28) 28%, transparent 44%, rgba(130, 218, 255, 0.24) 62%, transparent 80%);
+}
+.vp-fx-colorcontrast {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: color;
+  background: linear-gradient(90deg, rgba(255, 148, 56, 0.55) 0%, transparent 48%, rgba(56, 178, 255, 0.55) 100%);
+}
+.vp-fx-underlight {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(ellipse 75% 48% at 50% 98%, rgba(207, 35, 69, 0.52), rgba(149, 72, 255, 0.22) 55%, transparent 85%);
+}
+.vp-fx-topdown {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background: radial-gradient(ellipse 68% 58% at 50% 8%, rgba(255, 232, 180, 0.26), rgba(4, 3, 8, 0.74) 76%);
+}
+
+/* 3D, Blender & UE5 */
+.vp-fx-wireframe {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(87, 220, 255, 0.26) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(87, 220, 255, 0.26) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+.vp-fx-ps1 {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+.vp-fx-holofoil {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: color-dodge;
+  background: linear-gradient(125deg, rgba(255, 70, 160, 0.34), rgba(87, 220, 255, 0.34), rgba(247, 210, 122, 0.34), rgba(150, 90, 255, 0.34));
+}
+.vp-fx-frosted {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background: linear-gradient(140deg, rgba(200, 240, 255, 0.22), rgba(120, 180, 220, 0.1));
+  backdrop-filter: blur(1.4px);
+}
+.vp-fx-velvet {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  box-shadow: inset 0 0 22px rgba(255, 110, 168, 0.55);
+}
+.vp-fx-emissive {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(circle at 50% 45%, rgba(255, 70, 175, 0.44), rgba(110, 60, 255, 0.22) 48%, transparent 74%);
+}
+.vp-fx-screentone {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: multiply;
+  background-image: radial-gradient(rgba(10, 6, 16, 0.52) 1.2px, transparent 1.4px);
+  background-size: 5px 5px;
+}
+.vp-fx-xray {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(circle at 50% 48%, rgba(87, 220, 255, 0.38), rgba(20, 60, 120, 0.25) 60%, transparent 90%);
+}
+.vp-fx-shadowcatch {
+  position: absolute; left: 8%; right: 8%; bottom: 10%; height: 22%; z-index: 6; pointer-events: none;
+  border: 1px dashed rgba(244, 236, 224, 0.45);
+  background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0.72), transparent 72%);
+  transform: perspective(120px) rotateX(55deg);
+}
+.vp-fx-particles {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none; mix-blend-mode: screen;
+  background:
+    radial-gradient(circle at 18% 28%, #ffe599 1.3px, transparent 4px),
+    radial-gradient(circle at 76% 24%, #ff9eb5 1.5px, transparent 5px),
+    radial-gradient(circle at 32% 68%, #9cebff 1.2px, transparent 4px),
+    radial-gradient(circle at 82% 72%, #ffe599 1.4px, transparent 5px),
+    radial-gradient(circle at 56% 18%, #ffffff 1px, transparent 3px);
+}
+.vp-fx-iso {
+  position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background-image:
+    linear-gradient(30deg, rgba(87, 220, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(150deg, rgba(87, 220, 255, 0.22) 1px, transparent 1px);
+  background-size: 24px 14px;
+}
+.vp-fx-wirewipe {
+  position: absolute; inset: 0; z-index: 7; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(87, 220, 255, 0.42) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(87, 220, 255, 0.42) 1px, transparent 1px);
+  background-size: 12px 12px;
+}

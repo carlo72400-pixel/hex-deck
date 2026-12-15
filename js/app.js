@@ -14,7 +14,12 @@ const HexApp = (() => {
   let currentFusionResult = null;
   let activeDrawerIntensity = "standard";
   let cardObserver = null;
+  let sentinelObserver = null;
   let scrollResumeTimer = null;
+  let searchDebounceTimer = null;
+  let renderedList = [];
+  let renderedCount = 0;
+  const BATCH_SIZE = 30;
 
   const PEDESTAL_TITLES = ["1 · BASE", "2 · MUTATE", "3 · FINISH"];
 
@@ -136,6 +141,9 @@ const HexApp = (() => {
       ]);
       spells = await sRes.json();
       rituals = await rRes.json();
+      spells.forEach((s) => {
+        s._search = `${s.name} ${s.proTerm} ${s.teachBack} ${s.visualDemo || ""} ${s.school} ${s.code} ${s.recipe} ${(s.apps || []).join(" ")}`.toLowerCase();
+      });
       spellMap = new Map(spells.map((s) => [s.id, s]));
     } catch (err) {
       $("grid-status").textContent = "Failed to load Spell Vault JSON.";
@@ -218,21 +226,25 @@ const HexApp = (() => {
       });
     }
 
-    // Search
+    // Search (debounced 75ms for zero-stutter typing across 300 spells)
     const searchEl = $("spell-search");
     const clearEl = $("search-clear");
     searchEl.addEventListener("input", () => {
       searchQuery = searchEl.value.trim().toLowerCase();
       clearEl.classList.toggle("show", searchQuery.length > 0);
-      renderGrid();
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => renderGrid(), 75);
     });
     clearEl.addEventListener("click", () => {
       HexSFX.click();
+      clearTimeout(searchDebounceTimer);
       searchEl.value = "";
       searchQuery = "";
       clearEl.classList.remove("show");
       renderGrid();
     });
+
+    bindDelegatedGridEvents();
 
     $("toggle-show-banned").addEventListener("change", (e) => {
       HexSFX.click();
@@ -367,16 +379,32 @@ const HexApp = (() => {
   }
 
   function renderSchoolChips() {
-    const pool = activeRealm === "all" || activeRealm === "favs"
-      ? spells
-      : spells.filter((s) => s.realm === activeRealm);
-    const schools = ["all", ...new Set(pool.map((s) => s.school))];
+    const bans = window.HexCast ? HexCast.getBanned() : new Set();
+    const favs = window.HexCast ? HexCast.getFavorites() : new Set();
+    const pool = spells.filter((s) => {
+      if (!showBanned && bans.has(s.id)) return false;
+      if (activeRealm === "favs") return favs.has(s.id);
+      if (activeRealm !== "all") return s.realm === activeRealm;
+      return true;
+    });
+    const counts = new Map();
+    for (const sp of pool) {
+      counts.set(sp.school, (counts.get(sp.school) || 0) + 1);
+    }
+    const schools = ["all", ...counts.keys()];
+    if (activeSchool !== "all" && !counts.has(activeSchool)) {
+      activeSchool = "all";
+    }
     const wrap = $("school-chips");
-    wrap.innerHTML = schools.map((sc) => `
-      <button class="school-chip ${activeSchool === sc ? "active" : ""}" data-school="${escapeHTML(sc)}" type="button">
-        ${sc === "all" ? "ALL SCHOOLS" : escapeHTML(sc.toUpperCase())}
-      </button>
-    `).join("");
+    wrap.innerHTML = schools.map((sc) => {
+      const n = sc === "all" ? pool.length : counts.get(sc);
+      const label = sc === "all" ? `ALL SCHOOLS (${n})` : `${escapeHTML(sc.toUpperCase())} (${n})`;
+      return `
+        <button class="school-chip ${activeSchool === sc ? "active" : ""}" data-school="${escapeHTML(sc)}" type="button">
+          ${label}
+        </button>
+      `;
+    }).join("");
 
     wrap.querySelectorAll(".school-chip").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -398,10 +426,7 @@ const HexApp = (() => {
       if (activeRealm !== "all" && activeRealm !== "favs" && s.realm !== activeRealm) return false;
       if (activeIntent !== "all" && s.intent !== activeIntent) return false;
       if (activeSchool !== "all" && s.school !== activeSchool) return false;
-      if (searchQuery) {
-        const hay = `${s.name} ${s.proTerm} ${s.teachBack} ${s.visualDemo || ""} ${s.school} ${s.code} ${s.recipe} ${(s.apps || []).join(" ")}`.toLowerCase();
-        if (!hay.includes(searchQuery)) return false;
-      }
+      if (searchQuery && !(s._search || "").includes(searchQuery)) return false;
       return true;
     });
   }
@@ -423,165 +448,248 @@ const HexApp = (() => {
     });
   }
 
+  function buildCardHTML(sp, ctx) {
+    const inFusion = ctx.fusedIds.has(sp.id);
+    const slot0 = fusionSlots[0] === sp.id;
+    const slot1 = fusionSlots[1] === sp.id;
+    const slot2 = fusionSlots[2] === sp.id;
+    const inCast = ctx.trayIds.has(sp.id);
+    const isFav = ctx.favs.has(sp.id);
+    const isBanned = ctx.bans.has(sp.id);
+    const frameSrc = FRAME_BY_RARITY[sp.rarity] || FRAME_BY_RARITY.common;
+    const breakSrc = pickFrameBreakOverlay(sp);
+    const intentKey = sp.intent || "vibe";
+
+    return `
+      <div class="spell-card-wrap" data-inview="0">
+        <article class="spell-card ${inFusion ? "in-fusion" : ""} ${isBanned ? "banned" : ""}"
+                 data-id="${sp.id}"
+                 data-rarity="${sp.rarity}">
+          <div class="card-visual-shell">
+            <div class="card-art-window">
+              ${HexPreview.renderStage([sp])}
+            </div>
+            <div class="card-foil-glint" aria-hidden="true"></div>
+            <img class="card-sculpted-frame" src="${frameSrc}" alt="" loading="lazy" decoding="async" />
+            ${breakSrc ? `<img class="card-frame-break" src="${breakSrc}" alt="" loading="lazy" decoding="async" />` : ""}
+
+            <div class="card-mana-gem" title="Pass Weight (${sp.cost}/3)">${sp.cost || 1}</div>
+            <button class="card-fav-star ${isFav ? "active" : ""}" data-action="fav" data-id="${sp.id}" type="button" aria-label="Favorite spell">
+              ${isFav ? "★" : "☆"}
+            </button>
+
+            <div class="card-title-ribbon">
+              <h3 class="card-name">${escapeHTML(sp.name)}</h3>
+              <div class="card-ribbon-sub">
+                <span class="realm-dot ${realmDotClass(sp.realm)}"></span>
+                <span>${escapeHTML(sp.code)}</span>
+                <span>·</span>
+                <span>${escapeHTML(sp.school)}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body">
+            ${sp.visualDemo ? `<div class="card-visual-cue">${escapeHTML(sp.visualDemo)}</div>` : ""}
+            <div class="card-pro-term">${escapeHTML(sp.proTerm)}</div>
+            <p class="card-teachback">${escapeHTML(sp.teachBack)}</p>
+            <div class="card-apps">
+              <span class="intent-tag ${intentKey}">${INTENT_LABELS[intentKey] || "FX"}</span>
+              ${(sp.apps || []).map((a) => `<span class="app-tag">${escapeHTML(a)}</span>`).join("")}
+            </div>
+          </div>
+
+          <div class="card-actions">
+            <div class="card-slot-group" role="group" aria-label="Slot card onto Fusion Pedestal">
+              <span class="card-slot-lbl">SLOT</span>
+              <button class="card-slot-num ${slot0 ? "active" : ""}" data-action="slot-num" data-slot-idx="0" data-id="${sp.id}" type="button" title="Slot into 1 · BASE">1</button>
+              <button class="card-slot-num ${slot1 ? "active" : ""}" data-action="slot-num" data-slot-idx="1" data-id="${sp.id}" type="button" title="Slot into 2 · MUTATE">2</button>
+              <button class="card-slot-num ${slot2 ? "active" : ""}" data-action="slot-num" data-slot-idx="2" data-id="${sp.id}" type="button" title="Slot into 3 · FINISH">3</button>
+            </div>
+            <button class="card-cast-mini ${inCast ? "cast-active" : ""}" data-action="cast" data-id="${sp.id}" type="button">
+              ${inCast ? "CAST ✓" : "+ CAST"}
+            </button>
+          </div>
+        </article>
+      </div>
+    `;
+  }
+
+  function makeRenderCtx() {
+    return {
+      favs: window.HexCast ? HexCast.getFavorites() : new Set(),
+      bans: window.HexCast ? HexCast.getBanned() : new Set(),
+      trayIds: new Set((window.HexCast ? HexCast.getTray() : []).map((t) => t.id)),
+      fusedIds: new Set(fusionSlots.filter(Boolean))
+    };
+  }
+
+  function appendNextBatch(count = BATCH_SIZE) {
+    const grid = $("spell-grid");
+    if (!grid || renderedCount >= renderedList.length) return;
+    const oldSentinel = grid.querySelector(".grid-load-sentinel");
+    if (oldSentinel) oldSentinel.remove();
+
+    const ctx = makeRenderCtx();
+    const slice = renderedList.slice(renderedCount, renderedCount + count);
+    renderedCount += slice.length;
+
+    const tpl = document.createElement("template");
+    tpl.innerHTML = slice.map((sp) => buildCardHTML(sp, ctx)).join("");
+    const wraps = [...tpl.content.querySelectorAll(".spell-card-wrap")];
+    grid.appendChild(tpl.content);
+
+    if (cardObserver) {
+      wraps.forEach((w) => cardObserver.observe(w));
+    } else {
+      wraps.forEach((w) => { w.dataset.inview = "1"; });
+    }
+
+    if (renderedCount < renderedList.length) {
+      const rem = renderedList.length - renderedCount;
+      const sent = document.createElement("div");
+      sent.className = "grid-load-sentinel";
+      sent.style.cssText = "grid-column:1/-1;display:flex;justify-content:center;padding:12px 0;";
+      sent.innerHTML = `<button class="hud-pill" data-action="load-more" type="button">LOAD MORE (${rem} REMAINING)</button>`;
+      grid.appendChild(sent);
+      if (sentinelObserver) sentinelObserver.observe(sent);
+    }
+  }
+
+  function bindDelegatedGridEvents() {
+    const grid = $("spell-grid");
+    if (!grid || grid._delegatedBound) return;
+    grid._delegatedBound = true;
+
+    // Stop slider interactions from triggering card drawer click
+    const stopSlider = (e) => {
+      if (e.target && e.target.classList && e.target.classList.contains("vp-range-slider")) {
+        e.stopPropagation();
+      }
+    };
+    grid.addEventListener("pointerdown", stopSlider, true);
+    grid.addEventListener("mousedown", stopSlider, true);
+    grid.addEventListener("touchstart", stopSlider, { capture: true, passive: true });
+    grid.addEventListener("input", (e) => {
+      const slider = e.target.closest(".vp-range-slider");
+      if (!slider) return;
+      e.stopPropagation();
+      const stage = slider.closest(".vp-stage");
+      if (stage) stage.style.setProperty("--split", `${slider.value}%`);
+    });
+
+    // Lightweight delegated hover 3D tilt (desktop mouse only, paused while scrolling)
+    let hoveredCard = null;
+    grid.addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse" || document.body.classList.contains("is-scrolling") || document.body.classList.contains("hex-dragging")) return;
+      const card = e.target.closest(".spell-card");
+      if (hoveredCard && hoveredCard !== card) {
+        hoveredCard.style.setProperty("--rx", "0deg");
+        hoveredCard.style.setProperty("--ry", "0deg");
+        hoveredCard.style.setProperty("--px", "0px");
+        hoveredCard.style.setProperty("--py", "0px");
+      }
+      hoveredCard = card;
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width;
+      const ny = (e.clientY - rect.top) / rect.height;
+      card.style.setProperty("--mx", `${(nx * 100).toFixed(1)}%`);
+      card.style.setProperty("--my", `${(ny * 100).toFixed(1)}%`);
+      card.style.setProperty("--rx", `${((0.5 - ny) * 6).toFixed(2)}deg`);
+      card.style.setProperty("--ry", `${((nx - 0.5) * 8).toFixed(2)}deg`);
+      card.style.setProperty("--px", `${((nx - 0.5) * 7).toFixed(1)}px`);
+      card.style.setProperty("--py", `${((ny - 0.5) * 5).toFixed(1)}px`);
+    }, { passive: true });
+
+    grid.addEventListener("pointerleave", () => {
+      if (hoveredCard) {
+        hoveredCard.style.setProperty("--rx", "0deg");
+        hoveredCard.style.setProperty("--ry", "0deg");
+        hoveredCard.style.setProperty("--px", "0px");
+        hoveredCard.style.setProperty("--py", "0px");
+        hoveredCard = null;
+      }
+    });
+
+    grid.addEventListener("click", (e) => {
+      if (e.target.closest(".vp-range-slider")) return;
+      const loadMore = e.target.closest('[data-action="load-more"]');
+      if (loadMore) {
+        HexSFX.click();
+        appendNextBatch(BATCH_SIZE * 2);
+        return;
+      }
+      const card = e.target.closest(".spell-card");
+      if (!card) return;
+      const id = card.dataset.id;
+      const actionBtn = e.target.closest("[data-action]");
+      if (actionBtn) {
+        e.stopPropagation();
+        const act = actionBtn.dataset.action;
+        if (act === "fav") {
+          HexSFX.click();
+          if (window.HexCast) HexCast.toggleFavorite(id);
+          updateTabCounts();
+          renderGrid();
+        } else if (act === "slot-num") {
+          const targetIdx = Number(actionBtn.dataset.slotIdx);
+          if (fusionSlots[targetIdx] === id) {
+            fusionSlots[targetIdx] = null;
+            HexSFX.remove();
+            renderFusionMat(false);
+            renderGrid();
+          } else {
+            placeInFusionSlot(id, targetIdx);
+            showToast(`Slotted ${spellMap.get(id)?.name || "Card"} -> ${PEDESTAL_TITLES[targetIdx]}`);
+          }
+        } else if (act === "cast") {
+          if (window.HexCast) {
+            const added = HexCast.toggleSpellInTray(spellMap.get(id));
+            added ? HexSFX.slot() : HexSFX.remove();
+            showToast(added ? `Added ${spellMap.get(id).name} to Cast Orb` : `Removed from Cast Orb`);
+            renderCastTray();
+            renderGrid();
+          }
+        }
+        return;
+      }
+      HexSFX.click();
+      openSpellDrawer(id);
+    });
+
+    if ("IntersectionObserver" in window && !sentinelObserver) {
+      sentinelObserver = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            sentinelObserver.unobserve(entry.target);
+            appendNextBatch(BATCH_SIZE);
+          }
+        }
+      }, { rootMargin: "900px 0px" });
+    }
+  }
+
   function renderGrid() {
     const list = getFilteredSpells();
     const grid = $("spell-grid");
-    const favs = window.HexCast ? HexCast.getFavorites() : new Set();
-    const bans = window.HexCast ? HexCast.getBanned() : new Set();
-    const trayIds = new Set((window.HexCast ? HexCast.getTray() : []).map((t) => t.id));
-    const fusedIds = new Set(fusionSlots.filter(Boolean));
 
     $("grid-status").textContent = `Showing ${list.length} of ${spells.length} pro spells`;
 
+    if (cardObserver) cardObserver.disconnect();
+    if (sentinelObserver) sentinelObserver.disconnect();
+
     if (!list.length) {
+      renderedList = [];
+      renderedCount = 0;
       grid.innerHTML = `<div class="empty-state">NO SPELLS MATCH THAT FILTER. CLEAR SEARCH OR SWITCH REALMS / INTENTS.</div>`;
       return;
     }
 
-    grid.innerHTML = list.map((sp) => {
-      const inFusion = fusedIds.has(sp.id);
-      const slot0 = fusionSlots[0] === sp.id;
-      const slot1 = fusionSlots[1] === sp.id;
-      const slot2 = fusionSlots[2] === sp.id;
-      const inCast = trayIds.has(sp.id);
-      const isFav = favs.has(sp.id);
-      const isBanned = bans.has(sp.id);
-      const frameSrc = FRAME_BY_RARITY[sp.rarity] || FRAME_BY_RARITY.common;
-      const breakSrc = pickFrameBreakOverlay(sp);
-      const intentKey = sp.intent || "vibe";
-
-      return `
-        <div class="spell-card-wrap">
-          <article class="spell-card ${inFusion ? "in-fusion" : ""} ${isBanned ? "banned" : ""}"
-                   data-id="${sp.id}"
-                   data-rarity="${sp.rarity}">
-            <div class="card-visual-shell">
-              <div class="card-art-window">
-                ${HexPreview.renderStage([sp])}
-              </div>
-              <div class="card-foil-glint" aria-hidden="true"></div>
-              <img class="card-sculpted-frame" src="${frameSrc}" alt="" loading="lazy" />
-              ${breakSrc ? `<img class="card-frame-break" src="${breakSrc}" alt="" loading="lazy" />` : ""}
-
-              <div class="card-mana-gem" title="Pass Weight (${sp.cost}/3)">${sp.cost || 1}</div>
-              <button class="card-fav-star ${isFav ? "active" : ""}" data-action="fav" data-id="${sp.id}" type="button" aria-label="Favorite spell">
-                ${isFav ? "★" : "☆"}
-              </button>
-
-              <div class="card-title-ribbon">
-                <h3 class="card-name">${escapeHTML(sp.name)}</h3>
-                <div class="card-ribbon-sub">
-                  <span class="realm-dot ${realmDotClass(sp.realm)}"></span>
-                  <span>${escapeHTML(sp.code)}</span>
-                  <span>·</span>
-                  <span>${escapeHTML(sp.school)}</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="card-body">
-              ${sp.visualDemo ? `<div class="card-visual-cue">${escapeHTML(sp.visualDemo)}</div>` : ""}
-              <div class="card-pro-term">${escapeHTML(sp.proTerm)}</div>
-              <p class="card-teachback">${escapeHTML(sp.teachBack)}</p>
-              <div class="card-apps">
-                <span class="intent-tag ${intentKey}">${INTENT_LABELS[intentKey] || "FX"}</span>
-                ${(sp.apps || []).map((a) => `<span class="app-tag">${escapeHTML(a)}</span>`).join("")}
-              </div>
-            </div>
-
-            <div class="card-actions">
-              <div class="card-slot-group" role="group" aria-label="Slot card onto Fusion Pedestal">
-                <span class="card-slot-lbl">SLOT</span>
-                <button class="card-slot-num ${slot0 ? "active" : ""}" data-action="slot-num" data-slot-idx="0" data-id="${sp.id}" type="button" title="Slot into 1 · BASE">1</button>
-                <button class="card-slot-num ${slot1 ? "active" : ""}" data-action="slot-num" data-slot-idx="1" data-id="${sp.id}" type="button" title="Slot into 2 · MUTATE">2</button>
-                <button class="card-slot-num ${slot2 ? "active" : ""}" data-action="slot-num" data-slot-idx="2" data-id="${sp.id}" type="button" title="Slot into 3 · FINISH">3</button>
-              </div>
-              <button class="card-cast-mini ${inCast ? "cast-active" : ""}" data-action="cast" data-id="${sp.id}" type="button">
-                ${inCast ? "CAST ✓" : "+ CAST"}
-              </button>
-            </div>
-          </article>
-        </div>
-      `;
-    }).join("");
-
-    // Bind manual RAW | FX draggable wipe sliders directly on every card!
-    bindWipeSliders(grid);
-
-    // Observe visible cards so off-screen motion demos pause automatically
-    if (cardObserver) {
-      cardObserver.disconnect();
-      grid.querySelectorAll(".spell-card-wrap").forEach((wrap) => {
-        wrap.dataset.inview = "0";
-        cardObserver.observe(wrap);
-      });
-    } else {
-      grid.querySelectorAll(".spell-card-wrap").forEach((wrap) => {
-        wrap.dataset.inview = "1";
-      });
-    }
-
-    // Bind subtle 3D tilt + direct 1/2/3 slot buttons + drawer tap (zero buggy card drag fighting scroll!)
-    grid.querySelectorAll(".spell-card").forEach((card) => {
-      const id = card.dataset.id;
-
-      card.addEventListener("pointermove", (e) => {
-        if (document.body.classList.contains("is-scrolling") || document.body.classList.contains("hex-dragging")) return;
-        const rect = card.getBoundingClientRect();
-        const nx = (e.clientX - rect.left) / rect.width;
-        const ny = (e.clientY - rect.top) / rect.height;
-        card.style.setProperty("--mx", `${(nx * 100).toFixed(1)}%`);
-        card.style.setProperty("--my", `${(ny * 100).toFixed(1)}%`);
-        card.style.setProperty("--rx", `${((0.5 - ny) * 6).toFixed(2)}deg`);
-        card.style.setProperty("--ry", `${((nx - 0.5) * 8).toFixed(2)}deg`);
-        card.style.setProperty("--px", `${((nx - 0.5) * 7).toFixed(1)}px`);
-        card.style.setProperty("--py", `${((ny - 0.5) * 5).toFixed(1)}px`);
-      });
-
-      card.addEventListener("pointerleave", () => {
-        card.style.setProperty("--rx", "0deg");
-        card.style.setProperty("--ry", "0deg");
-        card.style.setProperty("--px", "0px");
-        card.style.setProperty("--py", "0px");
-      });
-
-      card.addEventListener("click", (e) => {
-        if (e.target.closest(".vp-range-slider")) return;
-        const actionBtn = e.target.closest("[data-action]");
-        if (actionBtn) {
-          e.stopPropagation();
-          const act = actionBtn.dataset.action;
-          if (act === "fav") {
-            HexSFX.click();
-            if (window.HexCast) HexCast.toggleFavorite(id);
-            updateTabCounts();
-            renderGrid();
-          } else if (act === "slot-num") {
-            const targetIdx = Number(actionBtn.dataset.slotIdx);
-            if (fusionSlots[targetIdx] === id) {
-              fusionSlots[targetIdx] = null;
-              HexSFX.remove();
-              renderFusionMat(false);
-              renderGrid();
-            } else {
-              placeInFusionSlot(id, targetIdx);
-              showToast(`Slotted ${spellMap.get(id)?.name || "Card"} -> ${PEDESTAL_TITLES[targetIdx]}`);
-            }
-          } else if (act === "cast") {
-            if (window.HexCast) {
-              const added = HexCast.toggleSpellInTray(spellMap.get(id));
-              added ? HexSFX.slot() : HexSFX.remove();
-              showToast(added ? `Added ${spellMap.get(id).name} to Cast Orb` : `Removed from Cast Orb`);
-              renderCastTray();
-              renderGrid();
-            }
-          }
-          return;
-        }
-        HexSFX.click();
-        openSpellDrawer(id);
-      });
-    });
+    grid.innerHTML = "";
+    renderedList = list;
+    renderedCount = 0;
+    appendNextBatch(BATCH_SIZE);
   }
 
   /* === FUSION ALTAR === */
@@ -1242,41 +1350,56 @@ const HexApp = (() => {
         </div>
         <button class="drawer-close" id="btn-close-modal" type="button" aria-label="Close">&times;</button>
       </div>
-      <div style="display:grid;gap:8px;margin-top:14px;">
-        ${rituals.map((r) => {
-          const isFound = discovered.has(r.id);
-          const ingNames = r.ingredients.map((id) => spellMap.get(id)?.name || id).join(" + ");
-          return `
-            <div class="cast-item-card" style="border-color:${isFound ? "rgba(243,196,95,0.6)" : "var(--border-subtle)"};">
-              <div class="cast-item-row">
-                <div>
-                  <span class="outcome-badge ${isFound ? "mythic" : ""}">${escapeHTML(r.code)} ${isFound ? "✦ UNLOCKED" : "HINT"}</span>
-                  <strong style="margin-left:6px;font-family:var(--font-display);font-size:0.9rem;">${escapeHTML(r.name)}</strong>
-                </div>
-                <button class="btn-rpg" data-load-ritual="${r.id}" type="button" style="min-height:32px;padding:0 10px;font-size:0.65rem;">FUSE NOW</button>
-              </div>
-              <div style="font-size:0.78rem;color:var(--silver);">${escapeHTML(r.vibe)}</div>
-              <div style="font-family:var(--font-mono);font-size:0.68rem;color:#e4c6ff;">${escapeHTML(ingNames)}</div>
-            </div>
-          `;
-        }).join("")}
+      <div style="margin-top:10px;">
+        <input id="compendium-search" class="cast-note-input" type="search" placeholder="Filter ${rituals.length} rituals by name, vibe, or spell..." autocomplete="off" />
       </div>
+      <div id="compendium-list" style="display:grid;gap:8px;margin-top:10px;"></div>
     `;
 
+    const renderCompList = (q = "") => {
+      const needle = q.trim().toLowerCase();
+      const filtered = rituals.filter((r) => {
+        if (!needle) return true;
+        const ingNames = r.ingredients.map((id) => spellMap.get(id)?.name || id).join(" ");
+        return `${r.code} ${r.name} ${r.subtitle || ""} ${r.vibe} ${ingNames}`.toLowerCase().includes(needle);
+      });
+      const listEl = $("compendium-list");
+      listEl.innerHTML = filtered.map((r) => {
+        const isFound = discovered.has(r.id);
+        const ingNames = r.ingredients.map((id) => spellMap.get(id)?.name || id).join(r.ordered ? " → " : " + ");
+        return `
+          <div class="cast-item-card" style="border-color:${isFound ? "rgba(243,196,95,0.6)" : "var(--border-subtle)"};">
+            <div class="cast-item-row">
+              <div>
+                <span class="outcome-badge ${isFound ? "mythic" : ""}">${escapeHTML(r.code)} ${r.ordered ? "ORDER" : ""} ${isFound ? "✦ UNLOCKED" : "HINT"}</span>
+                <strong style="margin-left:6px;font-family:var(--font-display);font-size:0.9rem;">${escapeHTML(r.name)}</strong>
+              </div>
+              <button class="btn-rpg" data-load-ritual="${r.id}" type="button" style="min-height:32px;padding:0 10px;font-size:0.65rem;">FUSE NOW</button>
+            </div>
+            <div style="font-size:0.78rem;color:var(--silver);">${escapeHTML(r.vibe)}</div>
+            <div style="font-family:var(--font-mono);font-size:0.68rem;color:#e4c6ff;">${escapeHTML(ingNames)}</div>
+          </div>
+        `;
+      }).join("") || `<div class="empty-state">NO RITUALS MATCH "${escapeHTML(q)}".</div>`;
+
+      listEl.querySelectorAll("[data-load-ritual]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const rit = rituals.find((r) => r.id === btn.dataset.loadRitual);
+          if (!rit) return;
+          fusionSlots = [rit.ingredients[0] || null, rit.ingredients[1] || null, rit.ingredients[2] || null];
+          closeModal();
+          $("fusion-section").classList.remove("collapsed");
+          $("btn-fusion-toggle").textContent = "HIDE";
+          renderFusionMat(true);
+          renderGrid();
+        });
+      });
+    };
+
+    renderCompList("");
     openModal();
     $("btn-close-modal").addEventListener("click", closeModal);
-    sheet.querySelectorAll("[data-load-ritual]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const rit = rituals.find((r) => r.id === btn.dataset.loadRitual);
-        if (!rit) return;
-        fusionSlots = [rit.ingredients[0] || null, rit.ingredients[1] || null, rit.ingredients[2] || null];
-        closeModal();
-        $("fusion-section").classList.remove("collapsed");
-        $("btn-fusion-toggle").textContent = "HIDE";
-        renderFusionMat(true);
-        renderGrid();
-      });
-    });
+    $("compendium-search").addEventListener("input", (e) => renderCompList(e.target.value));
   }
 
   /* === SAVED DECKS MODAL === */
