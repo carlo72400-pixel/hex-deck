@@ -1,0 +1,9 @@
+# HEX DECK: Architectural Decisions (`DECISIONS.md`)
+
+- **2026-12-14 | App Name:** Named **HEX DECK** (leans into Hearthstone/TCG card-fusion + occult internet brand).
+- **2026-12-14 | Hosting & Reach:** Standalone Git repo (`~/Developer/hex-deck/`) deployed to free GitHub Pages as an offline-capable PWA, plus direct WarRoom OS LAN bridge (`127.0.0.1:8970` / custom LAN IP) when at home. All asset URLs must stay relative (`./css/...`, `./data/...`) so GitHub Pages subpath hosting (`/hex-deck/`) never 404s.
+- **2026-12-14 | Full Studio Scope in v1:** All 4 Realms live on day 1 (Video Craft, Photo & Photoshop, Camera & Lighting, 3D & Blender), grounded in Gio's real Resolve `VP_*` LUTs, DCTLs, Fusion nodes, `video-masking-fx`, `tutorial-decoder`, and `gio-lessons`.
+- **2026-12-14 | Lightweight Live Previews:** Pure interactive CSS/Canvas/SVG visual previews (zero MP4/MOV assets in Git) so pages load instantly on cellular and effects can literally stack live inside the Fusion Mat preview window.
+- **2026-12-14 | Visual Skin:** Brand-new **PS2 Occult TCG / Dark RPG Compendium** look (pitch-black ink, bone-white, spectral silver, blood-violet foil, beveled Y2K RPG frames, pointer foil tilt, RPG FUSION COMPLETE flash) instead of copying WarRoom OS or ALTAR.
+- **2026-12-14 | Hearthstone Fusion Mechanic:** 2-to-3 Card Fusion Mat supporting Secret Named Rituals (curated combos with discovery tracker) + Any-Combo Live Auto-Fusion (stacked live preview + ordered tool execution steps) + automatic Rule Conflict Guard (enforcing Gio's hard rules).
+- **2026-12-14 | Dual Cast + Sync:** Loadout Tray with intensity/notes -> Dual Cast to WarRoom OS (LAN) or 1-tap Cast Block copy (anywhere). Spells live in versioned Git JSON (`data/spells.json`) so `tutorial-decoder` and approved shoot tricks auto-forge and push live in ~30s; favorites, saved decks, and bans persist locally + sync with WarRoom OS on Wi-Fi (zero login walls).
