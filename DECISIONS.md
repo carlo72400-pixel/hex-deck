@@ -54,3 +54,10 @@
 ## 2026-12-15: HEX DECK v9 (Dedicated MASKING & ROTO Tab + Cole Bennett & Expert Sound Spells)
 - Added dedicated `🎭 MASKING & ROTO` binder divider tab (`data-realm="mask"`, `index.html`, `js/app.js`, `css/cards.css`, `css/layout.css`) with 26 plain-English masking & roto spells from `video-masking-fx` + Cole Bennett workflows.
 - Added 6 new Cole Bennett / `@chrismoran__` Type & VFX spells and 6 Expert Sound Design spells (total 462 spells) plus 6 new cross-lane Mythic Rituals (total 136 rituals) synced seamlessly to WarRoom OS v4's Universal Floating Bottom ALTAR Dock.
+
+
+## 2026-12-15: HEX DECK v10 Zen Visual & UX Overhaul (Zero-Cramp WarRoom OS Tab)
+- **Killed Duplicate Embedded Chrome:** When embedded inside WarRoom OS (`body.is-embedded-warroom`), hid HEX DECK's duplicate topbar and fixed bottom Cast Tray (moving Cast Loadout badge + Rituals/Decks/SFX/Bridge cleanly into the top Command Bar & `☰` More menu) so WarRoom's 52px Zen topbar and floating bottom `✦ THE ALTAR` dock never collide.
+- **Full-Width Breathing Canvas + Slide-Over Fusion Altar Drawer:** Removed the permanently-pinned 376px left Fusion Altar sidebar, `.binder-spine` rings, and plastic card-sleeve wrappers; cards now fill 100% width (4 cols Desktop, 2 cols Split View, 1 col S25 Ultra) starting at `y = 149px` instead of `540px`. Fusion Altar lives in a right-hand slide-over drawer + slim Active Strip that only appears when 1-3 cards are slotted.
+- **2-Row Cohesive xxxHOLiC Header:** Replaced 2-row rainbow plastic binder tabs + permanent Vibe Packs/Intent/School bars with ONE 105px 2-row obsidian-gold header (Search + Trending / Vibe Packs / My Shot / Filters / Altar / `☰` on Row 1; single-row Realm Strip on Row 2; Vibe Packs, My Shot, and Filters open on demand).
+- **Gallery-Grade Spell Cards:** Big unobstructed 16:10 `RAW | FX` preview, calm Cinzel title + 2-line plain-English lead + 1-line pro term, and ONE clean 48px action footer (`1 2 3` | `TL FUS PS +`). Sculpted xxxHOLiC frames reserved for the Fusion Altar Outcome Card. Verified via headless Chrome CDP (0 console errors, 0 failed requests, Desktop + Split View + S25 Ultra).

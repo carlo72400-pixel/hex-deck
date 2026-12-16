@@ -3,24 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#050408" />
+  <meta name="theme-color" content="#07050b" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="HEX DECK" />
-  <title>HEX DECK // HOLIC Pro Card Binder</title>
+  <title>HEX DECK // HOLIC Visual Spell Vault</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/tokens.css" />
-  <link rel="stylesheet" href="./css/layout.css" />
-  <link rel="stylesheet" href="./css/cards.css" />
-  <link rel="stylesheet" href="./css/previews.css" />
+  <link rel="stylesheet" href="./css/tokens.css?v=18" />
+  <link rel="stylesheet" href="./css/layout.css?v=18" />
+  <link rel="stylesheet" href="./css/cards.css?v=18" />
+  <link rel="stylesheet" href="./css/previews.css?v=18" />
 </head>
 <body>
-  <header class="topbar">
+  <!-- STANDALONE TOPBAR (automatically hidden inside WarRoom OS iframe to prevent double headers) -->
+  <header class="topbar" id="standalone-topbar">
     <div class="topbar-inner">
       <div class="brand">
         <div class="brand-sigil" aria-hidden="true">
@@ -28,14 +29,14 @@
         </div>
         <div class="brand-titles">
           <span class="brand-name">HEX DECK</span>
-          <span class="brand-sub">HOLIC // PRO EDIT, TYPE &amp; VFX CARD BINDER</span>
+          <span class="brand-sub">HOLIC VISUAL SPELL VAULT</span>
         </div>
       </div>
 
       <div class="topbar-controls">
         <button id="btn-compendium" class="hud-pill" type="button" title="Discovered Secret Rituals">
           <span class="status-dot mythic"></span>
-          <span id="compendium-count">RITUALS 0/130</span>
+          <span id="compendium-count">RITUALS 0/136</span>
         </button>
         <button id="btn-decks" class="hud-pill" type="button" title="Saved Decks and Favs">
           DECKS (<span id="deck-count">0</span>)
@@ -51,206 +52,275 @@
     </div>
   </header>
 
-  <!-- MOBILE STICKY MINI-ALTAR (stays pinned on S25 Ultra while scrolling the binder!) -->
-  <div id="mobile-sticky-altar" class="mobile-sticky-altar" aria-label="Sticky Mini Fusion Altar">
-    <div id="mini-altar-slots" class="mini-altar-slots">
-      <span class="mini-slot-pill" data-slot="0">1 · BASE</span>
-      <span class="mini-slot-pill" data-slot="1">2 · MUTATE</span>
-      <span class="mini-slot-pill" data-slot="2">3 · FINISH</span>
-    </div>
-    <button id="btn-jump-altar" class="mini-altar-btn" type="button">ALTAR ↑</button>
-  </div>
+  <!-- STICKY 2-ROW ZEN STUDIO HEADER (Search + Quick Toggles on Row 1, Single-Row Realms on Row 2) -->
+  <div class="hex-studio-header" id="hex-studio-header">
+    <div class="hex-studio-header-inner">
+      <!-- ROW 1: Search + High-Signal Action Pills -->
+      <div class="hex-cmd-row">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">&#8981;</span>
+          <input id="spell-search" class="search-input" type="search" placeholder="Search 462 spells (whip, matte, ASCII, 35mm, glow)..." autocomplete="off" />
+          <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
+        </div>
 
-  <main class="app-shell">
-    <div class="binder-workspace">
-      <!-- LEFT STICKY COLUMN (Desktop/iPad): FUSION ALTAR STAYS LOCKED WHILE SCROLLING BINDER! -->
-      <aside class="altar-sticky-col">
-        <section id="fusion-section" class="fusion-mat-section" aria-label="Sticky Fusion Altar">
-          <div class="altar-crest-banner">
-            <div id="incense-puff-layer" class="incense-puff-layer" aria-hidden="true"></div>
-            <img class="altar-crest-img" src="./art/fusion-altar.webp" alt="Forged HOLIC Ritual Altar" />
-            <button id="btn-censer" class="censer-btn" type="button" title="Tap the brass censer">✦ INCENSE</button>
-          </div>
+        <div class="hex-cmd-actions">
+          <button id="btn-quick-trending" class="cmd-pill" type="button" title="Show Trending 2026 effects">
+            <span class="cmd-ico" aria-hidden="true">🔥</span><span>Trending</span>
+          </button>
+          <button id="btn-toggle-vibes" class="cmd-pill" type="button" aria-expanded="false" title="1-Click Vibe Packs (Visual + Words + Music + 3D)">
+            <span class="cmd-ico" aria-hidden="true">⚡</span><span>Vibe Packs</span>
+          </button>
+          <button id="btn-live-plate" class="cmd-pill" type="button" aria-expanded="false" title="Test spells live on your real WarRoom photo or upload your own">
+            <span class="cmd-ico" aria-hidden="true">📸</span><span>My Shot</span>
+          </button>
+          <button id="btn-toggle-filters" class="cmd-pill" type="button" aria-expanded="false" title="Filter by Job Intent, Sub-School, 3D Engine, or Banned">
+            <span class="cmd-ico" aria-hidden="true">🎛</span><span>Filters</span><span id="filter-active-dot" class="cmd-dot hidden"></span>
+          </button>
+          <button id="btn-toggle-altar" class="cmd-pill cmd-pill-altar" type="button" aria-expanded="false" title="Open Fusion Altar (combine 2 or 3 spells)">
+            <span class="cmd-ico" aria-hidden="true">✦</span><span>Altar</span>
+            <span id="altar-pips" class="altar-pips" aria-label="Altar slots">
+              <i class="altar-pip" data-pip="0"></i>
+              <i class="altar-pip" data-pip="1"></i>
+              <i class="altar-pip" data-pip="2"></i>
+            </span>
+          </button>
+          <button id="btn-cmd-cast" class="cmd-pill cmd-pill-cast hidden" type="button" title="Open Cast Loadout Sheet">
+            <span>Cast</span><b id="cmd-cast-count">0</b>
+          </button>
 
-          <div class="fusion-header">
-            <div class="fusion-title-group">
-              <h2 class="fusion-heading">FUSION ALTAR</h2>
-              <span class="fusion-hint">Tap 1, 2, or 3 on any card · Stack order changes the final look</span>
-            </div>
-            <div class="fusion-header-actions">
-              <button id="btn-fusion-swap" class="hud-pill" type="button" title="Swap Pedestal 1 and 2 to invert signal chain">⇄ SWAP</button>
-              <button id="btn-fusion-clear" class="hud-pill" type="button">CLEAR</button>
-              <button id="btn-fusion-toggle" class="hud-pill" type="button">HIDE</button>
-            </div>
-          </div>
-
-          <div class="fusion-body">
-            <div>
-              <div class="signal-chain-bar" aria-label="Signal Chain Order">
-                <span>1 · BASE</span>
-                <span>→</span>
-                <span>2 · MUTATE</span>
-                <span>→</span>
-                <span>3 · FINISH</span>
-              </div>
-              <div id="fusion-slots" class="fusion-slots-row">
-                <div class="fusion-slot" data-slot="0">
-                  <span class="slot-empty-num">1 · BASE</span>
-                  <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">DROP CARD</span>
-                </div>
-                <div class="fusion-slot" data-slot="1">
-                  <span class="slot-empty-num">2 · MUTATE</span>
-                  <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">DROP CARD</span>
-                </div>
-                <div class="fusion-slot" data-slot="2">
-                  <span class="slot-empty-num">3 · FINISH</span>
-                  <span class="slot-empty-plus">+</span>
-                  <span class="slot-empty-num">OPTIONAL</span>
-                </div>
-              </div>
-
-              <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Combos"></div>
-            </div>
-
-            <div id="fusion-outcome-box" class="fusion-outcome-box">
-              <div class="fusion-flash-overlay" aria-hidden="true"></div>
-
-              <div class="fusion-card-flip-wrap">
-                <div id="fusion-card-flipper" class="fusion-card-flipper is-facedown">
-                  <div class="flip-face flip-back" aria-label="HOLIC Card Back"></div>
-                  <div class="flip-face flip-front">
-                    <div id="fusion-preview" class="fusion-preview-frame"></div>
-                    <img id="fusion-outcome-frame" class="fusion-outcome-frame-overlay" src="./art/frame-rare.webp" alt="" />
-                  </div>
-                </div>
-              </div>
-
-              <div id="fusion-outcome-meta" class="fusion-outcome-meta">
-                <div class="outcome-badge-row">
-                  <span class="outcome-badge">ALTAR IDLE</span>
-                </div>
-                <h3 class="outcome-title">SLAM 2 OR 3 CARDS</h3>
-                <p class="outcome-vibe">Tap 1, 2, or 3 on any spell across the binder tabs. Watch the live RAW | FX wipe stack together and unlock Secret Mythic Rituals.</p>
-              </div>
+          <div class="more-menu-wrap">
+            <button id="btn-hex-more" class="cmd-pill cmd-pill-icon" type="button" aria-expanded="false" aria-label="More HEX DECK tools" title="Rituals, Saved Decks, Cast Loadout, SFX & Bridge">
+              ☰
+            </button>
+            <div id="hex-more-menu" class="hex-more-menu hidden" role="menu">
+              <button class="more-menu-item" id="more-btn-rituals" type="button" role="menuitem">
+                <span>✦ Secret Rituals</span>
+                <span class="more-menu-meta" id="more-rituals-count">0/136</span>
+              </button>
+              <button class="more-menu-item" id="more-btn-decks" type="button" role="menuitem">
+                <span>▤ Saved Decks</span>
+                <span class="more-menu-meta" id="more-decks-count">0</span>
+              </button>
+              <button class="more-menu-item" id="more-btn-cast" type="button" role="menuitem">
+                <span>⚡ Cast Loadout</span>
+                <span class="more-menu-meta" id="more-cast-count">0</span>
+              </button>
+              <div class="more-menu-sep"></div>
+              <button class="more-menu-item" id="more-btn-save-pack" type="button" role="menuitem">
+                <span>＋ Save Current Stack as Pack</span>
+              </button>
+              <button class="more-menu-item" id="more-btn-sfx" type="button" role="menuitem">
+                <span>🔊 Click Sounds</span>
+                <span class="more-menu-meta" id="more-sfx-state">ON</span>
+              </button>
+              <button class="more-menu-item" id="more-btn-warroom" type="button" role="menuitem">
+                <span>● WarRoom Bridge</span>
+                <span class="more-menu-meta" id="more-wr-state">LIVE</span>
+              </button>
             </div>
           </div>
-        </section>
-      </aside>
+        </div>
+      </div>
 
-      <!-- RIGHT COLUMN: PHYSICAL 3-RING SCHOOL CARD BINDER WITH DIE-CUT DIVIDER TABS -->
-      <div class="binder-column">
-        <!-- PHYSICAL SCHOOL BINDER DIVIDER TABS -->
-        <nav class="binder-dividers" role="tablist" id="realm-tabs" aria-label="Binder Section Dividers">
+      <!-- ROW 2: Single-Row Cohesive xxxHOLiC Realm Tabs (No 2-row wrapping, no neon plastic clutter) -->
+      <div class="realm-strip-wrap">
+        <nav class="realm-strip" role="tablist" id="realm-tabs" aria-label="Spell Categories">
           <button class="binder-tab tab-all" role="tab" data-realm="all" aria-selected="true" type="button">
-            <span class="tab-label-insert">ALL <b id="cnt-all">0</b></span>
+            <span>All</span><b id="cnt-all">0</b>
           </button>
           <button class="binder-tab tab-video" role="tab" data-realm="video" aria-selected="false" type="button">
-            <span class="tab-label-insert">VIDEO &amp; VFX <b id="cnt-video">0</b></span>
+            <i class="realm-dot video"></i><span>Video &amp; VFX</span><b id="cnt-video">0</b>
           </button>
           <button class="binder-tab tab-mask" role="tab" data-realm="mask" aria-selected="false" type="button">
-            <span class="tab-label-insert">🎭 MASKING &amp; ROTO <b id="cnt-mask">0</b></span>
+            <i class="realm-dot mask"></i><span>Masking</span><b id="cnt-mask">0</b>
           </button>
           <button class="binder-tab tab-style" role="tab" data-realm="style" aria-selected="false" type="button">
-            <span class="tab-label-insert">EDIT STYLES <b id="cnt-style">0</b></span>
+            <i class="realm-dot style"></i><span>Edit Styles</span><b id="cnt-style">0</b>
           </button>
           <button class="binder-tab tab-text" role="tab" data-realm="text" aria-selected="false" type="button">
-            <span class="tab-label-insert">TEXT &amp; TYPE <b id="cnt-text">0</b></span>
+            <i class="realm-dot text"></i><span>Text &amp; Type</span><b id="cnt-text">0</b>
           </button>
           <button class="binder-tab tab-photo" role="tab" data-realm="photo" aria-selected="false" type="button">
-            <span class="tab-label-insert">PHOTO &amp; PS <b id="cnt-photo">0</b></span>
+            <i class="realm-dot photo"></i><span>Photo &amp; PS</span><b id="cnt-photo">0</b>
           </button>
           <button class="binder-tab tab-camera" role="tab" data-realm="camera" aria-selected="false" type="button">
-            <span class="tab-label-insert">CAMERA <b id="cnt-camera">0</b></span>
+            <i class="realm-dot camera"></i><span>Camera</span><b id="cnt-camera">0</b>
           </button>
           <button class="binder-tab tab-3d" role="tab" data-realm="3d" aria-selected="false" type="button">
-            <span class="tab-label-insert">3D · BLENDER &amp; UE5 <b id="cnt-3d">0</b></span>
+            <i class="realm-dot d3"></i><span>3D</span><b id="cnt-3d">0</b>
           </button>
           <button class="binder-tab tab-words" role="tab" data-realm="words" aria-selected="false" type="button">
-            <span class="tab-label-insert">SCRIPTS &amp; CAPTIONS <b id="cnt-words">0</b></span>
+            <i class="realm-dot words"></i><span>Scripts</span><b id="cnt-words">0</b>
           </button>
           <button class="binder-tab tab-music" role="tab" data-realm="music" aria-selected="false" type="button">
-            <span class="tab-label-insert">MUSIC &amp; SOUND <b id="cnt-music">0</b></span>
+            <i class="realm-dot music"></i><span>Sound</span><b id="cnt-music">0</b>
           </button>
           <button class="binder-tab tab-favs" role="tab" data-realm="favs" aria-selected="false" type="button">
-            <span class="tab-label-insert">★ FAVS <b id="cnt-favs">0</b></span>
+            <span class="fav-star-ico">★</span><span>Favs</span><b id="cnt-favs">0</b>
           </button>
         </nav>
+      </div>
 
-        <!-- PHYSICAL 3-RING BINDER SLEEVE PAGE -->
-        <section class="binder-page" aria-label="TCG Binder Sleeve Page">
-          <div class="binder-spine" aria-hidden="true">
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
-            <span class="binder-ring"></span>
+      <!-- COLLAPSIBLE DRAWER 1: 1-Click Vibe Packs (tucked cleanly until requested) -->
+      <div id="vibe-packs-panel" class="collapsible-panel hidden" aria-label="1-Click Vibe Packs">
+        <div class="cp-head">
+          <div class="cp-head-left">
+            <span class="cp-title">⚡ 1-CLICK VIBE PACKS</span>
+            <span class="cp-sub">Loads Visual + Words + Music + 3D straight to Altar &amp; WarRoom</span>
           </div>
-
-          <div class="binder-page-inner">
-            <!-- 1-CLICK VIBE PACKS STARTER LAUNCHER (VISUAL + WORDS + MUSIC + 3D) -->
-            <div class="vibe-packs-dock" aria-label="1-Click Vibe Packs & Live Shoot Preview">
-              <div class="vibe-packs-head">
-                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-                  <span class="vibe-packs-title">⚡ 1-CLICK VIBE PACKS</span>
-                  <span class="vibe-packs-sub">Loads Visual + Words + Music + 3D straight to Altar &amp; WarRoom</span>
-                </div>
-                <div class="vibe-packs-tools">
-                  <button id="btn-save-vibe-pack" class="hud-pill vp-mini-btn" type="button" title="Save your current Altar + Cast Tray as a Custom Vibe Pack">＋ SAVE PACK</button>
-                  <button id="btn-live-plate" class="hud-pill vp-mini-btn" type="button" title="Test spells live on your actual WarRoom photo or upload your own shot">📸 TEST ON MY SHOT</button>
-                  <input id="input-live-plate-file" type="file" accept="image/*" style="display:none;" />
-                </div>
-              </div>
-              <div id="live-plate-bar" class="live-plate-bar hidden" aria-label="Live Shoot Frame Selector"></div>
-              <div id="vibe-packs-bar" class="vibe-packs-bar"></div>
-            </div>
-
-            <!-- 1-TAP JOB INTENT BAR + SEARCH + SUB-SCHOOLS -->
-            <div class="filter-dock">
-              <div class="intent-chips" id="intent-chips" aria-label="Job Intent Filter">
-                <button class="school-chip active" data-intent="all" type="button">ALL MOVES</button>
-                <button class="school-chip" data-intent="trending" type="button" style="border-color:rgba(247,210,122,0.55);color:#f7d27a;">🔥 TRENDING</button>
-                <button class="school-chip" data-intent="fix" type="button">✦ CLEAN &amp; FIX</button>
-                <button class="school-chip" data-intent="cut" type="button">✂ CUT &amp; PACE</button>
-                <button class="school-chip" data-intent="vfx" type="button">❖ VFX &amp; 3D</button>
-                <button class="school-chip" data-intent="vibe" type="button">⚡ LOOK &amp; VIBE</button>
-                <button class="school-chip" data-intent="grade" type="button">◉ COLOR &amp; FINISH</button>
-              </div>
-
-              <div class="subfilter-row">
-                <div class="search-wrap">
-                  <span class="search-icon" aria-hidden="true">&#8981;</span>
-                  <input id="spell-search" class="search-input" type="search" placeholder="Search 424 spells: melt, gothic logo, ASCII, dither, halftone, mesh, pixel, Fusion..." autocomplete="off" />
-                  <button id="search-clear" class="search-clear" type="button" aria-label="Clear search">&times;</button>
-                </div>
-                <div id="school-chips" class="school-chips"></div>
-              </div>
-            </div>
-
-            <div class="grid-meta-bar">
-              <span id="grid-status">Loading Binder...</span>
-              <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
-                <input id="toggle-show-banned" type="checkbox" />
-                <span>Show Banned</span>
-              </label>
-            </div>
-
-            <!-- 3-COLUMN BINDER POCKET SLEEVE GRID -->
-            <section id="spell-grid" class="spell-grid" aria-label="HOLIC Card Binder Pockets"></section>
+          <div class="cp-head-right">
+            <button id="btn-save-vibe-pack" class="hud-pill vp-mini-btn" type="button">＋ SAVE PACK</button>
+            <button id="btn-close-vibes" class="cp-close-btn" type="button" aria-label="Close Vibe Packs">&times;</button>
           </div>
-        </section>
+        </div>
+        <div id="vibe-packs-bar" class="vibe-packs-bar"></div>
+      </div>
+
+      <!-- COLLAPSIBLE DRAWER 2: Live Test on My Shot (tucked cleanly until requested) -->
+      <div id="live-plate-bar" class="live-plate-bar hidden" aria-label="Live Shoot Frame Selector"></div>
+      <input id="input-live-plate-file" type="file" accept="image/*" style="display:none;" />
+
+      <!-- COLLAPSIBLE DRAWER 3: Job Intent + Sub-Schools + 3D Engine + Banned (tucked cleanly until requested) -->
+      <div id="filters-panel" class="collapsible-panel hidden" aria-label="Spell Filters">
+        <div class="cp-head">
+          <div class="cp-head-left">
+            <span class="cp-title">🎛 FILTER BY INTENT &amp; SCHOOL</span>
+          </div>
+          <div class="cp-head-right">
+            <label class="banned-toggle">
+              <input id="toggle-show-banned" type="checkbox" />
+              <span>Show Banned</span>
+            </label>
+            <button id="btn-reset-filters" class="hud-pill vp-mini-btn" type="button">RESET</button>
+            <button id="btn-close-filters" class="cp-close-btn" type="button" aria-label="Close Filters">&times;</button>
+          </div>
+        </div>
+        <div class="intent-chips" id="intent-chips" aria-label="Job Intent Filter">
+          <button class="school-chip active" data-intent="all" type="button">All Moves</button>
+          <button class="school-chip intent-trending" data-intent="trending" type="button">🔥 Trending</button>
+          <button class="school-chip" data-intent="fix" type="button">Clean &amp; Fix</button>
+          <button class="school-chip" data-intent="cut" type="button">Cut &amp; Pace</button>
+          <button class="school-chip" data-intent="vfx" type="button">VFX &amp; 3D</button>
+          <button class="school-chip" data-intent="vibe" type="button">Look &amp; Vibe</button>
+          <button class="school-chip" data-intent="grade" type="button">Color &amp; Finish</button>
+        </div>
+        <div id="school-chips" class="school-chips"></div>
+      </div>
+
+      <!-- SLIM ACTIVE ALTAR STRIP (ONLY appears when 1-3 spells are slotted; zero clutter while browsing!) -->
+      <div id="altar-active-strip" class="altar-active-strip hidden" aria-label="Active Fusion Altar Stack">
+        <div id="mini-altar-slots" class="mini-altar-slots">
+          <span class="mini-slot-pill" data-slot="0">1 · Base</span>
+          <span class="mini-slot-pill" data-slot="1">2 · Mutate</span>
+          <span class="mini-slot-pill" data-slot="2">3 · Finish</span>
+        </div>
+        <div class="altar-strip-actions">
+          <button id="btn-jump-altar" class="strip-action-btn primary" type="button">✦ Open Altar</button>
+          <button id="btn-strip-clear" class="strip-action-btn" type="button" title="Clear Altar slots">Clear</button>
+        </div>
       </div>
     </div>
+  </div>
+
+  <!-- FULL-WIDTH BREATHING GALLERY SHELL (Cards start immediately above the fold!) -->
+  <main class="app-shell">
+    <div class="grid-meta-bar">
+      <div class="grid-meta-left">
+        <span id="grid-status">Loading Vault...</span>
+        <span id="active-filter-summary" class="active-filter-summary hidden"></span>
+      </div>
+      <span class="grid-meta-tip">Drag <b>RAW | FX</b> on any card · Tap <b>1 / 2 / 3</b> to fuse · Click card for recipe</span>
+    </div>
+
+    <section id="spell-grid" class="spell-grid" aria-label="HOLIC Spell Vault Grid"></section>
   </main>
 
-  <!-- STICKY BOTTOM CAST TRAY WITH SCULPTED RUBY CAST ORB -->
+  <!-- SLIDE-OVER FUSION ALTAR DRAWER (Opens cleanly on demand without eating browsing space!) -->
+  <div id="altar-backdrop" class="altar-backdrop hidden" aria-hidden="true"></div>
+  <aside id="altar-drawer" class="altar-drawer hidden" aria-label="Fusion Altar Drawer">
+    <section id="fusion-section" class="fusion-mat-section" aria-label="Fusion Altar">
+      <div class="altar-drawer-top">
+        <div class="fusion-title-group">
+          <h2 class="fusion-heading">✦ FUSION ALTAR</h2>
+          <span class="fusion-hint">Slot 2 or 3 cards · Order changes the final look</span>
+        </div>
+        <div class="fusion-header-actions">
+          <button id="btn-fusion-swap" class="hud-pill vp-mini-btn" type="button" title="Swap Pedestal 1 and 2 to invert signal chain">⇄ SWAP</button>
+          <button id="btn-fusion-clear" class="hud-pill vp-mini-btn" type="button">CLEAR</button>
+          <button id="btn-fusion-toggle" class="hud-pill vp-mini-btn" type="button" title="Close Fusion Altar Drawer">✕</button>
+        </div>
+      </div>
+
+      <div class="altar-drawer-scroll">
+        <div class="altar-crest-banner">
+          <div id="incense-puff-layer" class="incense-puff-layer" aria-hidden="true"></div>
+          <img class="altar-crest-img" src="./art/fusion-altar.webp" alt="Forged HOLIC Ritual Altar" />
+          <button id="btn-censer" class="censer-btn" type="button" title="Tap the brass censer">✦ INCENSE</button>
+        </div>
+
+        <div class="fusion-body">
+          <div>
+            <div class="signal-chain-bar" aria-label="Signal Chain Order">
+              <span>1 · BASE</span>
+              <span>→</span>
+              <span>2 · MUTATE</span>
+              <span>→</span>
+              <span>3 · FINISH</span>
+            </div>
+            <div id="fusion-slots" class="fusion-slots-row">
+              <div class="fusion-slot" data-slot="0">
+                <span class="slot-empty-num">1 · BASE</span>
+                <span class="slot-empty-plus">+</span>
+                <span class="slot-empty-num">TAP 1 ON CARD</span>
+              </div>
+              <div class="fusion-slot" data-slot="1">
+                <span class="slot-empty-num">2 · MUTATE</span>
+                <span class="slot-empty-plus">+</span>
+                <span class="slot-empty-num">TAP 2 ON CARD</span>
+              </div>
+              <div class="fusion-slot" data-slot="2">
+                <span class="slot-empty-num">3 · FINISH</span>
+                <span class="slot-empty-plus">+</span>
+                <span class="slot-empty-num">OPTIONAL</span>
+              </div>
+            </div>
+
+            <div class="ritual-quick-strip" id="ritual-quick-strip" aria-label="Quick Ritual Combos"></div>
+          </div>
+
+          <div id="fusion-outcome-box" class="fusion-outcome-box">
+            <div class="fusion-flash-overlay" aria-hidden="true"></div>
+
+            <div class="fusion-card-flip-wrap">
+              <div id="fusion-card-flipper" class="fusion-card-flipper is-facedown">
+                <div class="flip-face flip-back" aria-label="HOLIC Card Back"></div>
+                <div class="flip-face flip-front">
+                  <div id="fusion-preview" class="fusion-preview-frame"></div>
+                  <img id="fusion-outcome-frame" class="fusion-outcome-frame-overlay" src="./art/frame-rare.webp" alt="" />
+                </div>
+              </div>
+            </div>
+
+            <div id="fusion-outcome-meta" class="fusion-outcome-meta">
+              <div class="outcome-badge-row">
+                <span class="outcome-badge">ALTAR IDLE</span>
+              </div>
+              <h3 class="outcome-title">SLAM 2 OR 3 CARDS</h3>
+              <p class="outcome-vibe">Tap 1, 2, or 3 on any spell card to fuse them live and unlock Secret Mythic Rituals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </aside>
+
+  <!-- STANDALONE BOTTOM CAST TRAY (Hidden inside WarRoom OS iframe so it never collides with WarRoom's floating bottom ALTAR Dock!) -->
   <footer class="cast-tray" aria-label="Cast Loadout Tray">
     <div class="cast-tray-inner">
       <div class="tray-summary">
         <div id="tray-count" class="tray-count-badge">0</div>
         <div id="tray-chips" class="tray-chips">
-          <span class="tray-empty-msg">Tap + CAST on cards or fuse a ritual on the Altar</span>
+          <span class="tray-empty-msg">Tap + on cards or fuse a ritual on the Altar</span>
         </div>
       </div>
       <div class="tray-actions">
@@ -262,18 +332,18 @@
     </div>
   </footer>
 
-  <!-- MODAL / DRAWER -->
+  <!-- MODAL / SPELL DETAIL DRAWER -->
   <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
     <div id="drawer-sheet" class="drawer-sheet"></div>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./js/sfx.js"></script>
-  <script src="./js/preview-engine.js"></script>
-  <script src="./js/fusion-engine.js"></script>
-  <script src="./js/drag-drop.js"></script>
-  <script src="./js/cast-bridge.js"></script>
-  <script src="./js/app.js"></script>
+  <script src="./js/sfx.js?v=18"></script>
+  <script src="./js/preview-engine.js?v=18"></script>
+  <script src="./js/fusion-engine.js?v=18"></script>
+  <script src="./js/drag-drop.js?v=18"></script>
+  <script src="./js/cast-bridge.js?v=18"></script>
+  <script src="./js/app.js?v=18"></script>
 </body>
 </html>

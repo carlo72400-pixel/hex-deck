@@ -2,7 +2,7 @@
 
 - **Last Updated:** 2026-12-15
 - **Live URL:** https://carlo72400-pixel.github.io/hex-deck/ (also served natively inside WarRoom OS at `http://127.0.0.1:8970/hex-deck/` and LAN `http://192.168.2.18:8970/hex-deck/`)
-- **Active Version:** v8.0 (424 Pro Spells + 130 Secret Rituals + 24 Trending & Text Manipulation Spells from @tamaken_design, @crooixe, @aashir.21, @celfstudies + `🔥 TRENDING` Filter Chip + 2 New Vibe Packs `🔥 TRENDING 2026 FX` & `🩸 MELTED GOTHIC TYPE` + 16 New Live Visual Overlays + sw.js v17)
+- **Active Version:** v10.0 Zen xxxHOLiC Card Vault (462 Pro Spells + 136 Secret Rituals): Eliminated duplicate embedded topbar/bottom cast tray collisions inside WarRoom OS, replaced permanently-pinned 376px left Altar sidebar with an on-demand Slide-Over Fusion Altar Drawer + slim Active Altar Strip (hidden when idle), collapsed 5 stacked filter/rainbow-divider rows into ONE crisp 2-row Zen Studio Header (Search + Trending/Vibe Packs/My Shot/Filters/Altar/More on Row 1; single-row obsidian-gold Realm Strip on Row 2), redesigned spell cards into breathable 16:10 gallery cards with 1 unified footer (`1 2 3` | `TL FUS PS +`), sw.js v18. Verified live via headless Chrome CDP inside WarRoom OS on Desktop (1440x900, 4 cols, first card at y=149px vs 540px), Split View (2 cols, first card at y=198px vs 0 cards visible), Slide-Over 2-card Fusion Altar, and S25 Ultra (412x915, first card at y=190px, 0 horizontal scroll): 0 console errors, 0 failed HTTP requests.
 - **Vault Totals:**
   - `VIDEO & VFX`: 58
   - `EDIT STYLES`: 50

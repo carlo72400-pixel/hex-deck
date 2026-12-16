@@ -172,12 +172,70 @@ const HexApp = (() => {
   }
 
   function syncFixedOffsets() {
-    const tb = document.querySelector(".topbar");
-    const mini = $("mobile-sticky-altar");
-    const tbh = tb ? Math.ceil(tb.getBoundingClientRect().height) : 60;
-    const mh = mini && window.innerWidth < 1040 ? Math.ceil(mini.getBoundingClientRect().height) : 0;
+    const tb = $("standalone-topbar");
+    const tbh = (tb && !IS_EMBEDDED) ? Math.ceil(tb.getBoundingClientRect().height) : 0;
     document.documentElement.style.setProperty("--topbar-h", `${tbh}px`);
-    document.documentElement.style.setProperty("--header-offset", `${tbh + mh}px`);
+  }
+
+  function closeAllHeaderPanels(exceptId = "") {
+    if (exceptId !== "vibe-packs-panel") {
+      $("vibe-packs-panel")?.classList.add("hidden");
+      $("btn-toggle-vibes")?.setAttribute("aria-expanded", "false");
+    }
+    if (exceptId !== "filters-panel") {
+      $("filters-panel")?.classList.add("hidden");
+      $("btn-toggle-filters")?.setAttribute("aria-expanded", "false");
+    }
+    if (exceptId !== "live-plate-bar") {
+      livePlateOpen = false;
+      $("live-plate-bar")?.classList.add("hidden");
+      $("btn-live-plate")?.setAttribute("aria-expanded", "false");
+    }
+    if (exceptId !== "hex-more-menu") {
+      $("hex-more-menu")?.classList.add("hidden");
+      $("btn-hex-more")?.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  function openAltarDrawer() {
+    closeAllHeaderPanels();
+    $("altar-drawer")?.classList.remove("hidden");
+    $("altar-backdrop")?.classList.remove("hidden");
+    $("btn-toggle-altar")?.setAttribute("aria-expanded", "true");
+    $("fusion-section")?.classList.remove("collapsed");
+  }
+
+  function closeAltarDrawer() {
+    $("altar-drawer")?.classList.add("hidden");
+    $("altar-backdrop")?.classList.add("hidden");
+    $("btn-toggle-altar")?.setAttribute("aria-expanded", "false");
+  }
+
+  function toggleAltarDrawer() {
+    const isHidden = $("altar-drawer")?.classList.contains("hidden");
+    if (isHidden) openAltarDrawer();
+    else closeAltarDrawer();
+  }
+
+  function syncFilterIndicator() {
+    const hasFilter = activeIntent !== "all" || activeSchool !== "all" || active3DEngine !== "all" || showBanned;
+    $("filter-active-dot")?.classList.toggle("hidden", !hasFilter);
+    $("btn-quick-trending")?.classList.toggle("active", activeIntent === "trending");
+    const summaryEl = $("active-filter-summary");
+    if (summaryEl) {
+      const parts = [];
+      if (activeIntent !== "all") parts.push(activeIntent === "trending" ? "Trending" : activeIntent.toUpperCase());
+      if (activeSchool !== "all") parts.push(activeSchool);
+      if (activeRealm === "3d" && active3DEngine !== "all") parts.push(active3DEngine.toUpperCase());
+      if (showBanned) parts.push("+ Banned");
+      if (parts.length) {
+        summaryEl.textContent = parts.join(" · ");
+        summaryEl.classList.remove("hidden");
+      } else {
+        summaryEl.textContent = "";
+        summaryEl.classList.add("hidden");
+      }
+    }
   }
 
   function initScrollAndViewportPerf() {
@@ -231,6 +289,8 @@ const HexApp = (() => {
         s._search = `${s.name} ${s.proTerm} ${s.teachBack} ${s.visualDemo || ""} ${s.school} ${s.code} ${s.recipe} ${(s.apps || []).join(" ")}`.toLowerCase();
       });
       spellMap = new Map(spells.map((s) => [s.id, s]));
+      const searchEl = $("spell-search");
+      if (searchEl) searchEl.placeholder = `Search ${spells.length} spells (whip, matte, ASCII, 35mm, glow)...`;
     } catch (err) {
       $("grid-status").textContent = "Failed to load Spell Vault JSON.";
       console.error("HEX DECK load error:", err);
@@ -308,10 +368,13 @@ const HexApp = (() => {
     if (plateBtn && !plateBtn._bound) {
       plateBtn._bound = true;
       plateBtn.addEventListener("click", async () => {
-        livePlateOpen = !livePlateOpen;
+        const nextOpen = !livePlateOpen;
+        closeAllHeaderPanels(nextOpen ? "live-plate-bar" : "");
+        livePlateOpen = nextOpen;
         const bar = $("live-plate-bar");
         if (!bar) return;
         bar.classList.toggle("hidden", !livePlateOpen);
+        plateBtn.setAttribute("aria-expanded", livePlateOpen ? "true" : "false");
         if (livePlateOpen) {
           bar.innerHTML = `<span class="lp-hint">Pulling frames from active WarRoom board...</span>`;
           if (window.HexCast) {
@@ -343,7 +406,9 @@ const HexApp = (() => {
     const btn = $("btn-live-plate");
     if (btn) {
       btn.classList.toggle("active", Boolean(plateObj));
-      btn.textContent = plateObj ? `📸 ON: ${plateObj.label.slice(0, 14)}` : "📸 TEST ON MY SHOT";
+      btn.innerHTML = plateObj
+        ? `<span class="cmd-ico" aria-hidden="true">📸</span><span>${escapeHTML(plateObj.label.slice(0, 12))}</span>`
+        : `<span class="cmd-ico" aria-hidden="true">📸</span><span>My Shot</span>`;
     }
     renderLivePlateBar();
     renderFusionMat(false);
@@ -452,6 +517,7 @@ const HexApp = (() => {
     renderFusionMat(true);
     renderCastTray();
     renderGrid();
+    openAltarDrawer();
     if (window.HexCast) {
       await HexCast.syncPocketAltar(currentFusionResult, fusionSlots);
     }
@@ -466,14 +532,110 @@ const HexApp = (() => {
 
   function bindStaticControls() {
     const updateMuteLabel = () => {
-      $("btn-mute").textContent = HexSFX.isMuted() ? "SFX: OFF" : "SFX: ON";
-      $("btn-mute").classList.toggle("active", !HexSFX.isMuted());
+      const muted = HexSFX.isMuted();
+      if ($("btn-mute")) {
+        $("btn-mute").textContent = muted ? "SFX: OFF" : "SFX: ON";
+        $("btn-mute").classList.toggle("active", !muted);
+      }
+      if ($("more-sfx-state")) {
+        $("more-sfx-state").textContent = muted ? "OFF" : "ON";
+      }
     };
     updateMuteLabel();
-    $("btn-mute").addEventListener("click", () => {
+    $("btn-mute")?.addEventListener("click", () => {
       HexSFX.toggleMute();
       updateMuteLabel();
     });
+
+    // Clean Zen Header Collapsible Drawers & Quick Controls
+    $("btn-quick-trending")?.addEventListener("click", () => {
+      HexSFX.click();
+      activeIntent = activeIntent === "trending" ? "all" : "trending";
+      $("intent-chips")?.querySelectorAll("[data-intent]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.intent === activeIntent);
+      });
+      syncFilterIndicator();
+      renderGrid();
+    });
+
+    $("btn-toggle-vibes")?.addEventListener("click", () => {
+      HexSFX.click();
+      const panel = $("vibe-packs-panel");
+      if (!panel) return;
+      const nextOpen = panel.classList.contains("hidden");
+      closeAllHeaderPanels(nextOpen ? "vibe-packs-panel" : "");
+      panel.classList.toggle("hidden", !nextOpen);
+      $("btn-toggle-vibes")?.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+    });
+    $("btn-close-vibes")?.addEventListener("click", () => {
+      HexSFX.click();
+      closeAllHeaderPanels();
+    });
+
+    $("btn-toggle-filters")?.addEventListener("click", () => {
+      HexSFX.click();
+      const panel = $("filters-panel");
+      if (!panel) return;
+      const nextOpen = panel.classList.contains("hidden");
+      closeAllHeaderPanels(nextOpen ? "filters-panel" : "");
+      panel.classList.toggle("hidden", !nextOpen);
+      $("btn-toggle-filters")?.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+    });
+    $("btn-close-filters")?.addEventListener("click", () => {
+      HexSFX.click();
+      closeAllHeaderPanels();
+    });
+    $("btn-reset-filters")?.addEventListener("click", () => {
+      HexSFX.click();
+      activeIntent = "all";
+      activeSchool = "all";
+      active3DEngine = "all";
+      showBanned = false;
+      if ($("toggle-show-banned")) $("toggle-show-banned").checked = false;
+      $("intent-chips")?.querySelectorAll("[data-intent]").forEach((b) => {
+        b.classList.toggle("active", b.dataset.intent === "all");
+      });
+      renderSchoolChips();
+      syncFilterIndicator();
+      renderGrid();
+    });
+
+    $("btn-toggle-altar")?.addEventListener("click", () => {
+      HexSFX.click();
+      toggleAltarDrawer();
+    });
+    $("altar-backdrop")?.addEventListener("click", () => {
+      HexSFX.click();
+      closeAltarDrawer();
+    });
+    $("btn-cmd-cast")?.addEventListener("click", () => {
+      HexSFX.click();
+      openCastSheetModal();
+    });
+
+    // More Tools Popover Menu
+    $("btn-hex-more")?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      HexSFX.click();
+      const menu = $("hex-more-menu");
+      if (!menu) return;
+      const nextOpen = menu.classList.contains("hidden");
+      closeAllHeaderPanels(nextOpen ? "hex-more-menu" : "");
+      menu.classList.toggle("hidden", !nextOpen);
+      $("btn-hex-more")?.setAttribute("aria-expanded", nextOpen ? "true" : "false");
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".more-menu-wrap")) {
+        $("hex-more-menu")?.classList.add("hidden");
+        $("btn-hex-more")?.setAttribute("aria-expanded", "false");
+      }
+    });
+    $("more-btn-rituals")?.addEventListener("click", () => { closeAllHeaderPanels(); HexSFX.click(); openCompendiumModal(); });
+    $("more-btn-decks")?.addEventListener("click", () => { closeAllHeaderPanels(); HexSFX.click(); openDecksModal(); });
+    $("more-btn-cast")?.addEventListener("click", () => { closeAllHeaderPanels(); HexSFX.click(); openCastSheetModal(); });
+    $("more-btn-save-pack")?.addEventListener("click", () => { closeAllHeaderPanels(); $("btn-save-vibe-pack")?.click(); });
+    $("more-btn-sfx")?.addEventListener("click", () => { HexSFX.toggleMute(); updateMuteLabel(); });
+    $("more-btn-warroom")?.addEventListener("click", () => { closeAllHeaderPanels(); HexSFX.click(); openWarRoomModal(); });
 
     const censerBtn = $("btn-censer");
     if (censerBtn) {
@@ -495,6 +657,7 @@ const HexApp = (() => {
         t.setAttribute("aria-selected", t === btn ? "true" : "false");
       });
       renderSchoolChips();
+      syncFilterIndicator();
       renderGrid();
     });
 
@@ -502,11 +665,15 @@ const HexApp = (() => {
     if (jumpBtn) {
       jumpBtn.addEventListener("click", () => {
         HexSFX.click();
-        $("fusion-section").classList.remove("collapsed");
-        $("btn-fusion-toggle").textContent = "HIDE";
-        $("fusion-section").scrollIntoView({ behavior: "smooth", block: "start" });
+        openAltarDrawer();
       });
     }
+    $("btn-strip-clear")?.addEventListener("click", () => {
+      HexSFX.remove();
+      fusionSlots = [null, null, null];
+      renderFusionMat(false);
+      renderGrid();
+    });
 
     // 1-Tap Job Intent Chips
     const intentWrap = $("intent-chips");
@@ -517,11 +684,12 @@ const HexApp = (() => {
         HexSFX.click();
         activeIntent = btn.dataset.intent;
         intentWrap.querySelectorAll("[data-intent]").forEach((b) => b.classList.toggle("active", b === btn));
+        syncFilterIndicator();
         renderGrid();
       });
     }
 
-    // Search (debounced 75ms for zero-stutter typing across 300 spells)
+    // Search (debounced 75ms for zero-stutter typing across 462 spells)
     const searchEl = $("spell-search");
     const clearEl = $("search-clear");
     searchEl.addEventListener("input", () => {
@@ -544,6 +712,7 @@ const HexApp = (() => {
     $("toggle-show-banned").addEventListener("change", (e) => {
       HexSFX.click();
       showBanned = e.target.checked;
+      syncFilterIndicator();
       renderGrid();
     });
 
@@ -561,9 +730,7 @@ const HexApp = (() => {
     });
     $("btn-fusion-toggle").addEventListener("click", () => {
       HexSFX.click();
-      const sec = $("fusion-section");
-      const collapsed = sec.classList.toggle("collapsed");
-      $("btn-fusion-toggle").textContent = collapsed ? "SHOW ALTAR" : "HIDE";
+      closeAltarDrawer();
     });
 
     // Universal Pointer Drag-and-Drop Engine (iPad Touch / Apple Pencil / Desktop Mouse)
@@ -629,13 +796,18 @@ const HexApp = (() => {
       if (e.target === $("modal-backdrop")) closeModal();
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeModal();
+      if (e.key === "Escape") {
+        closeModal();
+        closeAltarDrawer();
+        closeAllHeaderPanels();
+      }
     });
   }
 
   function updateAllUI() {
     updateTabCounts();
     renderSchoolChips();
+    syncFilterIndicator();
     renderFusionMat(false);
     renderGrid();
     renderCastTray();
@@ -646,16 +818,19 @@ const HexApp = (() => {
   function updateWarRoomHUD() {
     if (!window.HexCast) return;
     const online = HexCast.isWarRoomOnline();
-    $("warroom-dot").classList.toggle("online", online);
-    $("btn-warroom").classList.toggle("warroom-online", online);
-    $("warroom-label").textContent = online ? "WARROOM LIVE" : "WARROOM";
+    $("warroom-dot")?.classList.toggle("online", online);
+    $("btn-warroom")?.classList.toggle("warroom-online", online);
+    if ($("warroom-label")) $("warroom-label").textContent = online ? "WARROOM LIVE" : "WARROOM";
+    if ($("more-wr-state")) $("more-wr-state").textContent = online ? "LIVE" : "OFFLINE";
   }
 
   function updateCompendiumHUD() {
     const discovered = window.HexCast ? HexCast.getDiscoveredRituals().length : 0;
-    $("compendium-count").textContent = `RITUALS ${discovered}/${rituals.length}`;
+    if ($("compendium-count")) $("compendium-count").textContent = `RITUALS ${discovered}/${rituals.length}`;
+    if ($("more-rituals-count")) $("more-rituals-count").textContent = `${discovered}/${rituals.length}`;
     const decks = window.HexCast ? HexCast.getSavedDecks().length : 0;
-    $("deck-count").textContent = String(decks);
+    if ($("deck-count")) $("deck-count").textContent = String(decks);
+    if ($("more-decks-count")) $("more-decks-count").textContent = String(decks);
   }
 
   function updateTabCounts() {
@@ -726,6 +901,7 @@ const HexApp = (() => {
         HexSFX.click();
         active3DEngine = btn.dataset["3dEngine"] || btn.getAttribute("data-3d-engine") || "all";
         renderSchoolChips();
+        syncFilterIndicator();
         renderGrid();
       });
     });
@@ -735,6 +911,7 @@ const HexApp = (() => {
         HexSFX.click();
         activeSchool = btn.dataset.school;
         renderSchoolChips();
+        syncFilterIndicator();
         renderGrid();
       });
     });
@@ -792,9 +969,7 @@ const HexApp = (() => {
     const inCast = ctx.trayIds.has(sp.id);
     const isFav = ctx.favs.has(sp.id);
     const isBanned = ctx.bans.has(sp.id);
-    const frameSrc = FRAME_BY_RARITY[sp.rarity] || FRAME_BY_RARITY.common;
-    const breakSrc = pickFrameBreakOverlay(sp);
-    const intentKey = sp.intent || "vibe";
+    const appsShort = (sp.apps || []).slice(0, 2).join(" / ");
 
     return `
       <div class="spell-card-wrap" data-inview="0">
@@ -806,48 +981,45 @@ const HexApp = (() => {
               ${HexPreview.renderStage([sp])}
             </div>
             <div class="card-foil-glint" aria-hidden="true"></div>
-            <img class="card-sculpted-frame" src="${frameSrc}" alt="" loading="lazy" decoding="async" />
-            ${breakSrc ? `<img class="card-frame-break" src="${breakSrc}" alt="" loading="lazy" decoding="async" />` : ""}
-
-            <div class="card-mana-gem" title="Pass Weight (${sp.cost}/3)">${sp.cost || 1}</div>
-            <button class="card-fav-star ${isFav ? "active" : ""}" data-action="fav" data-id="${sp.id}" type="button" aria-label="Favorite spell">
+            <button class="card-fav-star ${isFav ? "active" : ""}" data-action="fav" data-id="${sp.id}" type="button" aria-label="Favorite spell" title="${isFav ? "Remove from Favorites" : "Save to Favorites"}">
               ${isFav ? "★" : "☆"}
             </button>
-
-            <div class="card-title-ribbon">
-              <h3 class="card-name">${escapeHTML(sp.name)}</h3>
-              <div class="card-ribbon-sub">
-                <span class="realm-dot ${realmDotClass(sp.realm)}"></span>
-                <span>${escapeHTML(sp.code)}</span>
-                <span>·</span>
-                <span>${escapeHTML(sp.school)}</span>
-              </div>
-            </div>
           </div>
 
           <div class="card-body">
-            <p class="card-plain-lead">${escapeHTML(sp.teachBack)}</p>
-            <div class="card-pro-tag">
-              <span class="card-pro-lbl">PRO</span>
-              <span>${escapeHTML(sp.proTerm)}</span>
+            <div class="card-kicker-row">
+              <div class="card-kicker">
+                <span class="realm-dot ${realmDotClass(sp.realm)}"></span>
+                <span>${escapeHTML(sp.school)}</span>
+              </div>
+              <div class="card-badges">
+                ${sp.trending ? `<span class="card-mini-badge trending">Trending</span>` : ""}
+                ${sp.rarity === "mythic" ? `<span class="card-mini-badge mythic">Mythic</span>` : ""}
+              </div>
             </div>
-            ${sp.visualDemo ? `<div class="card-visual-cue">${escapeHTML(sp.visualDemo)}</div>` : ""}
-            <div class="card-apps">
-              <span class="intent-tag ${intentKey}">${INTENT_LABELS[intentKey] || "FX"}</span>
-              ${(sp.apps || []).map((a) => `<span class="app-tag">${escapeHTML(a)}</span>`).join("")}
+
+            <h3 class="card-name" title="${escapeHTML(sp.name)}">${escapeHTML(sp.name)}</h3>
+            <p class="card-plain-lead">${escapeHTML(sp.teachBack)}</p>
+            <div class="card-meta-line" title="${escapeHTML(sp.proTerm)}${appsShort ? ` · ${escapeHTML(appsShort)}` : ""}">
+              <b>${escapeHTML(sp.proTerm)}</b>${appsShort ? ` · ${escapeHTML(appsShort)}` : ""}
             </div>
           </div>
 
-          <div class="card-actions">
-            <div class="card-slot-group" role="group" aria-label="Slot card onto Fusion Pedestal">
-              <span class="card-slot-lbl">SLOT</span>
-              <button class="card-slot-num ${slot0 ? "active" : ""}" data-action="slot-num" data-slot-idx="0" data-id="${sp.id}" type="button" title="Slot into 1 · BASE">1</button>
-              <button class="card-slot-num ${slot1 ? "active" : ""}" data-action="slot-num" data-slot-idx="1" data-id="${sp.id}" type="button" title="Slot into 2 · MUTATE">2</button>
-              <button class="card-slot-num ${slot2 ? "active" : ""}" data-action="slot-num" data-slot-idx="2" data-id="${sp.id}" type="button" title="Slot into 3 · FINISH">3</button>
+          <div class="card-footer">
+            <div class="card-slot-group" role="group" aria-label="Slot card onto Fusion Altar">
+              <button class="card-slot-num ${slot0 ? "active" : ""}" data-action="slot-num" data-slot-idx="0" data-id="${sp.id}" type="button" title="Slot into Altar 1 · BASE">1</button>
+              <button class="card-slot-num ${slot1 ? "active" : ""}" data-action="slot-num" data-slot-idx="1" data-id="${sp.id}" type="button" title="Slot into Altar 2 · MUTATE">2</button>
+              <button class="card-slot-num ${slot2 ? "active" : ""}" data-action="slot-num" data-slot-idx="2" data-id="${sp.id}" type="button" title="Slot into Altar 3 · FINISH">3</button>
             </div>
-            <button class="card-cast-mini ${inCast ? "cast-active" : ""}" data-action="cast" data-id="${sp.id}" type="button">
-              ${inCast ? "CAST ✓" : "+ CAST"}
-            </button>
+
+            <div class="card-quick-group" role="group" aria-label="Send Spell or Add to Cast">
+              <button class="card-send-btn" data-action="send-timeline" data-id="${sp.id}" type="button" title="Send straight to WarRoom TIMELINE FX track">TL</button>
+              <button class="card-send-btn" data-action="send-fusion" data-id="${sp.id}" type="button" title="Send as a live node to FUSION VFX LAB">FUS</button>
+              <button class="card-send-btn" data-action="send-photo" data-id="${sp.id}" type="button" title="Apply live on active PHOTO STUDIO layer">PS</button>
+              <button class="card-cast-mini ${inCast ? "cast-active" : ""}" data-action="cast" data-id="${sp.id}" type="button" title="${inCast ? "In Cast Loadout (click to remove)" : "Add to Cast Loadout"}">
+                ${inCast ? "✓" : "+"}
+              </button>
+            </div>
           </div>
         </article>
       </div>
@@ -982,6 +1154,28 @@ const HexApp = (() => {
             placeInFusionSlot(id, targetIdx);
             showToast(`Slotted ${spellMap.get(id)?.name || "Card"} -> ${PEDESTAL_TITLES[targetIdx]}`);
           }
+        } else if (act === "send-timeline" || act === "send-fusion" || act === "send-photo") {
+          const sp = spellMap.get(id);
+          if (sp) {
+            HexSFX.slot();
+            const target = act === "send-timeline" ? "timeline" : act === "send-fusion" ? "fusion" : "photo";
+            const payload = {
+              id: sp.id,
+              name: sp.name,
+              proTerm: sp.proTerm || "",
+              teachBack: sp.teachBack || "",
+              recipe: sp.recipe || sp.teachBack || sp.proTerm || "",
+              realm: sp.realm || "",
+              school: sp.school || "",
+              apps: sp.apps || [],
+            };
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: "hexdeck_send_anywhere", target, spell: payload }, "*");
+              showToast(`Sent "${sp.name}" -> ${target.toUpperCase()}!`);
+            } else {
+              showToast(`Open HEX DECK inside WarRoom OS to 1-click send "${sp.name}" -> ${target.toUpperCase()}`);
+            }
+          }
         } else if (act === "cast") {
           if (window.HexCast) {
             const added = HexCast.toggleSpellInTray(spellMap.get(id));
@@ -1013,7 +1207,9 @@ const HexApp = (() => {
     const list = getFilteredSpells();
     const grid = $("spell-grid");
 
-    $("grid-status").textContent = `Showing ${list.length} of ${spells.length} pro spells`;
+    $("grid-status").textContent = list.length === spells.length
+      ? `${spells.length} spells`
+      : `${list.length} of ${spells.length} spells`;
 
     if (cardObserver) cardObserver.disconnect();
     if (sentinelObserver) sentinelObserver.disconnect();
@@ -1060,8 +1256,7 @@ const HexApp = (() => {
           rit.ingredients[1] || null,
           rit.ingredients[2] || null
         ];
-        $("fusion-section").classList.remove("collapsed");
-        $("btn-fusion-toggle").textContent = "HIDE";
+        openAltarDrawer();
         renderFusionMat(true);
         renderGrid();
       });
@@ -1083,8 +1278,6 @@ const HexApp = (() => {
     } else {
       fusionSlots[emptyIdx] = spellId;
     }
-    $("fusion-section").classList.remove("collapsed");
-    $("btn-fusion-toggle").textContent = "HIDE";
     renderFusionMat(true);
     renderGrid();
   }
@@ -1092,8 +1285,6 @@ const HexApp = (() => {
   function placeInFusionSlot(spellId, slotIndex) {
     fusionSlots = fusionSlots.map((id) => (id === spellId ? null : id));
     fusionSlots[slotIndex] = spellId;
-    $("fusion-section").classList.remove("collapsed");
-    $("btn-fusion-toggle").textContent = "HIDE";
     renderFusionMat(true);
     renderGrid();
   }
@@ -1184,6 +1375,20 @@ const HexApp = (() => {
     });
 
     const activeSpells = fusionSlots.map((id) => spellMap.get(id)).filter(Boolean);
+
+    // Sync topbar Altar pips + slim Active Altar Strip (stays hidden when 0 cards slotted!)
+    const altarBtn = $("btn-toggle-altar");
+    if (altarBtn) {
+      altarBtn.classList.toggle("has-slots", activeSpells.length > 0);
+      altarBtn.querySelectorAll(".altar-pip").forEach((pip, i) => {
+        pip.classList.toggle("filled", Boolean(fusionSlots[i]));
+      });
+    }
+    const activeStrip = $("altar-active-strip");
+    if (activeStrip) {
+      activeStrip.classList.toggle("hidden", activeSpells.length === 0);
+    }
+
     const miniSlots = $("mini-altar-slots");
     if (miniSlots) {
       const labels = [0, 1, 2].map((i) => {
@@ -1514,11 +1719,9 @@ const HexApp = (() => {
         const partnerId = btn.dataset.fusePair;
         fusionSlots = [sp.id, partnerId, null];
         closeModal();
-        $("fusion-section").classList.remove("collapsed");
-        $("btn-fusion-toggle").textContent = "HIDE";
+        openAltarDrawer();
         renderFusionMat(true);
         renderGrid();
-        $("fusion-section").scrollIntoView({ behavior: "smooth", block: "start" });
       });
     });
 
@@ -1564,10 +1767,14 @@ const HexApp = (() => {
   /* === CAST TRAY & DUAL CAST MODAL === */
   function renderCastTray() {
     const items = window.HexCast ? HexCast.getTray() : [];
-    $("tray-count").textContent = String(items.length);
+    if ($("tray-count")) $("tray-count").textContent = String(items.length);
+    if ($("cmd-cast-count")) $("cmd-cast-count").textContent = String(items.length);
+    if ($("more-cast-count")) $("more-cast-count").textContent = String(items.length);
+    if ($("btn-cmd-cast")) $("btn-cmd-cast").classList.toggle("hidden", items.length === 0);
     const orb = $("btn-open-cast");
     if (orb) orb.classList.toggle("charged", items.length > 0);
     const chips = $("tray-chips");
+    if (!chips) return;
 
     if (!items.length) {
       chips.innerHTML = `<span class="tray-empty-msg">Tap + CAST on cards or fuse a ritual on the Altar</span>`;
@@ -1761,8 +1968,7 @@ const HexApp = (() => {
           if (!rit) return;
           fusionSlots = [rit.ingredients[0] || null, rit.ingredients[1] || null, rit.ingredients[2] || null];
           closeModal();
-          $("fusion-section").classList.remove("collapsed");
-          $("btn-fusion-toggle").textContent = "HIDE";
+          openAltarDrawer();
           renderFusionMat(true);
           renderGrid();
         });
@@ -1825,7 +2031,7 @@ const HexApp = (() => {
         if (!d) return;
         fusionSlots = [d.spellIds[0] || null, d.spellIds[1] || null, d.spellIds[2] || null];
         closeModal();
-        $("fusion-section").classList.remove("collapsed");
+        openAltarDrawer();
         renderFusionMat(true);
         renderGrid();
       });

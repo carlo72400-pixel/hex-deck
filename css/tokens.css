@@ -1,43 +1,43 @@
-/* HEX DECK v2: HOLIC x HEARTHSTONE x MARVEL SNAP Visual Tokens */
+/* HEX DECK v10: Clean Zen xxxHOLiC Obsidian, Antique Gold & Dried Crimson Tokens */
 :root {
-  /* Crushed Black Lacquer & Obsidian Surfaces */
-  --ink-void: #050408;
-  --ink-deep: #0b0811;
-  --lacquer: #110c17;
-  --lacquer-elev: #1a1222;
-  --lacquer-card: #0e0a14;
+  /* Obsidian Lacquer Surfaces (Calm, Deep, Low-Noise) */
+  --ink-void: #07050b;
+  --ink-deep: #0c0912;
+  --lacquer: #120e1a;
+  --lacquer-elev: #191425;
+  --lacquer-card: #110d19;
 
-  /* HOLIC Typography & Inks */
-  --bone: #f4ece0;
-  --gold-bright: #f7d27a;
-  --gold: #d9a74a;
-  --gold-deep: #8c6423;
-  --silver: #ccd2df;
-  --slate: #9893a6;
-  --slate-dim: #665f76;
+  /* High-Contrast Typography & Inks (WCAG AA+ on obsidian) */
+  --bone: #f5efe6;
+  --gold-bright: #f5cf78;
+  --gold: #d6a64c;
+  --gold-deep: #866122;
+  --silver: #d4cedf;
+  --slate: #a49bb4;
+  --slate-dim: #756c86;
 
-  /* HOLIC Arcane Palette (Blood-Red + Colored Incense Smoke + Gold Filigree) */
-  --crimson: #cf2345;
-  --crimson-glow: rgba(207, 35, 69, 0.45);
-  --violet: #9548ff;
-  --violet-soft: rgba(149, 72, 255, 0.25);
-  --smoke-teal: #2ea8b8;
+  /* Restrained xxxHOLiC Accents */
+  --crimson: #c92649;
+  --crimson-glow: rgba(201, 38, 73, 0.35);
+  --violet: #9b5cff;
+  --violet-soft: rgba(155, 92, 255, 0.22);
+  --smoke-teal: #34b5c4;
   --mythic: #f3c45f;
   --emerald: #44e8a6;
   --cyan: #57dcff;
 
-  /* Realm Identity */
-  --realm-video: #a45aff;
-  --realm-photo: #e3355c;
+  /* Subtle Realm Indicator Dots */
+  --realm-video: #a96bff;
+  --realm-photo: #eb4a6f;
   --realm-camera: #f3c45f;
   --realm-3d: #57dcff;
 
-  /* Sculpted Borders & Metallic Bevels */
-  --border-subtle: rgba(217, 167, 74, 0.2);
-  --border-chrome: rgba(217, 167, 74, 0.44);
-  --border-bright: rgba(247, 210, 122, 0.78);
-  --bevel-top: inset 0 1px 0 rgba(255, 236, 194, 0.2);
-  --bevel-btm: inset 0 -2px 0 rgba(0, 0, 0, 0.75);
+  /* Hairline Metallic Borders */
+  --border-subtle: rgba(214, 166, 76, 0.16);
+  --border-chrome: rgba(214, 166, 76, 0.34);
+  --border-bright: rgba(245, 207, 120, 0.72);
+  --bevel-top: inset 0 1px 0 rgba(255, 240, 204, 0.12);
+  --bevel-btm: inset 0 -1px 0 rgba(0, 0, 0, 0.6);
 
   /* Fonts */
   --font-display: "Cinzel", "Bodoni 72", "Didot", "Baskerville", Georgia, serif;
@@ -45,10 +45,10 @@
   --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
 
   /* Radii & Spacing */
-  --r-sm: 5px;
+  --r-sm: 6px;
   --r-md: 10px;
   --r-lg: 14px;
-  --tray-h: 78px;
+  --tray-h: 64px;
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -70,15 +70,12 @@ html, body {
   min-height: 100dvh;
 }
 
-/* Carved HOLIC x Hearthstone Black-Lacquer Tabletop Backdrop */
+/* Calm Deep Obsidian Backdrop (Zero distracting background texture noise behind cards) */
 body {
-  background-image:
-    radial-gradient(ellipse 85% 55% at 50% 0%, rgba(149, 72, 255, 0.16), transparent 65%),
-    radial-gradient(ellipse 75% 60% at 50% 50%, rgba(7, 5, 11, 0.56), rgba(5, 4, 8, 0.88) 78%),
-    url("../art/board-tabletop.webp");
-  background-size: auto, auto, cover;
-  background-position: center top, center, center center;
-  background-attachment: fixed;
+  background:
+    radial-gradient(ellipse 75% 40% at 50% -10%, rgba(155, 92, 255, 0.09), transparent 65%),
+    radial-gradient(ellipse 60% 35% at 85% 0%, rgba(201, 38, 73, 0.06), transparent 60%),
+    var(--ink-void);
 }
 
 button, input, textarea, select {
@@ -93,9 +90,13 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
-button:focus-visible, input:focus-visible, textarea:focus-visible {
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
   outline: 2px solid var(--gold-bright);
   outline-offset: 2px;
+}
+
+.hidden {
+  display: none !important;
 }
 
 ::selection {
@@ -104,6 +105,6 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
 }
 
 ::-webkit-scrollbar { width: 7px; height: 7px; }
-::-webkit-scrollbar-track { background: var(--ink-void); }
-::-webkit-scrollbar-thumb { background: rgba(217, 167, 74, 0.32); border-radius: 4px; }
-::-webkit-scrollbar-thumb:hover { background: rgba(243, 196, 95, 0.62); }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(214, 166, 76, 0.24); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(245, 207, 120, 0.5); }
