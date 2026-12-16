@@ -1,6 +1,6 @@
 /* HEX DECK v6 Offline-First PWA Service Worker (400 Spells across 8 Tabs + 120 Rituals + xxxHOLiC Anime Layered Plates) */
 
-const CACHE_NAME = "hex-deck-v18";
+const CACHE_NAME = "hex-deck-v19";
 const ASSETS = [
   "./",
   "./index.html",

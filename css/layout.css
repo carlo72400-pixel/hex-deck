@@ -11,7 +11,9 @@
   border-bottom: 1px solid var(--border-subtle);
 }
 
-body.is-embedded-warroom .topbar {
+body.is-embedded-warroom .topbar,
+body.is-embedded-warroom #btn-toggle-altar,
+body.is-embedded-warroom #altar-active-strip {
   display: none !important;
 }
 

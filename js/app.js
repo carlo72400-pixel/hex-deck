@@ -203,12 +203,47 @@ const HexApp = (() => {
     $("altar-backdrop")?.classList.remove("hidden");
     $("btn-toggle-altar")?.setAttribute("aria-expanded", "true");
     $("fusion-section")?.classList.remove("collapsed");
+    postAltarSyncToParent();
   }
 
   function closeAltarDrawer() {
     $("altar-drawer")?.classList.add("hidden");
     $("altar-backdrop")?.classList.add("hidden");
     $("btn-toggle-altar")?.setAttribute("aria-expanded", "false");
+    postAltarSyncToParent();
+  }
+
+  function postAltarSyncToParent() {
+    if (!IS_EMBEDDED || !window.parent || window.parent === window) return;
+    const slotObjs = fusionSlots.map((id) => {
+      const sp = id ? spellMap.get(id) : null;
+      if (!sp) return null;
+      return {
+        id: sp.id,
+        code: sp.code || "HEX",
+        name: sp.name,
+        realm: sp.realm || "",
+        school: sp.school || "",
+        proTerm: sp.proTerm || "",
+        teachBack: sp.teachBack || "",
+        recipe: sp.recipe || sp.teachBack || sp.proTerm || sp.name,
+        apps: sp.apps || ["Resolve"],
+      };
+    });
+    const drawerOpen = !$("altar-drawer")?.classList.contains("hidden");
+    window.parent.postMessage({
+      type: "hexdeck_altar_sync",
+      slots: slotObjs,
+      fusion: currentFusionResult ? {
+        id: currentFusionResult.ritualId || currentFusionResult.code || "custom",
+        code: currentFusionResult.code || "CHAIN",
+        name: currentFusionResult.name || "",
+        isSecretRitual: Boolean(currentFusionResult.isSecretRitual),
+        signalChain: currentFusionResult.signalChain || "",
+        vibe: currentFusionResult.vibe || "",
+      } : null,
+      drawerOpen,
+    }, "*");
   }
 
   function toggleAltarDrawer() {
@@ -800,6 +835,33 @@ const HexApp = (() => {
         closeModal();
         closeAltarDrawer();
         closeAllHeaderPanels();
+      }
+    });
+
+    // Two-way control bridge from WarRoom OS unified bottom ALTAR Dock
+    window.addEventListener("message", (ev) => {
+      const d = ev && ev.data;
+      if (!d || typeof d !== "object") return;
+      if (d.type === "warroom_altar_open_fusion") {
+        openAltarDrawer();
+      } else if (d.type === "warroom_altar_close_fusion") {
+        closeAltarDrawer();
+      } else if (d.type === "warroom_altar_toggle_fusion") {
+        toggleAltarDrawer();
+      } else if (d.type === "warroom_altar_clear") {
+        fusionSlots = [null, null, null];
+        renderFusionMat(false);
+        renderGrid();
+      } else if (d.type === "warroom_altar_remove_slot" && typeof d.slotIdx === "number") {
+        if (d.slotIdx >= 0 && d.slotIdx <= 2) {
+          fusionSlots[d.slotIdx] = null;
+          renderFusionMat(false);
+          renderGrid();
+        }
+      } else if (d.type === "warroom_altar_swap") {
+        swapFusionPedestals(0, 1);
+      } else if (d.type === "warroom_altar_request_sync") {
+        postAltarSyncToParent();
       }
     });
   }
@@ -1418,6 +1480,7 @@ const HexApp = (() => {
         <p class="outcome-vibe">Order changes the spell! Slot Node 1 (BASE) -> Node 2 (MUTATE) -> Node 3 (FINISH), drag the RAW | FX divider left/right on any card, and unlock ${rituals.length} Secret Rituals.</p>
       `;
       scheduleLiveAutoSync();
+      postAltarSyncToParent();
       return;
     }
 
@@ -1438,6 +1501,7 @@ const HexApp = (() => {
       const sBtn = $("btn-stamp-single");
       if (sBtn) sBtn.addEventListener("click", stampOnWarRoomBoard);
       scheduleLiveAutoSync();
+      postAltarSyncToParent();
       return;
     }
 
@@ -1606,6 +1670,7 @@ const HexApp = (() => {
 
     $("btn-sync-pocket").addEventListener("click", syncAltarToWarRoom);
     scheduleLiveAutoSync();
+    postAltarSyncToParent();
   }
 
   /* === DUAL-LAYER SPELL PAGE DRAWER (WITH INTERACTIVE DRAGGABLE RAW <-> FX SLIDER!) === */
